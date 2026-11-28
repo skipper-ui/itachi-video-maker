@@ -118,8 +118,9 @@ scenes = [
       (N, "And tonight I found out that not one yen of it ever reached him.", "breaking")),
     S("close-up of {MIO_EXEC} in the rain at night, tears mixing with the rain on her face, eyes wide",
       (N, "While I was building a life on the other side of the world... he was alone. In pain. Waiting for a sister who never came.", "heavy, trembling")),
-    S("an old faded family photo on a wooden shelf: a smiling Japanese couple in their 40s, an 18-year-old boy with "
-      "messy black hair, and a little 6-year-old girl with pigtails on his shoulders, warm nostalgic light",
+    S("an old faded family photo in a frame on a wooden shelf showing four people: a smiling Japanese father and mother "
+      "in their 40s standing together, an 18-year-old son with messy black hair, and a little 6-year-old daughter with "
+      "pigtails on his shoulders, warm nostalgic light",
       (N, "My name is Mio Aoyama. And this is the story of my brother, Haruto.", "soft, steady"),
       (N, "The person who gave up everything... for me.", "soft")),
 
@@ -134,7 +135,8 @@ scenes = [
       (N, "Then the phone rang.", "hushed")),
     S("{HARUTO} holding a landline phone to his ear, his face draining of color, eyes wide in shock, rain on the window behind him",
       L("haruto", "...Yes. This is their son. ...What? Which hospital?", "confused, then horrified")),
-    S("{MIOCHILD} looking up from her drawing at her brother with a worried innocent face, a crayon in her hand",
+    S("{MIOCHILD} alone at a low table, looking up from her drawing with a worried innocent face, a crayon in her hand, "
+      "a cozy living room in the evening",
       L("miochild", "Onii-chan? Who was that? Are Mom and Dad coming home soon?", "small, innocent, childlike voice")),
     S("{HARUTO} kneeling down and hugging {MIOCHILD} tightly, his face hidden in her shoulder, shaking, rain outside",
       L("haruto", "Mio... let's put on your coat, okay? We have to go somewhere.", "trying to keep his voice steady, failing")),
@@ -155,7 +157,8 @@ scenes = [
       L("aunt", "There are facilities for children like her. It's the sensible thing.", "cold, matter-of-fact")),
     S("{MIOCHILD} hiding behind a pillar at a funeral hall, clutching a stuffed rabbit, tears in her eyes, overhearing",
       (N, "I didn't know what a facility was. But I knew it meant I'd be sent away.", "small, scared")),
-    S("{HARUTO_SUIT} stepping between the relatives and a frightened little girl, his face firm and angry, funeral hall",
+    S("{HARUTO_SUIT} standing protectively in front of {MIOCHILD}, who clings to his arm, facing the relatives in black "
+      "clothes, his face firm and angry, funeral hall",
       L("haruto", "She's not going anywhere.", "firm, low")),
     S("close-up of {HARUTO_SUIT} with fierce determined eyes, facing the relatives",
       L("aunt", "Haruto, be realistic. You're eighteen. You're still in school. How will you feed her?", "sharp"),
@@ -452,7 +455,8 @@ scenes = [
       L("mio", "Sorry, onii-chan, I have a meeting. I'll call you this weekend, okay?", "rushed, apologetic")),
     S("{MIO_EXEC} on the phone at her desk in New York, frowning slightly while typing on her laptop at the same time, " + NY,
       (N, "About a year after I left, I called him one night. His voice sounded strange. Thin.", "uneasy")),
-    S("{HARUTO_WORK} lying on a futon in a dark small apartment with a cast on his leg, holding an old phone to his ear, "
+    S("{HARUTO_WORK} lying on a futon in a dark small apartment, his right leg in a thick white plaster cast from foot to knee, "
+      "crutches beside the futon, holding an old phone to his ear, "
       "smiling painfully, night",
       L("mio", "Onii-chan? You sound tired. Are you okay?", "slightly worried, distracted"),
       L("haruto", "Me? I'm fine. Just a little cold. Don't worry about me. How's work?", "forcing cheer")),

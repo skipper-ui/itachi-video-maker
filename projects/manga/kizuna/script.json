@@ -142,7 +142,7 @@
   },
   {
    "fx": [],
-   "image": "an old faded family photo on a wooden shelf: a smiling Japanese couple in their 40s, an 18-year-old boy with messy black hair, and a little 6-year-old girl with pigtails on his shoulders, warm nostalgic light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "an old faded family photo in a frame on a wooden shelf showing four people: a smiling Japanese father and mother in their 40s standing together, an 18-year-old son with messy black hair, and a little 6-year-old daughter with pigtails on his shoulders, warm nostalgic light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -224,7 +224,7 @@
   },
   {
    "fx": [],
-   "image": "little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow star hair clip, big round dark eyes, wearing a yellow dress) looking up from her drawing at her brother with a worried innocent face, a crayon in her hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow star hair clip, big round dark eyes, wearing a yellow dress) alone at a low table, looking up from her drawing with a worried innocent face, a crayon in her hand, a cozy living room in the evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "miochild",
@@ -354,7 +354,7 @@
   },
   {
    "fx": [],
-   "image": "Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a slightly too-big old black suit and a white shirt) stepping between the relatives and a frightened little girl, his face firm and angry, funeral hall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a slightly too-big old black suit and a white shirt) standing protectively in front of little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow star hair clip, big round dark eyes, wearing a yellow dress), who clings to his arm, facing the relatives in black clothes, his face firm and angry, funeral hall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "haruto",
@@ -365,7 +365,8 @@
     ]
    ],
    "refs": [
-    "haruto"
+    "haruto",
+    "miochild"
    ]
   },
   {
@@ -2297,7 +2298,7 @@
   },
   {
    "fx": [],
-   "image": "Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a worn navy work jacket over a gray hoodie) lying on a futon in a dark small apartment with a cast on his leg, holding an old phone to his ear, smiling painfully, night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a worn navy work jacket over a gray hoodie) lying on a futon in a dark small apartment, his right leg in a thick white plaster cast from foot to knee, crutches beside the futon, holding an old phone to his ear, smiling painfully, night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",
