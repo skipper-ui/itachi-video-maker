@@ -636,7 +636,7 @@ scenes = [
       L("kirishima", "I spoke to a Mr. Gondo, the owner of a ramen shop. He kept your brother on as long as he could.", "measured")),
     S("close-up of {GONDO} with his eyes wet, looking down, his towel in his hands, " + RAMEN,
       L("gondo", "That kid washed dishes sitting on a stool because his leg couldn't hold him up. Never complained once. Not once.", "gruff, emotional")),
-    S("{HARUTO_OLD} sitting on a stool washing dishes in a ramen shop kitchen, smiling at Gondo, flashback, " + RAMEN,
+    S("{HARUTO_OLD} sitting on a stool washing dishes at the sink, smiling and talking, while {GONDO} listens behind the counter, flashback, " + RAMEN,
       L("gondo", "Every day he'd tell me, my sister's doing amazing things in America. She's going to change the world.", "gruff, choked")),
     S("an old shop wall covered in neatly cut newspaper and magazine clippings about a tech company and a young "
       "businesswoman, pinned carefully, warm light",
@@ -693,14 +693,13 @@ scenes = [
       (N, "The boarding house by the river was old and small. One light was on.", "breathless, hopeful")),
     S("{MIO_EXEC} pounding on a thin wooden door in a dim boarding house hallway, soaked from the rain",
       L("mio", "Onii-chan! Onii-chan, it's me! It's Mio! Please open the door!", "desperate, crying")),
-    S("an old man in a cardigan opening the door of the next room in a dim boarding house hallway, surprised and sad",
+    S("an elderly Japanese landlady with short white hair and a wrinkled kind face, wearing a gray wrap-front robe, opening the door of the next room in a dim boarding house hallway, surprised and sad",
       L("tanaka", "...You're looking for the young man with the cane? Oh, dear...", "sad, gentle")),
-    S("an elderly woman landlady with gray curly hair and round glasses, holding a key in a dim boarding house hallway, "
-      "looking sorry",
+    S("close-up of an elderly Japanese landlady with short white hair and a wrinkled kind face, wearing a gray wrap-front robe, holding an old key in a dim boarding house hallway, looking sorry",
       L("tanaka", "He left three days ago. Paid his last rent in coins, cleaned the room spotless... and just left.", "sad")),
     S("close-up of {MIO_EXEC} soaked and frozen in a dim hallway, her face blank with shock",
       L("mio", "Left...? Where? Where did he go?", "barely breathing")),
-    S("an elderly landlady shaking her head sadly in a dim boarding house hallway",
+    S("an elderly Japanese landlady with short white hair and a wrinkled kind face, wearing a gray wrap-front robe, shaking her head sadly in a dim boarding house hallway",
       L("tanaka", "He didn't say. He didn't take much. Just a small bag... and an old picture, rolled up.", "sad")),
     S("a tiny empty boarding house room with bare tatami at night, cleaned spotless, a single folded note left on the "
       "floor under a bare bulb",
