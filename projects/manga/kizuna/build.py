@@ -120,9 +120,8 @@ scenes = [
       (N, "And tonight I found out that not one yen of it ever reached him.", "breaking")),
     S("close-up of {MIO_EXEC} in the rain at night, tears mixing with the rain on her face, eyes wide",
       (N, "While I was building a life on the other side of the world... he was alone. In pain. Waiting for a sister who never came.", "heavy, trembling")),
-    S("an old faded photo in a wooden frame on a shelf showing only two people: a smiling teenage boy with messy "
-      "black hair in a black school uniform giving a piggyback ride to a laughing little girl with pigtails and a "
-      "yellow dress, warm nostalgic light",
+    S("an old faded photo in a wooden frame on a shelf showing only two people: {HARUTO}, tall and grown-up, "
+      "giving a piggyback ride to {MIOCHILD}, who is tiny next to him and laughing, warm nostalgic light",
       (N, "My name is Mio Aoyama. And this is the story of my brother, Haruto.", "soft, steady"),
       (N, "The person who gave up everything... for me.", "soft")),
 
@@ -142,8 +141,9 @@ scenes = [
       L("miochild", "Onii-chan? Who was that? Are Mom and Dad coming home soon?", "small, innocent, childlike voice")),
     S("{HARUTO} kneeling down and hugging {MIOCHILD} tightly, his face hidden in her shoulder, shaking, rain outside",
       L("haruto", "Mio... let's put on your coat, okay? We have to go somewhere.", "trying to keep his voice steady, failing")),
-    S("a long empty hospital corridor at night with cold fluorescent lights and a row of plastic chairs, a small girl "
-      "asleep across two chairs under a boy's school jacket",
+    S("a long empty hospital corridor at night with cold fluorescent lights and a row of plastic chairs, {HARUTO} "
+      "sitting on a chair staring ahead, while {MIOCHILD} sleeps lying across the next chairs with her head on his "
+      "lap, covered by his black school jacket",
       (N, "A truck had slid on the wet road. They were gone before the ambulance arrived.", "heavy, quiet"),
       (N, "I didn't understand. I fell asleep in that hallway, waiting for them to come out.", "small, sad")),
     S("{HARUTO} sitting alone on a hospital bench at night, elbows on his knees, staring at the floor with empty red eyes",
@@ -250,8 +250,8 @@ scenes = [
     S("a child's crayon drawing taped to an old apartment wall: a boy in a red cape holding a little girl's hand, with "
       "a sun and hearts around them",
       (N, "He taped it to the wall. It stayed there for sixteen years.", "warm")),
-    S("{HARUTO_WORK} walking {MIOCHILD} to the gate of an elementary school in spring, she wears a big red school "
-      "backpack, cherry blossoms, other children with their parents",
+    S("{HARUTO_WORK} and {MIOCHILD} seen from behind, walking hand in hand toward the gate of an elementary school "
+      "in spring, her big red school backpack on her back, cherry blossoms, other children with their parents",
       (N, "On my first day of school, every other child came with a mother or a father.", "soft"),
       L("miochild", "Onii-chan... the other kids all have moms.", "small, uncertain")),
     S("{HARUTO_WORK} crouching down to {MIOCHILD}'s eye level at a school gate, straightening her backpack straps with a big grin",
@@ -486,7 +486,8 @@ scenes = [
       (N, "One evening, four years after I left Japan, I realized I hadn't heard my brother's voice in over a year.", "quiet, guilty")),
     S("{MIO_EXEC} smiling softly with a phone to her ear, " + NY_NIGHT,
       (N, "I wanted to surprise him.", "soft")),
-    S("close-up of a smartphone screen showing a call failing, a red icon, dark background",
+    S("close-up of a smartphone held upright in a hand, its screen shows a failed call: a gray caller name at the "
+      "top of the screen and one round red end-call button at the very bottom of the screen, dark background",
       L("mio", "...'The number you have dialed is not in service'?", "confused")),
     S("{MIO_EXEC} calling again and again, frowning at her phone, " + NY_NIGHT,
       (N, "I tried again. And again. Ten times. Twenty.", "growing worry")),
@@ -555,16 +556,17 @@ scenes = [
     # ---- The park ----
     S("a sunny afternoon in Central Park in New York, autumn trees, families walking on the paths",
       (N, "One Sunday, I was walking in Central Park.", "calm")),
-    S("a little girl of about five falling down on a park path and crying, holding her scraped knee, autumn park",
+    S("a little 5-year-old girl with a short brown bob haircut, wearing a pink jacket, blue jeans and white sneakers, fallen down on a park path and crying, holding her scraped knee, autumn park",
       (N, "A little girl tripped on the path and started crying.", "calm")),
-    S("two small children: a short 9-year-old schoolboy child with a round childish face, wearing a red hoodie and shorts, "
-      "kneeling next to his crying 5-year-old little sister in a park, wiping her tears with his sleeve, autumn park",
+    S("two small children: a short 9-year-old schoolboy child with a round childish face and short black hair, wearing a red hoodie and gray shorts, kneeling next to his crying little sister, "
+      "a little 5-year-old girl with a short brown bob haircut, wearing a pink jacket, blue jeans and white sneakers, wiping her tears with his sleeve, autumn park",
       L("kid", "Hey, hey. Don't cry. Big brother's here. Come on, get on my back.", "young boy, gentle")),
-    S("a short 9-year-old schoolboy child with a round childish face, wearing a red hoodie and shorts, carrying his "
-      "5-year-old little sister piggyback down a park path, both small children, she is smiling through tears, "
+    S("a short 9-year-old schoolboy child with a round childish face and short black hair, wearing a red hoodie and gray shorts, carrying his little sister piggyback down a park path, she is "
+      "a little 5-year-old girl with a short brown bob haircut, wearing a pink jacket, blue jeans and white sneakers, smiling through tears, both small children, "
       "golden autumn light",
       (N, "He was small. She was almost too heavy for him. But he carried her anyway, all the way down the path.", "softening")),
-    S("{MIO_EXEC} standing frozen on a park path watching two children walk away, her hand over her mouth, autumn trees",
+    S("{MIO_EXEC} standing frozen on a park path, her hand over her mouth, watching in the distance a short 9-year-old schoolboy child with a round childish face and short black hair, wearing a red hoodie and gray shorts "
+      "walk away carrying a little 5-year-old girl with a short brown bob haircut, wearing a pink jacket, blue jeans and white sneakers piggyback, autumn trees",
       (N, "And suddenly, I was six years old again.", "trembling")),
     S("{HARUTO} carrying {MIOCHILD} piggyback down a sunset street, she is asleep on his back, warm nostalgic orange light",
       (N, "My brother carried me home like that every time I fell asleep somewhere. Every single time.", "tearful, warm")),
