@@ -120,8 +120,10 @@ scenes = [
       (N, "And tonight I found out that not one yen of it ever reached him.", "breaking")),
     S("close-up of {MIO_EXEC} in the rain at night, tears mixing with the rain on her face, eyes wide",
       (N, "While I was building a life on the other side of the world... he was alone. In pain. Waiting for a sister who never came.", "heavy, trembling")),
-    S("an old faded photo in a wooden frame on a shelf showing only two people: {HARUTO}, tall and grown-up, "
-      "giving a piggyback ride to {MIOCHILD}, who is tiny next to him and laughing, warm nostalgic light",
+    S("wide shot of a wooden shelf against a plain wall, in the middle a small old photo in a thick wooden picture frame "
+      "with a white mat border, lots of empty wall around it; the people are flat and printed inside the photo, "
+      "completely contained within the frame: {HARUTO}, tall and grown-up, holding {MIOCHILD}, who is tiny next "
+      "to him and laughing, warm nostalgic light",
       (N, "My name is Mio Aoyama. And this is the story of my brother, Haruto.", "soft, steady"),
       (N, "The person who gave up everything... for me.", "soft")),
 
