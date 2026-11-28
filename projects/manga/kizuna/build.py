@@ -120,9 +120,9 @@ scenes = [
       (N, "And tonight I found out that not one yen of it ever reached him.", "breaking")),
     S("close-up of {MIO_EXEC} in the rain at night, tears mixing with the rain on her face, eyes wide",
       (N, "While I was building a life on the other side of the world... he was alone. In pain. Waiting for a sister who never came.", "heavy, trembling")),
-    S("an old faded family photo in a wooden frame on a shelf, a family of exactly four: on the left a smiling Japanese "
-      "mother and father in their 40s, on the right their tall teenage son in a black school uniform giving a "
-      "piggyback ride to his only little sister with pigtails and a yellow dress, warm nostalgic light",
+    S("an old faded photo in a wooden frame on a shelf showing only two people: a smiling teenage boy with messy "
+      "black hair in a black school uniform giving a piggyback ride to a laughing little girl with pigtails and a "
+      "yellow dress, warm nostalgic light",
       (N, "My name is Mio Aoyama. And this is the story of my brother, Haruto.", "soft, steady"),
       (N, "The person who gave up everything... for me.", "soft")),
 
@@ -392,11 +392,11 @@ scenes = [
     S("{MIO} looking up at her brother with nervous eyes, " + APT_NIGHT,
       L("mio", "Onii-chan... the company wants to send me to New York. To lead the new headquarters.", "nervous, quiet"),
       L("mio", "It would be for a long time. Years, maybe.", "quiet")),
-    S("close-up of {HARUTO_HOME} freezing with his spoon halfway to his mouth, his eyes widening, a flicker of fear",
+    S("close-up of {HARUTO_HOME} sitting at a low table, his mouth closed, frozen still, holding his spoon in front of his chest, his eyes widening with a flicker of fear",
       (N, "For one second, I saw it on his face. The fear of being alone.", "aching")),
     S("{HARUTO_HOME} putting his spoon down and smiling the widest smile, eyes shining, " + APT_NIGHT,
       L("haruto", "New York? Mio, that's incredible! That's your dream!", "overjoyed, slightly too bright")),
-    S("{MIO} reaching across the table for her brother's hand, worried, " + APT_NIGHT,
+    S("{MIO} reaching across the low table to hold the hand of {HARUTO_HOME}, worried, " + APT_NIGHT,
       L("mio", "But you'll be alone. Who'll make sure you eat? Who'll say welcome home?", "worried, emotional")),
     S("{HARUTO_HOME} laughing softly and ruffling {MIO}'s hair across the low table, " + APT_NIGHT,
       L("haruto", "Hey. I'm the big brother here. I'll be fine.", "warm, reassuring"),
@@ -616,7 +616,7 @@ scenes = [
       L("kirishima", "After you left, your brother kept working. The same three jobs. He lived only on what he earned.", "measured, heavy")),
     S("{HARUTO_WORK} riding an old bicycle loaded with newspapers in the dark before dawn, rain falling, flashback",
       (N, "He never quit. He never even knew there was money to quit with.", "aching")),
-    S("a dark wet street at night, headlights glaring, a bicycle swerving to avoid a small 5-year-old girl in a yellow raincoat who ran into the road, "
+    S("a dark wet street at night, headlights glaring, a young man in a hoodie riding a bicycle loaded with newspapers, swerving hard to avoid a small 5-year-old girl in a yellow raincoat who ran into the road, "
       "dramatic flashback",
       L("kirishima", "One year after you left, he was delivering on his bicycle at night. A child ran into the street.", "grave")),
     S("a fallen bicycle and scattered newspapers on a wet road at night, a truck stopped with its headlights on, a "

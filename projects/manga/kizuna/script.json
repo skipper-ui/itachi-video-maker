@@ -142,7 +142,7 @@
   },
   {
    "fx": [],
-   "image": "an old faded family photo in a wooden frame on a shelf, a family of exactly four: on the left a smiling Japanese mother and father in their 40s, on the right their tall teenage son in a black school uniform giving a piggyback ride to his only little sister with pigtails and a yellow dress, warm nostalgic light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "an old faded photo in a wooden frame on a shelf showing only two people: a smiling teenage boy with messy black hair in a black school uniform giving a piggyback ride to a laughing little girl with pigtails and a yellow dress, warm nostalgic light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -1843,7 +1843,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) freezing with his spoon halfway to his mouth, his eyes widening, a flicker of fear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "close-up of Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) sitting at a low table, his mouth closed, frozen still, holding his spoon in front of his chest, his eyes widening with a flicker of fear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -1875,7 +1875,7 @@
   },
   {
    "fx": [],
-   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) reaching across the table for her brother's hand, worried, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) reaching across the low table to hold the hand of Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron), worried, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",
@@ -1886,6 +1886,7 @@
     ]
    ],
    "refs": [
+    "haruto",
     "mio"
    ]
   },
@@ -3372,7 +3373,7 @@
   },
   {
    "fx": [],
-   "image": "a dark wet street at night, headlights glaring, a bicycle swerving to avoid a small 5-year-old girl in a yellow raincoat who ran into the road, dramatic flashback, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "a dark wet street at night, headlights glaring, a young man in a hoodie riding a bicycle loaded with newspapers, swerving hard to avoid a small 5-year-old girl in a yellow raincoat who ran into the road, dramatic flashback, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "kirishima",
