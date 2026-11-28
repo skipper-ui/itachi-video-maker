@@ -39,6 +39,8 @@ C = {
             "eyes and a bright smile, wearing a white blouse and a beige cardigan)"),
     "MIO_EXEC": ("Mio (a 27-year-old Japanese woman with long black hair in a low ponytail, a small yellow star hair "
                  "clip, sharp confident dark eyes, wearing a tailored charcoal-gray business suit)"),
+    "MIO_PJ": ("Mio (a 27-year-old Japanese woman with long loose black hair, a small yellow star hair clip, dark eyes, "
+               "wearing light gray pajamas)"),
     "SAIJO": ("Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin "
               "silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit)"),
     "KIRISHIMA": ("Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob "
@@ -494,7 +496,7 @@ scenes = [
       L("saijo", "I'll look into it. You've got the board meeting tomorrow. Focus on that.", "smooth")),
     S("close-up of {SAIJO} lowering his phone with a cold expression, his smile completely gone, dark room",
       (N, "He said there was nothing to worry about.", "uneasy")),
-    S("{MIO_EXEC} lying awake in bed in a dark New York apartment, staring at the ceiling, city light through the curtains",
+    S("{MIO_PJ} lying awake under the blanket in bed in a dark New York apartment, staring at the ceiling, city light through the curtains",
       (N, "But I couldn't sleep. Something was wrong. I could feel it.", "uneasy")),
     S("{MIO_EXEC} rushing through an airport terminal at night with a small suitcase, determined and anxious",
       (N, "Two days later, I was on a plane to Tokyo.", "urgent")),
@@ -507,7 +509,8 @@ scenes = [
       L("mio", "Onii-chan? It's me! Surprise!", "nervous, hopeful")),
     S("{MIO_EXEC} looking through a dusty window into an empty one-room apartment with bare tatami and no furniture, shocked",
       (N, "The room was empty. No futons. No table. No drawing on the wall.", "hollow, stunned")),
-    S("{TANAKA} coming out of a neighboring door with a watering can, peering at the visitor through round glasses",
+    S("only one person: {TANAKA} alone, stepping out of her front door onto an old apartment walkway with a watering can, "
+      "peering ahead through her round glasses",
       L("tanaka", "Oh my... is that little Mio? Haruto's Mio? Look how grown up you are!", "surprised, warm")),
     S("{MIO_EXEC} hurrying toward {TANAKA} on the outdoor walkway of an old apartment building",
       L("mio", "Mrs. Tanaka! Where's my brother? Did he move?", "anxious")),
@@ -553,9 +556,11 @@ scenes = [
       (N, "One Sunday, I was walking in Central Park.", "calm")),
     S("a little girl of about five falling down on a park path and crying, holding her scraped knee, autumn park",
       (N, "A little girl tripped on the path and started crying.", "calm")),
-    S("a boy of about nine kneeling next to a crying little girl in a park, wiping her tears with his sleeve, autumn park",
+    S("two small children: a short 9-year-old schoolboy child with a round childish face, wearing a red hoodie and shorts, "
+      "kneeling next to his crying 5-year-old little sister in a park, wiping her tears with his sleeve, autumn park",
       L("kid", "Hey, hey. Don't cry. Big brother's here. Come on, get on my back.", "young boy, gentle")),
-    S("a boy of about nine carrying his little sister piggyback down a park path, she is smiling through tears, "
+    S("a short 9-year-old schoolboy child with a round childish face, wearing a red hoodie and shorts, carrying his "
+      "5-year-old little sister piggyback down a park path, both small children, she is smiling through tears, "
       "golden autumn light",
       (N, "He was small. She was almost too heavy for him. But he carried her anyway, all the way down the path.", "softening")),
     S("{MIO_EXEC} standing frozen on a park path watching two children walk away, her hand over her mouth, autumn trees",
