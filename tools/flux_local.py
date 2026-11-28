@@ -84,6 +84,7 @@ def main():
             tmp = path.with_suffix(".tmp.png")
             img.save(tmp)
             os.replace(tmp, path)
+            (emb_dir / f"{k}.pt").unlink(missing_ok=True)  # the drawn picture no longer needs its prompt embedding (~8 MB)
             print(f"  image {n}/{len(jobs)} {k} drawn{f' with {len(refs)} refs' if refs else ''} ({time.time() - t0:.0f}s)", flush=True)
 
 
