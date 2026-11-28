@@ -1423,7 +1423,7 @@
   },
   {
    "fx": [],
-   "image": "Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) running into a ramen shop waving a letter while Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) drops a bowl in shock, Mr. Gondo (a gruff 65-year-old Japanese ramen shop owner with a shaved head, thick gray eyebrows and a white towel tied around his head, wearing a white cook's jacket) grinning behind the counter, inside a small old ramen shop with a wooden counter, steam and red paper lanterns, at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "three people: Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) on the left running into a ramen shop waving a letter, Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) in the middle dropping a bowl in shock, Mr. Gondo (a gruff 65-year-old Japanese ramen shop owner with a shaved head, thick gray eyebrows and a white towel tied around his head, wearing a white cook's jacket) grinning behind the counter, inside a small old ramen shop with a wooden counter, steam and red paper lanterns, at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",
@@ -1642,7 +1642,7 @@
   },
   {
    "fx": [],
-   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) looking down at her hands, hesitant and torn, in a glass meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) looking down at her clasped hands with a worried troubled frown, not smiling, hesitant and torn, in a glass meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",
@@ -1730,7 +1730,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) with a determined face, a small yellow star hair clip in her hair, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "close-up of Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) with a serious determined face, not smiling, eyebrows lowered, lips pressed together, glass meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",
@@ -1803,7 +1803,7 @@
   },
   {
    "fx": [],
-   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) holding a spoon without eating, looking down nervously at the table, her brother noticing, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Mio (a 22-year-old Japanese woman with long straight black hair, a small yellow star hair clip, big dark eyes and a bright smile, wearing a white blouse and a beige cardigan) holding a spoon without eating, looking down nervously at her plate of curry, while Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) across the table notices with concern, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "haruto",
@@ -1814,6 +1814,7 @@
     ]
    ],
    "refs": [
+    "haruto",
     "mio"
    ]
   },

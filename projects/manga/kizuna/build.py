@@ -330,7 +330,7 @@ scenes = [
       (N, "Years later, I found the pawn shop receipt. He'd sold Dad's watch. The only thing he had left of our father.", "aching")),
     S("{MIOTEEN} holding an acceptance letter in front of a mailbox, gasping with tears of joy",
       (N, "At eighteen, I got a full scholarship to the best university in Tokyo.", "excited")),
-    S("{MIOTEEN} running into a ramen shop waving a letter while {HARUTO_HOME} drops a bowl in shock, {GONDO} grinning "
+    S("three people: {MIOTEEN} on the left running into a ramen shop waving a letter, {HARUTO_HOME} in the middle dropping a bowl in shock, {GONDO} grinning "
       "behind the counter, " + RAMEN,
       L("mio", "Onii-chan! I got in! Full scholarship!", "overjoyed, breathless"),
       L("haruto", "You... you did it? You really did it?!", "stunned, overjoyed")),
@@ -365,7 +365,7 @@ scenes = [
     S("close-up of {MIO} staring at a folder with a photo of the New York skyline, stunned",
       L("mio", "New York...? Me?", "stunned, breathless"),
       (N, "It was everything I'd ever dreamed of. And I couldn't say yes.", "conflicted")),
-    S("{MIO} looking down at her hands, hesitant and torn, in a glass meeting room",
+    S("{MIO} looking down at her clasped hands with a worried troubled frown, not smiling, hesitant and torn, in a glass meeting room",
       L("mio", "I'm honored. But... I have a brother. He raised me alone. I can't just leave him.", "hesitant, quiet")),
     S("{SAIJO} leaning forward with a warm understanding smile, his eyes cold behind silver glasses",
       L("saijo", "Ms. Aoyama. Think about it. What does your brother want more than anything?", "gentle, persuasive")),
@@ -376,7 +376,7 @@ scenes = [
       (N, "He knew exactly which words would work on me.", "bitter, knowing")),
     S("{MIO} looking up at {SAIJO} with serious determined eyes across a meeting table",
       L("mio", "Then I have one condition.", "firm")),
-    S("close-up of {MIO} with a determined face, a small yellow star hair clip in her hair",
+    S("close-up of {MIO} with a serious determined face, not smiling, eyebrows lowered, lips pressed together, glass meeting room",
       L("mio", "Promise me my brother will be taken care of. That every month, my money reaches him. That he's okay.", "serious, firm")),
     S("{SAIJO} smiling warmly and placing a hand on his chest like a promise",
       L("saijo", "You have my word. The company has a family support program. I'll handle the transfers myself.", "warm, sincere-sounding"),
@@ -387,7 +387,7 @@ scenes = [
     # ---- Telling Haruto ----
     S("{HARUTO_HOME} cheerfully serving two plates of curry rice at the low table, {MIO} sitting nervously, " + APT_NIGHT,
       L("haruto", "Curry tonight! Extra potatoes, the way you like it.", "cheerful")),
-    S("{MIO} holding a spoon without eating, looking down nervously at the table, her brother noticing, " + APT_NIGHT,
+    S("{MIO} holding a spoon without eating, looking down nervously at her plate of curry, while {HARUTO_HOME} across the table notices with concern, " + APT_NIGHT,
       L("haruto", "...Mio? What's wrong? You haven't touched it.", "concerned, gentle")),
     S("{MIO} looking up at her brother with nervous eyes, " + APT_NIGHT,
       L("mio", "Onii-chan... the company wants to send me to New York. To lead the new headquarters.", "nervous, quiet"),
