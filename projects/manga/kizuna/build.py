@@ -120,9 +120,9 @@ scenes = [
       (N, "And tonight I found out that not one yen of it ever reached him.", "breaking")),
     S("close-up of {MIO_EXEC} in the rain at night, tears mixing with the rain on her face, eyes wide",
       (N, "While I was building a life on the other side of the world... he was alone. In pain. Waiting for a sister who never came.", "heavy, trembling")),
-    S("an old faded family photo in a frame on a wooden shelf showing four people: a smiling Japanese father and mother "
-      "in their 40s standing together, an 18-year-old son with messy black hair, and a little 6-year-old daughter with "
-      "pigtails on his shoulders, warm nostalgic light",
+    S("an old faded family photo in a wooden frame on a shelf, a family of exactly four: on the left a smiling Japanese "
+      "mother and father in their 40s, on the right their tall teenage son in a black school uniform giving a "
+      "piggyback ride to his only little sister with pigtails and a yellow dress, warm nostalgic light",
       (N, "My name is Mio Aoyama. And this is the story of my brother, Haruto.", "soft, steady"),
       (N, "The person who gave up everything... for me.", "soft")),
 
@@ -597,7 +597,7 @@ scenes = [
       L("kirishima", "I'll start with the money. Every month, you sent money to an account in your brother's name.", "measured")),
     S("close-up of {KIRISHIMA} looking straight across the table, serious, " + CAFE,
       L("kirishima", "Your brother never opened that account. He never knew it existed.", "flat, grave")),
-    S("close-up of {MIO_EXEC} going pale in a coffee shop booth",
+    S("close-up of {MIO_EXEC} in shock, her face drained of color, eyes wide and trembling, lips parted, in a dim coffee shop booth",
       L("mio", "...What?", "barely a whisper")),
     S("close-up of bank statements on a wooden table with columns of numbers and a pen circling them, coffee cup beside them",
       L("kirishima", "Every transfer left that account within a day. Not one yen of it ever reached him.", "grave"),
@@ -615,11 +615,11 @@ scenes = [
       L("kirishima", "After you left, your brother kept working. The same three jobs. He lived only on what he earned.", "measured, heavy")),
     S("{HARUTO_WORK} riding an old bicycle loaded with newspapers in the dark before dawn, rain falling, flashback",
       (N, "He never quit. He never even knew there was money to quit with.", "aching")),
-    S("a dark wet street at night, headlights glaring, a bicycle swerving to avoid a small child who ran into the road, "
+    S("a dark wet street at night, headlights glaring, a bicycle swerving to avoid a small 5-year-old girl in a yellow raincoat who ran into the road, "
       "dramatic flashback",
       L("kirishima", "One year after you left, he was delivering on his bicycle at night. A child ran into the street.", "grave")),
     S("a fallen bicycle and scattered newspapers on a wet road at night, a truck stopped with its headlights on, a "
-      "frightened child safe on the sidewalk, flashback",
+      "frightened small 5-year-old girl in a yellow raincoat safe on the sidewalk, flashback",
       L("kirishima", "He swerved to miss her. The truck didn't miss him.", "heavy")),
     S("{MIO_EXEC} gasping with both hands over her mouth in a coffee shop booth, tears falling",
       L("mio", "No...", "broken whisper")),
