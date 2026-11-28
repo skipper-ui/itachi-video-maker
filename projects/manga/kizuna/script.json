@@ -794,7 +794,7 @@
   },
   {
    "fx": [],
-   "image": "Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a worn navy work jacket over a gray hoodie) counting coins on the counter of a small bakery, a tiny strawberry shortcake in a box, the baker watching kindly, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "only one young man: Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a worn navy work jacket over a gray hoodie) alone at the counter of a small bakery, counting coins, a tiny strawberry shortcake in a box, an old woman baker in a white cap behind the counter watching kindly, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -858,7 +858,7 @@
   },
   {
    "fx": [],
-   "image": "little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow star hair clip, big round dark eyes, wearing a yellow dress) handing her brother a crayon drawing of a boy in a red cape holding a little girl's hand, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow star hair clip, big round dark eyes, wearing a yellow dress) handing Haruto (a Japanese man with short messy black hair, kind gentle dark eyes and a lean build, wearing a plain gray t-shirt and a faded blue apron) a crayon drawing of a boy in a red cape holding a little girl's hand, inside a tiny old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "miochild",
@@ -869,6 +869,7 @@
     ]
    ],
    "refs": [
+    "haruto",
     "miochild"
    ]
   },
@@ -1232,7 +1233,7 @@
   },
   {
    "fx": [],
-   "image": "two snobby teenage girls in school uniforms laughing and pointing in a school hallway, Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) turning around angrily, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "two snobby teenage girls with brown hair in high ponytails and no hair clips, in navy sailor uniforms, laughing and pointing in the foreground of a school hallway, while in the background Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) turns around angrily, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -1248,7 +1249,7 @@
   },
   {
    "fx": [],
-   "image": "Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) facing two teenage girls in a school hallway with her fists clenched and a fierce proud face, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "image": "Mio (a 15-year-old Japanese girl with shoulder-length straight black hair, a small yellow star hair clip, big dark eyes, wearing a navy sailor school uniform) with her fists clenched and a fierce proud face, facing two snobby teenage girls with brown hair in high ponytails and no hair clips, in navy sailor uniforms who look taken aback, school hallway, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
    "lines": [
     [
      "mio",

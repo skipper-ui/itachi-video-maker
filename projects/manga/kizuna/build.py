@@ -232,8 +232,8 @@ scenes = [
       L("haruto", "I'm home, Mio. ...Yeah. I'm home.", "warm, tired, happy")),
 
     # ---- The birthday ----
-    S("{HARUTO_WORK} counting coins on the counter of a small bakery, a tiny strawberry shortcake in a box, the baker "
-      "watching kindly",
+    S("only one young man: {HARUTO_WORK} alone at the counter of a small bakery, counting coins, a tiny strawberry shortcake in a box, an old "
+      "woman baker in a white cap behind the counter watching kindly",
       (N, "On my seventh birthday, he counted coins at the bakery for ten minutes.", "warm, sad")),
     S("{MIOCHILD} gasping with joy at a tiny strawberry shortcake with one candle on a low table, {HARUTO_HOME} grinning "
       "beside her, " + APT_NIGHT,
@@ -242,7 +242,7 @@ scenes = [
     S("{HARUTO_HOME} gently clipping a small yellow star hair clip into {MIOCHILD}'s hair, she beams, " + APT_NIGHT,
       L("haruto", "And this is from me. A star. Because you're my lucky star.", "gentle, a little shy"),
       (N, "It cost a hundred yen. I've worn it every day of my life.", "soft, emotional")),
-    S("{MIOCHILD} handing her brother a crayon drawing of a boy in a red cape holding a little girl's hand, " + APT_NIGHT,
+    S("{MIOCHILD} handing {HARUTO_HOME} a crayon drawing of a boy in a red cape holding a little girl's hand, " + APT_NIGHT,
       L("miochild", "I made you a present too! It's you! You're a superhero!", "proud, childlike")),
     S("close-up of {HARUTO_HOME} holding a child's crayon drawing, tears running down his face, smiling",
       L("haruto", "...This is the best present I've ever gotten.", "crying, laughing"),
@@ -305,9 +305,10 @@ scenes = [
     S("{MIOTEEN} studying hard at the low table late at night with textbooks and notes, a small yellow star hair clip, " + APT_NIGHT,
       (N, "Years passed. I grew up.", "steady"),
       (N, "And the older I got, the more I understood what he'd given up.", "thoughtful")),
-    S("two snobby teenage girls in school uniforms laughing and pointing in a school hallway, {MIOTEEN} turning around angrily",
+    S("two snobby teenage girls with brown hair in high ponytails and no hair clips, in navy sailor uniforms, laughing and pointing in the foreground of a school hallway, while in the background "
+      "{MIOTEEN} turns around angrily",
       (N, "In middle school, some girls found out my brother washed dishes for a living.", "cool")),
-    S("{MIOTEEN} facing two teenage girls in a school hallway with her fists clenched and a fierce proud face",
+    S("{MIOTEEN} with her fists clenched and a fierce proud face, facing two snobby teenage girls with brown hair in high ponytails and no hair clips, in navy sailor uniforms who look taken aback, school hallway",
       L("mio", "Yes, my brother washes dishes. And delivers newspapers. And works in a warehouse.", "fierce"),
       L("mio", "He's done three jobs a day since he was eighteen so I could stand here. What have you ever done?", "fierce, proud")),
     S("{HARUTO_WORK} standing outside a school gate at sunset, waving shyly at {MIOTEEN} who runs to him smiling",
