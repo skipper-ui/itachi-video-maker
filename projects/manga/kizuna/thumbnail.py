@@ -82,7 +82,7 @@ def text():
                   ("bl", "PLEASE DON'T TELL MY SISTER...", "m", (0.34, 0.42), 27, 12),
                   ("r", "NOT ONE YEN REACHED HIM?!", "f", (0.3, 0.09), 36, 11),
                   ("r", "ONII-CHAN... I'M SORRY!", "f", (0.74, 0.86), 34, 10)],
-         labels=[("tl", "HER BOSS", (0.975, 0.04)), ("bl", "HER BROTHER", (0.58, 0.04)), ("r", "5 YEARS LATER", (0.975, 0.62))],
+         labels=[("tl", "HER BOSS", (0.975, 0.04)), ("bl", "HER BROTHER", (0.58, 0.04)), ("r", "TRY NOT TO CRY", (0.975, 0.62))],
          host=ROOT / "output" / "channel" / "art-square.png", out=OUT / "thumbnail.png",
          focus={"tl": (0.5, 0.3), "bl": (0.6, 0.4), "r": (0.5, 0.2)})
     print(OUT / "thumbnail.png")

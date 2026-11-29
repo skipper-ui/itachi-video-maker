@@ -739,7 +739,8 @@ scenes = [
     S("close-up of {HOST} with teary sparkling eyes, smiling softly, holding a tissue, soft pink sparkly background",
       L("host", "Waaah... thanks for watching~! Haruto, you deserve the whole world!", "teary, sweet")),
     S("{HOST} pointing at the viewer with a determined wink, soft pink sparkly background",
-      L("host", "Want to see Mio find her brother... and find out who took the money? Comment ONII-CHAN for episode two!", "energetic, playful")),
+      L("host", "So... did you make it without crying? Be honest! Comment SURVIVED, or the exact moment you cried. "
+        "And comment ONII-CHAN for episode two!", "energetic, playful")),
 ]
 
 spec = {

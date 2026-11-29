@@ -5,7 +5,7 @@
 Needs the rendered video (output/manga/kizuna/kizuna.mp4), its per-scene audio (scene timings come from it) and the
 thumbnail's crying-Mio art (thumb/art-r.png). Hana's closing line (promo/end_voice.wav) is voiced with ElevenLabs if missing.
 It runs from the money hook through Saijo's promise and his lie to the investigator's truth and Haruto's note,
-without showing the last scenes, then an end card: "Watch the full video on the channel".
+without showing the last scenes, then an end card: "Did you cry yet? Watch the full video on the channel".
 Subtitle colours follow the channel style: pink for female speakers, blue for male ones, yellow italics for narration.
 Output: output/manga/kizuna/promo/kizuna_promo.mp4
 """
@@ -26,11 +26,11 @@ FG_Y = 656  # where the 16:9 picture sits (1080x608)
 # scenes from the video, in order: the hook, the promise, Saijo's lie, "he never opened that account",
 # "not one yen reached him", the accident, the limp, the note (no ending)
 SCENES = [0, 82, 143, 172, 174, 181, 185, 218]
-TOP = [("FOR 5 YEARS, MY MONEY", "#FFFFFF", 72), ("NEVER REACHED HIM...", "#FF5CC8", 78)]
-END_LINE = "Where is Haruto now... and who took the money? Watch the full video on the channel!"
+TOP = [("TRY NOT TO CRY:", "#FFD43B", 64), ("FOR 5 YEARS, MY MONEY", "#FFFFFF", 72), ("NEVER REACHED HIM...", "#FF5CC8", 78)]
+END_LINE = "Did you cry yet? The full story hurts even more... Can you finish it without tears? Watch it on the channel!"
 HOST_VOICE = "vGQNBgLaiM3EdZtxIiuY"  # Aerisita, Hana's voice
 MALE, FEMALE = {"haruto", "saijo", "gondo", "mori", "kid"}, {"mio", "miochild", "kirishima", "tanaka", "aunt", "host"}
-END_TOP = [("WHERE IS", "#FFFFFF", 92), ("HER BROTHER?", "#FF5CC8", 104)]
+END_TOP = [("DID YOU", "#FFFFFF", 92), ("CRY YET?", "#FF5CC8", 104)]
 END_BOTTOM = [("WATCH THE FULL VIDEO", "#FFFFFF", 80), ("ON THE CHANNEL!", "#FFD43B", 104)]
 
 
