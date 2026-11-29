@@ -11,6 +11,11 @@ Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, 
 
 ---
 
+## Up next
+- **KOE** (in production, `projects/manga/koe/`): deaf father Takeshi, daughter Yui, 260 notebooks. Episode 2 door: Reiko
+  Takamiya (Shun's mother) knew Yui's mother Hitomi; keyword KOE.
+- **11:11** (next after KOE, see projects/manga/PITCHES.md).
+
 ## KIZUNA, episode 1 (manga dub, ~24 min, "Try not to cry" challenge cut)
 `projects/manga/kizuna/`, art and voices in `output/manga/kizuna/` (refs/ holds the portraits).
 Title: "Try Not to Cry 😭 My Brother Gave Up Everything to Raise Me... Not One Yen Reached Him"

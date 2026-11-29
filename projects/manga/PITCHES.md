@@ -5,7 +5,7 @@ mark, so viewers are hooked before the backstory starts. Each one leaves a door 
 
 ---
 
-## 1. KOE: "My Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said"
+## 1. KOE (chosen, in production: projects/manga/koe/): "My Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said"
 *Tearjerker, father and daughter. Fits the "Try not to cry" challenge (series #2).*
 
 **Logline:** Yui spent her teens ashamed of her deaf father, the janitor at her own school. On the night of her
@@ -55,7 +55,7 @@ why Kenta never came looking (his mother hid her letters), the DNA test the moth
 the inn. Satisfying humiliation, but the ending is about whether she forgives Kenta.
 **Episode 2 door:** Kenta finds the hidden letters and shows up at Akane's door with them.
 
-## 3. 11:11: "For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered"
+## 3. 11:11 (NEXT STORY, the user picked it to follow KOE): "For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered"
 *Romance and mystery tearjerker.*
 
 **Logline:** Sora calls his late girlfriend Natsu's number every night at 11:11 to hear her voicemail. When the

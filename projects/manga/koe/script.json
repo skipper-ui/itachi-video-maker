@@ -1,0 +1,2646 @@
+{
+ "title": "My Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "af_sarah",
+  "yui": "af_sarah",
+  "yuiteen": "af_sarah",
+  "yuichild": "af_sky",
+  "dad": "am_michael",
+  "notebook": "am_michael",
+  "dadvoice": "bm_george",
+  "chiyo": "bf_emma",
+  "hitomi": "af_nicole",
+  "shun": "am_puck",
+  "reiko": "bf_isabella",
+  "kana": "af_bella",
+  "boy": "af_sky",
+  "mc": "bm_daniel",
+  "guest": "am_echo",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "EXAVITQu4vr4xnSDxMaL",
+   "yui": "EXAVITQu4vr4xnSDxMaL",
+   "yuiteen": "EXAVITQu4vr4xnSDxMaL",
+   "yuichild": "cgSgspJ2msm6clMCkdW9",
+   "dad": "nPczCjzI2devNBz1zQrb",
+   "notebook": "nPczCjzI2devNBz1zQrb",
+   "dadvoice": "pqHfZKP75CvOlQylNhV4",
+   "chiyo": "vFLqXa8bgbofGarf6fZh",
+   "hitomi": "pFZP5JQG7iQjIQuC4Bku",
+   "shun": "bIHbv24MWmeRgasZH58o",
+   "reiko": "Xb7hH8MSUJpSbSDYk0k2",
+   "kana": "FGY2WhTYpPnrIDTdsKH5",
+   "boy": "cgSgspJ2msm6clMCkdW9",
+   "mc": "onwK4e9ZLuTAKqWW03F9",
+   "guest": "CwhRBWXzGAHq8TQ4Fs17",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "notebook",
+   "yui",
+   "dad",
+   "dadvoice",
+   "yuichild",
+   "yuiteen",
+   "chiyo",
+   "reiko",
+   "shun",
+   "kana",
+   "hitomi",
+   "mc",
+   "boy",
+   "guest"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "dad",
+    "dadvoice",
+    "shun",
+    "boy",
+    "mc",
+    "guest"
+   ],
+   "female": [
+    "yui",
+    "yuiteen",
+    "yuichild",
+    "chiyo",
+    "hitomi",
+    "reiko",
+    "kana",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator",
+  "notebook"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "dadyoung": "character reference portrait, waist-up front view of young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "dad": "character reference portrait, waist-up front view of Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "yuichild": "character reference portrait, waist-up front view of little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "yuiteen": "character reference portrait, waist-up front view of Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "yui": "character reference portrait, waist-up front view of Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "chiyo": "character reference portrait, waist-up front view of Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "hitomi": "character reference portrait, waist-up front view of Hitomi (a 24-year-old Japanese woman with long wavy black hair and sad tired eyes, wearing a beige coat), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "shun": "character reference portrait, waist-up front view of Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a navy suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "reiko": "character reference portrait, waist-up front view of Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver, a pearl necklace and a cold polite smile, wearing a dark purple dress), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "kana": "character reference portrait, waist-up front view of Kana (a 16-year-old Japanese girl with wavy dyed light-brown hair and a mocking smirk, wearing a navy blazer school uniform with a red ribbon tie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "inside a small old Japanese apartment at night, an open closet with shelves packed from floor to ceiling with hundreds of identical blue notebooks, one bare light bulb, dust floating in the light, nobody in the room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My father has never heard my voice. Not once. Not in his whole life.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "So how does he know every word I've ever said?",
+     {
+      "tone": "haunted, soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) kneeling on the floor in front of an open closet at night, surrounded by stacks of identical blue notebooks, stunned, one bare light bulb, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The night before my wedding, I went back to my father's apartment to borrow my mother's old hairpin.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "narrator",
+     "Instead, I found these. Two hundred and sixty notebooks. All in my father's handwriting.",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a woman's hands opening a very old faded blue notebook, the first page covered in neat handwriting, dim lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The first one was so old the cover was coming apart. At the top of the first page, it said: Day one.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) in a dim hospital room at night holding a tiny newborn baby wrapped in a white blanket, his palm resting gently on the baby's chest, tears in his eyes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Day one. The nurse says she is crying. I cannot hear it. So I put my hand on her chest... and I feel it.",
+     {
+      "tone": "gentle, wondering"
+     }
+    ],
+    [
+     "notebook",
+     "My daughter's first word to the world. I heard it with my hand.",
+     {
+      "tone": "tender, moved"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting on the floor of a dim apartment at night, one hand over her mouth, eyes filling with tears, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He'd started on the day I was born. And he never stopped.",
+     {
+      "tone": "trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) in a school hallway glaring and whispering angrily at Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall), who holds a mop and smiles kindly, other students watching in the background, afternoon light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Ten years ago, I said this to him in the hallway of my high school.",
+     {
+      "tone": "ashamed"
+     }
+    ],
+    [
+     "yuiteen",
+     "Don't wave at me. Ever. When we're at school... pretend you don't know me.",
+     {
+      "tone": "cold whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) alone in an empty school hallway, smiling sadly while he mops the floor, long afternoon shadows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He couldn't hear me. He read it on my lips. He nodded. He smiled. And he kept mopping.",
+     {
+      "tone": "quiet, guilty"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, a tiny pencil drawing of a hand over a heart in the corner of the page, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui says I must not wave at school. She is right. Sixteen is a hard age.",
+     {
+      "tone": "calm, gentle"
+     }
+    ],
+    [
+     "notebook",
+     "From now on, I will wave with my heart instead. She will not see it. That is alright.",
+     {
+      "tone": "gentle, a little sad"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting on the floor of a dim apartment at night hugging an old blue notebook to her chest, crying silently, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I'd forgotten I ever said that. He hadn't. He wrote it down. He wrote everything down.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver, a pearl necklace and a cold polite smile, wearing a dark purple dress) at an elegant restaurant table raising a glass of wine with a cold polite smile, well-dressed guests laughing around her, inside an elegant private dining room of a luxury Tokyo restaurant, a chandelier, white tablecloths, evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "One week ago, at dinner with my fiancé's family...",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "reiko",
+     "And the bride's father... will he be giving a speech at the wedding? How, exactly?",
+     {
+      "tone": "sweet, mocking"
+     }
+    ],
+    [
+     "reiko",
+     "Should we hire someone to wave their hands around for him?",
+     {
+      "tone": "light laugh"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) at the far end of a long elegant dinner table, smiling politely, not hearing the laughter around him, inside an elegant private dining room of a luxury Tokyo restaurant, a chandelier, white tablecloths, evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Everyone laughed. My father smiled, because everyone else was smiling. He didn't know they were laughing at him.",
+     {
+      "tone": "bitter, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting at an elegant restaurant table looking down at her plate, forcing a small smile, ashamed, inside an elegant private dining room of a luxury Tokyo restaurant, a chandelier, white tablecloths, evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "He... doesn't need to give a speech. Shun's father can do it.",
+     {
+      "tone": "small, ashamed"
+     }
+    ],
+    [
+     "narrator",
+     "I didn't defend him. Again.",
+     {
+      "tone": "flat, ashamed"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, a thin blue ribbon bookmark lying across the page, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Seven days until Yui's wedding. I read her lips at dinner. 'He doesn't need to.'",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "notebook",
+     "I understand. But I will practice anyway. Just in case she wants one.",
+     {
+      "tone": "gentle, hopeful"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) alone in a small dim apartment at night standing in front of a small mirror, holding a sheet of paper, one hand on his own throat, his mouth open, trying hard to make a sound, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Four hundred times now. I will say it with my own mouth. Even if they laugh. Even if it sounds strange.",
+     {
+      "tone": "determined"
+     }
+    ],
+    [
+     "notebook",
+     "My daughter deserves to hear her father's voice. Just once.",
+     {
+      "tone": "soft, resolute"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting on a tatami floor at night staring at an open notebook in shock, notebooks scattered around her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My father hasn't spoken a single word out loud since he was ten years old.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "narrator",
+     "The other children laughed at his voice. So he stopped. Forty-six years ago.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a white envelope slipping out of an old blue notebook and falling onto a tatami floor, dim light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then an envelope slipped out of the last page.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a woman's trembling hands holding a medical letter from an eye clinic, a small diagram of an eye printed on it, dim lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "An eye clinic. Retinitis pigmentosa. Advanced.",
+     {
+      "tone": "reading, numb"
+     }
+    ],
+    [
+     "narrator",
+     "Progressive loss of sight. The patient has been advised...",
+     {
+      "tone": "voice breaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) with tears streaming down her face, staring at a letter, shelves of blue notebooks behind her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My father couldn't hear. And now... he was going blind.",
+     {
+      "tone": "devastated"
+     }
+    ],
+    [
+     "narrator",
+     "And he hadn't told me. He hadn't told anyone.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting alone in the middle of a dark small apartment late at night surrounded by open blue notebooks, one lamp on, a determined face, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My wedding was in fourteen hours. I had two hundred and sixty notebooks.",
+     {
+      "tone": "steadying"
+     }
+    ],
+    [
+     "narrator",
+     "So I started again from day one.",
+     {
+      "tone": "resolute"
+     }
+    ],
+    [
+     "narrator",
+     "My name is Yui Sakuma. And this is my father's story.",
+     {
+      "tone": "soft, steady"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hitomi (a 24-year-old Japanese woman with long wavy black hair and sad tired eyes, wearing a beige coat) standing at the door of a small old apartment at night holding a suitcase, looking back over her shoulder with sad tired eyes, rain outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My mother left when I was one year old. She left a note on the table.",
+     {
+      "tone": "flat, distant"
+     }
+    ]
+   ],
+   "refs": [
+    "hitomi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a short handwritten note on a low wooden table next to a baby bottle, lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hitomi",
+     "I'm sorry. I can't do this.",
+     {
+      "tone": "tired, broken whisper"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) sitting on a tatami floor at night holding a crying baby wrapped in a blanket, looking lost and scared, inside a small old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "A deaf man, thirty years old, alone with a baby who cried all night long. And he couldn't hear a single cry.",
+     {
+      "tone": "heavy"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) standing in an apartment doorway at night with her hands on her hips, stern but kind, young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) holding a baby in front of her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "chiyo",
+     "I live upstairs. I've heard that baby crying for three nights straight.",
+     {
+      "tone": "gruff"
+     }
+    ],
+    [
+     "chiyo",
+     "You can't hear her? Fine. Then I'll be your ears, until you figure something out.",
+     {
+      "tone": "gruff, kind"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo",
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) at a low table at night building a small gadget from wires, a baby monitor and a desk lamp, focused, a baby asleep in a basket nearby, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He figured something out.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "He wired a baby monitor to a lamp beside his pillow. When I cried, the light flashed.",
+     {
+      "tone": "warm, a little proud"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a dark small bedroom at night, a bright lamp flashing beside a futon, young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) sitting up from his futon wide awake, a baby basket next to him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Day forty. The light flashed six times tonight. I woke up six times.",
+     {
+      "tone": "tired, smiling"
+     }
+    ],
+    [
+     "notebook",
+     "I am the happiest tired man in Japan.",
+     {
+      "tone": "warm, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) mopping the floor of a big empty office building at night, rows of dark desks, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He cleaned office buildings at night, so he could take care of me during the day.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "Chiyo-san watched me while he worked. She wouldn't take a single yen for it.",
+     {
+      "tone": "fond"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) sitting on a tatami floor holding a giggling baby girl on her lap, young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) kneeling in front of them, watching her lips eagerly, inside a small old one-room Japanese apartment with a tatami floor and a low wooden table, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So when I said my first word, it was Chiyo-san who heard it.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "chiyo",
+     "She said it, Takeshi! Clear as a bell! She said Papa!",
+     {
+      "tone": "overjoyed"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo",
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) with tears in his eyes, smiling, writing in a small blue notebook with a pencil, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Day three hundred and forty-one. Yui said her first word. Papa.",
+     {
+      "tone": "moved, wondering"
+     }
+    ],
+    [
+     "notebook",
+     "I could not hear it. So I wrote it down. So that no word of hers is ever lost. Even the ones I cannot hear.",
+     {
+      "tone": "tender, resolute"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a small stack of blue notebooks on a low wooden table next to a baby's rattle and a tiny sock, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That was the second notebook. By my third birthday, there were ten.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) kneeling on a tatami floor making hand signs to little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress), who copies the hand shapes, both laughing, a small sunny apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He taught me to talk with my hands before I could even write.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "dad",
+     "This sign is 'Yui.' And this one... is 'I love you.'",
+     {
+      "tone": "gentle, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) making a sign with her small hands and beaming proudly, a sunny small apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuichild",
+     "Papa! I love you too!",
+     {
+      "tone": "bright, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) with her small hands raised in a sign, a soft golden glow around her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When he signed, I heard a voice in my head. Warm and slow and kind.",
+     {
+      "tone": "dreamy"
+     }
+    ],
+    [
+     "narrator",
+     "I always imagined that was his real voice.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) sitting on young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit)'s lap with her cheek pressed against his chest, singing with her eyes closed, he smiles with his eyes closed, a cozy apartment in the evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuichild",
+     "Papa, can you hear me singing?",
+     {
+      "tone": "sweet, curious"
+     }
+    ],
+    [
+     "dad",
+     "Right here. I hear you right here, in my chest.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ],
+   "pos": {
+    "yuichild": "l",
+    "dad": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, a tiny pencil drawing of a frog in the corner of the page, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "She sang the frog song today. Chiyo-san says she was off-key.",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "notebook",
+     "I say she was perfect. I felt every note.",
+     {
+      "tone": "warm, proud"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "a small dark apartment during a typhoon at night, rain lashing the window, the power out, one candle, young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) lying awake beside little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) asleep on a futon, his hand resting gently on her chest, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When a typhoon knocked out the power, the light couldn't flash.",
+     {
+      "tone": "hushed"
+     }
+    ],
+    [
+     "narrator",
+     "So he lay awake all night with his hand on my chest. Just to feel me breathing.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, a melted candle beside the notebook, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "No light tonight. That is alright. My hand works fine.",
+     {
+      "tone": "calm, gentle"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) at an elementary school gate making hand signs to young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit), while other children behind her point and laugh, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then I started school. And the other kids saw us talking with our hands.",
+     {
+      "tone": "uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a group of elementary school children in a school yard laughing and flapping their hands wildly in mockery, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "boy",
+     "Yui's dad talks like a monkey! Ooh ooh! He can't even say his own name!",
+     {
+      "tone": "mocking, cruel"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) standing still in a school yard with her hands hidden behind her back, her face red with shame, children laughing in the background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That day, I put my hands behind my back. And I stopped signing.",
+     {
+      "tone": "small, ashamed"
+     }
+    ],
+    [
+     "narrator",
+     "I was seven years old.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) kneeling in front of little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) at home making a sign, she turns her face away with her arms crossed, inside a small old one-room Japanese apartment with a tatami floor and a low wooden table, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Yui? What did you do at school today?",
+     {
+      "tone": "gentle, hopeful"
+     }
+    ],
+    [
+     "narrator",
+     "I just shrugged. For weeks.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui did not sign today. Or yesterday. Or the day before.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "notebook",
+     "That is alright. I will learn to read her lips better.",
+     {
+      "tone": "gentle, determined"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) alone at night sitting close to a small old TV with the sound off, watching the news anchor's lips, a notebook in his hand, inside a small old one-room Japanese apartment at night, tatami floor, a low wooden table, one dim lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every night, he watched the news with the sound off, reading the anchors' lips...",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "...until he could read mine from across a room.",
+     {
+      "tone": "soft, aching"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) sitting in an eye doctor's office, an old doctor in a white coat pointing at an eye chart, young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) holding a paper, stunned, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That same year, he went to an eye doctor. He kept walking into things at night.",
+     {
+      "tone": "uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "The doctor says my eyes will slowly go dark. Not this year. Not for many years. But they will.",
+     {
+      "tone": "calm, heavy"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "young Takeshi (30 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair, a small blue notebook in his shirt pocket and a pencil behind his ear, wearing a dark blue work jumpsuit) sitting alone on a park bench at dusk watching little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, wearing a red cardigan over a white dress) play on a slide, his eyes full of love and quiet sadness, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "I cannot hear her. One day I will not see her.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "notebook",
+     "So I will spend my eyes on her. Every day that I still can.",
+     {
+      "tone": "tender, resolute"
+     }
+    ]
+   ],
+   "refs": [
+    "dadyoung",
+    "yuichild"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) on the floor of a dim apartment at night surrounded by notebooks, sobbing, one hand over her mouth, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He knew. He'd known for twenty years.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the gate of a Japanese high school in spring with cherry blossoms, students in navy blazers walking in, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When I got into the best high school in our city, I thought my life was finally starting.",
+     {
+      "tone": "bright, then wry"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) frozen in horror in a school hallway, staring at Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) in a gray custodian coverall holding a bucket and a mop, smiling and starting to raise his hand to wave, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "On my first day, I turned a corner... and there he was.",
+     {
+      "tone": "dread"
+     }
+    ],
+    [
+     "narrator",
+     "My father had taken a job as the school's custodian.",
+     {
+      "tone": "flat, mortified"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) shouting angrily at Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) in a small apartment, her school bag thrown on the tatami floor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuiteen",
+     "Why HERE? Of all the jobs in this city, why my school?!",
+     {
+      "tone": "furious, humiliated"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) making signs calmly at a low wooden table, a gentle smile, inside a small old one-room Japanese apartment with a tatami floor and a low wooden table, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dad",
+     "The pay is better. And there's health insurance.",
+     {
+      "tone": "calm, gentle"
+     }
+    ],
+    [
+     "narrator",
+     "That's what he told me. It wasn't the real reason.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "I took the job at Yui's school. Now I can see her every single day. In the hallway. At lunch. At the gate.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "notebook",
+     "While I still can.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Kana (a 16-year-old Japanese girl with wavy dyed light-brown hair and a mocking smirk, wearing a navy blazer school uniform with a red ribbon tie) and two other schoolgirls in a school hallway laughing and flapping their hands in mockery, Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) mopping nearby with his back to them, unaware, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kana",
+     "Did you hear the janitor sneeze? It sounded like a goat!",
+     {
+      "tone": "mocking"
+     }
+    ],
+    [
+     "kana",
+     "Hello? Mister Goat? Oh wait, he can't hear us!",
+     {
+      "tone": "cruel, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "kana"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) standing with Kana (a 16-year-old Japanese girl with wavy dyed light-brown hair and a mocking smirk, wearing a navy blazer school uniform with a red ribbon tie) and the other schoolgirls in a hallway, forcing a laugh, looking guilty, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Nobody at school knew he was my father. And I laughed with them.",
+     {
+      "tone": "ashamed"
+     }
+    ],
+    [
+     "narrator",
+     "So nobody would ever find out.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "kana",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui laughed with the girls today. Then she looked at me.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "notebook",
+     "I smiled, so she would know I was not hurt. I was only a little hurt.",
+     {
+      "tone": "gentle, a little sad"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Kana (a 16-year-old Japanese girl with wavy dyed light-brown hair and a mocking smirk, wearing a navy blazer school uniform with a red ribbon tie) pouring a carton of juice onto a school hallway floor right in front of Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall), smirking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kana",
+     "Oops. Clean it up, Mister Goat.",
+     {
+      "tone": "smirking"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "kana"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) kneeling and wiping juice off a school hallway floor with a cloth, calm and dignified, Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) watching from far down the hallway, fists clenched, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He wiped it up. He didn't even look angry.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "And I said nothing. That was the week I told him to pretend he didn't know me.",
+     {
+      "tone": "ashamed"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) standing at a school gate in the evening holding his hand low against his chest in a small hidden wave, smiling, students walking past him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "After that, he never waved at me again. Not once.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "At least... that's what I thought.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, a tiny pencil drawing of a hand over a heart in the corner of the page, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Waved at Yui at the gate today. With my heart. She didn't see. She looked happy with her friends. Good.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "narrator",
+     "Three years. Every school day. He wrote 'waved with my heart' over five hundred times.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) running into a small apartment in the evening holding an acceptance letter, out of breath, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When I got into a university in Tokyo, I ran all the way home.",
+     {
+      "tone": "breathless, bright"
+     }
+    ]
+   ],
+   "refs": [
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) holding up a sheet of paper with writing on it to Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall), who reads it and bursts into tears, covering his face, inside a small old one-room Japanese apartment with a tatami floor and a low wooden table, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I didn't sign it. I wrote it on a piece of paper. 'I got in.'",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "He cried so hard he had to sit down.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui got into a university in Tokyo. She told me with a pen, not with her hands.",
+     {
+      "tone": "proud, gentle"
+     }
+    ],
+    [
+     "notebook",
+     "But she told me first. Before anyone else. That is enough. That is more than enough.",
+     {
+      "tone": "moved"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "a train platform in the morning, Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a navy blazer school uniform with a red ribbon tie and a pleated gray skirt) stepping onto a train with a suitcase without looking back, Takeshi (46 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short black hair graying at the temples, a pencil behind his ear and a small blue notebook in his chest pocket, wearing a gray custodian coverall) on the platform behind her with his hand half raised, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When I left for Tokyo, I didn't look back from the train window.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "narrator",
+     "If I had, I would have seen him waving. Finally. With his whole arm.",
+     {
+      "tone": "aching"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yuiteen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a smartphone screen showing a chat with very short messages, in a small dim apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "In Tokyo, I texted him once a week. Then once a month.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "'OK.' 'Busy.' 'Talk later.'",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, an old smartphone lying beside the notebook, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui wrote 'OK' today.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "notebook",
+     "I wrote it down.",
+     {
+      "tone": "softer"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) on the floor of a dim apartment at night holding a thin notebook, crying with her forehead on her knees, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Whole notebooks. Full of my one-word texts. He'd copied down every single one.",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) and Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a navy suit) laughing together at a small table in a cozy Tokyo cafe, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At twenty-four, I met Shun. Kind. Patient. Funny. The first person I ever told about my father.",
+     {
+      "tone": "warming"
+     }
+    ]
+   ],
+   "refs": [
+    "shun",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a navy suit) smiling and fumbling with his hands, trying to make a sign, Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) laughing at him fondly, a cozy cafe, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shun",
+     "So 'nice to meet you' is... like this? Or did I just say 'I'm a potato'?",
+     {
+      "tone": "playful"
+     }
+    ],
+    [
+     "yui",
+     "You said potato.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "shun",
+    "yui"
+   ],
+   "pos": {
+    "shun": "l",
+    "yui": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver, a pearl necklace and a cold polite smile, wearing a dark purple dress) sitting very straight on a sofa in the elegant living room of a luxurious house, looking at Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) with a cold polite smile, a cup of tea in her hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "His mother was another story.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "reiko",
+     "The Takamiyas are an old family, Yui. Appearances matter. I'm sure you understand.",
+     {
+      "tone": "cool, polite"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver, a pearl necklace and a cold polite smile, wearing a dark purple dress) holding a small photograph and freezing, her eyes widening slightly, in an elegant living room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The first time she saw a photo of my father and me, she went very quiet.",
+     {
+      "tone": "puzzled"
+     }
+    ],
+    [
+     "narrator",
+     "I thought she was disgusted. I didn't know what she was really thinking.",
+     {
+      "tone": "quiet, ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) sitting at a low table in a small apartment making excited hand signs to a tablet propped up for a video call, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When I told Dad I was getting married, he signed so fast I could barely follow.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "dad",
+     "Is he kind? Does he make you laugh? Does he look at you like you're the sun?",
+     {
+      "tone": "excited, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) on a video call on her laptop, smiling and nodding, in a small Tokyo apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "Yes, Dad. All three.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "I said it out loud. He read my lips.",
+     {
+      "tone": "soft, guilty"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open old blue notebook on a low wooden table, the page filled with neat handwritten lines, a pencil resting on it, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "notebook",
+     "Yui is getting married. She said 'yes' three times. I counted.",
+     {
+      "tone": "joyful"
+     }
+    ],
+    [
+     "notebook",
+     "I will give a speech. A father's speech. With my own voice.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) standing nervously at the door of an old apartment at night, holding a sheet of paper, about to knock, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, my father climbed the stairs to Chiyo-san's apartment.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) on a tatami floor at night making a phone call, open notebooks scattered everywhere around her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "It was two in the morning. I called her anyway.",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) sitting up in bed at night holding an old phone to her ear, a knowing sad smile, inside a cozy old Japanese apartment full of potted plants and framed photos, warm lamp light, at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "chiyo",
+     "...So. You found the notebooks.",
+     {
+      "tone": "tired, knowing"
+     }
+    ],
+    [
+     "chiyo",
+     "He made me promise not to tell you until after the wedding.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) guiding Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt)'s hand to her own throat while he holds his other hand on his own throat, practicing a word, both concentrating, inside a cozy old Japanese apartment full of potted plants and framed photos, warm lamp light, at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "chiyo",
+     "Every night for five months, he came upstairs. I put his hand on my throat so he could feel the sounds.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "chiyo",
+     "Yu... i. Your name alone took him three weeks.",
+     {
+      "tone": "fond"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo",
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) with tears in his eyes and his hand on his throat, mouth open mid-word, Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) clapping beside him, inside a cozy old Japanese apartment full of potted plants and framed photos, warm lamp light, at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "chiyo",
+     "The first time he said it right, he cried like a baby. Then he said it a thousand more times.",
+     {
+      "tone": "laughing, teary"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo",
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) crying on the phone at night in a dim apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "Grandma Chiyo... his eyes. Did you know?",
+     {
+      "tone": "broken"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan) in bed at night with the phone to her ear, eyes closed, sad, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "chiyo",
+     "He only sees shapes now. Light. Faces, if they're close. He memorized every road he walks.",
+     {
+      "tone": "heavy"
+     }
+    ],
+    [
+     "chiyo",
+     "He said... 'I want her to look at me with happy eyes on her wedding day. Not sad ones.'",
+     {
+      "tone": "gentle, breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting frozen on the floor at night, a phone in her lap, staring down at her own open hands, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then I looked at my own hands.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "The hands I'd hidden behind my back when I was seven.",
+     {
+      "tone": "aching"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) in a dark apartment slowly raising her hands into a sign, tears falling, lamp light glowing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I hadn't signed in nineteen years. I thought I'd forgotten everything.",
+     {
+      "tone": "trembling"
+     }
+    ],
+    [
+     "narrator",
+     "My hands hadn't.",
+     {
+      "tone": "soft, amazed"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting in front of a tablet on a video call with Grandma Chiyo (a tiny old Japanese woman with white hair in a bun, round glasses and a wrinkled kind face, wearing a purple cardigan), both making hand signs, the sky through the window turning pale blue at dawn, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Chiyo-san stayed up with me until the sun came up. Every sign I'd lost, my hands found again.",
+     {
+      "tone": "warm, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "chiyo",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "piles of blue notebooks on a tatami floor at dawn, one open notebook with a pencil resting on it, soft sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At six in the morning, I closed the last notebook. Day nine thousand, five hundred and twelve.",
+     {
+      "tone": "quiet, resolved"
+     }
+    ],
+    [
+     "narrator",
+     "And I went to get married.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "wide shot inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, guests in black formal clothes taking their seats, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two hundred guests. Almost all of them from Shun's side.",
+     {
+      "tone": "neutral"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) sitting alone at a small table in the far back corner of a wedding banquet hall beside the kitchen doors, smiling, squinting toward the front, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Shun's mother had seated my father at the very back. Next to the kitchen doors.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "narrator",
+     "Where he couldn't see a thing.",
+     {
+      "tone": "cold, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) walking straight down the middle of a wedding banquet hall between the tables carrying a chair, guests staring at her in shock, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Before the ceremony started, I walked to the back of the hall. In my wedding dress.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) setting a chair down right next to the head table, Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) looking up at her in surprise, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "Dad. You sit here. Right next to me. Where you can see.",
+     {
+      "tone": "firm, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) staring at a pair of hands making a sign in front of him, his eyes filling with tears, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And I signed it. For the first time in nineteen years.",
+     {
+      "tone": "emotional"
+     }
+    ],
+    [
+     "dad",
+     "Yui... your hands...",
+     {
+      "tone": "stunned, breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver and a cold polite face, wearing a black formal kimono) at the head table of a wedding hall frowning with her lips pressed together, watching, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "reiko",
+     "Yui, the seating was arranged. People are looking.",
+     {
+      "tone": "tight, cold"
+     }
+    ],
+    [
+     "yui",
+     "Let them look.",
+     {
+      "tone": "calm, unshakable"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ],
+   "pos": {
+    "reiko": "l",
+    "yui": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a white wedding tuxedo) pulling out a chair at the head table for Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) and bowing deeply to him, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shun",
+     "Father. Welcome.",
+     {
+      "tone": "warm, respectful"
+     }
+    ],
+    [
+     "narrator",
+     "And Shun bowed to him. Deeply. In front of everyone.",
+     {
+      "tone": "moved"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "shun"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a white wedding tuxedo) and Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) standing together at the front of a wedding hall raising champagne glasses, guests applauding, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The ceremony was beautiful. I barely remember it. I kept looking at my father's face.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "shun",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wedding MC in a tuxedo standing at a microphone stand beside the stage holding a card, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mc",
+     "And now, words from the families. First, the groom's father, Mr. Takamiya.",
+     {
+      "tone": "formal, smooth"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "an elegant older Japanese man in a black suit giving a polished speech at a microphone, guests clapping politely, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Shun's father spoke for ten minutes about business and family names. Everyone clapped.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "a wedding MC at a microphone looking down at his card, a little uncertain, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mc",
+     "And the bride's father... ah, I was told there would be no speech, so we'll move on to...",
+     {
+      "tone": "uncertain"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver and a cold polite face, wearing a black formal kimono) at the head table with a small satisfied smile, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Shun's mother smiled.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) slowly standing up from his chair at the head table holding a folded sheet of paper in shaking hands, the whole wedding hall turning to look at him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And then my father stood up.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wedding guests at round tables whispering to each other and exchanging looks, some of them smirking, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Is he going to... do the hand thing?",
+     {
+      "tone": "whispering, snickering"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) walking slowly toward a microphone at the front of a wedding hall, one hand brushing the edge of each table to find his way, squinting, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He walked to the microphone touching the edge of every table. He'd counted them on his way in.",
+     {
+      "tone": "tense, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) at a microphone holding a sheet of paper up close to his eyes, taking a deep breath, terrified but determined, bright stage light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He held the paper up close to his eyes. His hands were shaking. Then he opened his mouth.",
+     {
+      "tone": "breathless"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a silent wedding banquet hall, every guest frozen and staring toward the stage, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dadvoice",
+     "Y... Yui.",
+     {
+      "tone": "halting, careful, every sound an effort"
+     }
+    ],
+    [
+     "narrator",
+     "Two hundred people went silent.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) with both hands over her mouth, tears in her eyes, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "It didn't sound anything like the voice in my head. It was rough, and slow, and uneven...",
+     {
+      "tone": "overwhelmed"
+     }
+    ],
+    [
+     "narrator",
+     "...and it was the most beautiful sound I have ever heard. The first time in my life I heard my father's voice.",
+     {
+      "tone": "weeping"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) at a microphone speaking slowly with great effort, his eyes closed, the paper trembling in his hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dadvoice",
+     "I... have never... heard... your voice. Not... one time.",
+     {
+      "tone": "slow, effortful, gentle"
+     }
+    ],
+    [
+     "dadvoice",
+     "But... I know... every word... you ever said.",
+     {
+      "tone": "slow, effortful, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) at a microphone, a gentle smile through tears, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dadvoice",
+     "Your first word... was... Papa.",
+     {
+      "tone": "slow, effortful, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wedding guests at the tables wiping tears, an old man taking off his glasses, a young woman covering her mouth, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Nobody was laughing anymore.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) at a microphone looking toward the head table with clouded gentle eyes behind his glasses, trembling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dadvoice",
+     "Soon... my eyes... will close too.",
+     {
+      "tone": "slow, effortful, trembling"
+     }
+    ],
+    [
+     "dadvoice",
+     "So today... I am looking... at you... very hard. I will... remember... this face.",
+     {
+      "tone": "slow, effortful, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) with a single tear on his cheek, smiling warmly, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "dadvoice",
+     "Thank you... for letting me... be your father.",
+     {
+      "tone": "slow, effortful, warm"
+     }
+    ],
+    [
+     "dadvoice",
+     "That is... all.",
+     {
+      "tone": "simple, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) bowing deeply at a microphone, the whole wedding hall completely silent and still, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He bowed. And for a long moment, nobody moved.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) standing up at the head table, tears streaming down her face, raising her hands, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I stood up. He couldn't hear me. So I answered him the only way he ever could.",
+     {
+      "tone": "resolute, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a bride's hands making a sign, wedding hall lights glowing softly behind them, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "Dad. I'm sorry I hid my hands. I'm sorry I told you to pretend you didn't know me.",
+     {
+      "tone": "signing, crying"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) at a microphone leaning forward, squinting hard toward the head table, his mouth trembling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He couldn't see my hands from there. So I walked to him.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) standing right in front of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie), making hand signs close to his face so he can see them, both crying, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yui",
+     "I'm proud you're my father. I always was. I was just a coward.",
+     {
+      "tone": "crying, signing"
+     }
+    ],
+    [
+     "yui",
+     "So please... wave at me. In front of everyone. For the rest of my life.",
+     {
+      "tone": "crying, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) raising his whole arm high and waving at Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress), crying and laughing at the same time, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And my father waved. With his whole arm. In front of two hundred people.",
+     {
+      "tone": "joyful, weeping"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the whole wedding hall on its feet applauding, many guests crying, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Someone started clapping. Then everyone did.",
+     {
+      "tone": "swelling"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a white wedding tuxedo) beside Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) making a clumsy hand sign to Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie), who laughs through his tears, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shun",
+     "Father. I'll take care of her. ...Wait. Did I just say potato again?",
+     {
+      "tone": "nervous, tender"
+     }
+    ],
+    [
+     "dad",
+     "You said 'potato.'",
+     {
+      "tone": "laughing through tears"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "shun",
+    "yui"
+   ],
+   "pos": {
+    "shun": "l",
+    "dad": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie) hugging Shun (a 28-year-old Japanese man with neat short black hair, warm eyes and a kind smile, wearing a white wedding tuxedo) tightly, Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, her hair pinned up, wearing a white wedding dress) laughing and crying beside them, inside a grand Japanese hotel wedding banquet hall with round tables with white tablecloths, white flowers and crystal chandeliers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He did. Dad hugged him anyway.",
+     {
+      "tone": "laughing, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "shun",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver and a cold polite face, wearing a black formal kimono) at the head table frozen with tears running down her face, staring at Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, wearing a slightly too-big black formal suit with a white tie), then rising abruptly from her seat, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And Shun's mother... was crying. Then she got up and walked out of the hall.",
+     {
+      "tone": "puzzled, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver and a cold polite face, wearing a black formal kimono) alone in a dim hotel corridor leaning against the wall, taking an old faded photograph out of her handbag, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I only found out much later what she did in that corridor.",
+     {
+      "tone": "ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old faded photograph held in a trembling hand: two young Japanese women smiling side by side in front of a hospital, one of them holding a newborn baby wrapped in a blanket, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "reiko",
+     "Hitomi...",
+     {
+      "tone": "whisper, shaking"
+     }
+    ],
+    [
+     "reiko",
+     "Your daughter grew up so beautifully. And I said nothing. For twenty-six years.",
+     {
+      "tone": "whisper, guilty, crying"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Reiko Takamiya (an elegant 56-year-old Japanese woman with short black hair streaked with silver and a cold polite face, wearing a black formal kimono) in a dim hotel corridor crying, clutching an old photograph to her chest, guilt in her eyes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The young woman in that photo, holding the baby... was my mother.",
+     {
+      "tone": "slow, heavy"
+     }
+    ],
+    [
+     "narrator",
+     "But that's another story.",
+     {
+      "tone": "soft, ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "reiko"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt) and Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) sitting together on a bench by the sea at sunset, she makes hand signs close to his face, he watches and smiles, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My father's eyes get a little darker every month.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) writing in a brand-new blue notebook at a table by a sunny window, a small smile, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So now I keep a notebook too.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "yui",
+     "Day one. Today, my father waved at me in front of two hundred people.",
+     {
+      "tone": "soft, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Takeshi (56 years old, a Japanese man with a gentle face, kind crinkled eyes and a lean build, short mostly gray hair, thick glasses, a small blue notebook in his chest pocket, wearing a brown cardigan over a white shirt)'s hands holding Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater)'s hands, feeling her fingers form a sign, warm sunset light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When he can't see my hands anymore, I'll sign into his. He'll feel the words.",
+     {
+      "tone": "tender"
+     }
+    ],
+    [
+     "narrator",
+     "The way he felt my very first cry.",
+     {
+      "tone": "tender, full"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "yui"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "an open closet with shelves of old blue notebooks, one new blue notebook placed on top of the pile, warm morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He wrote down every word I ever said. Now I'll write down everything he can't see.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "That was my father's voice. And now it's mine.",
+     {
+      "tone": "warm, final"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yui (26 years old, a Japanese woman with shoulder-length dark brown hair, soft brown eyes and a gentle face, wearing a cream knit sweater) looking at the viewer with a gentle tearful smile, sunset light behind her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "If someone in your family embarrassed you when you were young... did you ever tell them you were sorry?",
+     {
+      "tone": "intimate, direct"
+     }
+    ],
+    [
+     "narrator",
+     "Tell me in the comments. And then... maybe go tell them.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "yui"
+   ],
+   "pos": {
+    "narrator": "b"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) sobbing with big tears, clutching a tissue, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Waaah! I'm not crying, YOU'RE crying! Mr. Takeshi, you deserve the whole world!",
+     {
+      "tone": "sobbing, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a determined wink, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "So, did you make it without tears? Comment SURVIVED, or the moment you broke! And if you want to know who Yui's mother really was, comment KOE for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}
