@@ -91,7 +91,7 @@ def main():
         f"[0:v]zoompan=z='1+0.0005*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30[bg];"
         "[1:v]format=rgba,fade=in:st=0.2:d=0.4:alpha=1[card];[bg][card]overlay=0:0,format=yuv420p[v];"
         f"[2:a]adelay=350|350,apad,atrim=0:{t:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,"
-        "aformat=channel_layouts=stereo[a]",
+        "aformat=channel_layouts=mono[a]",
         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "aac", "-b:a", "192k",
         "-t", f"{t:.3f}", intro)
     t = duration(intro)
