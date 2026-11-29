@@ -23,9 +23,9 @@ W, H = 1080, 1920
 OFFSET = 0.0  # scene audio starts at the scene start
 FG_Y = 656  # where the 16:9 picture sits (1080x608)
 
-# scenes from the video, in order: the hook, "don't leave me", the promise, Saijo's word, his lie,
+# scenes from the video, in order: the hook, the promise, Saijo's lie, "he never opened that account",
 # "not one yen reached him", the accident, the limp, the note (no ending)
-SCENES = [0, 15, 82, 83, 143, 172, 174, 181, 185, 218]
+SCENES = [0, 82, 143, 172, 174, 181, 185, 218]
 TOP = [("FOR 5 YEARS, MY MONEY", "#FFFFFF", 72), ("NEVER REACHED HIM...", "#FF5CC8", 78)]
 END_LINE = "Where is Haruto now... and who took the money? Watch the full video on the channel!"
 HOST_VOICE = "vGQNBgLaiM3EdZtxIiuY"  # Aerisita, Hana's voice

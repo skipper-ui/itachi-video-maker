@@ -33,8 +33,9 @@ C, REFS, STYLE = B["C"], B["REFS"], B["STYLE"] + ", vibrant colors, glossy, dram
 ART = {
     "tl": ("close-up of {SAIJO} smiling coldly and raising a glass of red wine in a dark luxury penthouse at night, "
            "city lights behind him, his face in the upper middle of the picture", "1024x576"),
-    "bl": ("{HARUTO_OLD} limping alone with his wooden cane down a dark rainy Tokyo street at night, soaked, sad tired "
-           "face, his face on the right half of the picture, streetlights reflected on the wet road", "1024x576"),
+    "bl": ("only one person: medium shot from the knees up of {HARUTO_OLD} standing alone in a dark rainy Tokyo street "
+           "at night, leaning on a wooden cane in his right hand, soaked, sad tired face, standing on the right half of "
+           "the picture, an empty street behind him with streetlights reflected on the wet road", "1024x576"),
     "r": ("close-up of {MIO_EXEC} crying in the rain at night, tears on her face, eyes wide with shock, clutching a thick "
           "brown envelope to her chest, her face in the upper half of the picture, a dark old Tokyo street behind her",
           "768x848"),
@@ -77,7 +78,7 @@ PICK = {"tl": 0, "bl": 0, "r": 0}  # which of the three tries to use for each pa
 def text():
     from comic_thumb import page
     page({k: OUT / f"art-{k}.png" for k in ART},
-         bubbles=[("tl", "NOTHING TO WORRY ABOUT.", "m", (0.24, 0.62), 32, 10),
+         bubbles=[("tl", "NOTHING TO WORRY ABOUT.", "m", (0.78, 0.74), 32, 10),
                   ("bl", "PLEASE DON'T TELL MY SISTER...", "m", (0.34, 0.3), 30, 12),
                   ("r", "NOT ONE YEN REACHED HIM?!", "f", (0.3, 0.09), 36, 11),
                   ("r", "ONII-CHAN... I'M SORRY!", "f", (0.74, 0.86), 34, 10)],
