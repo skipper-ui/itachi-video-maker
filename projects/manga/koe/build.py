@@ -34,8 +34,8 @@ C = {
                 "chest pocket, wearing a brown cardigan over a white shirt)"),
     "DAD_SUIT": (f"Takeshi (56 years old, {DAD_FACE}, short mostly gray hair, thick glasses, wearing a slightly too-big "
                  "black formal suit with a white tie)"),
-    "YUICHILD": ("little Yui (a 6-year-old Japanese girl with a short dark brown bob haircut with bangs, big brown eyes, "
-                 "wearing a red cardigan over a white dress)"),
+    "YUICHILD": ("little Yui (a tiny 5-year-old Japanese girl, a small young child with chubby cheeks, a short dark "
+                 "brown bob haircut with bangs and big round brown eyes, wearing a red cardigan over a white dress)"),
     "YUITEEN": ("Yui (a 16-year-old Japanese girl with long dark brown hair in a low ponytail, brown eyes, wearing a "
                 "navy blazer school uniform with a red ribbon tie and a pleated gray skirt)"),
     "YUI": f"Yui (26 years old, {YUI_FACE}, wearing a cream knit sweater)",
