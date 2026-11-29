@@ -44,7 +44,7 @@ def dare_card(path):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     label(img, "TRY NOT TO CRY", 720, 70, size=76)
     label(img, "CHALLENGE", 560, 200, size=50)
-    bubble(img, "Can you finish this story without a single tear?", "f", 1575, 720, size=56, width=15)
+    bubble(img, "Can you finish this story without a single tear?", "f", 1555, 735, size=50, width=15)
     img.save(path)
 
 
