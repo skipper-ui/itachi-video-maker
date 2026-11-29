@@ -7,14 +7,41 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad.
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi.
 
 ---
 
 ## Up next
-- **KOE** (in production, `projects/manga/koe/`): deaf father Takeshi, daughter Yui, 260 notebooks. Episode 2 door: Reiko
-  Takamiya (Shun's mother) knew Yui's mother Hitomi; keyword KOE.
 - **11:11** (next after KOE, see projects/manga/PITCHES.md).
+
+## KOE, episode 1 (manga dub, ~17 min, "Try not to cry" challenge cut, series #2)
+`projects/manga/koe/`, art and voices in `output/manga/koe/` (refs/ holds the portraits).
+Title: "Try Not to Cry 😭 My Deaf Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said"
+
+- **Story:** Yui Sakuma's mother Hitomi left a note ("I'm sorry. I can't do this.") when Yui was one. Her deaf father
+  Takeshi (stopped speaking aloud at ten after kids mocked his voice) raised her alone, cleaning offices at night, with
+  upstairs neighbor Grandma Chiyo as "his ears"; a baby monitor wired to a lamp; a notebook for every word she said
+  (first word "Papa", heard by Chiyo). Yui stopped signing at seven after a boy mocked him. At 16 he became the
+  custodian at her high school (to see her while he still can); she told him "pretend you don't know me"; Kana and
+  friends called him "Mister Goat"; he wrote "waved with my heart" for three years. He has retinitis pigmentosa,
+  known for twenty years. Yui went to university in Tokyo, texted "OK." "Busy."; met Shun Takamiya (learned signs,
+  says "potato" by mistake). Shun's mother Reiko looked down on Takeshi. The night before the wedding Yui finds 260
+  notebooks and the eye clinic letter; Chiyo tells her he practiced speaking with his hand on her throat for five
+  months ("Yu... i" took three weeks). Yui relearns sign overnight. At the wedding Reiko seats him by the kitchen; Yui
+  moves him beside her and signs. He gives his first spoken speech in 46 years ("Y... Yui"; "your first word was
+  Papa"; "thank you for letting me be your father"). Yui answers in sign and asks him to wave at her in front of
+  everyone. Yui now keeps her own notebook.
+- **Ended on (episode 2 door):** Reiko cried and walked out; in the corridor she held an old photo of two young women
+  in front of a hospital, one holding newborn Yui: "Hitomi... your daughter grew up so beautifully. And I said
+  nothing. For twenty-six years." "The young woman in that photo, holding the baby... was my mother. But that's
+  another story." Open: how Reiko knew Hitomi, why Hitomi left, where Hitomi is now, why Reiko stayed silent;
+  Takeshi's sight keeps fading.
+- **Keyword:** KOE. Promo: `promo.py`; challenge cut: `challenge.py`; description: `description.md`.
+- **Cast and voices (ElevenLabs v3):** Yui/narrator/teen Yui: Sarah; little Yui and the boy: Jessica; Takeshi signing
+  and his notebook: Brian; Takeshi's real spoken voice (`dadvoice`): Bill; Chiyo: Grandma Oxley; Hitomi: Lily;
+  Shun: Will; Reiko: Alice; Kana: Laura; MC: Daniel; guest: Roger. Character keys in build.py: DADYOUNG (30), DAD (46,
+  gray custodian coverall, pencil behind ear, blue notebook), DAD_OLD / DAD_SUIT (56, glasses), YUICHILD (red cardigan),
+  YUITEEN, YUI (cream sweater), YUI_DRESS, CHIYO, HITOMI, SHUN, SHUN_TUX, REIKO, REIKO_KIMONO, KANA.
 
 ## KIZUNA, episode 1 (manga dub, ~24 min, "Try not to cry" challenge cut)
 `projects/manga/kizuna/`, art and voices in `output/manga/kizuna/` (refs/ holds the portraits).

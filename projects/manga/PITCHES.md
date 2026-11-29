@@ -5,7 +5,7 @@ mark, so viewers are hooked before the backstory starts. Each one leaves a door 
 
 ---
 
-## 1. KOE (chosen, in production: projects/manga/koe/): "My Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said"
+## 1. KOE (done, episode 1 made: projects/manga/koe/): "My Father Never Heard My Voice... But He Wrote Down Every Word I Ever Said"
 *Tearjerker, father and daughter. Fits the "Try not to cry" challenge (series #2).*
 
 **Logline:** Yui spent her teens ashamed of her deaf father, the janitor at her own school. On the night of her

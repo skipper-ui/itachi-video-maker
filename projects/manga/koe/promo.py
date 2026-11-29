@@ -24,9 +24,9 @@ W, H = 1080, 1920
 OFFSET = 0.0  # scene audio starts at the scene start
 FG_Y = 656  # where the 16:9 picture sits (1080x608)
 
-# scenes from the video, in order: the hook, day one, "pretend you don't know me", the dinner, 400 practice runs,
+# scenes from the video, in order: the hook, day one, "pretend you don't know me", 400 practice runs,
 # going blind, his first word at the wedding (no speech, no ending)
-SCENES = [0, 3, 5, 9, 13, 17, 99]
+SCENES = [0, 3, 5, 13, 17, 99]
 TOP = [("TRY NOT TO CRY:", "#FFD43B", 64), ("MY DEAF DAD WROTE DOWN", "#FFFFFF", 70), ("EVERY WORD I SAID...", "#FF5CC8", 78)]
 END_LINE = "Did you cry yet? Wait until you hear the rest of his speech... Can you finish it without tears? Watch it on the channel!"
 HOST_VOICE = "vGQNBgLaiM3EdZtxIiuY"  # Aerisita, Hana's voice
