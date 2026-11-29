@@ -1,0 +1,80 @@
+# Story record (everything made so far, for later episodes)
+
+Each entry gives the premise, how the episode ended, the threads left open for a next episode, the comment keyword
+viewers were asked for, and where the cast lives. **A next episode must reuse the same character descriptions
+(the `C` dict in build.py), the same reference portraits (`output/.../refs/*.png`) and the same voices (`CAST` in
+build.py)**, so the characters look and sound the same. Copy the old build.py as the starting point.
+
+Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
+Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad.
+
+---
+
+## KIZUNA, episode 1 (manga dub, ~24 min, "Try not to cry" challenge cut)
+`projects/manga/kizuna/`, art and voices in `output/manga/kizuna/` (refs/ holds the portraits).
+Title: "Try Not to Cry 😭 My Brother Gave Up Everything to Raise Me... Not One Yen Reached Him"
+
+- **Story:** Mio's parents die on her 6th birthday night; her 18-year-old brother Haruto refuses to send her to a
+  facility, quits school two months before graduation and works three jobs (newspapers, warehouse, dishes at
+  Gondo's ramen shop). He sells Dad's watch to pay her cram school. She gets a full scholarship, then a job at
+  Stellaris. Kaname Saijo (head of overseas expansion) sends her to New York and promises her money reaches Haruto
+  through a "family support program". Five years later the apartment is empty; Saijo claims Haruto gambled it all
+  away. A child in Central Park reminds Mio who her brother is; she hires PI Kirishima.
+- **The truth so far:** the account in Haruto's name was opened by someone else and emptied within a day of every
+  transfer; Haruto never gambled; he was hit by a truck saving a child, couldn't afford surgery, now limps with a
+  cane; lost his jobs; called Mio from the hospital (she hung up in under a minute); called her company from a pay
+  phone and was told she'd asked not to be contacted by family; Gondo closed his shop; Haruto folds flyers, buys
+  one strawberry cake every March 14 (her birthday). He left the riverside boarding house 3 days before Mio arrived,
+  with a small bag and the rolled-up superhero drawing, leaving a note: "please don't tell my sister".
+- **Ended on:** "Where is my brother now? Is he even alive? And where did five years of money go?"
+  Mio: "Onii-chan. Wait for me. This time... I'll find you."
+- **Open threads for episode 2:** find Haruto (where did he go with the drawing? the shrine charm from the airport?
+  the stray cat? the cake on March 14); trace the money to Saijo (now Stellaris VP) and who blocked Haruto's call;
+  Saijo must not know Mio is investigating ("I didn't tell Mr. Saijo"); Kirishima is still tracing.
+  Promised payoff: Mio finds her brother, and the money thief is exposed.
+- **Keyword:** ONII-CHAN. Promo: `promo.py`; challenge cut: `challenge.py`.
+- **Cast and voices (ElevenLabs v3):** Mio/narrator: Matilda; little Mio: Jessica; Haruto: Chris; Saijo: Callum;
+  Kirishima: Alice; Mrs. Tanaka (landlady): Grandma Oxley; Gondo: Bill; Mr. Mori (teacher): George; Aunt Yoko: Laura.
+  Character keys in build.py: HARUTO (+ _SUIT, _HOME, _OLD variants), MIOCHILD, MIOTEEN, MIO (+ _EXEC, _PJ),
+  SAIJO, KIRISHIMA, TANAKA, GONDO, MORI, AUNT. Mio always wears the small yellow star hair clip (his 100-yen gift).
+
+## HOSHIZORA (manga dub)
+`projects/manga/hoshizora/`. Title: "My Bully Booked My Restaurant for Our Class Reunion... He Had No Idea I Was the Chef"
+- **Story:** Ryuji bullied Sota ("Bento Boy") for three years; ten years later Ryuji books Hoshizora, Ginza's famous
+  restaurant whose star chef is faceless, for the class reunion, to brag and close a deal. The chef is Sota.
+- **Ended on:** Sota cooks every Sunday for one special guest, Nanami.
+- **Open thread / keyword:** Sota and Nanami's Sunday dinner. **HOSHIZORA**.
+- **Cast:** Sota (Eric), Ryuji (Callum), Mika (Jessica), Goro (Charlie), Nanami (Lily), Mr. Fujita (George),
+  Chef Kuroda (Bill), Mom (Matilda), plus teen versions of the classmates.
+
+## FUTARI (manga dub, ~17 min)
+`projects/manga/futari/`. Title: "My Girlfriend Lied to Me, So I Disappeared... Then TWO of Her Showed Up"
+- **Story:** Ren sees his girlfriend at the mall on another man's arm when she said she was at her parents'. He quits
+  and hides on Grandma Fumi's orange farm on an island. Six months later she steps off the bus... twice: identical
+  twins Hikari (shy) and Akari (bold).
+- **Ended on:** "Hikari, or Akari? Who do you think I'll fall for?"
+- **Open thread / keyword:** the twins make their move. **FUTARI**.
+- **Cast:** Ren/narrator (Liam), Hikari (Sarah), Akari (Jessica), Kaito (Will), Daisuke (Charlie), Grandma Fumi (Grandma Oxley).
+  One shared "twin" portrait for both sisters.
+
+## FURUSATO (manga dub)
+`projects/manga/furusato/`. Title: "My Best Friend Stole My Project, My Wife and My Job... So I Went Home and Built Something Better"
+- **Story:** Haruto (a different Haruto) builds a rice cooker for a year; best friend Daichi presents it as his own,
+  takes his wife Erika and frames him for leaking secrets. Fired, Haruto returns to the family workshop in the
+  mountains and builds something better.
+- **Open thread / keyword:** a Part 2 with Haruto and Saki. **FURUSATO**.
+- **Cast:** Haruto/narrator (Liam), Daichi (Chris), Erika (Laura), Saki (Sarah), Okabe (Callum), Mio his sister (Jessica),
+  Dad (Bill), Mom (Matilda), President Shiraishi (Brian), engineer (Will), Kitano (Roger), news anchor (Daniel).
+
+## KEYHOLDER (manhwa style, ~16 min)
+`projects/manhwa/keyholder/` (voices recorded in Speechma, see SPEECHMA.md). "The F-Rank Sealer Who Can Unlock Anything"
+- **Story:** Seoul, ten years after the Gates. F-rank Sealer Yoon Ji-ho closes Gates after hunters clear them; his
+  sister Ji-ah is ill. He turns out to be the Keyholder; Director Kwon (Hwarang Guild) manipulated Gates and is arrested.
+- **Ended on:** "Four fragments of nine, Keyholder. There are other doors." Ji-ho starts a three-person guild with
+  Yeon-ah and Min-gyu. Kwon: "There are still five fragments out there. And others are looking for them."
+- **Open thread:** the five remaining fragments; who holds the other keys.
+
+## The Royal Rivalry (Clash of Clans fan comic, 4 of 12 episodes done)
+Full plan, secrets and episode outlines: `projects/coc/royal-rivalry-plan.md`. Episodes 1-4 and their promos are done;
+next is episode 5, "Two Paths". Fan Kit art may only be scaled, moved or cropped; Supercell Fan Content credit required.
