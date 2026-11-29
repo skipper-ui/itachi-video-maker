@@ -1010,35 +1010,67 @@ def sound_cues(scenes, scene_words, starts):
     return cues
 
 
+PIECE = 40  # clips joined per piece: one crossfade chain over a few hundred clips needs more than 14 GB of memory
+
+
+def xfade_chain(n, durations):
+    """Filters crossfading inputs 0..n-1 in order; transition k starts when input k-1's slot ends."""
+    filters, prev, offset = [], "[0:v]", 0.0
+    for k in range(1, n):
+        offset += durations[k - 1]
+        filters.append(f"{prev}[{k}:v]xfade=transition=fade:duration={XFADE}:offset={offset:.3f}[v{k}]")
+        prev = f"[v{k}]"
+    return filters, prev
+
+
+def join_pieces(clips, durations, work):
+    """Crossfade long clip lists PIECE at a time into near-lossless pieces. Each piece keeps its last clip's tail,
+    so crossfading the pieces afterwards gives the same video as one long chain. Returns (pieces, piece slots)."""
+    work.mkdir(exist_ok=True)
+    pieces, slots = [], []
+    for j, s in enumerate(range(0, len(clips), PIECE)):
+        part, d = clips[s:s + PIECE], durations[s:s + PIECE]
+        path = work / f"piece{j:02d}.mp4"
+        if not path.exists():
+            filters, last = xfade_chain(len(part), d)
+            tmp = work / f"piece{j:02d}.tmp.mp4"
+            cmd = ["ffmpeg", "-y"] + [x for c in part for x in ("-i", str(c))]
+            cmd += ["-filter_complex", ";".join(filters + [f"{last}null[out]"]), "-map", "[out]", "-an",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", str(tmp)]
+            run(cmd)
+            tmp.replace(path)
+            print(f"  piece {j + 1}/{-(-len(clips) // PIECE)} joined")
+        pieces.append(path)
+        slots.append(sum(d))
+    return pieces, slots
+
+
 def assemble(clips, audios, durations, captions, out_path, cues=(), music=None, fonts_dir=None):
     n = len(clips)
     total = sum(durations)
+    vclips, vdurs = (join_pieces(clips, durations, out_path.parent / "pieces") if n > PIECE
+                     else (clips, durations))
+    nv = len(vclips)
     cmd = ["ffmpeg", "-y"]
-    for c in clips:
+    for c in vclips:
         cmd += ["-i", str(c)]
     for a in audios:
         cmd += ["-i", str(a)]
     sounds = sorted({name for _, name, _ in cues})
     sound_idx = {}
     for name in sounds:
-        sound_idx[name] = 2 * n + len(sound_idx)
+        sound_idx[name] = nv + n + len(sound_idx)
         cmd += ["-i", str(ensure_sound(name))]
     music_idx = None
     if music:
-        music_idx = 2 * n + len(sounds)
+        music_idx = nv + n + len(sounds)
         cmd += ["-stream_loop", "-1", "-i", str(ensure_sound(music["sound"]))]
-    filters = []
-    # Video: chain crossfades; transition k starts when scene k's slot ends.
-    prev, offset = "[0:v]", 0.0
-    for k in range(1, n):
-        offset += durations[k - 1]
-        out = f"[v{k}]"
-        filters.append(f"{prev}[{k}:v]xfade=transition=fade:duration={XFADE}:offset={offset:.3f}{out}")
-        prev = out
+    # Video: chain crossfades (over the pieces, for long videos).
+    filters, prev = xfade_chain(nv, vdurs)
     filters.append(f"{prev}ass={captions}" + (f":fontsdir={fonts_dir}" if fonts_dir else "") + "[vout]")
     # Narration: pad each scene's voice to its slot, then concatenate.
     for k in range(n):
-        filters.append(f"[{n + k}:a]aresample=44100,apad,atrim=0:{durations[k]:.3f}[a{k}]")
+        filters.append(f"[{nv + k}:a]aresample=44100,apad,atrim=0:{durations[k]:.3f}[a{k}]")
     filters.append("".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[narr]")
     mix = ["[voice]"]
     if music_idx is not None:
@@ -1067,6 +1099,10 @@ def assemble(clips, audios, durations, captions, out_path, cues=(), music=None, 
             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(out_path)]
     run(cmd)
+    if vclips is not clips:  # the pieces are only an intermediate (about a gigabyte for a long video)
+        for piece in vclips:
+            piece.unlink()
+        vclips[0].parent.rmdir()
 
 
 def main():
