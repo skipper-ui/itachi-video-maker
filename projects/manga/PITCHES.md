@@ -103,3 +103,41 @@ that warmth matters more than money; the Kujo parents' regret; Reika's own sad b
 **Notes:** all four need 6-9 recurring characters (consistent art is easier with fewer). None reuse earlier names.
 A tearjerker (1 or 3) fits the "Try not to cry" series KIZUNA started; 2 and 4 suit the revenge/comeback audience
 that HOSHIZORA and FURUSATO built.
+
+---
+
+# Love stories (asked for after 11:11)
+
+## 5. TEGAMI: "For 7 Years, Someone Left a Letter in Every Book I Borrowed... Today I Found Out Who"
+*Slow-burn, sweet tearjerker.*
+
+**Logline:** At 15, shy Kotone finds a note in a library book: "You read the same books I do. Page 112 made me cry
+too." Signed only "Seat 14". For seven years the letters keep coming, in every book she borrows, and she tells this
+stranger everything (her parents' divorce, failing her exams, her first job). At 22, now a librarian, she opens a
+bestselling debut novel and finds her own words inside it, dedicated "to the girl who answered."
+**Twist:** the author is Minato, the boy who sat in seat 14 in her middle-school class. He had a severe stutter and
+never said a word to her, except once, when she stood up for him. At the book signing he tries to say her name aloud
+for the first time.
+**Episode 2 door:** the last letter he never sent, found inside the book she borrows on their first date.
+
+## 6. YAKUSOKU: "My Cold Boss Paid Me to Be His Fake Fiancée for 30 Days... On Day 30 I Found the Ring He Bought 12 Years Ago"
+*Contract romance: fun, swoony, with a reveal. A very proven format for manga dubs.*
+
+**Logline:** Broke and about to lose her late mother's bakery, Ayame accepts a strange offer from Riku Tachibana, the
+icy young president of the company where she cleans offices at night: pretend to be his fiancée for 30 days so his
+grandfather stops arranging marriages. Rules: no feelings, no questions, separate rooms. But he knows how she takes
+her tea, the name of her mother's bakery, and the song her mother used to hum.
+**Twist:** at 13, Riku ran away from home and spent a winter night in a little bakery, where a woman and her daughter
+fed him melon bread and let him sleep by the oven. He has been looking for that girl ever since, and the ring is
+older than the contract.
+**Episode 2 door:** the grandfather knew all along, and he has his own reason for wanting her in the family.
+
+## 7. OSANANAJIMI: "My Childhood Friend Acted Like He Hated Me for 10 Years... Then I Read His Diary"
+*Bittersweet school romance with a happy ending.*
+
+**Logline:** Aoi and Tsubasa were inseparable until age 12, when he suddenly started ignoring her, then mocking her
+in front of everyone. Ten years later, clearing out his family's house before it is sold, Aoi finds his diary and
+learns why: the day he heard her mother tell his mother that Aoi needed heart surgery and "mustn't get too excited"
+(a misunderstanding), he decided to keep his distance so she would never get hurt because of him.
+**Twist:** the surgery was years ago and long healed; he never knew. Every page since then ends with the same line.
+**Episode 2 door:** Tsubasa is leaving for a job abroad in three days, and doesn't know she read it.
