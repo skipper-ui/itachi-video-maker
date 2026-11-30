@@ -434,7 +434,7 @@ scenes = [
     # ---- Host outro ----
     S("close-up of {HOST} sobbing with big tears, clutching a tissue, soft pink sparkly background",
       L("host", "Waaah! The voice memo! Natsu, you were the best girlfriend in the whole world!", "sobbing, sweet")),
-    S("{HOST} pointing at the viewer with a determined wink, soft pink sparkly background",
+    S("{HOST} pointing at the viewer and winking playfully: her left eye wide open and sparkling, her right eye fully closed as one smooth curved line like a happy upside-down U, a cheerful smile, soft pink sparkly background",
       L("host", "So, did you make it without tears? Comment SURVIVED, or the moment you broke! "
         "And if you want to know who sent Hina that phone, comment ELEVEN for episode two!", "energetic, playful")),
 ]
