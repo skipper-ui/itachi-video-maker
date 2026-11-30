@@ -382,7 +382,7 @@ scenes = [
     S("{YUTO_COAT} lying in the snow coughing, his coat sleeve burned, {IZUMI_COAT} throwing herself onto him crying, "
       "{FIRE}",
       L("izumi", "You came out. You came out. You came out...", "sobbing, disbelieving")),
-    S("close-up of {YUTO_COAT} lying in the snow smiling weakly up at Izumi, soot on his face, his glasses cracked",
+    S("only one person, seen from above: close-up of {YUTO_COAT} lying on his back in the snow smiling weakly up at the viewer, soot on his face, his glasses cracked",
       L("yuto", "Don't say it yet. The sun's not up.", "weak, smiling")),
     S("{OTA} running through the snow in her uniform and hugging {MOMO} wrapped in a fire blanket, red lights flashing, "
       "{FIRE}",

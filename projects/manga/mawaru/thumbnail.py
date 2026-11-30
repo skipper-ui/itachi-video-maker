@@ -72,7 +72,7 @@ def draw():
             subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN), str(art)], check=True, cwd=ROOT)
 
 
-PICK = {"tl": 0, "bl": 0, "r": 0}  # which of the three tries to use for each panel
+PICK = {"tl": 1, "bl": 1, "r": 0}  # which of the three tries to use for each panel
 
 
 def text():
@@ -80,7 +80,7 @@ def text():
     page({k: OUT / f"art-{k}.png" for k in ART},
          bubbles=[("tl", "I LOVE YOU.", "m", (0.74, 0.74), 34, 10),
                   ("bl", "359 TIMES...", "f", (0.72, 0.66), 30, 12),
-                  ("r", "I LOVE YOU TOO...", "f", (0.3, 0.09), 36, 9),
+                  ("r", "I LOVE YOU TOO...", "f", (0.3, 0.13), 36, 9),
                   ("r", "...I'M SORRY.", "f", (0.74, 0.86), 36, 9)],
          labels=[("tl", "CONFESSION #42", (0.975, 0.04)), ("bl", "SHE REMEMBERS", (0.975, 0.04)),
                  ("r", "THE DAY RESTARTS", (0.975, 0.62))],
