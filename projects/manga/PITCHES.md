@@ -106,38 +106,46 @@ that HOSHIZORA and FURUSATO built.
 
 ---
 
-# Love stories (asked for after 11:11)
+# Love stories (asked for after 11:11): male lead, hooked in the first minute
 
-## 5. TEGAMI: "For 7 Years, Someone Left a Letter in Every Book I Borrowed... Today I Found Out Who"
+Each opens on its most dramatic moment (the first 60 seconds below), then goes back to tell how it got there.
+
+## 5. YAKUSOKU: "I Paid a Stranger to Be My Fake Fiancée for 30 Days... She Didn't Know She Saved My Life 12 Years Ago"
+*Contract romance, swoony, with a reveal. The most proven love format for manga dubs.*
+
+**First minute:** 2 a.m., the empty 40th floor. Riku Tachibana (28), the icy young president, has one month to bring
+a fiancée to his grandfather or lose the company. A night cleaner is mopping outside his office, humming. He drops his
+pen: it's the lullaby a woman hummed to him in a little bakery on the worst night of his life, when he was 16 and had
+run away in the snow. He has searched for that song for twelve years. "Excuse me. What's your name?" "Ayame...
+Did I do something wrong?" He slides a contract across the desk: 30 days, ten million yen, no feelings. She signs,
+because her late mother's bakery is about to be taken. "She didn't remember me. And I couldn't tell her why I chose
+her."
+**Then:** the 30 days (rules broken one by one; he knows how she takes her tea; her bakery; his cold family). Day 30:
+she finds the ring box in his drawer, dated twelve years ago, and a photo of a snowy bakery window.
+**Episode 2 door:** the grandfather knew all along, and has his own reason for wanting her in the family.
+
+## 6. TEGAMI: "For 7 Years I Hid a Letter in Every Book She Borrowed... Today She Came to My Book Signing"
 *Slow-burn, sweet tearjerker.*
 
-**Logline:** At 15, shy Kotone finds a note in a library book: "You read the same books I do. Page 112 made me cry
-too." Signed only "Seat 14". For seven years the letters keep coming, in every book she borrows, and she tells this
-stranger everything (her parents' divorce, failing her exams, her first job). At 22, now a librarian, she opens a
-bestselling debut novel and finds her own words inside it, dedicated "to the girl who answered."
-**Twist:** the author is Minato, the boy who sat in seat 14 in her middle-school class. He had a severe stutter and
-never said a word to her, except once, when she stood up for him. At the book signing he tries to say her name aloud
-for the first time.
-**Episode 2 door:** the last letter he never sent, found inside the book she borrows on their first date.
+**First minute:** a bookstore, a line of fans. Minato (24), whose debut novel is a bestseller, signs books with his
+head down; he has a stutter and hasn't spoken to a stranger in years. The next book slides across the table. He knows
+the hand before he sees the face: the girl from his middle school, Kotone. "Excuse me... this book has my words in it.
+Every one of them." For seven years he wrote to her anonymously, signed "Seat 14", and she answered every letter. She
+doesn't know it's him. "I had written her four hundred letters. Now she was standing in front of me... and I couldn't
+even say her name."
+**Then:** how the letters began (she stood up for him the day the class laughed at his stutter), the seven years of
+letters, the novel. He tries to say her name aloud; it takes everything he has.
+**Episode 2 door:** the last letter he never sent, found in the book she borrows on their first date.
 
-## 6. YAKUSOKU: "My Cold Boss Paid Me to Be His Fake Fiancée for 30 Days... On Day 30 I Found the Ring He Bought 12 Years Ago"
-*Contract romance: fun, swoony, with a reveal. A very proven format for manga dubs.*
+## 7. OSANANAJIMI: "For 10 Years I Made the Girl I Love Hate Me... On Purpose"
+*Bittersweet romance with a happy ending.*
 
-**Logline:** Broke and about to lose her late mother's bakery, Ayame accepts a strange offer from Riku Tachibana, the
-icy young president of the company where she cleans offices at night: pretend to be his fiancée for 30 days so his
-grandfather stops arranging marriages. Rules: no feelings, no questions, separate rooms. But he knows how she takes
-her tea, the name of her mother's bakery, and the song her mother used to hum.
-**Twist:** at 13, Riku ran away from home and spent a winter night in a little bakery, where a woman and her daughter
-fed him melon bread and let him sleep by the oven. He has been looking for that girl ever since, and the ring is
-older than the contract.
-**Episode 2 door:** the grandfather knew all along, and he has his own reason for wanting her in the family.
-
-## 7. OSANANAJIMI: "My Childhood Friend Acted Like He Hated Me for 10 Years... Then I Read His Diary"
-*Bittersweet school romance with a happy ending.*
-
-**Logline:** Aoi and Tsubasa were inseparable until age 12, when he suddenly started ignoring her, then mocking her
-in front of everyone. Ten years later, clearing out his family's house before it is sold, Aoi finds his diary and
-learns why: the day he heard her mother tell his mother that Aoi needed heart surgery and "mustn't get too excited"
-(a misunderstanding), he decided to keep his distance so she would never get hurt because of him.
-**Twist:** the surgery was years ago and long healed; he never knew. Every page since then ends with the same line.
-**Episode 2 door:** Tsubasa is leaving for a job abroad in three days, and doesn't know she read it.
+**First minute:** the night before Tsubasa (22) leaves for a job abroad. His childhood friend Aoi bursts into his
+room holding his old diary, crying. "Is this true? You've been pretending for ten years?" Flashback: at 12 they were
+inseparable; one day he overheard her mother say Aoi had a heart condition and "mustn't get hurt", so he decided to
+push her away before he could ever hurt her. He mocked her in front of the class. She cried. He went home and wrote
+the line that ends every page of the diary since. "My flight was in nine hours. And she had just read every lie I
+ever told her."
+**Then:** the ten years from his side (protecting her from a distance, the scholarship letter he secretly sent in her
+name). The truth: her surgery was long ago and healed; he never knew. Will he get on the plane?
+**Episode 2 door:** she follows him to the airport, and someone else is waiting there.
