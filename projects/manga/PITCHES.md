@@ -177,7 +177,7 @@ and the shy intern who stood by him through bankruptcy is holding his hand. **Tw
 his face and fires him in the first hour. That night, in a blackout, she panics and grabs his hand, and he sees the
 scar on her wrist: the girl he carried out of a collapsed school ten years ago, who never knew his name.
 
-## 13. MAWARU: "Every Time She Said 'I Love You', the Day Restarted"
+## 13. MAWARU (done, episode 1 made: projects/manga/mawaru/): "Every Time She Said 'I Love You', the Day Restarted"
 *Fun time-loop romance with a tearjerker turn.* **First minute:** Yuto finally confesses to Izumi, she says "I love
 you too"... and he wakes up on the same morning. Again. Forty-two times. **Twist:** the loop protects her: on the
 real day after, she was in an accident, and his wish keeps rewinding it. To save her, he must let her not love him.

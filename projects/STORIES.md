@@ -7,12 +7,37 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki.
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo.
 
 ---
 
 ## Up next
 - Pick the next pitch from projects/manga/PITCHES.md.
+
+## MAWARU, episode 1 (manga dub, love story, male lead, cold open with no challenge intro)
+`projects/manga/mawaru/`, art and voices in `output/manga/mawaru/` (refs/ holds the portraits).
+Title: "Every Time She Said 'I Love You', the Day Restarted"
+
+- **Story:** Yuto Hoshino (25, shy designer, glasses) lives Christmas Eve over and over: alarm at 7:00, the radio says
+  "snow is expected tonight", coffee spilled at 9:05, the station tree changes colour at 8 p.m. Every time coworker
+  Izumi Sakurai says "I love you" back, the world shatters and the day restarts. On loop 42 he reads her notebook:
+  359 tally marks and "Tomorrow, Yuto dies. Again." She has been looping far longer: on her first December 24th he
+  died in a fire at his old wooden building (3:12 a.m., an old heater; the stairs collapse at 3:20). The old shrine
+  keeper's red charm: "One 'I love you' restarts the day. But it takes two to remember." Izumi tried to save him over
+  three hundred times (fire department, alarm, keeping him away); tomorrow always took him (a car, the ice, the
+  stairs), so she chose to live the same day with him forever. Yuto: "A day that never ends isn't a life. It's a
+  beautiful cage." They don't say it that night; with her notes they face the fire together: Momo (6, neighbor) under
+  her bed, the back window latch sticks ("Hit it twice!"), he jumps. December 25th: he wakes in hospital, she says
+  "I love you" and nothing resets. Epilogue: her notebook is now a list of things they haven't done yet; he still
+  makes her terrible coffee.
+- **Ended on (episode 2 door):** the charm's twin half was taken fifty years ago: somewhere in the city someone has
+  been living the same day for fifty years (an old man by a window, a calendar with one date circled).
+- **Keyword:** MAWARU. Promo: `promo.py` (the cold open); thumbnail: `thumbnail.py`; description: `description.md`;
+  chapter times: `chapters.py`. Text on notebook/clock panels fixed by hand: `fix08.py`, `fix117.py`, `fix87.py`, `fix_text.py`.
+- **Cast and voices (ElevenLabs v3):** Yuto/narrator: Liam; Izumi: Sarah; Shinji: Will; Section Chief Kuroki: Callum;
+  Momo: Jessica; Mrs. Ota: Laura; shrine keeper: Grandma Oxley; firefighter/radio: Daniel. Character keys in build.py:
+  YUTO (beige cardigan), YUTO_COAT (navy duffle coat, gray scarf), YUTO_PJ, YUTO_HOSP, IZUMI (chestnut bob, red ribbon
+  clip, cream turtleneck), IZUMI_COAT (camel coat, red scarf), SHINJI, BOSS, MOMO, OTA, GRANNY, FIREMAN. Places in `P`.
 
 ## 11:11, episode 1 (manga dub, ~16 min, "Try not to cry" challenge cut, series #3)
 `projects/manga/1111/`, art and voices in `output/manga/1111/` (refs/ holds the portraits).
