@@ -28,6 +28,8 @@ C = {
              "hoodie)"),
     "SORA_PAST": ("Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, "
                   "wearing a white shirt under a navy jacket)"),
+    "SORA_PAST_PANIC": ("Sora (24 years old, a Japanese man with neat short black hair, dark eyes, clean-shaven, "
+                        "wearing a white shirt under a navy jacket)"),  # no smile: the night Natsu died
     "NATSU": ("Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower "
               "hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt)"),
     "HINATA": f"Hina ({HINA_FACE}, wearing a pale green cardigan over a white dress)",
@@ -205,7 +207,8 @@ scenes = [
       "ambulance lights reflected in the puddles, nobody in sight",
       (N, "At eleven-oh-four, a truck ran a red light at the corner of her street.", "hollow"),
       (N, "She was carrying sunflowers. For me.", "breaking")),
-    S("{SORA_PAST} running desperately through the glass doors of a hospital emergency entrance at night, rain-soaked",
+    S("{SORA_PAST_PANIC} running desperately through the glass doors of a hospital emergency entrance at night, rain-soaked, "
+      "his face twisted in panic and despair, eyes wide with terror, mouth open gasping, tears mixing with rain, no smile",
       (N, "By the time I reached Minami General, it was eleven-eleven.", "numb"),
       (N, "I didn't make a wish. I didn't get to say goodbye.", "broken")),
     S("{MOM} sitting in a dim hospital family room signing a paper with a shaking hand, tears on her face, "
