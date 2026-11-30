@@ -149,3 +149,35 @@ ever told her."
 **Then:** the ten years from his side (protecting her from a distance, the scholarship letter he secretly sent in her
 name). The truth: her surgery was long ago and healed; he never knew. Will he get on the plane?
 **Episode 2 door:** she follows him to the airport, and someone else is waiting there.
+
+## 8. KAKURE: "I Pretended to Be Broke to Find Real Love... She Secretly Paid My Rent for a Year"
+*Hidden-heir romance (very proven).* **First minute:** Kenji, heir to the Shirogane group, lives in a cheap flat
+disguised as a delivery driver after three fiancées only wanted his money. His neighbour Hotaru, a nurse working double
+shifts, slips an envelope under his door: her savings, "for your rent, don't argue." The building she lives in
+belongs to his family, and next week his father is tearing it down. **Twist:** she knew who he was from the start.
+
+## 9. WAKARE: "My Wife Signed the Divorce Papers With a Smile... Then I Found Her Hospital Records"
+*Married-couple tearjerker.* **First minute:** Kazuki's wife Mei hands him signed divorce papers on their fifth
+anniversary, smiling: "I fell out of love. Find someone better." He signs in anger. Packing her things, he finds an MRI
+appointment card and a notebook titled "How to make Kazuki hate me." **Twist:** she has months; she wanted him free.
+
+## 10. KABE: "For 3 Years the Girl Behind My Wall Talked to Me Every Night... I Never Saw Her Face"
+*Sweet mystery romance.* **First minute:** paper-thin apartment wall. Every night at midnight, Haru and the girl next
+door talk through it: his failed auditions, her "boring job". Tonight she knocks three times, their goodnight signal,
+and says: "I'm moving out tomorrow. Don't open your door." He opens it anyway. **Twist:** she is the famous singer
+whose song he's been auditioning with.
+
+## 11. MOTOKANO: "My Ex Dumped Me for a Rich Man... 5 Years Later She Was My Company's New Client"
+*Revenge romance for the comeback audience.* **First minute:** wedding-ring box in hand, Takumi watches his
+girlfriend get into a sports car: "You'll never be anything." Five years later, he's the CEO she's pitching to,
+and the shy intern who stood by him through bankruptcy is holding his hand. **Twist:** the rich man ruined her too.
+
+## 12. GOEI: "I Was Hired to Guard a Spoiled Heiress... She Was the Girl I Pulled From the Earthquake"
+*Action romance.* **First minute:** ex-firefighter Ryo, now a bodyguard, meets heiress Sakura, who throws water in
+his face and fires him in the first hour. That night, in a blackout, she panics and grabs his hand, and he sees the
+scar on her wrist: the girl he carried out of a collapsed school ten years ago, who never knew his name.
+
+## 13. MAWARU: "Every Time She Said 'I Love You', the Day Restarted"
+*Fun time-loop romance with a tearjerker turn.* **First minute:** Yuto finally confesses to Izumi, she says "I love
+you too"... and he wakes up on the same morning. Again. Forty-two times. **Twist:** the loop protects her: on the
+real day after, she was in an accident, and his wish keeps rewinding it. To save her, he must let her not love him.
