@@ -23,7 +23,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 W, H, FPS, SR = 1080, 1920, 30, 44100
 GS = 4                      # the glow layer is drawn at 1/GS size, blurred, scaled up and added
 FONT = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
-G = 5200.0                  # gravity, px/s^2
+G = 3800.0                  # gravity, px/s^2
 LIFT = 0.32
 BAR_H, BALL_R = 30, 28
 MIN_DY = 125
