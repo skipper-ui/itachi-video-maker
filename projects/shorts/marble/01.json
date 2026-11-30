@@ -1,5 +1,5 @@
 {
- "gap": 0.7,
+ "gap": 0.4,
  "songs": [
   {"title": "FÜR ELISE", "colour": "#FF2BD6", "timbre": "marimba", "step": 0.21,
    "notes": [["E5",1],["D#5",1],["E5",1],["D#5",1],["E5",1],["B4",1],["D5",1],["C5",1],["A4",3],

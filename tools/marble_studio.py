@@ -1,0 +1,337 @@
+"""Musical marble Short in a calm "studio" 3D style (1080x1920, seamless loop): a matte blue-gray wall lit by a low
+sun from the right, so everything casts long soft shadows down to the left. Dark metal pucks and black domino
+blocks stand off the wall on thin chrome pins, each turned so the ball really bounces off its face; long hops ride
+along a chrome double-wire rail. The piece that is hit flashes the tune's colour and fades back to dark metal. The
+ball is a small glowing red marble. Plain white title text with a soft shadow, nothing else on screen.
+
+  python3 tools/marble_studio.py projects/shorts/marble/01.json output/shorts/marble/01_studio.mp4
+  PREVIEW=0.5,4,9 python3 tools/marble_studio.py ...   # only save those seconds as PNGs next to the output
+
+Same music engine, timing and loop as tools/marble3d.py (the clip is cut from the middle of three cycles, so its
+end flows into its start). Tune 1 uses pucks, tune 2 domino blocks, tune 3 alternates.
+"""
+import json
+import math
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, str(Path(__file__).parent))
+import marble_short as M  # noqa: E402
+import marble3d as T  # noqa: E402
+
+W, H, FPS, SR = 1080, 1920, 30, M.SR
+SS = 2
+GS = 4
+FONT_B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+LIGHT = np.array([-0.8, 0.32, -0.3])     # low sun from the right: long shadows down-left
+LIGHT /= np.linalg.norm(LIGHT)
+BR = 24                                  # drawn ball radius
+BALL_Z = 80
+PUCK_R, PUCK_T = 44, 20
+BLOCK = (112, 40, 28)                     # length, height, thickness
+METAL = np.array([58, 60, 70], float)
+WALL_TOP, WALL_BOT = np.array([142, 156, 178]), np.array([104, 118, 142])
+RAIL_DT = 0.62                           # hops at least this long ride a rail
+LEAD = 0.25
+RNG = np.random.default_rng(5)
+
+
+def norm(v):
+    n = np.linalg.norm(v)
+    return v / n if n > 1e-9 else v
+
+
+def lambert(n):
+    return max(0.0, float(-np.dot(n, LIGHT)))
+
+
+def shadow_of(p):
+    p = np.atleast_2d(p)
+    return p + LIGHT * (p[:, 2:3] / -LIGHT[2])
+
+
+def hop_velocity(hits, xs, ys, i):
+    """Ball velocity leaving hit i (towards i+1) and arriving at hit i (from i-1)."""
+    top = lambda j: np.array([xs[j], ys[j] - M.BAR_H / 2 - M.BALL_R])
+    out = inn = None
+    if i + 1 < len(hits):
+        d = hits[i + 1][0] - hits[i][0]
+        a, b = top(i), top(i + 1)
+        out = np.array([(b[0] - a[0]) / d, (b[1] - a[1] - 0.5 * M.G * d * d) / d])
+    if i > 0:
+        d = hits[i][0] - hits[i - 1][0]
+        a, b = top(i - 1), top(i)
+        vy0 = (b[1] - a[1] - 0.5 * M.G * d * d) / d
+        inn = np.array([(b[0] - a[0]) / d, vy0 + M.G * d])
+    return out if out is not None else np.array([200.0, -600.0]), inn if inn is not None else np.array([0.0, 800.0])
+
+
+def puck_mesh(c, a):
+    """Faces (vertices, normal) of a short cylinder at c with axis a."""
+    u = norm(np.cross(a, [0, 0, 1.0]))
+    v = np.cross(a, u)
+    ang = np.linspace(0, 2 * np.pi, 22, endpoint=False)
+    ring = np.array([math.cos(t) * u + math.sin(t) * v for t in ang]) * PUCK_R
+    f = c + a * PUCK_T / 2 + ring
+    b = c - a * PUCK_T / 2 + ring
+    faces = [(f, a, "cap"), (b[::-1], -a, "back")]
+    for j in range(len(ang)):
+        k = (j + 1) % len(ang)
+        n = norm(ring[j] + ring[k])
+        faces.append((np.array([f[j], f[k], b[k], b[j]]), n, "side"))
+    return faces
+
+
+def block_mesh(c, a):
+    u = norm(np.cross(a, [0, 0, 1.0]))
+    v = np.cross(a, u)
+    L, Hh, Tt = BLOCK
+    corners = {}
+    for su in (-1, 1):
+        for sv in (-1, 1):
+            for sa in (-1, 1):
+                corners[(su, sv, sa)] = c + u * su * L / 2 + v * sv * Hh / 2 + a * sa * Tt / 2
+    q = lambda *ks: np.array([corners[k] for k in ks])
+    return [(q((-1, -1, 1), (1, -1, 1), (1, 1, 1), (-1, 1, 1)), a, "cap"),
+            (q((-1, -1, -1), (-1, 1, -1), (1, 1, -1), (1, -1, -1)), -a, "back"),
+            (q((-1, -1, -1), (1, -1, -1), (1, -1, 1), (-1, -1, 1)), -v, "side"),
+            (q((-1, 1, -1), (-1, 1, 1), (1, 1, 1), (1, 1, -1)), v, "side"),
+            (q((-1, -1, -1), (-1, -1, 1), (-1, 1, 1), (-1, 1, -1)), -u, "side"),
+            (q((1, -1, -1), (1, 1, -1), (1, 1, 1), (1, -1, 1)), u, "side")]
+
+
+def ball_sprite(R):
+    n = R * 2 + 4
+    y, x = np.mgrid[0:n, 0:n] - (R + 2) + 0.5
+    rr = np.sqrt(x * x + y * y) / R
+    nx, ny = x / R, y / R
+    nz = np.sqrt(np.clip(1 - nx * nx - ny * ny, 0, 1))
+    diff = np.clip(nx * 0.6 + ny * -0.35 + nz * 0.7, 0, 1)        # lit from the right, like the scene
+    core = np.exp(-(rr ** 2) / 0.25)[..., None]                    # a warm glowing core
+    rgb = (np.array([200, 40, 30]) * (0.45 + 0.6 * diff[..., None]) + np.array([255, 170, 90]) * core * 0.7
+           + 255 * (diff ** 60)[..., None])
+    a = np.clip((1 - rr) * R / 1.2, 0, 1) * 255
+    return Image.fromarray(np.dstack([np.clip(rgb, 0, 255), a]).astype(np.uint8), "RGBA")
+
+
+def soft_text(frame, xy, text, font, fill=(255, 255, 255)):
+    x, y = xy
+    sh = Image.new("RGBA", frame.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((x + 3, y + 5), text, font=font, fill=(0, 0, 0, 170), anchor="mm")
+    frame.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
+    ImageDraw.Draw(frame).text((x, y), text, font=font, fill=fill, anchor="mm")
+
+
+def main(spec_path, out_path):
+    spec = json.loads(Path(spec_path).read_text())
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    songs = spec["songs"]
+    ns = len(songs)
+    hits, starts, xs, ys, ws, L, nbase = T.looped(spec)
+    t0 = starts[ns] - LEAD
+    nf = int(round(L * FPS))
+    audio, _ = M.synth(dict(spec, songs=songs * 3), hits, starts, starts[-1] + L)
+    a0 = int(round(t0 * SR))
+    clip = audio[a0:a0 + int(round(nf / FPS * SR))]
+    wav = out_path.with_suffix(".wav")
+    M.write_wav(wav, clip / max(np.abs(clip).max(), 1e-6) * 0.85)
+    cols = [M.hexrgb(s["colour"]) for s in songs]
+
+    # the pieces: each one turned so its face is the mirror between the ball's arrival and departure
+    pieces = []
+    for i in range(len(hits)):
+        vout, vin = hop_velocity(hits, xs, ys, i)
+        n2 = norm(norm(vout) - norm(vin))
+        if np.linalg.norm(n2) < 1e-6:
+            n2 = np.array([0.0, -1.0])
+        P = np.array([xs[i], ys[i] - M.BAR_H / 2 - M.BALL_R])
+        s = hits[i][2] % ns
+        kind = ["puck", "block", "puck" if i % 2 else "block"][s % 3]
+        thick = PUCK_T if kind == "puck" else BLOCK[2]
+        c2 = P - n2 * (BR + thick / 2)
+        c = np.array([c2[0], c2[1], BALL_Z])
+        a = norm(np.array([n2[0], n2[1], 0.55]))   # tipped toward the camera a little, so the face shows
+        mesh = puck_mesh(c, a) if kind == "puck" else block_mesh(c, a)
+        base = c - a * thick / 2
+        pin = (c, np.array([c[0] + RNG.uniform(-12, 12), c[1] + 85, 0.0]))
+        pieces.append(dict(kind=kind, c=c, a=a, mesh=mesh, pin=pin, s=s))
+    # rails for long hops
+    rails = []
+    for i in range(len(hits) - 1):
+        d = hits[i + 1][0] - hits[i][0]
+        if d < RAIL_DT or hits[i][2] != hits[i + 1][2] or abs(xs[i + 1] - xs[i]) < 120:
+            continue  # only real sideways bounces inside a tune ride a rail
+        us = np.linspace(0.18, 0.88, 26)
+        pts = np.array([M.ball_at(hits[i][0] + u * d, hits, xs, ys) for u in us])
+        vel = np.gradient(pts, axis=0)
+        nrm = np.column_stack([-vel[:, 1], vel[:, 0]])
+        nrm = nrm / np.linalg.norm(nrm, axis=1, keepdims=True)
+        nrm[nrm[:, 1] < 0] *= -1                    # the side below the ball
+        under = pts + nrm * (BR + 3)
+        rails.append(np.array([[[x, y, BALL_Z - 2 + dz] for x, y in under] for dz in (-11, 11)]))
+
+    ball_big = ball_sprite(140)
+    k_small, k_mid = M.blob(4), M.blob(10)
+    f_t = ImageFont.truetype(FONT_B, 76)
+    f_s = ImageFont.truetype(FONT_B, 70)
+    yy = np.linspace(0, 1, H * SS)[:, None, None]
+    xx = np.linspace(0, 1, W * SS)[None, :, None]
+    wall = WALL_TOP * (1 - yy) + WALL_BOT * yy + 14 * (xx - 0.5)  # brighter towards the sun (right)
+    wall = wall + np.random.default_rng(2).normal(0, 1.2, (H * SS, W * SS, 1))
+    wall_img = Image.fromarray(np.clip(wall, 0, 255).astype(np.uint8), "RGB")
+    shade_col = Image.new("RGB", wall_img.size, (52, 60, 84))
+
+    k = int(FPS * 0.6)
+    TR = 5
+    ts_all = t0 + (np.arange(-k - TR, nf + k) / FPS)
+    bpos = np.array([M.ball_at(t, hits, xs, ys) for t in ts_all])
+    sm = lambda a_: np.convolve(a_, np.ones(2 * k + 1) / (2 * k + 1), mode="valid")
+    cam_y, cam_x = sm(bpos[:, 1]), W / 2 + 0.7 * (sm(bpos[:, 0]) - W / 2)
+
+    preview = [int(float(v) * FPS) for v in os.environ.get("PREVIEW", "").split(",") if v]
+    ff = None
+    if not preview:
+        ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                               "-r", str(FPS), "-i", "-", "-i", str(wav), "-filter_complex",
+                               "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
+                               "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",
+                               "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out_path)],
+                              stdin=subprocess.PIPE)
+    hit_t = np.array([h[0] for h in hits])
+    cy_arr = np.array([p["c"][1] for p in pieces])
+    trail = [np.array([*bpos[k + j], BALL_Z]) for j in range(TR)]
+    for fi in range(nf):
+        t = t0 + fi / FPS
+        ball_w = np.array([*M.ball_at(t, hits, xs, ys), BALL_Z])
+        trail = (trail + [ball_w])[-TR:]
+        if preview and fi not in preview:
+            continue
+        sec_g = max(i for i, s0 in enumerate(starts) if t >= s0 - LEAD)
+        sec = sec_g % ns
+        cy, cx = cam_y[fi + TR], cam_x[fi + TR]
+        cam = T.Camera((cx, cy - 760, 1500), (cx, cy + 40, 0), 2000)
+        y_lo, y_hi = cy - 1500, cy + 1500
+        vis = np.nonzero((cy_arr > y_lo) & (cy_arr < y_hi))[0]
+
+        # shadows: pieces, pins, rails, ball
+        sh = Image.new("L", (W * SS // 2, H * SS // 2), 0)
+        sd = ImageDraw.Draw(sh)
+        half = lambda pts: [(p[0] / 2, p[1] / 2) for p in pts]
+        for i in vis:
+            p = pieces[i]
+            allv = np.vstack([f[0] for f in p["mesh"]])
+            sp, _ = cam.project(shadow_of(allv))
+            sd.polygon(half(T.hull(sp)), fill=235)
+            q, _ = cam.project(shadow_of(np.array(p["pin"])))
+            sd.line(half(q), fill=235, width=4)
+        for r in rails:
+            if r[0][:, 1].max() < y_lo or r[0][:, 1].min() > y_hi:
+                continue
+            for wire in r:
+                q, _ = cam.project(shadow_of(wire))
+                sd.line(half(q), fill=200, width=3)
+        ang = np.linspace(0, 2 * np.pi, 16, endpoint=False)
+        ring = np.column_stack([ball_w[0] + BR * np.cos(ang), ball_w[1] + BR * np.sin(ang), np.full(16, BALL_Z)])
+        q, _ = cam.project(shadow_of(ring))
+        sd.polygon(half(q), fill=215)
+        sh = sh.filter(ImageFilter.GaussianBlur(3.5)).point(lambda v: int(v * 0.62)).resize(wall_img.size, Image.BILINEAR)
+        frame = Image.composite(shade_col, wall_img, sh)
+        d = ImageDraw.Draw(frame, "RGBA")
+        glow = np.zeros((H // GS, W // GS, 3), np.float32)
+
+        # rails (chrome wires with posts)
+        for r in rails:
+            if r[0][:, 1].max() < y_lo or r[0][:, 1].min() > y_hi:
+                continue
+            for j in range(0, len(r[0]), 6):
+                for wire in r:
+                    q, _ = cam.project([wire[j], [wire[j][0], wire[j][1] + 6, 0]])
+                    d.line([tuple(q[0]), tuple(q[1])], fill=(150, 156, 168), width=3 * SS)
+            for wire in r:
+                q, _ = cam.project(wire)
+                d.line([tuple(p) for p in q], fill=(70, 74, 86), width=5 * SS, joint="curve")
+                d.line([tuple(p) for p in q], fill=(225, 230, 238), width=2 * SS, joint="curve")
+
+        # pieces, far to near; each face shaded, the hit one flashing its tune's colour
+        items = []
+        for i in vis:
+            p = pieces[i]
+            q, _ = cam.project(np.array(p["pin"]))
+            d.line([tuple(q[0]), tuple(q[1])], fill=(120, 126, 138), width=4 * SS)
+            d.line([tuple(q[0]), tuple(q[1])], fill=(215, 220, 230), width=1 * SS)
+            r_ = 4 * SS
+            d.ellipse((q[1][0] - r_, q[1][1] - r_, q[1][0] + r_, q[1][1] + r_), fill=(190, 195, 205))
+            since = t - hit_t[i]
+            flash = math.exp(-since * 3.0) if since >= 0 else 0
+            for verts, n, kind in p["mesh"]:
+                if np.dot(verts.mean(0) - cam.c, n) >= 0:
+                    continue
+                items.append((cam.project([verts.mean(0)])[1][0], verts, n, kind, i, flash))
+        items.sort(key=lambda it: -it[0])
+        for _, verts, n, kind, i, flash in items:
+            p = pieces[i]
+            colour = np.array(cols[p["s"]], float)
+            lam = lambert(n)
+            base = METAL * (0.55 + 0.9 * lam)
+            if kind == "cap":
+                base = METAL * (0.42 + 0.5 * lam)
+                base = base * (1 - flash) + (colour * 0.75 + 60) * flash
+            elif kind == "side":
+                spec = lam ** 6 * 140
+                base = base + spec
+                base = base * (1 - 0.6 * flash) + colour * 0.9 * 0.6 * flash
+            q, _ = cam.project(verts)
+            c = tuple(int(v) for v in np.clip(base, 0, 255))
+            d.polygon([tuple(v) for v in q], fill=c)
+            if kind == "cap":
+                d.line([tuple(v) for v in q] + [tuple(q[0])], fill=(150, 154, 166) if flash < 0.3 else tuple(int(v) for v in np.clip(colour + 80, 0, 255)), width=2 * SS)
+                if p["kind"] == "block":  # three white dots
+                    cen = q.mean(0)
+                    ax = (q[1] - q[0]) / 4
+                    for m_ in (-1, 0, 1):
+                        x_, y_ = cen + ax * m_
+                        rr = 4.5 * SS
+                        d.ellipse((x_ - rr, y_ - rr, x_ + rr, y_ + rr), fill=(235, 238, 242))
+                if flash > 0.05:
+                    cen = q.mean(0) / SS
+                    M.add_blob(glow, k_mid, cen[0], cen[1], cols[p["s"]], 0.9 * flash)
+
+        frame = frame.reduce(SS).convert("RGBA")
+        # ball: short trail, a warm glow, the marble
+        tp, tz = cam.project(np.array(trail), scale=1)
+        dd = ImageDraw.Draw(frame, "RGBA")
+        for j in range(len(tp) - 1):
+            a = (j + 1) / len(tp)
+            dd.line([tuple(tp[j]), tuple(tp[j + 1])], fill=(255, 120, 80, int(70 * a)),
+                    width=max(int(BR * 1.2 * a * cam.focal / tz[j]), 1))
+        bc, bz = cam.project([ball_w], scale=1)
+        M.add_blob(glow, k_small, bc[0][0], bc[0][1], (255, 90, 50), 0.9)
+        gl = Image.fromarray(np.clip(glow, 0, 255).astype(np.uint8), "RGB").filter(ImageFilter.GaussianBlur(2))
+        frame = ImageChops.add(frame.convert("RGB"), gl.resize((W, H), Image.BILINEAR)).convert("RGBA")
+        r = BR * cam.focal / bz[0]
+        spr = ball_big.resize((max(int(2 * r), 2), max(int(2 * r), 2)), Image.LANCZOS)
+        frame.alpha_composite(spr, (int(bc[0][0] - spr.width / 2), int(bc[0][1] - spr.height / 2)))
+
+        soft_text(frame, (W / 2, H * 0.27), "Which Hit Hits Harder?", f_t)
+        soft_text(frame, (W / 2, H * 0.27 + 92), f"{sec + 1} - {songs[sec]['title'].title()}", f_s)
+        if preview:
+            frame.convert("RGB").save(out_path.with_name(f"preview_{fi}.png"))
+            continue
+        ff.stdin.write(frame.convert("RGB").tobytes())
+        if fi % 120 == 0:
+            print(f"  frame {fi}/{nf}", flush=True)
+    if ff:
+        ff.stdin.close()
+        ff.wait()
+    wav.unlink()
+    print(out_path, f"{nf / FPS:.2f}s loop")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])

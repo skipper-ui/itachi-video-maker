@@ -27,6 +27,7 @@ G = 3800.0                  # gravity, px/s^2
 LIFT = 0.32
 BAR_H, BALL_R = 30, 28
 MIN_DY = 125
+MAX_DY = 430
 BALL_Y = 0.52
 TOP_PAD = 0.45
 NAMES = {"C": 0, "C#": 1, "Db": 1, "D": 2, "D#": 3, "Eb": 3, "E": 4, "F": 5, "F#": 6, "Gb": 6, "G": 7, "G#": 8,
@@ -82,7 +83,7 @@ def layout(hits):
             if not (200 < x + step * dx < W - 200):
                 step = -step
             x += step * dx
-            y += max((0.5 - LIFT) * G * dt * dt, MIN_DY)
+            y += min(max((0.5 - LIFT) * G * dt * dt, MIN_DY), MAX_DY)  # long hops arc high instead of free-falling
         xs.append(x)
         ys.append(y)
         ws.append(int(230 - 120 * (m - lo) / span))

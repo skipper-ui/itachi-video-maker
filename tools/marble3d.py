@@ -120,7 +120,7 @@ def looped(spec):
     xs, ys, ws = M.layout(hits)
     L = end_t - M.TOP_PAD                       # one cycle: tune 1 start to the next tune 1 start
     dt = hits[0][0] + L - hits[-1][0]
-    Y = ys[-1] + max((0.5 - M.LIFT) * M.G * dt * dt, M.MIN_DY)   # one cycle's drop
+    Y = ys[-1] + min(max((0.5 - M.LIFT) * M.G * dt * dt, M.MIN_DY), M.MAX_DY)   # one cycle's drop
     n = len(hits)
     H3, X3, Y3, W3, S3 = [], [], [], [], []
     for c in range(3):
