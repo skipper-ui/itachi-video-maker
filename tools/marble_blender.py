@@ -32,6 +32,7 @@ W, H, FPS = 1080, 1920, 30
 U = 0.01  # Blender units per world pixel
 BAR = (170, 18, 28)  # long thin bar: length, height, thickness (px)
 RES_PCT = 100  # full 1080x1920, no upscaling
+ENGINE = "cycles"  # or "eevee" (--engine)
 
 
 def bv(p):
@@ -87,7 +88,14 @@ def build(pl, samples):
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
-    sc.render.engine = "CYCLES"
+    sc.render.engine = "BLENDER_EEVEE" if ENGINE == "eevee" else "CYCLES"
+    if ENGINE == "eevee":
+        ee = sc.eevee
+        ee.taa_render_samples = 64
+        for k, v in (("use_raytracing", True), ("use_shadows", True), ("shadow_ray_count", 3),
+                     ("shadow_step_count", 12), ("use_fast_gi", True)):
+            if hasattr(ee, k):
+                setattr(ee, k, v)
     sc.cycles.device = "CPU"
     sc.cycles.samples = samples
     sc.cycles.use_denoising = True
@@ -445,7 +453,10 @@ def main():
     ap.add_argument("--frames", default="")
     ap.add_argument("--samples", type=int, default=64)
     ap.add_argument("--finish", action="store_true")
+    ap.add_argument("--engine", default="cycles", choices=["cycles", "eevee"])
     args = ap.parse_args()
+    global ENGINE
+    ENGINE = args.engine
     spec = json.loads(Path(args.spec).read_text())
     out_dir = Path(args.out)
     (out_dir / "frames").mkdir(parents=True, exist_ok=True)
