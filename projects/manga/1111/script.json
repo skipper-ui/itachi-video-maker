@@ -1897,7 +1897,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) crying with her hand resting over a young woman's heart, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "close-up of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) crying with her hand resting gently over the heart of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown), who lies in a hospital bed, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "mom",
@@ -1908,6 +1908,7 @@
     ]
    ],
    "refs": [
+    "hinata",
     "mom"
    ]
   },

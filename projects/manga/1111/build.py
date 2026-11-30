@@ -357,7 +357,7 @@ scenes = [
       "weak with an oxygen tube",
       L("mom", "...May I?", "whisper"),
       (N, "Hina was awake. She nodded.", "soft")),
-    S("close-up of {MOM} crying with her hand resting over a young woman's heart, morning light",
+    S("close-up of {MOM} crying with her hand resting gently over the heart of {HINATA_HOSP}, who lies in a hospital bed, morning light",
       L("mom", "There you are. ...There you are, Natsu.", "sobbing, tender")),
     S("close-up of {HINATA_HOSP} weakly crying in a hospital bed with an oxygen tube",
       L("hinata", "Thank you. Thank you for letting her stay. I take care of her every day. I promise.", "weak, tearful")),
