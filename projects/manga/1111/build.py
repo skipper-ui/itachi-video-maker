@@ -208,8 +208,8 @@ scenes = [
     S("{SORA_PAST} running desperately through the glass doors of a hospital emergency entrance at night, rain-soaked",
       (N, "By the time I reached Minami General, it was eleven-eleven.", "numb"),
       (N, "I didn't make a wish. I didn't get to say goodbye.", "broken")),
-    S("{MOM} sitting in a dim hospital family room signing a paper with a shaking hand, tears on her face, a doctor's "
-      "white coat beside her",
+    S("{MOM} sitting in a dim hospital family room signing a paper with a shaking hand, tears on her face, "
+      "alone at a small table with a pen and a stack of forms, nobody else in the room",
       (N, "That night, her mother signed the papers. It was what Natsu had asked for. Everything, given away.", "heavy"),
       L("mom", "She'd want this. She'd... she'd scold me if I didn't.", "broken, trembling")),
     S("{MOM} turning away from {SORA_PAST} in a dim hospital corridor at night, both crying",
