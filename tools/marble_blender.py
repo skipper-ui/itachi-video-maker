@@ -30,6 +30,7 @@ import marble_studio as S  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 U = 0.01  # Blender units per world pixel
+BAR = (170, 18, 28)  # long thin bar: length, height, thickness (px)
 RES_PCT = 100  # full 1080x1920, no upscaling
 
 
@@ -61,7 +62,7 @@ def plan(spec):
             n2 = np.array([0.0, -1.0])
         P = np.array([xs[i], ys[i] - M.BAR_H / 2 - M.BALL_R])
         s = hits[i][2] % ns
-        kind = ["puck", "block", "puck" if i % 2 else "block"][s % 3]
+        kind = [["puck", "puck", "bar"][i % 3], ["block", "bar"][i % 2], ["puck", "block", "bar"][i % 3]][s % 3]
         thick = S.PUCK_T if kind == "puck" else S.BLOCK[2]
         c2 = P - n2 * (S.BR + thick / 2)
         c = np.array([c2[0], c2[1], S.BALL_Z])
@@ -82,7 +83,7 @@ def plan(spec):
 # ------------------------------------------------------------------------------------------------ scene
 def build(pl, samples):
     import bpy
-    from mathutils import Matrix, Vector
+    from mathutils import Matrix, Quaternion, Vector
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
@@ -127,9 +128,26 @@ def build(pl, samples):
             p.inputs[key].default_value = v
         return m
 
-    wall_m = principled("wall", (0.24, 0.20, 0.30), rough=0.85)
-    metal_m = principled("metal", (0.035, 0.035, 0.045), metallic=0.85, rough=0.28)
-    chrome_m = principled("chrome", (0.92, 0.92, 0.95), metallic=1.0, rough=0.08)
+    wall_m = principled("wall", (0.24, 0.20, 0.30), rough=0.82)
+    # a subtle plaster texture on the wall: noise for tone and a fine bump
+    wn = wall_m.node_tree
+    noise = wn.nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 18
+    noise.inputs["Detail"].default_value = 8
+    bump = wn.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.12
+    wn.links.new(noise.outputs["Fac"], bump.inputs["Height"])
+    wn.links.new(bump.outputs["Normal"], wn.nodes["Principled BSDF"].inputs["Normal"])
+    mixc = wn.nodes.new("ShaderNodeMix")
+    mixc.data_type = "RGBA"
+    mixc.inputs["A"].default_value = (0.21, 0.175, 0.27, 1)
+    mixc.inputs["B"].default_value = (0.27, 0.225, 0.33, 1)
+    wn.links.new(noise.outputs["Fac"], mixc.inputs["Factor"])
+    wn.links.new(mixc.outputs["Result"], wn.nodes["Principled BSDF"].inputs["Base Color"])
+    # brushed dark metal under a clear coat; crisp chrome
+    metal_m = principled("metal", (0.03, 0.03, 0.04), metallic=1.0, rough=0.24, **{"Anisotropic": 0.6,
+                         "Coat Weight": 0.8, "Coat Roughness": 0.04})
+    chrome_m = principled("chrome", (0.95, 0.95, 0.97), metallic=1.0, rough=0.03)
     white_m = principled("dots", (0.9, 0.9, 0.9), rough=0.4)
 
     # the wall: one big plane around the whole path
@@ -152,10 +170,18 @@ def build(pl, samples):
     fill.data.energy = 0.6
     fill.data.angle = math.radians(40)
     fill.rotation_euler = Vector((0.3, 0.2, -1)).normalized().to_track_quat("-Z", "Y").to_euler()
+    rim_d = Vector((0.55, -0.6, -0.55)).normalized()       # from the upper left, grazing: catches the edges
+    bpy.ops.object.light_add(type="SUN")
+    rim = bpy.context.object
+    rim.data.energy = 1.6
+    rim.data.angle = math.radians(12)
+    rim.data.color = (0.85, 0.85, 1.0)
+    rim.rotation_euler = rim_d.to_track_quat("-Z", "Y").to_euler()
+    rim.data.use_shadow = False
 
     t0, nf = pl["t0"], pl["nf"]
     y_lo = pl["cam_y"].min() - 1800
-    y_hi = pl["cam_y"].max() + 1800
+    y_hi = pl["cam_y"].max() + 2800
     cols = [M.hexrgb(s["colour"]) for s in pl["songs"]]
 
     def frame_of(t):
@@ -181,12 +207,14 @@ def build(pl, samples):
         ob = bpy.context.object
         if p["kind"] == "block":
             ob.scale = (S.BLOCK[0] * U, S.BLOCK[1] * U, S.BLOCK[2] * U)
+        elif p["kind"] == "bar":
+            ob.scale = (BAR[0] * U, BAR[1] * U, BAR[2] * U)
         ob.rotation_mode = "QUATERNION"
         ob.rotation_quaternion = rot.to_quaternion()
         bev = ob.modifiers.new("bevel", "BEVEL")
         bev.width = 0.025 if p["kind"] == "puck" else 0.03
         bev.segments = 3
-        if p["kind"] == "block":
+        if p["kind"] in ("block", "bar"):
             bev.width = 0.06  # in local (scaled) units; keeps the edges soft
             bev.affect = "EDGES"
         bpy.ops.object.shade_smooth()
@@ -199,11 +227,16 @@ def build(pl, samples):
         fh = frame_of(p["t"])
         base = Vector(bv(p["c"]))
         push = Vector(bdir(-a)) * U
-        keys = [(-3, 0, 0), (0, 0, 0), (1.05, 3.2, 14), (3, 2.2, 8), (6, 1.3, -2), (9, 0.7, 1), (14, 0.25, 0), (24, 0, 0)]
-        for df, glow, depth in keys:
+        keys = [(-3, 0, 0, 0), (0, 0, 0, 0), (1.05, 1.6, 14, 1), (3, 1.1, 8, 1), (6, 0.7, -2, 0.95), (9, 0.45, 1, 0.9),
+                (14, 0.25, 0, 0.8), (24, 0.1, 0, 0.55), (40, 0, 0, 0)]
+        dark = np.array([0.03, 0.03, 0.04])
+        tint = np.array([c / 255 for c in col]) * 0.75
+        for df, glow, depth, colk in keys:
             f = fh + df
-            pn.inputs["Emission Strength"].default_value = glow if df > 0 else 0
+            pn.inputs["Emission Strength"].default_value = glow
             pn.inputs["Emission Strength"].keyframe_insert("default_value", frame=f)
+            pn.inputs["Base Color"].default_value = (*(dark * (1 - colk) + tint * colk), 1)
+            pn.inputs["Base Color"].keyframe_insert("default_value", frame=f)
             ob.location = base + push * depth
             ob.keyframe_insert("location", frame=f)
         if p["kind"] == "block":  # three white dots on the face
@@ -295,15 +328,12 @@ def build(pl, samples):
     bpy.ops.object.camera_add()
     cam = bpy.context.object
     sc.camera = cam
-    cam.data.lens = 35
+    cam.data.lens = 32
     cam.data.sensor_fit = "VERTICAL"
     cam.data.sensor_height = 36
     cam.data.dof.use_dof = True
     cam.data.dof.aperture_fstop = 3.2
-    tr = cam.constraints.new("TRACK_TO")
-    tr.target = aim
-    tr.track_axis = "TRACK_NEGATIVE_Z"
-    tr.up_axis = "UP_Y"
+    cam.rotation_mode = "QUATERNION"
 
     # per-frame keys (a few beyond each end, so motion blur at the loop seam matches)
     seg = np.array([pl["path"](t0 + f / FPS) for f in range(-3, nf + 3)])
@@ -321,10 +351,12 @@ def build(pl, samples):
         ball.keyframe_insert("location", frame=f)
         ball.keyframe_insert("rotation_euler", frame=f)
         cy, cx = pl["cam_y"][j], pl["cam_x"][j]
-        cam.location = bv((cx, cy - 700, 1500))
+        cam.location = bv((cx + 160, cy - 1150, 1000))
         cam.keyframe_insert("location", frame=f)
-        aim.location = bv((cx, cy + 40, 0))
-        aim.keyframe_insert("location", frame=f)
+        aim.location = bv((cx, cy + 120, 0))
+        look = (aim.location - cam.location)
+        cam.rotation_quaternion = look.to_track_quat("-Z", "Y") @ Quaternion((0, 0, 1), math.radians(-9))
+        cam.keyframe_insert("rotation_quaternion", frame=f)
         cam.data.dof.focus_distance = (Vector(bv((bp[0], bp[1], S.BALL_Z))) - cam.location).length
         cam.data.dof.keyframe_insert("focus_distance", frame=f)
     for ob in (ball, cam, aim):
@@ -355,6 +387,21 @@ def set_linear(action):
 
 
 # ------------------------------------------------------------------------------------------------ finish
+def post(im):
+    """A soft bloom around the bright parts (lit pieces, chrome glints, the marble) and a gentle vignette."""
+    from PIL import Image, ImageFilter
+    a = np.asarray(im.convert("RGB"), np.float32) / 255
+    bright = np.clip(a - 0.62, 0, 1) * 2.2
+    b = Image.fromarray((np.clip(bright, 0, 1) * 255).astype(np.uint8))
+    bloom = (np.asarray(b.filter(ImageFilter.GaussianBlur(28)), np.float32) / 255 * 0.55
+             + np.asarray(b.filter(ImageFilter.GaussianBlur(7)), np.float32) / 255 * 0.25)
+    h, w = a.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w]
+    r2 = ((xx - w / 2) / (w / 2)) ** 2 * 0.6 + ((yy - h / 2) / (h / 2)) ** 2 * 0.4
+    out = (a + bloom) * (1 - 0.22 * r2)[..., None]
+    return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+
+
 def finish(spec, pl, out_dir):
     from PIL import Image, ImageDraw, ImageFilter, ImageFont
     out = Path(str(out_dir) + ".mp4")
@@ -374,7 +421,7 @@ def finish(spec, pl, out_dir):
     for f in range(pl["nf"]):
         t = pl["t0"] + f / FPS
         sec = max(i for i, s0 in enumerate(pl["starts"]) if t >= s0 - S.LEAD) % ns
-        im = Image.open(out_dir / "frames" / f"{f:04d}.jpg").resize((W, H), Image.LANCZOS).convert("RGBA")
+        im = post(Image.open(out_dir / "frames" / f"{f:04d}.jpg").resize((W, H), Image.LANCZOS)).convert("RGBA")
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
         ds = ImageDraw.Draw(sh)
         lines = [("Which Hit Hits Harder?", f_t, H * 0.20), (f"{sec + 1} - {songs[sec]['title'].title()}", f_s, H * 0.20 + 100)]
@@ -418,6 +465,9 @@ def main():
         sc.frame_set(f)
         sc.render.filepath = str(target)
         bpy.ops.render.render(write_still=True)
+        if args.frames:
+            from PIL import Image
+            post(Image.open(target)).save(target.with_name(target.stem + "_post.jpg"), quality=95)
         print(f"frame {f}/{pl['nf']} {time.time() - t:.1f}s", flush=True)
 
 
