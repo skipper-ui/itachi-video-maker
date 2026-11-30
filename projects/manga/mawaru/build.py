@@ -395,7 +395,7 @@ scenes = [
       (N, "December twenty-fifth.", "breathless, overwhelmed")),
     S("{IZUMI} asleep in a chair beside a hospital bed, holding the hand of {YUTO_HOSP}, morning sunlight, {WARD}",
       (N, "Izumi was asleep in the chair, holding my hand. Still holding the notebook.", "tender")),
-    S("close-up of {IZUMI} waking up and seeing Yuto awake, her face crumpling into tears, {WARD}",
+    S("only one person: close-up of {IZUMI} sitting in a chair, just woken up, staring at someone off-screen in disbelief, her face crumpling into tears, {WARD}",
       L("izumi", "...It's tomorrow.", "whispered, disbelieving"),
       L("yuto", "It's tomorrow.", "soft, smiling")),
     S("close-up of {IZUMI} taking a deep shaky breath, tears in her eyes, sunlight on her face, {WARD}",
