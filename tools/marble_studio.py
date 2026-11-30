@@ -85,12 +85,20 @@ class BallPath:
         self.hits, self.xs, self.ys = hits, xs, ys
         self.t = np.array([h[0] for h in hits])
         self.rail = {}
+        self._side = {}
         for i in range(len(hits) - 1):
             d = hits[i + 1][0] - hits[i][0]
-            if d < RAIL_DT or hits[i][2] != hits[i + 1][2] or abs(xs[i + 1] - xs[i]) < 120:
-                continue
             A, B = self.top(i), self.top(i + 1)
             dx, dy = B - A
+            if hits[i][2] != hits[i + 1][2]:
+                # between two tunes: a long sweeping rail out to the side and back, instead of a big jump
+                side = 1 if A[0] < W / 2 else -1
+                C1 = A + np.array([side * 520, 140])
+                C2 = B + np.array([side * 520 - dx * 0.3, -260])
+                self.rail[i] = (A, C1, C2, B, d)
+                continue
+            if d < RAIL_DT or abs(dx) < 120:
+                continue
             C1 = A + np.array([dx * 0.45, 40 + 0.08 * dy])
             C2 = B + np.array([-dx * 0.25, -max(dy * 0.35, 90)])
             self.rail[i] = (A, C1, C2, B, d)
@@ -103,10 +111,19 @@ class BallPath:
         p = bezier(A, C1, C2, B, u)
         e = 1e-3
         tg = norm(bezier(A, C1, C2, B, min(u + e, 1)) - bezier(A, C1, C2, B, max(u - e, 0)))
-        nrm = np.array([-tg[1], tg[0]])
-        if nrm[1] < 0:
-            nrm = -nrm
+        nrm = np.array([-tg[1], tg[0]]) * self.side(i)   # one fixed side per rail, so the wires never jump across
         return p - nrm * 22 * math.sin(2 * math.pi * u) * math.sin(math.pi * u), nrm   # a gentle wave
+
+    def side(self, i):
+        """Which side of the path the wires go on: the side that is mostly below the ball over the whole rail."""
+        if i not in self._side:
+            A, C1, C2, B, _ = self.rail[i]
+            tot = 0.0
+            for u in np.linspace(0.02, 0.98, 50):
+                tg = norm(bezier(A, C1, C2, B, min(u + 1e-3, 1)) - bezier(A, C1, C2, B, u - 1e-3))
+                tot += tg[0]              # (-tg[1], tg[0]) . (0, 1)
+            self._side[i] = 1 if tot >= 0 else -1
+        return self._side[i]
 
     def __call__(self, t):
         i = int(np.searchsorted(self.t, t, side="right")) - 1
@@ -118,11 +135,21 @@ class BallPath:
     def wires(self, i):
         """The two chrome wires under the ball for rail i (2, N, 3) - the ball sits in the groove between them."""
         out = []
-        for u in np.linspace(0.06, 0.95, 44):
+        for u in np.linspace(0.06, 0.95, 80):
             p, nrm = self.on_curve(i, u)
             q = p + nrm * BR * 0.72
             out.append([[q[0], q[1], BALL_Z - BR * 0.68], [q[0], q[1], BALL_Z + BR * 0.68]])
         return np.array(out).transpose(1, 0, 2)
+
+
+def press(since):
+    """How far (px) a piece is pushed in after being hit: a quick key-press down, then a springy return."""
+    if since < 0:
+        return 0.0
+    if since < 0.035:
+        return 14 * since / 0.035
+    u = since - 0.035
+    return 14 * math.exp(-u * 10) * math.cos(u * 16) if u < 0.6 else 0.0
 
 
 def puck_mesh(c, a):
@@ -198,13 +225,6 @@ def main(spec_path, out_path):
     nf = int(round(L * FPS))
     audio, _ = M.synth(dict(spec, songs=songs * 3), hits, starts, starts[-1] + L)
     path = BallPath(hits, xs, ys)
-    for i, (_, _, _, _, d) in path.rail.items():   # a soft rolling rumble while the ball is on a rail
-        n = int(d * SR)
-        noise = np.convolve(RNG.standard_normal(n + 60), np.ones(60) / 60, mode="valid")[:n]
-        tt = np.arange(n) / n
-        env = np.minimum(tt / 0.05, 1) * np.minimum((1 - tt) / 0.05, 1) * (0.4 + 0.6 * tt)
-        a_ = int(hits[i][0] * SR)
-        audio[a_:a_ + n] += noise[:len(audio) - a_] * env[:len(audio) - a_] * 0.5
     a0 = int(round(t0 * SR))
     clip = audio[a0:a0 + int(round(nf / FPS * SR))]
     wav = out_path.with_suffix(".wav")
@@ -288,10 +308,11 @@ def main(spec_path, out_path):
         half = lambda pts: [(p[0] / 2, p[1] / 2) for p in pts]
         for i in vis:
             p = pieces[i]
-            allv = np.vstack([f[0] for f in p["mesh"]])
+            off = -p["a"] * press(t - hit_t[i])
+            allv = np.vstack([f[0] for f in p["mesh"]]) + off
             sp, _ = cam.project(shadow_of(allv))
             sd.polygon(half(T.hull(sp)), fill=235)
-            q, _ = cam.project(shadow_of(np.array(p["pin"])))
+            q, _ = cam.project(shadow_of(np.array([p["pin"][0] + off, p["pin"][1]])))
             sd.line(half(q), fill=235, width=4)
         for r in rails:
             if r[0][:, 1].max() < y_lo or r[0][:, 1].min() > y_hi:
@@ -326,7 +347,8 @@ def main(spec_path, out_path):
         items = []
         for i in vis:
             p = pieces[i]
-            q, _ = cam.project(np.array(p["pin"]))
+            off = -p["a"] * press(t - hit_t[i])     # pressed in like a piano key when hit
+            q, _ = cam.project(np.array([p["pin"][0] + off, p["pin"][1]]))
             d.line([tuple(q[0]), tuple(q[1])], fill=(120, 126, 138), width=4 * SS)
             d.line([tuple(q[0]), tuple(q[1])], fill=(215, 220, 230), width=1 * SS)
             r_ = 4 * SS
@@ -334,6 +356,7 @@ def main(spec_path, out_path):
             since = t - hit_t[i]
             flash = math.exp(-since * 3.0) if since >= 0 else 0
             for verts, n, kind in p["mesh"]:
+                verts = verts + off
                 if np.dot(verts.mean(0) - cam.c, n) >= 0:
                     continue
                 items.append((cam.project([verts.mean(0)])[1][0], verts, n, kind, i, flash))
