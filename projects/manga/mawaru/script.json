@@ -1,0 +1,2464 @@
+{
+ "title": "Every Time She Said 'I Love You', the Day Restarted | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_liam",
+  "yuto": "am_liam",
+  "izumi": "af_sarah",
+  "shinji": "am_puck",
+  "boss": "bm_george",
+  "momo": "af_bella",
+  "ota": "af_nicole",
+  "granny": "bf_isabella",
+  "fireman": "am_eric",
+  "radio": "am_eric",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "TX3LPaxmHKxFdv7VOQHJ",
+   "yuto": "TX3LPaxmHKxFdv7VOQHJ",
+   "izumi": "EXAVITQu4vr4xnSDxMaL",
+   "shinji": "bIHbv24MWmeRgasZH58o",
+   "boss": "N2lVS1w4EtoT3dr4eOWO",
+   "momo": "cgSgspJ2msm6clMCkdW9",
+   "ota": "FGY2WhTYpPnrIDTdsKH5",
+   "granny": "vFLqXa8bgbofGarf6fZh",
+   "fireman": "onwK4e9ZLuTAKqWW03F9",
+   "radio": "onwK4e9ZLuTAKqWW03F9",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "yuto",
+   "izumi",
+   "shinji",
+   "momo",
+   "granny",
+   "boss",
+   "ota",
+   "fireman",
+   "radio"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "yuto",
+    "shinji",
+    "boss",
+    "fireman",
+    "radio"
+   ],
+   "female": [
+    "izumi",
+    "momo",
+    "ota",
+    "granny",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "yuto": "character reference portrait, waist-up front view of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "izumi": "character reference portrait, waist-up front view of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "shinji": "character reference portrait, waist-up front view of Shinji (a 26-year-old tall Japanese man with slicked-back black hair and a cheeky grin, wearing a green parka over a hoodie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "boss": "character reference portrait, waist-up front view of Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "momo": "character reference portrait, waist-up front view of Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "ota": "character reference portrait, waist-up front view of Mrs. Ota (a tired 34-year-old Japanese woman with a low ponytail, wearing a convenience store uniform under a puffy coat), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "granny": "character reference portrait, waist-up front view of the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "fireman": "character reference portrait, waist-up front view of a Japanese firefighter in a beige fire-resistant suit and a silver helmet, soot on his face, neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) standing nervously in front of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) under a giant glowing Christmas tree, holding a small wrapped gift, at a Tokyo station plaza on Christmas Eve night, a giant illuminated Christmas tree covered in lights, light snow falling, couples walking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Izumi. I've liked you since the day you laughed at my terrible coffee. I love you.",
+     {
+      "tone": "nervous, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) with tears running down her cheeks, smiling sadly under Christmas lights, snow falling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "I love you too, Yuto.",
+     {
+      "tone": "tearful, tender"
+     }
+    ],
+    [
+     "izumi",
+     "...I'm sorry.",
+     {
+      "tone": "whispered, heartbroken"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the giant Christmas tree and the falling snowflakes frozen in mid-air, the whole night scene cracking apart like glass into white light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And then, like always... the world shattered.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a digital alarm clock on a bedside floor showing seven o'clock in the morning, pale winter light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "radio",
+     "Good morning, Tokyo! It's December twenty-fourth, Christmas Eve, and snow is expected tonight!",
+     {
+      "tone": "cheerful radio host"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) sitting up on a futon, staring blankly at the ceiling with dead eyes, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That was the forty-second time Izumi said she loved me.",
+     {
+      "tone": "flat, exhausted"
+     }
+    ],
+    [
+     "narrator",
+     "And the forty-second time I woke up on the same morning.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) lying on his futon with an arm over his eyes, a tired bitter smile, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "December twenty-fourth. Again. Every time she says 'I love you', the day starts over.",
+     {
+      "tone": "bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) standing at the office door at night, looking at Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) who is asleep at her desk, an open notebook beside her, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I thought I was the only one trapped in this day.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "But on the forty-second loop, I opened her notebook.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open notebook page completely covered in rows of small handwritten tally marks in blue pen, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Tally marks. Hundreds of them.",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "narrator",
+     "Three hundred and fifty-nine.",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a notebook page with one sentence written in shaky handwriting, a teardrop stain on the paper, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And on the last page, one line, written over and over...",
+     {
+      "tone": "breaking"
+     }
+    ],
+    [
+     "narrator",
+     "'Tomorrow, Yuto dies. Again.'",
+     {
+      "tone": "shattered whisper"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) in a dark office holding the notebook with trembling hands, horrified, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She hadn't been counting my loops. She'd been counting hers.",
+     {
+      "tone": "horrified"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) looking at the viewer with a sad determined face, the giant Christmas tree glowing far behind him at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Yuto Hoshino. This is the story of the girl who loved me the same day, three hundred and fifty-nine times.",
+     {
+      "tone": "resolute"
+     }
+    ],
+    [
+     "narrator",
+     "Let me go back to the first one I remember.",
+     {
+      "tone": "softening"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a digital alarm clock on a bedside floor showing seven o'clock in the morning, pale winter light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "radio",
+     "Good morning, Tokyo! It's December twenty-fourth, Christmas Eve, and snow is expected tonight!",
+     {
+      "tone": "cheerful radio host"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) stretching on his futon and smiling nervously at a small wrapped gift box on his desk, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That first morning, I had one plan. Tonight, at eight o'clock, when the big tree at the station changes color...",
+     {
+      "tone": "nervous, hopeful"
+     }
+    ],
+    [
+     "narrator",
+     "...I would finally tell Izumi I loved her. After two years of practicing in the mirror.",
+     {
+      "tone": "self-deprecating"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) bowing politely in the outdoor corridor of an old wooden apartment building to a small girl Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) peeking out of the next door, morning, snow on the railing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "momo",
+     "Yuto-nii! Santa's coming tonight! Did you write him a letter?",
+     {
+      "tone": "excited little girl"
+     }
+    ],
+    [
+     "yuto",
+     "Not yet, Momo. I'm asking for something really hard this year.",
+     {
+      "tone": "warm, shy"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) grinning with a missing front tooth, holding up a crayon drawing of Santa, morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "momo",
+     "Mama works all night again. But Santa knows where I live!",
+     {
+      "tone": "cheerful, a little lonely"
+     }
+    ],
+    [
+     "narrator",
+     "Momo was six. Her mom worked night shifts at the convenience store. I was the neighbor who fixed her toys.",
+     {
+      "tone": "fond"
+     }
+    ]
+   ],
+   "refs": [
+    "momo"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) at his desk in a busy office, flinching as a coffee cup tips over onto his drawings, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At the office, at nine-oh-five, I spilled coffee on my drawings.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit) glaring down at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) who is bowing apologetically, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "boss",
+     "Hoshino! On Christmas Eve? Redo the whole poster by six!",
+     {
+      "tone": "gruff, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "boss",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shinji (a 26-year-old tall Japanese man with slicked-back black hair and a cheeky grin, wearing a green parka over a hoodie) leaning over the cubicle wall grinning at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt), inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shinji",
+     "So? Tonight's the night? The famous confession you've been rehearsing since the Stone Age?",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "yuto",
+     "Shh! She'll hear you!",
+     {
+      "tone": "panicked whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "shinji",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) at the next desk laughing and handing Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) a fresh cup of coffee, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Here. A new coffee for the clumsiest designer in Tokyo.",
+     {
+      "tone": "playful, warm"
+     }
+    ],
+    [
+     "narrator",
+     "Izumi Sakurai. The first person who ever laughed at my jokes. Even the bad ones. Especially the bad ones.",
+     {
+      "tone": "smitten"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "flashback: Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) on his first day at a design office, nervously handing a cup of coffee to Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater), who is laughing after taking a sip, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two years ago, on my first day, I made coffee for the whole team. Izumi took one sip and laughed so hard she cried.",
+     {
+      "tone": "nostalgic, embarrassed"
+     }
+    ],
+    [
+     "izumi",
+     "This is the worst coffee I've ever had. Make it for me every day, okay?",
+     {
+      "tone": "laughing, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) working late at neighbouring desks, sharing a box of convenience store snacks, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I did. Every day for two years. I never got better at it. She never stopped drinking it.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "narrator",
+     "And I never once found the courage to tell her why I kept making it.",
+     {
+      "tone": "rueful"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) looking at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) with a strange sad tenderness, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She looked at me a little too long that day. I thought it meant she liked me.",
+     {
+      "tone": "wistful"
+     }
+    ],
+    [
+     "narrator",
+     "I didn't know yet what it really meant.",
+     {
+      "tone": "ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) walking side by side down a glowing Christmas street, snow falling, on a Tokyo shopping street on Christmas Eve, glowing illuminations, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, I asked her to walk with me to the station.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) holding out a small gift to Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) as the giant Christmas tree turns from gold to blue, at a Tokyo station plaza on Christmas Eve night, a giant illuminated Christmas tree covered in lights, light snow falling, couples walking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Izumi, I... I love you.",
+     {
+      "tone": "nervous, sincere"
+     }
+    ],
+    [
+     "izumi",
+     "...I love you too, Yuto.",
+     {
+      "tone": "tearful"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) smiling in pure happiness, snowflakes in his hair, Christmas lights behind him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "For one second, I was the happiest man in Tokyo.",
+     {
+      "tone": "glowing"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the Christmas tree plaza cracking apart like glass into white light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then the world broke.",
+     {
+      "tone": "sudden"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a digital alarm clock on a bedside floor showing seven o'clock in the morning, pale winter light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "radio",
+     "Good morning, Tokyo! It's December twenty-fourth, Christmas Eve...",
+     {
+      "tone": "cheerful radio host"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) sitting bolt upright on his futon, sweating, staring at his phone, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "December... twenty-fourth?",
+     {
+      "tone": "confused, panicked"
+     }
+    ],
+    [
+     "narrator",
+     "I thought it was a dream. Until I spilled the coffee at nine-oh-five. Exactly like before.",
+     {
+      "tone": "uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit) glaring down at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) in the office, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "boss",
+     "Hoshino! On Christmas Eve? Redo the whole poster by six!",
+     {
+      "tone": "gruff, angry"
+     }
+    ],
+    [
+     "yuto",
+     "...by six. Yes. I know.",
+     {
+      "tone": "dazed"
+     }
+    ]
+   ],
+   "refs": [
+    "boss",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) confessing again to Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) under the glowing Christmas tree, at a Tokyo station plaza on Christmas Eve night, a giant illuminated Christmas tree covered in lights, light snow falling, couples walking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I confessed again. I didn't know what else to do.",
+     {
+      "tone": "unsure"
+     }
+    ],
+    [
+     "izumi",
+     "I love you too.",
+     {
+      "tone": "soft, tearful"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the Christmas tree plaza cracking apart like glass into white light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Shatter.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) on his futon pulling his blanket over his head, morning, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Third time. Fourth time. Fifth time. December twenty-fourth.",
+     {
+      "tone": "weary"
+     }
+    ],
+    [
+     "narrator",
+     "I started to understand the rule. Not when I confessed. When she said it back.",
+     {
+      "tone": "realizing"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) catching a falling coffee cup in mid-air with a smug grin at his desk, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I got... creative.",
+     {
+      "tone": "wry"
+     }
+    ],
+    [
+     "narrator",
+     "Loop eight: I caught the coffee.",
+     {
+      "tone": "proud"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) eating a whole Christmas cake for breakfast at his tiny table, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Loop eleven: Christmas cake for breakfast. No consequences.",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) pointing confidently at a shocked Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit), finishing his sentence before him, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "'Redo the whole poster by six.' Already done, Chief. Merry Christmas.",
+     {
+      "tone": "cocky"
+     }
+    ],
+    [
+     "boss",
+     "...How did you...?",
+     {
+      "tone": "baffled"
+     }
+    ]
+   ],
+   "refs": [
+    "boss",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shinji (a 26-year-old tall Japanese man with slicked-back black hair and a cheeky grin, wearing a green parka over a hoodie) staring at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) with his mouth open across a wooden counter in a cozy izakaya at night, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shinji",
+     "You're telling me you've lived today fifteen times. And you STILL confessed fifteen times?",
+     {
+      "tone": "incredulous"
+     }
+    ],
+    [
+     "yuto",
+     "She says yes every time, Shinji. Every single time.",
+     {
+      "tone": "helpless, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "shinji",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) hiding behind a vending machine on a Christmas street, peeking out nervously, on a Tokyo shopping street on Christmas Eve, glowing illuminations, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Loop twenty, I decided not to confess at all. If she never says it, tomorrow has to come.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) walking up to Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) on a snowy bridge at midnight, out of breath, cheeks red, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "There you are. You weren't at the tree. I waited.",
+     {
+      "tone": "breathless, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) on a snowy bridge at midnight saying something with tears in her eyes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Yuto. I love you.",
+     {
+      "tone": "trembling, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the snowy midnight bridge cracking apart like glass into white light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She said it first.",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) lying on his futon staring at the ceiling, a small smile despite everything, inside a small cozy Tokyo apartment room on a winter morning, a futon bed, a desk with drawings, pale morning light through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Loop thirty. Loop thirty-five. Loop forty.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "I should have been going crazy. But every loop, I fell in love with her a little more.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) ice skating hand in hand at an outdoor rink under Christmas lights, Izumi laughing, Yuto wobbling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "On loop twenty-five, I skipped work and took her ice skating. I'd never skated in my life.",
+     {
+      "tone": "laughing"
+     }
+    ],
+    [
+     "izumi",
+     "You're terrible at this! Don't let go of me!",
+     {
+      "tone": "laughing"
+     }
+    ],
+    [
+     "yuto",
+     "I'm not letting go. Not ever.",
+     {
+      "tone": "flustered, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) sitting on the ice after falling, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) kneeling beside him laughing, Christmas lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I fell eleven times. She laughed every single time like it was the first.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "Maybe, for her, it wasn't.",
+     {
+      "tone": "uncertain"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shinji (a 26-year-old tall Japanese man with slicked-back black hair and a cheeky grin, wearing a green parka over a hoodie) slapping Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) on the back across a wooden counter in a cozy izakaya at night, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shinji",
+     "Look at you. Trapped in a time loop and you're happier than I've ever seen you.",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "yuto",
+     "Is that bad?",
+     {
+      "tone": "sheepish"
+     }
+    ],
+    [
+     "shinji",
+     "It's the most romantic curse I've ever heard of. Now go break it.",
+     {
+      "tone": "grinning"
+     }
+    ]
+   ],
+   "refs": [
+    "shinji",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) sharing a bench on a snowy street, two cans of hot cocoa, on a Tokyo shopping street on Christmas Eve, glowing illuminations, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Izumi... is something wrong? Sometimes you look so sad.",
+     {
+      "tone": "careful"
+     }
+    ],
+    [
+     "izumi",
+     "Me? I'm just... really bad at endings. That's all.",
+     {
+      "tone": "deflecting, forced smile"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a montage-style panel: Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) laughing at the office, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) catching snowflakes on her tongue, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) warming her hands on a can of hot cocoa, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I learned that she hums when she's nervous. That she hates the cold but loves snow.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "That she always buys two cans of hot cocoa, and gives one away.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) at the office staring out of the window at the falling snow with very sad eyes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And I learned that sometimes, when she thought nobody was looking...",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "...she looked at the snow like she was saying goodbye to it.",
+     {
+      "tone": "uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) at his desk watching a coffee cup tip over, and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) catching it before it falls, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Loop forty-two. Nine-oh-five. The coffee tipped.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "narrator",
+     "And Izumi caught it. Before it even started to fall.",
+     {
+      "tone": "shocked"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) silently mouthing words with a tired face while Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit) shouts in the background, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then the Chief shouted, and I watched her lips move along with him. Word for word.",
+     {
+      "tone": "chilled"
+     }
+    ]
+   ],
+   "refs": [
+    "boss",
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) at his desk, wide-eyed, a chill running through him, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She knew. She knew everything that was going to happen.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) asleep at her desk late at night with her head on her arms, an open notebook beside her, Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) standing behind her in the dark office, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night she stayed late, and fell asleep at her desk. Her notebook was open.",
+     {
+      "tone": "slow"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open notebook page completely covered in rows of small handwritten tally marks in blue pen, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Tally marks. Three hundred and fifty-nine.",
+     {
+      "tone": "stunned whisper"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of notebook pages filled with short handwritten notes, each starting with a time, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every page, a different plan. 'Called the fire department at midnight.' 'Pulled the fire alarm.' 'Kept him at my place.'",
+     {
+      "tone": "reading, horrified"
+     }
+    ],
+    [
+     "narrator",
+     "And under every single one...",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a notebook page with one sentence written in shaky handwriting, a teardrop stain on the paper, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "'Three-twelve a.m. Tomorrow, Yuto dies. Again.'",
+     {
+      "tone": "shattered whisper"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) waking up at her desk and seeing the notebook in Yuto's hands, her face going white, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "...Don't. Don't read that.",
+     {
+      "tone": "frightened whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) running out into the snowy night street, Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) chasing after her, on a Tokyo shopping street on Christmas Eve, glowing illuminations, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She grabbed her coat and ran. I followed her through the snow.",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) standing before a tiny snowy shrine at night with her hands pressed together, eyes closed, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Please. Just one more today. I'm not ready for tomorrow.",
+     {
+      "tone": "whispered prayer, desperate"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small old shrine charm in a faded red silk bag held in a woman's hands, a pale glow around it, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "In her hands, a little red charm. It was glowing.",
+     {
+      "tone": "eerie"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) running into the tiny snowy shrine at night holding the notebook, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) turning around in shock, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Izumi! Three hundred and fifty-nine?! What is this?",
+     {
+      "tone": "shaken, loud"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) going pale, the glowing charm clutched to her chest, snow falling, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "...You remember the loops.",
+     {
+      "tone": "stunned whisper"
+     }
+    ],
+    [
+     "izumi",
+     "Since when? You never remembered. Not once in three hundred days.",
+     {
+      "tone": "shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama) stepping out of the tiny shrine office holding a paper lantern, smiling knowingly, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "granny",
+     "Since he said it too, I'd imagine.",
+     {
+      "tone": "old, wise, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "granny"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama) holding a paper lantern in the snow, kind eyes, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "granny",
+     "That charm grants one wish: a day that doesn't end. One 'I love you' restarts the day.",
+     {
+      "tone": "slow, mysterious"
+     }
+    ],
+    [
+     "granny",
+     "But it takes two to remember.",
+     {
+      "tone": "knowing"
+     }
+    ]
+   ],
+   "refs": [
+    "granny"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) sinking to her knees in the snow in front of the shrine, crying, Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) kneeling to hold her, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "I didn't want you to know. I didn't want you to carry this.",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) holding Izumi's shoulders in the snow, gentle but desperate, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Tell me. Please. Everything.",
+     {
+      "tone": "soft, urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) standing alone under the giant Christmas tree holding a gift, watching Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) walk away without noticing her, at a Tokyo station plaza on Christmas Eve night, a giant illuminated Christmas tree covered in lights, light snow falling, couples walking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "My first December twenty-fourth... I was going to confess. But I was a coward. I let you walk home.",
+     {
+      "tone": "quiet, regretful"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "an old two-story wooden apartment building burning at night, orange flames bursting from the windows, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "At three-twelve a.m., an old heater on the first floor caught fire. Your building.",
+     {
+      "tone": "hollow"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) carrying a coughing Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) out through thick smoke, then turning back toward the flames, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "You carried Momo out. Then you heard her mother's cat... and you went back in.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) in pajamas under a coat, standing in the snow in front of the burning building, screaming, held back by a firefighter, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "You never came out.",
+     {
+      "tone": "devastated whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) kneeling alone in front of the tiny snowy shrine at dawn, sobbing, holding the red charm, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "I found this shrine the next morning. The old lady gave me the charm. I wished for that day back.",
+     {
+      "tone": "shaking"
+     }
+    ],
+    [
+     "izumi",
+     "I said 'I love you' to your photo... and woke up on December twenty-fourth.",
+     {
+      "tone": "trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) at her office desk writing in the notebook, her face exhausted, a little Christmas tree beside her, inside a small busy Tokyo design agency office, desks with computer monitors, a little Christmas tree, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "So I tried to save you. Again and again. Over three hundred times.",
+     {
+      "tone": "tired, hollow"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) sitting alone on the office rooftop in the snow at dawn, hugging her knees, the notebook beside her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Once, I told you everything. You held my hand and listened. And the next morning you'd forgotten it all.",
+     {
+      "tone": "lonely"
+     }
+    ],
+    [
+     "izumi",
+     "After that, I stopped telling you. I just... smiled. Every morning. So you'd have a good last day.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a panel split into three: a phone calling for help at midnight, a hand pulling a red fire alarm, Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a gray T-shirt, hair messy from sleep) asleep on a couch in a different apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "I called the fire department early. I pulled the alarm. I kept you at my place.",
+     {
+      "tone": "listing, numb"
+     }
+    ],
+    [
+     "izumi",
+     "Once, the fire never even started.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) with tears streaming down her face, staring into nothing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "And you still died. A car on an icy road. A fall on the stairs. Your heart, once, in your sleep.",
+     {
+      "tone": "broken"
+     }
+    ],
+    [
+     "izumi",
+     "Tomorrow always takes you, Yuto. Every time. Every single time.",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) in the snowy shrine, stunned, tears forming behind his glasses, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Over three hundred times, she'd watched me die.",
+     {
+      "tone": "devastated"
+     }
+    ],
+    [
+     "narrator",
+     "And every single time, she'd come back to try again.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) looking up at Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) with a trembling smile through tears, snow falling around them, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "So I stopped trying to reach tomorrow.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "izumi",
+     "I'd rather love you on the same day forever... than live one tomorrow without you.",
+     {
+      "tone": "tearful, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) smiling with tears, the charm glowing in her hands, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "It's a good day, Yuto. You catch my coffee sometimes. The tree turns blue. You tell me you love me.",
+     {
+      "tone": "wistful"
+     }
+    ],
+    [
+     "izumi",
+     "I can live in it forever.",
+     {
+      "tone": "whispered"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) gently taking the glowing charm from Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf)'s hands in the snowy shrine, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Izumi. A day that never ends isn't a life. It's a beautiful cage.",
+     {
+      "tone": "gentle, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) looking into Izumi's eyes, determined, snow in his hair, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "You spent three hundred and fifty-nine days fighting tomorrow alone.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "yuto",
+     "This time, let's fight it together.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) shaking her head, terrified, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "And if you die again? If this time there's no December twenty-fourth to come back to?",
+     {
+      "tone": "terrified"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) pressing his forehead to Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf)'s forehead in the falling snow, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Then at least I'll have walked into tomorrow with you. That's worth it.",
+     {
+      "tone": "tender"
+     }
+    ],
+    [
+     "yuto",
+     "Promise me one thing. Tonight, don't say it. Not until the sun comes up.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama) watching them from the shrine office door with a gentle smile, holding her lantern, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "granny",
+     "Fate is like snow, young man. You can't stop it falling. But you can choose where you stand.",
+     {
+      "tone": "wise"
+     }
+    ]
+   ],
+   "refs": [
+    "granny"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) sitting together on a bench outside an old wooden apartment building at night, a notebook open between them, snow falling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night we sat outside my building with her notebook. Three hundred and fifty-nine days of my death, turned into a map.",
+     {
+      "tone": "focused"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) pointing at notebook pages, focused and serious, a flashlight in her hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Momo sleeps under her bed when she's scared. The stairs collapse at three-twenty. The back window latch sticks. You have to hit it twice.",
+     {
+      "tone": "rapid, focused"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) knocking on a door in a dim old apartment corridor at night, Mrs. Ota (a tired 34-year-old Japanese woman with a low ponytail, wearing a convenience store uniform under a puffy coat) answering in her work uniform, in the narrow outdoor corridor of an old two-story wooden apartment building at night, a dim light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Mrs. Ota, please stay home tonight. Just tonight. I'll explain tomorrow.",
+     {
+      "tone": "urgent"
+     }
+    ],
+    [
+     "ota",
+     "What? I can't, my shift starts at ten...",
+     {
+      "tone": "confused, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "ota",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) sitting close on a bench in the snow outside an old wooden apartment building at two in the morning, sharing a blanket, holding hands, a dim street lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two a.m. We sat in the snow and waited. She wouldn't let go of my hand.",
+     {
+      "tone": "quiet, tense"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) under a blanket in the snow, smiling softly at Yuto with tired, loving eyes, a street lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Do you know what you say every time you burn your tongue on hot cocoa? 'Worth it.' Every time.",
+     {
+      "tone": "soft, fond"
+     }
+    ],
+    [
+     "izumi",
+     "Three hundred and fifty-nine days, and I never got tired of you.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) in the snow at night, looking at Izumi with wet eyes behind his glasses, a street lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Then let's find out if I get tired of you. In fifty years. Deal?",
+     {
+      "tone": "trying to smile, emotional"
+     }
+    ],
+    [
+     "izumi",
+     "...Deal.",
+     {
+      "tone": "teary laugh"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a wall clock in a dark room showing twelve minutes past three, a faint orange glow under a door, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three-twelve a.m.",
+     {
+      "tone": "tense whisper"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "an old two-story wooden apartment building catching fire at night, flames rising from the first floor, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The fire started. Exactly like she said. Even after we'd unplugged the heater, something else caught. Tomorrow wanted me.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) wrapping a wet towel around his face and running into the smoking building, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) shouting behind him, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Yuto! Third door! Under the bed!",
+     {
+      "tone": "shouting, terrified"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) crawling through a smoky dark apartment, finding Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) hiding under a bed, clutching a stuffed bear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "momo",
+     "Yuto-nii! It's hot! I'm scared!",
+     {
+      "tone": "crying little girl"
+     }
+    ],
+    [
+     "yuto",
+     "I've got you, Momo. Santa sent me.",
+     {
+      "tone": "calm, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wooden staircase collapsing in flames and sparks in a burning old building, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three-twenty. The stairs went down. Right on schedule.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) holding Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) at a smoky back window, struggling with a stuck latch, flames behind them, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The back window. The latch wouldn't move.",
+     {
+      "tone": "desperate"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) standing in the snow below the back window of the burning building, screaming upward, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Hit it twice, Yuto! TWICE!",
+     {
+      "tone": "screaming"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a hand slamming a window latch with a fist, the window bursting open, smoke pouring out, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Once. Twice. It opened.",
+     {
+      "tone": "breathless"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "a Japanese firefighter in a beige fire-resistant suit and a silver helmet, soot on his face holding out his arms below a smoking window as Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) lowers Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) down to him, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "fireman",
+     "I've got her! Now you! Jump!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "fireman",
+    "momo",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) jumping from a smoking second-floor window into the snow, flames behind him, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I jumped.",
+     {
+      "tone": "sudden"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) lying in the snow coughing, his coat sleeve burned, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) throwing herself onto him crying, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "You came out. You came out. You came out...",
+     {
+      "tone": "sobbing, disbelieving"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) lying in the snow smiling weakly up at Izumi, soot on his face, his glasses cracked, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Don't say it yet. The sun's not up.",
+     {
+      "tone": "weak, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Ota (a tired 34-year-old Japanese woman with a low ponytail, wearing a convenience store uniform under a puffy coat) running through the snow in her uniform and hugging Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) wrapped in a fire blanket, red lights flashing, outside an old two-story wooden apartment building burning at night, orange flames and smoke, fire trucks with flashing red lights, snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ota",
+     "Momo! Momo, Mama's here!",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "ota"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a hospital window at dawn, the first golden sunlight breaking over snowy Tokyo rooftops, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I woke up in a hospital. And the first thing I looked for wasn't a clock. It was the date.",
+     {
+      "tone": "slow, wondering"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a phone screen on a hospital bedside table, a winter sunrise behind it, its display blurred and glowing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "December twenty-fifth.",
+     {
+      "tone": "breathless, overwhelmed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) asleep in a chair beside a hospital bed, holding the hand of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm), morning sunlight, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Izumi was asleep in the chair, holding my hand. Still holding the notebook.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) waking up and seeing Yuto awake, her face crumpling into tears, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "...It's tomorrow.",
+     {
+      "tone": "whispered, disbelieving"
+     }
+    ],
+    [
+     "yuto",
+     "It's tomorrow.",
+     {
+      "tone": "soft, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) taking a deep shaky breath, tears in her eyes, sunlight on her face, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Yuto. I love you.",
+     {
+      "tone": "trembling, brave"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm) in a hospital bed squeezing his eyes shut and bracing himself, Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) holding his hand, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I closed my eyes. Waited for the world to break.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater) in a sunlit hospital room, both laughing and crying, foreheads together, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "It didn't.",
+     {
+      "tone": "joyful, tearful"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm) smiling through tears in the morning light, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yuto",
+     "Say it again.",
+     {
+      "tone": "laughing, crying"
+     }
+    ],
+    [
+     "izumi",
+     "I love you. I love you. I love you!",
+     {
+      "tone": "laughing through tears"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Momo (a 6-year-old Japanese girl with two short pigtails and round cheeks, wearing pink pajamas with little stars) running into the hospital room with a crayon drawing of a man carrying a girl out of a fire, Mrs. Ota (a tired 34-year-old Japanese woman with a low ponytail, wearing a convenience store uniform under a puffy coat) behind her bowing deeply, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "momo",
+     "Yuto-nii! I asked Santa for you to be okay. And he did it!",
+     {
+      "tone": "excited little girl"
+     }
+    ]
+   ],
+   "refs": [
+    "momo",
+    "ota"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Shinji (a 26-year-old tall Japanese man with slicked-back black hair and a cheeky grin, wearing a green parka over a hoodie) bursting into a sunny hospital room with balloons, Section Chief Kuroki (a 50-year-old Japanese man with gray hair, thick eyebrows and a permanent frown, wearing a dark suit) behind him awkwardly holding a fruit basket, Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm) in bed, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "shinji",
+     "The hero of the evening news! Running into a fire on Christmas Eve! Who ARE you?!",
+     {
+      "tone": "loud, delighted"
+     }
+    ],
+    [
+     "boss",
+     "...Hoshino. The poster can wait until after New Year.",
+     {
+      "tone": "gruff, embarrassed, kind"
+     }
+    ]
+   ],
+   "refs": [
+    "boss",
+    "shinji",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a light blue hospital gown, a bandage on his left arm) laughing in a hospital bed, inside a hospital room on a bright winter morning, sunlight through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "In two years, the Chief had never given me a single extension. I almost asked if the day was going to restart.",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) with a bandaged arm and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) handing back a small red charm to the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama) at the snowy shrine, daytime, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "A week later, we went back to the shrine to return the charm.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "granny",
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of the old shrine keeper (a tiny 85-year-old Japanese woman with white hair in a bun and a wrinkled smiling face, wearing a white kimono top and red hakama) turning the faded red charm over in her wrinkled hands, frowning thoughtfully, at a tiny old Shinto shrine hidden between buildings at night, a small red torii gate, stone lanterns, light snow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "granny",
+     "Hm. You know, this charm used to have a twin. Two halves, for two hearts.",
+     {
+      "tone": "thoughtful"
+     }
+    ],
+    [
+     "granny",
+     "The other half was taken fifty years ago. It never came back.",
+     {
+      "tone": "ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "granny"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) exchanging a worried glance at the snowy shrine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Fifty years... you mean someone has been...",
+     {
+      "tone": "uneasy"
+     }
+    ],
+    [
+     "granny",
+     "Living the same day, all this time. Yes. I'd imagine so.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "an old man's wrinkled hand holding a faded red charm, sitting alone by a window, a vintage wall calendar with one date circled behind him, snow outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Somewhere in this city, someone is still living the same day. And has been for fifty years.",
+     {
+      "tone": "mysterious"
+     }
+    ],
+    [
+     "narrator",
+     "But that's another story.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) and Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) walking hand in hand down a snowy street in the morning, laughing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "These days, I don't know what tomorrow will bring. Sometimes it rains. Sometimes I spill my coffee.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "And honestly? I love that I don't know.",
+     {
+      "tone": "content"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a camel coat and a red scarf) catching a snowflake on her glove and smiling at it, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She still writes in a notebook. But now it's a list of things we haven't done yet.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a notebook page with a cheerful handwritten list and little doodles of a Christmas tree, a sunrise and two coffee cups, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "izumi",
+     "Number one: see what next Christmas looks like.",
+     {
+      "tone": "happy, reading"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a beige knit cardigan over a white shirt) in a small kitchen handing a cup of coffee to Izumi (a 25-year-old Japanese woman with a wavy chestnut-brown bob, a small red ribbon hair clip, warm hazel eyes and a bright smile, wearing a cream turtleneck sweater), who takes a sip and laughs, warm morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I still make her terrible coffee every morning.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "izumi",
+     "Still the worst coffee in Tokyo. Make it for me tomorrow, too.",
+     {
+      "tone": "laughing, loving"
+     }
+    ]
+   ],
+   "refs": [
+    "izumi",
+    "yuto"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yuto (a 25-year-old Japanese man with messy dark brown hair, kind dark eyes behind black-rimmed glasses, a slim build and a slightly awkward gentle smile, wearing a navy duffle coat and a gray scarf) looking at the viewer with a gentle smile, the giant Christmas tree glowing behind him at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "If you could live one perfect day forever... would you? Or would you risk tomorrow?",
+     {
+      "tone": "intimate, direct"
+     }
+    ],
+    [
+     "narrator",
+     "Tell me in the comments.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "yuto"
+   ],
+   "pos": {
+    "narrator": "b"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) crying happy tears and hugging a pillow, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Waaah! 'Hit it twice!' I was screaming at my screen! Three hundred and fifty-nine days, Izumi!",
+     {
+      "tone": "sobbing, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Would you stay in the perfect day, or risk tomorrow? Tell me below! And if you want to know who's been stuck in their day for fifty years, comment MAWARU for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}
