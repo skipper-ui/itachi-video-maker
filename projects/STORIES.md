@@ -7,12 +7,40 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi.
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki.
 
 ---
 
 ## Up next
-- **11:11** (next after KOE, see projects/manga/PITCHES.md).
+- Pick the next pitch from projects/manga/PITCHES.md.
+
+## 11:11, episode 1 (manga dub, ~16 min, "Try not to cry" challenge cut, series #3)
+`projects/manga/1111/`, art and voices in `output/manga/1111/` (refs/ holds the portraits).
+Title: "Try Not to Cry 😭 For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered"
+
+- **Story:** Sora Aoki's girlfriend Natsu Kanzaki died on Tanabata night a year ago: at 11:04 a truck ran a red light
+  at the corner of her street while she ran to meet him with sunflowers; he was waiting on the river bridge with a
+  ring to propose at 11:11. Her mother (flower shop owner) signed the organ donation papers, as Natsu's donor card asked.
+  For a year Sora called her phone every night at 11:11 to hear her voicemail (recorded fourteen times) and paid her
+  bill until his card expired. On day 342 Hina Mizuno answered ("...Please stop crying"): she had heard every message.
+  She went silent; Sora found her room (302, Minami General Hospital, window facing the river bridge); Nurse Maeda let
+  slip that Hina had a heart transplant on Tanabata night a year ago. Friend Daiki (buzz cut, orange bomber) warns him.
+  Summer with Hina's list (bicycle, festival, fireworks); "It's eleven-eleven! Make a wish!" in Natsu's words; she
+  lets him hear the heartbeat, then: "I'm not her." Mrs. Kanzaki refuses to meet her ("I couldn't blame the truck, so
+  I blamed you"). Hina's body rejects the heart; Sora calls Mrs. Kanzaki; at 6 a.m. she comes, hand over Hina's heart:
+  "There you are, Natsu." The rejection stops. On the roof Hina explains: a month before she first answered, an
+  unmarked package came with Natsu's lost phone, the note "Answer it at eleven-eleven" and a voice memo Natsu
+  recorded for "whoever gets my heart" ("make him wish at eleven-eleven"; "Sora... it's okay. Make a new wish").
+  Sora breaks; "Sora. It's eleven-eleven." He makes a wish. A year on, they hang wishes at Tanabata; Hina calls him
+  every night at 11:11: "Make a wish, Sora."
+- **Ended on (episode 2 door):** who sent the phone? Mrs. Kanzaki swears she never found it; the hospital swears they
+  never break the rules; the phone vanished the night Natsu died and turned up a year later in Hina's room.
+- **Keyword:** ELEVEN. Promo: `promo.py`; challenge cut: `challenge.py`; thumbnail: `thumbnail.py`; description: `description.md`.
+- **Cast and voices (ElevenLabs v3):** Sora/narrator: Eric; Natsu: Jessica; Hina: Matilda; Mrs. Kanzaki: Alice;
+  Daiki: Charlie; Nurse Maeda: Laura. Character keys in build.py: SORA (26, messy hair, stubble, gray hoodie),
+  SORA_PAST (24, white shirt, navy jacket), NATSU (light brown shoulder-length hair, orange flower clip, yellow
+  cardigan), HINATA (Hina, long black hair, pale green cardigan over white dress), HINATA_HOSP (light blue gown),
+  MOM (52, green flower-shop apron over beige sweater), DAIKI, NURSE. Places in the `P` dict.
 
 ## KOE, episode 1 (manga dub, ~17 min, "Try not to cry" challenge cut, series #2)
 `projects/manga/koe/`, art and voices in `output/manga/koe/` (refs/ holds the portraits).

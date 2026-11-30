@@ -55,7 +55,7 @@ why Kenta never came looking (his mother hid her letters), the DNA test the moth
 the inn. Satisfying humiliation, but the ending is about whether she forgives Kenta.
 **Episode 2 door:** Kenta finds the hidden letters and shows up at Akane's door with them.
 
-## 3. 11:11 (NEXT STORY, the user picked it to follow KOE): "For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered"
+## 3. 11:11 (done, episode 1 made: projects/manga/1111/): "For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered"
 *Romance and mystery tearjerker.*
 
 **Logline:** Sora calls his late girlfriend Natsu's number every night at 11:11 to hear her voicemail. When the
