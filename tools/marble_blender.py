@@ -33,6 +33,8 @@ U = 0.01  # Blender units per world pixel
 BAR = (170, 18, 28)  # long thin bar: length, height, thickness (px)
 RES_PCT = 100  # full 1080x1920, no upscaling
 ENGINE = "cycles"  # or "eevee" (--engine)
+GPU = False  # --gpu: render on the graphics card (OptiX, else CUDA), e.g. on Google Colab
+FONTS = Path(__file__).parent / "fonts" if (Path(__file__).parent / "fonts").exists() else Path("/usr/share/fonts/opentype/inter")
 
 
 def bv(p):
@@ -97,6 +99,27 @@ def build(pl, samples):
             if hasattr(ee, k):
                 setattr(ee, k, v)
     sc.cycles.device = "CPU"
+    if GPU:
+        prefs = bpy.context.preferences.addons["cycles"].preferences
+        chosen = None
+        for kind in ("OPTIX", "CUDA"):
+            try:
+                prefs.compute_device_type = kind
+                prefs.get_devices()
+            except (TypeError, ValueError):
+                continue
+            if any(d.type == kind for d in prefs.devices):
+                chosen = kind
+                break
+        if chosen:
+            for d in prefs.devices:
+                d.use = d.type == chosen
+            sc.cycles.device = "GPU"
+            if chosen == "OPTIX" and hasattr(sc.cycles, "denoiser"):
+                sc.cycles.denoiser = "OPTIX"
+            print("rendering on", chosen, [d.name for d in prefs.devices if d.use], flush=True)
+        else:
+            print("no GPU found, rendering on the CPU", flush=True)
     sc.cycles.samples = samples
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = 8
@@ -419,8 +442,8 @@ def finish(spec, pl, out_dir):
     clip = audio[a0:a0 + int(round(pl["nf"] / FPS * M.SR))]
     wav = out_dir / "music.wav"
     M.write_wav(wav, clip / max(np.abs(clip).max(), 1e-6) * 0.85)
-    f_t = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-BoldItalic.otf", 80)
-    f_s = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 60)
+    f_t = ImageFont.truetype(str(FONTS / "Inter-BoldItalic.otf"), 80)
+    f_s = ImageFont.truetype(str(FONTS / "Inter-Bold.otf"), 60)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(wav), "-filter_complex",
                            "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
@@ -454,9 +477,11 @@ def main():
     ap.add_argument("--samples", type=int, default=64)
     ap.add_argument("--finish", action="store_true")
     ap.add_argument("--engine", default="cycles", choices=["cycles", "eevee"])
+    ap.add_argument("--gpu", action="store_true")
     args = ap.parse_args()
-    global ENGINE
+    global ENGINE, GPU
     ENGINE = args.engine
+    GPU = args.gpu
     spec = json.loads(Path(args.spec).read_text())
     out_dir = Path(args.out)
     (out_dir / "frames").mkdir(parents=True, exist_ok=True)
