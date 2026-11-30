@@ -73,19 +73,19 @@ def draw():
             subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN), str(art)], check=True, cwd=ROOT)
 
 
-PICK = {"tl": 0, "bl": 0, "r": 0}  # which of the three tries to use for each panel
+PICK = {"tl": 0, "bl": 2, "r": 0}  # which of the three tries to use for each panel
 
 
 def text():
     from comic_thumb import page
     page({k: OUT / f"art-{k}.png" for k in ART},
          bubbles=[("tl", "IT'S 11:11, NATSU...", "m", (0.74, 0.74), 32, 10),
-                  ("bl", "...PLEASE STOP CRYING.", "f", (0.34, 0.42), 27, 12),
+                  ("bl", "...PLEASE STOP CRYING.", "f", (0.72, 0.66), 27, 12),
                   ("r", "SORA... IT'S OKAY.", "f", (0.3, 0.09), 36, 9),
                   ("r", "MAKE A NEW WISH.", "f", (0.74, 0.86), 36, 9)],
-         labels=[("tl", "HER PHONE", (0.975, 0.04)), ("bl", "SOMEONE ANSWERED", (0.58, 0.04)), ("r", "TRY NOT TO CRY", (0.975, 0.62))],
+         labels=[("tl", "HER PHONE", (0.975, 0.04)), ("bl", "SOMEONE ANSWERED", (0.975, 0.04)), ("r", "TRY NOT TO CRY", (0.975, 0.62))],
          host=ROOT / "output" / "channel" / "art-square.png", out=OUT / "thumbnail.png",
-         focus={"tl": (0.5, 0.3), "bl": (0.6, 0.4), "r": (0.5, 0.2)})
+         focus={"tl": (0.5, 0.3), "bl": (0.4, 0.4), "r": (0.5, 0.2)})
     print(OUT / "thumbnail.png")
 
 
