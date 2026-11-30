@@ -1,0 +1,2439 @@
+{
+ "title": "For a Year I Called My Dead Girlfriend's Phone... Then Someone Answered | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_eric",
+  "sora": "am_eric",
+  "natsu": "af_bella",
+  "hinata": "af_nicole",
+  "mom": "bf_isabella",
+  "daiki": "am_puck",
+  "nurse": "af_sarah",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "cjVigY5qzO86Huf0OWal",
+   "sora": "cjVigY5qzO86Huf0OWal",
+   "natsu": "cgSgspJ2msm6clMCkdW9",
+   "hinata": "XrExE9yKIg1WjnnlVkGX",
+   "mom": "Xb7hH8MSUJpSbSDYk0k2",
+   "daiki": "IKne3meq5aSn9XLyUdCD",
+   "nurse": "FGY2WhTYpPnrIDTdsKH5",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "sora",
+   "hinata",
+   "natsu",
+   "mom",
+   "daiki",
+   "nurse"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "sora",
+    "daiki"
+   ],
+   "female": [
+    "natsu",
+    "hinata",
+    "mom",
+    "nurse",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "sora": "character reference portrait, waist-up front view of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "natsu": "character reference portrait, waist-up front view of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "hinata": "character reference portrait, waist-up front view of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "mom": "character reference portrait, waist-up front view of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "daiki": "character reference portrait, waist-up front view of Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "nurse": "character reference portrait, waist-up front view of Nurse Maeda (a 40-year-old Japanese nurse with short black hair and a friendly round face, wearing a white nurse uniform), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "close-up of a smartphone glowing in the dark on a rumpled bed, a call screen lit up, a dark room at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every night at eleven-eleven, I call a dead girl's phone.",
+     {
+      "tone": "quiet, intimate"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) lying on his bed in the dark holding a phone to his ear, eyes red and tired, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "Hi, it's Natsu! I can't pick up right now... so say something nice~!",
+     {
+      "tone": "bright, bubbly, voicemail greeting"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) with a phone at his ear, smiling sadly with tears on his cheeks, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Day three hundred and forty-one. Hey, Natsu. I tried to make your curry today. It was terrible.",
+     {
+      "tone": "soft, trying to smile"
+     }
+    ],
+    [
+     "sora",
+     "...I still can't sleep.",
+     {
+      "tone": "broken whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a framed photo of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) laughing on a bedside table next to a small closed ring box, a dark room lit only by a phone's glow, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Natsu died last summer. On Tanabata night... the night of wishes.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "narrator",
+     "I never deleted her number. I paid her phone bill every month, just so I could keep hearing her voice.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting on the edge of his bed in the dark staring at the phone in his hand, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then, on day three hundred and forty-two, I called at eleven-eleven like always...",
+     {
+      "tone": "slow, tense"
+     }
+    ],
+    [
+     "narrator",
+     "...and it didn't go to voicemail.",
+     {
+      "tone": "tense whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) frozen in shock with a phone at his ear, eyes wide, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "...Please stop crying.",
+     {
+      "tone": "soft, nervous"
+     }
+    ],
+    [
+     "hinata",
+     "I'll answer. Okay? From now on... I'll answer.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) jumping up from his bed in the dark, gripping his phone, shocked and angry, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Who is this?! This is Natsu's phone! Why do you have her phone?!",
+     {
+      "tone": "shocked, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) sitting up in a hospital bed at night holding a phone to her ear with both hands, guilty and gentle, inside a quiet hospital room at night, a single bed by a window, moonlight, a train bridge far away outside the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "I'm sorry. This phone came to me a month ago. And every night at eleven-eleven... your messages came.",
+     {
+      "tone": "apologetic"
+     }
+    ],
+    [
+     "hinata",
+     "I listened to all of them. I'm so sorry. I couldn't stop.",
+     {
+      "tone": "ashamed, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting on the floor of his dark apartment with his back against the bed, phone at his ear, covering his eyes with one hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "A stranger had heard every word. Every night I'd cried. Every terrible curry.",
+     {
+      "tone": "raw, embarrassed"
+     }
+    ],
+    [
+     "narrator",
+     "I should have hung up. But then she said...",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) in a dim hospital bed with a phone at her ear, a small warm smile, inside a quiet hospital room at night, a single bed by a window, moonlight, a train bridge far away outside the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Tell me about her. Tell me about Natsu. ...Please?",
+     {
+      "tone": "warm, careful"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) lying on his bed at night talking on the phone and smiling at the ceiling, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I did. Every night at eleven-eleven, I called. And she answered.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "I told her about Natsu. She told me about her ceiling.",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a white hospital ceiling seen from a bed at night, a faint brown water stain on it shaped like a whale, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "There's a stain up there that looks like a whale. I named him Kujira-san. He's my only friend in here.",
+     {
+      "tone": "playful"
+     }
+    ],
+    [
+     "sora",
+     "That's the saddest thing I've ever heard.",
+     {
+      "tone": "laughing despite himself"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) laughing out loud on the phone in his dark room, surprised at himself, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I laughed. For the first time in a year, I laughed out loud.",
+     {
+      "tone": "wondering"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) hugging her knees in a hospital bed at night with a phone at her ear, smiling, inside a quiet hospital room at night, a single bed by a window, moonlight, a train bridge far away outside the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She only told me her first name. Hina. Never where she was, or why.",
+     {
+      "tone": "curious"
+     }
+    ],
+    [
+     "hinata",
+     "Some things are better over the phone, Sora. Faces make everything complicated.",
+     {
+      "tone": "wistful"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) with a phone at his ear, worried, the room dark, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two weeks later, at eleven-eleven, she didn't answer.",
+     {
+      "tone": "dread"
+     }
+    ],
+    [
+     "narrator",
+     "The next night, a recording: 'This number is not in service.'",
+     {
+      "tone": "hollow"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting up in bed in the dark, eyes wide, remembering something, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I'd already lost one voice without warning. I wasn't going to lose a second one.",
+     {
+      "tone": "determined"
+     }
+    ],
+    [
+     "narrator",
+     "Then I remembered. Every night, behind her voice, a soft chime... 'Minami General Hospital. Lights out, please.'",
+     {
+      "tone": "realizing"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) running up the front steps of a big modern hospital in the morning, out of breath, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Minami General Hospital. She'd once said she could see the train bridge from her window.",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) leaning over a hospital nurses' station, breathless, talking to Nurse Maeda (a 40-year-old Japanese nurse with short black hair and a friendly round face, wearing a white nurse uniform), morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "A patient called Hina. Long black hair. Her window faces the train bridge...",
+     {
+      "tone": "breathless"
+     }
+    ],
+    [
+     "nurse",
+     "Room three-oh-two? Mizuno-san? Oh, she went home this morning. Our miracle girl!",
+     {
+      "tone": "cheerful"
+     }
+    ]
+   ],
+   "refs": [
+    "nurse",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) standing in the doorway of an empty hospital room with a freshly made bed by the window, a train bridge far outside, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Room three-oh-two was empty. The sheets were already changed.",
+     {
+      "tone": "deflated"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Nurse Maeda (a 40-year-old Japanese nurse with short black hair and a friendly round face, wearing a white nurse uniform) smiling fondly, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nurse",
+     "She came back for her one-year checkup. A whole year since her transplant! A new heart, on Tanabata night...",
+     {
+      "tone": "fond, chatty"
+     }
+    ],
+    [
+     "nurse",
+     "...Wait. Who did you say you were?",
+     {
+      "tone": "suddenly suspicious"
+     }
+    ]
+   ],
+   "refs": [
+    "nurse"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) frozen in a hospital corridor, eyes wide with shock, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Tanabata night. One year ago.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "narrator",
+     "The night Natsu died. In this same hospital. Natsu... who always carried a donor card in her wallet.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a worn organ donor card in an open wallet, a small heart drawn on it in pen, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Natsu's heart was beating inside the girl I'd been talking to every night.",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "narrator",
+     "And Hina had known. From the very first call.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) standing alone outside a big hospital at dusk, looking up at its windows, wind in his hair, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Sora Aoki. And this is the story of the girl who answered a dead girl's phone.",
+     {
+      "tone": "resolute"
+     }
+    ],
+    [
+     "narrator",
+     "But first... I have to tell you about Natsu.",
+     {
+      "tone": "softening"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) sitting tired in a late-night train with his bag on his lap, Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) sitting down next to him hugging a bucket of sunflowers, inside a nearly empty late-night Tokyo train carriage, city lights streaking past the windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three years ago, I was a tired office worker on the last train home. And a girl with a bucket of sunflowers sat down next to me.",
+     {
+      "tone": "warm, nostalgic"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) holding up her phone excitedly and grinning, inside a nearly empty late-night Tokyo train carriage, city lights streaking past the windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "Look! It's eleven-eleven! Quick, make a wish! You have to, it's the rule!",
+     {
+      "tone": "excited"
+     }
+    ],
+    [
+     "sora",
+     "...Whose rule?",
+     {
+      "tone": "confused"
+     }
+    ],
+    [
+     "natsu",
+     "Mine!",
+     {
+      "tone": "proud, giggling"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) with his eyes closed making a wish, Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) watching him with a big grin, inside a nearly empty late-night Tokyo train carriage, city lights streaking past the windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I wished I'd see her again. I didn't tell her that.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "natsu",
+     "What did you wish for?",
+     {
+      "tone": "curious"
+     }
+    ],
+    [
+     "sora",
+     "It's a secret.",
+     {
+      "tone": "shy"
+     }
+    ],
+    [
+     "natsu",
+     "Boo. Fine. Then I'll make it come true anyway.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) behind the counter of a flower shop laughing, Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) standing in front of her holding one sunflower, embarrassed, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She worked at her mother's flower shop. I walked past it for two weeks before I dared to go in.",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "natsu",
+     "Train boy! You came! ...One sunflower? Who's it for?",
+     {
+      "tone": "delighted"
+     }
+    ],
+    [
+     "sora",
+     "...For you.",
+     {
+      "tone": "shy"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) behind a flower shop counter with her arms crossed, eyeing someone suspiciously, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Her mother, Mrs. Kanzaki, watched me from behind the counter like a hawk.",
+     {
+      "tone": "wry"
+     }
+    ],
+    [
+     "mom",
+     "If you ever make her cry, I'll bury you under the hydrangeas.",
+     {
+      "tone": "dry, deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) standing up in a dark movie theater holding up her glowing phone and grinning, annoyed people turning around, Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) hiding his face in his hands next to her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "We were together for three years. She made me wish at every eleven-eleven. At the station. At the convenience store. Once, in the middle of a movie.",
+     {
+      "tone": "laughing"
+     }
+    ],
+    [
+     "natsu",
+     "Eleven-eleven! Everybody wish!",
+     {
+      "tone": "whisper-shouting, giddy"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) filling in a small card with a pen at a kitchen table at night, Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) watching her, surprised, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "One night she filled out an organ donor card at my kitchen table, like it was a grocery list.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "natsu",
+     "If anything ever happens to me, give it all away. My eyes, my kidneys, my heart. Someone should use them!",
+     {
+      "tone": "cheerful, matter-of-fact"
+     }
+    ],
+    [
+     "sora",
+     "Don't say things like that.",
+     {
+      "tone": "uneasy"
+     }
+    ],
+    [
+     "natsu",
+     "Except you. You're mine. Nobody else gets you.",
+     {
+      "tone": "playful, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) sitting on a bed holding her phone close to her mouth, recording, giggling, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She recorded her voicemail greeting fourteen times, until it was 'cute enough'.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "natsu",
+     "Hi, it's Natsu! I can't pick up right now... so say something nice~!",
+     {
+      "tone": "bright, bubbly"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small open ring box with a simple silver ring inside, held in a man's hand, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Last summer, I bought a ring. I was going to propose on Tanabata. At eleven-eleven. Of course.",
+     {
+      "tone": "warm, then fragile"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) waiting on a bridge over a river at night under colorful Tanabata paper streamers, hiding a ring box behind his back, checking his phone, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I waited for her on the bridge by the river, under the Tanabata streamers.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "Her last message said: 'Running late! Don't you dare make the wish without me!'",
+     {
+      "tone": "smiling, then aching"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a dark rainy city crossroads at night, an empty overturned bicycle and scattered sunflowers on the wet road, red ambulance lights reflected in the puddles, nobody in sight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At eleven-oh-four, a truck ran a red light at the corner of her street.",
+     {
+      "tone": "hollow"
+     }
+    ],
+    [
+     "narrator",
+     "She was carrying sunflowers. For me.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) running desperately through the glass doors of a hospital emergency entrance at night, rain-soaked, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "By the time I reached Minami General, it was eleven-eleven.",
+     {
+      "tone": "numb"
+     }
+    ],
+    [
+     "narrator",
+     "I didn't make a wish. I didn't get to say goodbye.",
+     {
+      "tone": "broken"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) sitting in a dim hospital family room signing a paper with a shaking hand, tears on her face, a doctor's white coat beside her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, her mother signed the papers. It was what Natsu had asked for. Everything, given away.",
+     {
+      "tone": "heavy"
+     }
+    ],
+    [
+     "mom",
+     "She'd want this. She'd... she'd scold me if I didn't.",
+     {
+      "tone": "broken, trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) turning away from Sora (24 years old, a Japanese man with neat short black hair, dark eyes and a shy smile, clean-shaven, wearing a white shirt under a navy jacket) in a dim hospital corridor at night, both crying, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "She was running to you. If she hadn't been running to you...",
+     {
+      "tone": "shattered, bitter"
+     }
+    ],
+    [
+     "narrator",
+     "She didn't finish. She didn't have to.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mom",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) lying on the floor of his messy dark apartment staring at the ceiling, empty takeout boxes around him, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "For a year, I went to work, came home, and stared at the ceiling. That was my whole life.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket) standing at an apartment door at night holding convenience store bags, grinning, knocking, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "Oi, Sora! I brought beer, onigiri, and my world-famous terrible jokes! Open up or I'm singing!",
+     {
+      "tone": "loud, cheerful"
+     }
+    ],
+    [
+     "narrator",
+     "My best friend Daiki came every Friday. Whether I opened the door or not.",
+     {
+      "tone": "fond"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket) and Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting on the floor of a dark apartment with cans of beer, Daiki looking serious, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "You still call her number, don't you? Every night?",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "sora",
+     "...It's the only place her voice still exists.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a phone on a table at night, a red warning notification glowing on its screen, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every month, I paid her bill. Until the month my card expired... and I didn't notice.",
+     {
+      "tone": "regretful"
+     }
+    ],
+    [
+     "narrator",
+     "Somewhere in that month, someone took her number back... and gave it to a girl in room three-oh-two.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) walking away from a big hospital at dusk with his head down, alone, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Back at the hospital, they wouldn't tell me anything else. Patient privacy.",
+     {
+      "tone": "deflated"
+     }
+    ],
+    [
+     "narrator",
+     "I'd found her and lost her in the same morning.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket) with his mouth hanging open next to Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) at a wooden counter, inside a small cozy izakaya at night, a wooden counter, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "Wait, wait, wait. Natsu's heart? In the phone girl? Sora, that's either a miracle or a horror movie.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "sora",
+     "She knew, Daiki. From the very first call. And she never said a word.",
+     {
+      "tone": "hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket) resting a hand on Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie)'s shoulder at a wooden counter, thoughtful, inside a small cozy izakaya at night, a wooden counter, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "...Or she said everything. She answered, didn't she? Every single night.",
+     {
+      "tone": "thoughtful"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) lying on his bed at night holding his glowing phone above his face, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, at eleven-eleven, I didn't know who to call anymore.",
+     {
+      "tone": "lost"
+     }
+    ],
+    [
+     "narrator",
+     "Then my phone buzzed. A message from a number I didn't know.",
+     {
+      "tone": "alert"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a man's hand holding a glowing phone in the dark, a short message on the screen, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "'Riverside Park. The bench under the big cherry tree. Tomorrow at four. I'm sorry I ran away. Hina.'",
+     {
+      "tone": "reading, breathless"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) sitting nervously on a park bench holding a paper fan, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She was already there. Long black hair. A cardigan, in the middle of summer.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "And when she saw me, she put a hand over her chest. Like she was holding something in.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) with a nervous shy smile, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Hi, Sora. ...You're taller than your voice.",
+     {
+      "tone": "nervous, shy"
+     }
+    ],
+    [
+     "sora",
+     "You're... real.",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) and Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) sitting at opposite ends of a park bench, an awkward gap between them, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "You knew. When you answered, you knew whose heart you had.",
+     {
+      "tone": "hurt, quiet"
+     }
+    ],
+    [
+     "hinata",
+     "I'm not supposed to know who my donor was. Nobody is. That's the rule.",
+     {
+      "tone": "careful"
+     }
+    ],
+    [
+     "hinata",
+     "...But yes. I knew.",
+     {
+      "tone": "honest"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) looking down at her hands, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "How?",
+     {
+      "tone": "pressing"
+     }
+    ],
+    [
+     "hinata",
+     "I'll tell you. Just... not today. Today I only wanted to see your face. Is that okay?",
+     {
+      "tone": "pleading softly"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) looking at her, his face softening, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I should have demanded an answer. Instead, I said...",
+     {
+      "tone": "wry"
+     }
+    ],
+    [
+     "sora",
+     "...Okay.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) holding out a folded handwritten list to Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) on a park bench, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Also, I have a list. I've been sick my whole life. I've never ridden a bike. Never had shaved ice at a festival. Never seen fireworks up close.",
+     {
+      "tone": "shy, hopeful"
+     }
+    ],
+    [
+     "hinata",
+     "My doctor says I can do things now. But I'm scared to do them alone.",
+     {
+      "tone": "small voice"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) with a small real smile, in a riverside park in Tokyo, a wooden bench under a big cherry tree full of green summer leaves, afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Natsu would have dragged her by the hand to every single one.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "sora",
+     "Then let's start with the bike.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) wobbling on a bicycle on a park path, screaming and laughing, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) running behind her holding the back of the seat, summer afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Don't let go! Don't let go! ...Did you let go?!",
+     {
+      "tone": "screaming, laughing"
+     }
+    ],
+    [
+     "sora",
+     "Thirty seconds ago!",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) holding a cup of shaved ice and wincing with brain freeze, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) laughing next to her, at a Japanese summer night festival, food stalls and glowing paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Ow, ow, ow! Why does it hurt?! Nobody told me it hurts!",
+     {
+      "tone": "pained, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) laughing under glowing paper lanterns, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) watching her with a warm but troubled look, at a Japanese summer night festival, food stalls and glowing paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She laughed at everything like it was the first time. Because it was.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "And sometimes, just for a second... she laughed exactly like Natsu.",
+     {
+      "tone": "unsettled"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) excitedly holding up her glowing phone to Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie), at a Japanese summer night festival, food stalls and glowing paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Sora! Look! It's eleven-eleven! Make a wish!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) frozen, eyes wide, festival lights blurred behind him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "'Eleven-eleven. Make a wish.' Natsu's words. In Natsu's... no. In Hina's voice.",
+     {
+      "tone": "shaken"
+     }
+    ],
+    [
+     "sora",
+     "Where did you hear that?",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "hinata",
+     "Hear what? ...I just like that time.",
+     {
+      "tone": "confused, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) and Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) walking home in silence along a dark street, a gap between them, lanterns behind them, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I didn't make a wish. I just walked her home in silence.",
+     {
+      "tone": "regretful"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) slumped over a wooden counter next to Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket), inside a small cozy izakaya at night, a wooden counter, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "So. You like her.",
+     {
+      "tone": "knowing"
+     }
+    ],
+    [
+     "sora",
+     "I don't know who I like. When she laughs, I hear Natsu. When she says 'make a wish,' I see Natsu.",
+     {
+      "tone": "tormented"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Daiki (a 26-year-old stocky Japanese man with a buzz cut and a big friendly grin, wearing an orange bomber jacket) looking at Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) seriously at a wooden counter, inside a small cozy izakaya at night, a wooden counter, paper lanterns, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "daiki",
+     "Then figure it out fast. Before you hurt her. Or yourself.",
+     {
+      "tone": "serious, kind"
+     }
+    ]
+   ],
+   "refs": [
+    "daiki",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) and Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) sitting on the grass of a riverbank at sunset, Hina looking at him gently, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Sora. Do you want to hear it?",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "I knew what she meant. I'd wanted to ask since the day I found out.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a man's hand resting gently over a young woman's heart, her hand laid over his, a green cardigan, sunset light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Thump. Thump. Strong and steady.",
+     {
+      "tone": "hushed"
+     }
+    ],
+    [
+     "narrator",
+     "The heart I used to fall asleep listening to.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) crying with his eyes closed, sunset light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Natsu...",
+     {
+      "tone": "tearful whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) pulling back from Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) on a riverbank at sunset, hurt but gentle, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "...Is that who you're listening to? When you talk to me... who are you talking to, Sora?",
+     {
+      "tone": "hurt, quiet"
+     }
+    ],
+    [
+     "narrator",
+     "I didn't have an answer. And she saw that I didn't.",
+     {
+      "tone": "ashamed"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) walking away along a riverbank at dusk, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting alone on the grass behind her, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "I'm not her. I'm grateful to her every single day. But I'm not her.",
+     {
+      "tone": "tearful, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) standing hesitantly outside a tiny flower shop on a Tokyo side street in the morning, buckets of sunflowers by the door, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "There was one person I'd avoided for a whole year.",
+     {
+      "tone": "heavy"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) looking up coldly from arranging flowers at her counter, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "...Sora. You've got some nerve, coming here.",
+     {
+      "tone": "cold, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) bowing deeply in front of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) in a flower shop, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Mrs. Kanzaki. I found the person who has Natsu's heart.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "mom",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) in shock, a pair of flower scissors falling from her hand, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The scissors fell out of her hand.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "mom",
+     "...That's not allowed. They're not supposed to tell anyone.",
+     {
+      "tone": "shaken"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) turned away toward the shop window, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) standing behind her, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Her name is Hina. She wants to thank you. She's wanted to for a year.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "mom",
+     "No.",
+     {
+      "tone": "flat, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "mom",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) with tears in her eyes, jaw clenched, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "I don't want to meet the girl who's alive because my daughter isn't. I'm sorry. I can't.",
+     {
+      "tone": "bitter, cracking"
+     }
+    ],
+    [
+     "mom",
+     "And I can barely look at you either, Sora. You know why.",
+     {
+      "tone": "quiet, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) looking down at the floor in a flower shop, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Because she was running to me.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "mom",
+     "...Because she was running to you.",
+     {
+      "tone": "barely audible"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) alone at her counter holding a single sunflower and staring at it, the shop door closed, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I left. I didn't see what she did after the door closed.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "She took one sunflower out of the bucket, and held it for a very long time.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting on his bed in the dark staring at his phone, hesitating, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "A week passed. Hina didn't message me. Every night at eleven-eleven, I stared at her number.",
+     {
+      "tone": "lonely"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) answering a ringing phone in alarm, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then it rang. Not her. The hospital.",
+     {
+      "tone": "dread"
+     }
+    ],
+    [
+     "nurse",
+     "Aoki-san? This is Minami General. Mizuno-san has you as her emergency contact. She collapsed this evening.",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) running full speed through empty city streets at night under streetlights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Her emergency contact. Me. She'd written my name.",
+     {
+      "tone": "breathless"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) lying unconscious in an intensive care bed with an oxygen mask and monitors, pale, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) watching through a glass window, Nurse Maeda (a 40-year-old Japanese nurse with short black hair and a friendly round face, wearing a white nurse uniform) beside him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nurse",
+     "Her body is fighting the new heart. Rejection. The doctors are doing everything they can. The next two days matter.",
+     {
+      "tone": "grave"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "nurse",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting at an intensive care bedside at night holding Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown)'s hand with both of his, crying, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I held her hand all night. And for the first time, I wasn't thinking about whose heart it was.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "sora",
+     "Hina. You still haven't seen fireworks. It's on the list. You can't skip the list.",
+     {
+      "tone": "crying, pleading"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) in a dim hospital corridor at night with a phone at his ear, desperate, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then I did the only other thing I could think of.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "sora",
+     "Mrs. Kanzaki. It's Sora. Natsu's heart is in trouble. ...Please. Please come.",
+     {
+      "tone": "desperate"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) standing frozen in her dark closed flower shop at night, a phone in her hand, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She hung up without a word.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) sitting on the floor of a hospital corridor with his head on his knees, early dawn light, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I waited all night.",
+     {
+      "tone": "exhausted"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) running down a hospital corridor at dawn, still wearing her flower shop apron, clutching a bunch of sunflowers, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At six in the morning, I heard running footsteps. She was still wearing her flower shop apron.",
+     {
+      "tone": "hopeful"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) at an intensive care bedside slowly reaching out a trembling hand toward Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown), who is awake and weak with an oxygen tube, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "...May I?",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "narrator",
+     "Hina was awake. She nodded.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) crying with her hand resting over a young woman's heart, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "There you are. ...There you are, Natsu.",
+     {
+      "tone": "sobbing, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) weakly crying in a hospital bed with an oxygen tube, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Thank you. Thank you for letting her stay. I take care of her every day. I promise.",
+     {
+      "tone": "weak, tearful"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) pressing her forehead to Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown)'s hand at a hospital bedside, crying and smiling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Then you have to live. Do you hear me? Live, or I'll bury you under the hydrangeas.",
+     {
+      "tone": "crying, laughing"
+     }
+    ],
+    [
+     "narrator",
+     "It was the first time I'd heard her laugh since the funeral.",
+     {
+      "tone": "moved"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) touching Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie)'s arm in a hospital corridor in the morning, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Sora. I couldn't blame the truck, so I blamed you. That was cruel. I'm sorry.",
+     {
+      "tone": "heavy"
+     }
+    ],
+    [
+     "mom",
+     "She was running because she loved you. That's not a crime.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "sora",
+     "...Thank you.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "mom",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) sitting up in a hospital bed on a sunny morning eating a cup of jelly and smiling weakly, sunflowers in a vase by the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three days later, the rejection stopped. The heart stayed.",
+     {
+      "tone": "relieved"
+     }
+    ],
+    [
+     "narrator",
+     "Natsu's heart had decided to keep going.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) with a cardigan around her shoulders and Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) at the railing, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The night before she went home, Hina asked me to take her up to the roof.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "hinata",
+     "I promised I'd tell you how I knew.",
+     {
+      "tone": "quiet, serious"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) holding out a phone with both hands, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "This phone was never mine. A month before I first answered you, a package came to my room. No sender's name.",
+     {
+      "tone": "careful"
+     }
+    ],
+    [
+     "hinata",
+     "Inside was this phone. Natsu's phone. And a note: 'Answer it at eleven-eleven.'",
+     {
+      "tone": "mysterious"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) stunned, city lights behind him, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sora",
+     "Natsu's phone? It disappeared the night she died. Somebody... sent it to you?",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "hinata",
+     "And there was one more thing on it. A voice memo. I've listened to it every night since.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a phone screen glowing in a young woman's hands at night, an audio recording on the screen, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "It was never for me, Sora. It's for you.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) holding the phone to his ear, eyes wide, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "Hi! Um... whoever gets my heart! It's Natsu. This is weird. Sora says it's weird. Sora's always right about weird things.",
+     {
+      "tone": "bright, nervous laugh"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) sitting on a bed recording a message on her phone and smiling, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "If you're hearing this, something happened to me. Sorry! And there's probably a boy who keeps calling my phone. He's stubborn like that.",
+     {
+      "tone": "soft laugh"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) smiling gently with tears in her eyes, holding her phone close, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "Please take care of him. Make him eat real food. And make him wish at eleven-eleven. He pretends he doesn't, but he does.",
+     {
+      "tone": "tender"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Natsu (a cheerful 23-year-old Japanese woman with shoulder-length light brown hair, a small orange flower hair clip, big bright brown eyes and a wide smile, wearing a yellow cardigan over a white T-shirt) smiling through tears, warm lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "natsu",
+     "And Sora... if you're listening. It's okay. Make a new wish. I already used mine on you.",
+     {
+      "tone": "tender, tearful"
+     }
+    ]
+   ],
+   "refs": [
+    "natsu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) breaking down in tears, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I broke. Right there on the roof. A whole year of tears at once.",
+     {
+      "tone": "raw"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) holding Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) in her arms as they both cry, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "I didn't answer because I have her heart, Sora. I answered because I heard you crying every night. And I couldn't stand it.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) and Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) side by side looking down at a glowing phone together, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "...Sora. It's eleven-eleven.",
+     {
+      "tone": "tearful smile"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) and Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a light blue hospital gown) with their eyes closed making a wish together under the stars, on the rooftop of a hospital at night, city lights below, a starry sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "For the first time in a year... I made a wish.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "I won't tell you what it was. It's a secret. That's the rule.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) shaking her head firmly behind her flower shop counter, Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) across from her, inside a tiny flower shop on a Tokyo side street, buckets of colorful flowers and sunflowers everywhere, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Later, I asked Mrs. Kanzaki if she'd sent the phone. She swore she hadn't. She'd searched for it for a year.",
+     {
+      "tone": "puzzled"
+     }
+    ]
+   ],
+   "refs": [
+    "mom",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nurse Maeda (a 40-year-old Japanese nurse with short black hair and a friendly round face, wearing a white nurse uniform) at a nurses' station shaking her head and holding up her hands, in a bright quiet hospital corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The hospital swore they never break the rules. Never.",
+     {
+      "tone": "doubtful"
+     }
+    ]
+   ],
+   "refs": [
+    "nurse"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "an unmarked brown cardboard package on a hospital bedside table at night, a Tanabata paper wish strip tied to it with string, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Natsu's phone vanished on the night she died. A year later, it turned up in a package... in the room of the girl with her heart.",
+     {
+      "tone": "mysterious"
+     }
+    ],
+    [
+     "narrator",
+     "So who sent it? ...That's another story.",
+     {
+      "tone": "hushed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) and Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) tying paper wish strips onto a tall bamboo branch at a Tanabata festival in the evening, smiling, colorful streamers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "On Tanabata, one year after Natsu left, Hina and I hung two wishes on the bamboo.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mrs. Kanzaki (a 52-year-old Japanese woman with short brown hair, a tired stern face, wearing a green flower shop apron over a beige sweater) at a small flower stall at a summer festival holding out two sunflowers with a small smile, evening, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Mrs. Kanzaki gave us sunflowers. 'Natsu's favorite,' she said. Like we didn't know.",
+     {
+      "tone": "fond, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) and Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) watching big fireworks over a river at night, their faces lit up, Hina amazed, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Fireworks. Up close. The last thing on my list.",
+     {
+      "tone": "awed"
+     }
+    ],
+    [
+     "sora",
+     "Then we'll need a new list.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata",
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) lying on his bed at night smiling with a phone at his ear, inside a small dark Tokyo studio apartment at night, a bed by the window, city lights outside, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I still call someone every night at eleven-eleven.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "But now, someone answers. And she always says the same thing.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hina (a 23-year-old Japanese woman with long straight black hair, pale skin, gentle dark eyes, a soft shy smile and a slender build, wearing a pale green cardigan over a white dress) lying on her bed at night smiling into her phone, soft lamp light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinata",
+     "Make a wish, Sora.",
+     {
+      "tone": "warm, sleepy"
+     }
+    ]
+   ],
+   "refs": [
+    "hinata"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sora (a 26-year-old Japanese man with messy black hair, tired dark eyes and light stubble, wearing a gray hoodie) looking at the viewer with a gentle smile, city lights at night behind him, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "If you could call one person you've lost... just once... what would you say?",
+     {
+      "tone": "intimate, direct"
+     }
+    ],
+    [
+     "narrator",
+     "Tell me in the comments.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "sora"
+   ],
+   "pos": {
+    "narrator": "b"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) sobbing with big tears, clutching a tissue, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Waaah! The voice memo! Natsu, you were the best girlfriend in the whole world!",
+     {
+      "tone": "sobbing, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a determined wink, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "So, did you make it without tears? Comment SURVIVED, or the moment you broke! And if you want to know who sent Hina that phone, comment ELEVEN for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}
