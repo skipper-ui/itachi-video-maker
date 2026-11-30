@@ -285,7 +285,7 @@ scenes = [
     S("{IZUMI_COAT} sinking to her knees in the snow in front of the shrine, crying, {YUTO_COAT} kneeling to hold her, "
       "{SHRINE}",
       L("izumi", "I didn't want you to know. I didn't want you to carry this.", "sobbing")),
-    S("close-up of {YUTO_COAT} holding Izumi's shoulders in the snow, gentle but desperate, {SHRINE}",
+    S("{YUTO_COAT} holding the shoulders of {IZUMI_COAT} in the snow, both seen from the side facing each other, his face gentle but desperate, her eyes full of tears, {SHRINE}",
       L("yuto", "Tell me. Please. Everything.", "soft, urgent")),
 
     # ---- Her first December 24th ----
@@ -296,8 +296,8 @@ scenes = [
       L("izumi", "At three-twelve a.m., an old heater on the first floor caught fire. Your building.", "hollow")),
     S("{YUTO_PJ} carrying a coughing {MOMO} out through thick smoke, then turning back toward the flames, {FIRE}",
       L("izumi", "You carried Momo out. Then you heard her mother's cat... and you went back in.", "breaking")),
-    S("{IZUMI_COAT} in pajamas under a coat, standing in the snow in front of the burning building, screaming, held back "
-      "by a firefighter, {FIRE}",
+    S("{IZUMI_COAT} in pajamas under a coat, standing in the snow in front of the burning building, sobbing and screaming in horror, face twisted "
+      "with grief, tears streaming, held back by a firefighter, {FIRE}",
       L("izumi", "You never came out.", "devastated whisper")),
     S("{IZUMI_COAT} kneeling alone in front of the tiny snowy shrine at dawn, sobbing, holding the red charm, {SHRINE}",
       L("izumi", "I found this shrine the next morning. The old lady gave me the charm. I wished for that day back.", "shaking"),
@@ -327,7 +327,7 @@ scenes = [
     # ---- The choice ----
     S("{YUTO_COAT} gently taking the glowing charm from {IZUMI_COAT}'s hands in the snowy shrine, {SHRINE}",
       L("yuto", "Izumi. A day that never ends isn't a life. It's a beautiful cage.", "gentle, firm")),
-    S("close-up of {YUTO_COAT} looking into Izumi's eyes, determined, snow in his hair, {SHRINE}",
+    S("only one person: close-up of {YUTO_COAT} looking straight ahead with determined eyes, snow in his hair, {SHRINE}",
       L("yuto", "You spent three hundred and fifty-nine days fighting tomorrow alone.", "soft"),
       L("yuto", "This time, let's fight it together.", "determined")),
     S("close-up of {IZUMI_COAT} shaking her head, terrified, {SHRINE}",
@@ -351,10 +351,10 @@ scenes = [
     S("{YUTO_COAT} and {IZUMI_COAT} sitting close on a bench in the snow outside an old wooden apartment building at "
       "two in the morning, sharing a blanket, holding hands, a dim street lamp",
       (N, "Two a.m. We sat in the snow and waited. She wouldn't let go of my hand.", "quiet, tense")),
-    S("close-up of {IZUMI_COAT} under a blanket in the snow, smiling softly at Yuto with tired, loving eyes, a street lamp",
+    S("only one person: close-up of {IZUMI_COAT} wrapped in a blanket in the snow at night, smiling softly with tired, loving eyes, a street lamp",
       L("izumi", "Do you know what you say every time you burn your tongue on hot cocoa? 'Worth it.' Every time.", "soft, fond"),
       L("izumi", "Three hundred and fifty-nine days, and I never got tired of you.", "tender")),
-    S("close-up of {YUTO_COAT} in the snow at night, looking at Izumi with wet eyes behind his glasses, a street lamp",
+    S("only one person: close-up of {YUTO_COAT} in the snow at night, wet eyes behind his glasses, a soft smile, a street lamp",
       L("yuto", "Then let's find out if I get tired of you. In fifty years. Deal?", "trying to smile, emotional"),
       L("izumi", "...Deal.", "teary laugh")),
     S("close-up of a wall clock in a dark room showing twelve minutes past three, a faint orange glow under a door",
@@ -362,7 +362,7 @@ scenes = [
     S("an old two-story wooden apartment building catching fire at night, flames rising from the first floor, {FIRE}",
       (N, "The fire started. Exactly like she said. Even after we'd unplugged the heater, something else caught. Tomorrow wanted me.", "grim")),
     S("{YUTO_COAT} wrapping a wet towel around his face and running into the smoking building, {IZUMI_COAT} shouting "
-      "behind him, {FIRE}",
+      "behind him with a terrified face, {FIRE}",
       L("izumi", "Yuto! Third door! Under the bed!", "shouting, terrified")),
     S("{YUTO_COAT} crawling through a smoky dark apartment, finding {MOMO} hiding under a bed, clutching a stuffed bear",
       L("momo", "Yuto-nii! It's hot! I'm scared!", "crying little girl"),
@@ -371,7 +371,7 @@ scenes = [
       (N, "Three-twenty. The stairs went down. Right on schedule.", "tense")),
     S("{YUTO_COAT} holding {MOMO} at a smoky back window, struggling with a stuck latch, flames behind them",
       (N, "The back window. The latch wouldn't move.", "desperate")),
-    S("{IZUMI_COAT} standing in the snow below the back window of the burning building, screaming upward, {FIRE}",
+    S("outdoors at night, {IZUMI_COAT} standing in the snow and looking up at a smoking second-floor window of the burning building, terrified, screaming, {FIRE}",
       L("izumi", "Hit it twice, Yuto! TWICE!", "screaming")),
     S("close-up of a hand slamming a window latch with a fist, the window bursting open, smoke pouring out",
       (N, "Once. Twice. It opened.", "breathless")),
