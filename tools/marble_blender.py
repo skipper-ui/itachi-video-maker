@@ -30,7 +30,7 @@ import marble_studio as S  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 U = 0.01  # Blender units per world pixel
-RES_PCT = 67  # render at 724x1286, scaled up to 1080x1920 when finishing
+RES_PCT = 100  # full 1080x1920, no upscaling
 
 
 def bv(p):
@@ -90,10 +90,11 @@ def build(pl, samples):
     sc.cycles.device = "CPU"
     sc.cycles.samples = samples
     sc.cycles.use_denoising = True
-    sc.cycles.max_bounces = 4
-    sc.cycles.diffuse_bounces = 2
-    sc.cycles.glossy_bounces = 2
-    sc.cycles.transmission_bounces = 4
+    sc.cycles.max_bounces = 8
+    sc.cycles.diffuse_bounces = 3
+    sc.cycles.glossy_bounces = 4
+    sc.cycles.transmission_bounces = 8
+    sc.cycles.adaptive_threshold = 0.01
     sc.cycles.caustics_reflective = False
     sc.cycles.caustics_refractive = False
     sc.render.resolution_x, sc.render.resolution_y = W, H
@@ -104,7 +105,7 @@ def build(pl, samples):
     sc.render.use_motion_blur = True
     sc.render.motion_blur_shutter = 0.5
     sc.render.image_settings.file_format = "JPEG"
-    sc.render.image_settings.quality = 93
+    sc.render.image_settings.quality = 97
     sc.view_settings.view_transform = "AgX"
     sc.view_settings.look = "AgX - Medium High Contrast"
 
@@ -395,7 +396,7 @@ def main():
     ap.add_argument("spec")
     ap.add_argument("out")
     ap.add_argument("--frames", default="")
-    ap.add_argument("--samples", type=int, default=28)
+    ap.add_argument("--samples", type=int, default=64)
     ap.add_argument("--finish", action="store_true")
     args = ap.parse_args()
     spec = json.loads(Path(args.spec).read_text())
