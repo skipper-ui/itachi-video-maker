@@ -124,6 +124,12 @@ her."
 she finds the ring box in his drawer, dated twelve years ago, and a photo of a snowy bakery window.
 **Episode 2 door:** the grandfather knew all along, and has his own reason for wanting her in the family.
 
+**Spicy version (asked for; kept for later, draft script in projects/manga/yakusoku/build.py, not yet approved):**
+"I Paid a Stranger to Be My Fake Fiancée... She Was Sent to Betray Me". Cold open: at the grandfather's 80th
+birthday Ayame takes the mic and exposes the fake engagement in front of 300 guests. Twists: the 2 a.m. hum was bait
+(cousin Seiji put her on his floor); Riku finds out and turns her into a double agent; at the party she goes
+off-script: the real traitor is his secretary of ten years, Onoda; she recognized Riku's scar the very first night.
+
 ## 6. TEGAMI: "For 7 Years I Hid a Letter in Every Book She Borrowed... Today She Came to My Book Signing"
 *Slow-burn, sweet tearjerker.*
 
@@ -181,3 +187,33 @@ scar on her wrist: the girl he carried out of a collapsed school ten years ago, 
 *Fun time-loop romance with a tearjerker turn.* **First minute:** Yuto finally confesses to Izumi, she says "I love
 you too"... and he wakes up on the same morning. Again. Forty-two times. **Twist:** the loop protects her: on the
 real day after, she was in an accident, and his wish keeps rewinding it. To save her, he must let her not love him.
+
+---
+
+# Male lead, spicy: betrayals and twists (asked for after MAWARU)
+
+The channel owner's rule from now on: **every video has a male main lead**, and love stories should be spicy (twists,
+betrayal, jealousy), kept YouTube-safe (nothing explicit).
+
+## 14. FUTAGO (chosen, in progress: projects/manga/futago/): "My Twin Brother Stole My Fiancée and My Name... So I Became Him"
+Cold open: he stands at the altar as his twin Rei; the bride walking toward him helped push him off a cliff... and
+at the altar she whispers "Or should I call you Shion?" Twists: Kaede drugged his wine (Rei told her it was only to
+forge his signature); Rei falls from the same cliff when Shion comes back; "K" in Rei's phone isn't Kaede but their
+stepmother Kyoko, the mastermind. Episode 2 door: Rei is alive, with no memory.
+
+## 15. SUPAI (kept for later): "My Rival Forced Me to Marry His Daughter... She Was Sent to Steal Everything"
+Wedding night: a hidden camera in the bridal suite and a text on her phone, "Get his master key by the end of the
+month." He feeds her fake secrets; they fall for each other for real; her father plans to make her take the fall; at
+the merger signing she betrays her own father, and the one who planted the camera was his own mother.
+Episode 2 door: what his mother was really after.
+
+## 16. KIOKU: "I Faked Amnesia After My Accident... and Learned Who Really Wanted Me Dead"
+He wakes in hospital and hears his fiancée on the phone: "He survived. Next time, do it properly." He pretends to
+remember nothing. The fiancée shows her true face; a quiet night nurse is the only one kind to him; his brakes were
+cut by his younger brother, who is with the fiancée. Twist: the nurse knew he was faking from day one; she's an
+undercover detective. Episode 2 door: why she was really assigned to him.
+
+## 17. HANAYOME: "My Fiancée Left Me at the Altar for My Boss... 3 Years Later They Begged Me for a Job"
+She walks out mid-ceremony into his boss's car. Three years later both bow before his desk. Twists: the boss framed
+him for embezzlement; the assistant who stood by him is the boss's estranged daughter, with the evidence; the bride
+was blackmailed into leaving. Episode 2 door: who sent the blackmail.

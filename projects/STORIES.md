@@ -12,7 +12,10 @@ Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, 
 ---
 
 ## Up next
-- Pick the next pitch from projects/manga/PITCHES.md.
+- **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
+  jealousy (YouTube-safe, nothing explicit).
+- In progress: FUTAGO (PITCHES.md #14). Kept for later: YAKUSOKU spicy version (draft script in
+  projects/manga/yakusoku/build.py) and SUPAI (#15).
 
 ## MAWARU, episode 1 (manga dub, love story, male lead, cold open with no challenge intro)
 `projects/manga/mawaru/`, art and voices in `output/manga/mawaru/` (refs/ holds the portraits).
