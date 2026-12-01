@@ -227,7 +227,8 @@ scenes = [
     S("{RIN} asleep on a chair on the left of a hospital bed and {TSUBAKI} asleep on a chair on the right, both with "
       "their arms crossed, while {MINATO_PJ} sits up in the bed between them, staring, {HOSP}",
       L("minato", "Why are the two scariest girls in the city asleep next to my bed?!", "thinking, panicking")),
-    S("{RIN} and {TSUBAKI} waking up at the same moment and leaning toward {MINATO_PJ}, {HOSP}",
+    S("exactly three people: {RIN} on the left of the bed and {TSUBAKI} on the right of the bed, both waking up at the "
+      "same moment and leaning toward {MINATO_PJ} in the middle, {HOSP}",
       L("rin", "You're awake.", "relieved, quiet"),
       L("tsubaki", "You're awake!", "loud, relieved")),
     S("only one person: {KOHARU} shyly holding up a crayon drawing of a boy in a superhero cape, {HOSP}",
@@ -265,7 +266,7 @@ scenes = [
     S("{TSUBAKI} running around the corner and freezing at the sight of {RIN}, {APT}",
       L("tsubaki", "Kurosawa?! Mornings are MY shift!", "outraged"),
       L("rin", "Since when?", "cold")),
-    S("{RIN} and {TSUBAKI} each pulling one strap of the same backpack in a tug of war while {MINATO_HURT} watches "
+    S("exactly three people: {RIN} and {TSUBAKI} each pulling one strap of the same backpack in a tug of war while {MINATO_HURT} watches "
       "helplessly, {APT}",
       L("minato", "Please don't rip my only bag.", "tired, pleading")),
     S("{MINATO_HURT} walking through the campus gate between {RIN} and {TSUBAKI}, other students backing away in "
@@ -280,8 +281,9 @@ scenes = [
       L("tsubaki", "It's FINE! Curry is supposed to be smoky!", "coughing, defensive")),
     S("only one person: {RIN} in an apron neatly arranging a beautiful lunch box, calm, {KITCHEN}",
       L("rin", "Rice, grilled salmon, rolled omelet. Balanced. Correct.", "calm, smug")),
-    S("{MINATO_HOME} sitting at a low table with a plate of very dark curry and a perfect lunch box in front of him, "
-      "while {RIN} and {TSUBAKI} watch him intensely from across the table, {ROOM}",
+    S("exactly three people: {MINATO_HOME} sitting at a low table with a plate of very dark curry and a perfect lunch box "
+      "in front of him, {RIN} kneeling on the left and {TSUBAKI} kneeling on the right, both watching him intensely, "
+      "{ROOM}",
       L("rin", "Choose.", "intense"),
       L("tsubaki", "Eat mine first!", "intense")),
     S("only one person: {MINATO_HOME} tasting a spoonful of dark curry, his eyes widening in surprise, {ROOM}",
@@ -291,10 +293,11 @@ scenes = [
     S("only one person: {MINATO_HOME} biting a piece of rolled omelet with chopsticks in his left hand, a confused "
       "face, {ROOM}",
       L("minato", "And this omelet is... very salty. Like, ocean salty.", "careful, polite")),
-    S("only one person: close-up of {RIN} frozen, her cool face cracking, her ears turning red, {ROOM}",
+    S("only one person: close-up of {RIN} frozen, her cool face cracking into embarrassment, a soft pink blush, a comic sweat drop, clean face, {ROOM}",
       L("rin", "...The jar said sugar.", "quiet, mortified"),
       L("tsubaki", "PFFT! Miss Perfect can't cook!", "laughing loud")),
-    S("{RIN} and {TSUBAKI} each holding out a spoon toward {MINATO_HOME} at the same time, {ROOM}",
+    S("exactly three people: {RIN} on the left and {TSUBAKI} on the right, each holding out a spoon toward "
+      "{MINATO_HOME} in the middle at the same time, {ROOM}",
       L("tsubaki", "Say aah!", "sing-song"),
       L("rin", "He can only use his left hand. Say aah.", "flat, competitive")),
     S("only one person: {MINATO_HOME} red-faced with two spoons in front of his face, a comic sweat drop, {ROOM}",
@@ -311,7 +314,7 @@ scenes = [
       L("tsubaki", "Are NOT!", "sharp")),
 
     # ---- Night talks ----
-    S("only one person: {TSUBAKI} sitting alone on the stairs, hugging her knees, her eyes wet, {STAIRS}",
+    S("only one person: {TSUBAKI} sitting alone on the stairs, hugging her knees, a sad guilty face looking down, tears in her eyes, no smile, {STAIRS}",
       L("tsubaki", "It's my fault you got hurt. If I hadn't called that fight...", "shaky, guilty")),
     S("{MINATO_HOME} sitting down next to {TSUBAKI} on the stairs with a soft smile, {STAIRS}",
       L("minato", "Koharu's fine. If I had to choose again, I'd jump again.", "gentle")),
