@@ -196,7 +196,7 @@ real day after, she was in an accident, and his wish keeps rewinding it. To save
 The channel owner's rule from now on: **every video has a male main lead**, and love stories should be spicy (twists,
 betrayal, jealousy), kept YouTube-safe (nothing explicit).
 
-## 14. FUTAGO (chosen, in progress: projects/manga/futago/): "My Twin Brother Stole My Fiancée and My Name... So I Became Him"
+## 14. FUTAGO (DONE: projects/manga/futago/): "My Twin Brother Stole My Fiancée and My Name... So I Became Him"
 Cold open: he stands at the altar as his twin Rei; the bride walking toward him helped push him off a cliff... and
 at the altar she whispers "Or should I call you Shion?" Twists: Kaede drugged his wine (Rei told her it was only to
 forge his signature); Rei falls from the same cliff when Shion comes back; "K" in Rei's phone isn't Kaede but their

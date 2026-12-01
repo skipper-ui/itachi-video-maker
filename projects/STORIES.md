@@ -7,7 +7,8 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo.
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu,
+and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 
 ---
 
@@ -15,8 +16,33 @@ Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, 
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
-- In progress: FUTAGO (PITCHES.md #14). Kept for later: YAKUSOKU spicy version (draft script in
-  projects/manga/yakusoku/build.py) and SUPAI (#15).
+- Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
+
+## FUTAGO, episode 1 (manga dub, betrayal/revenge, male lead, ~11 min, narration only on 3 time cards)
+`projects/manga/futago/`, art and voices in `output/manga/futago/` (refs/ holds the portraits; Rei uses Shion's).
+Title: "My Twin Brother Stole My Fiancée and My Name... So I Became Him"
+
+- **Story:** Cold open: Shion Mikami (29) at the altar, wearing his twin Rei's earring and side part, marrying Kaede;
+  she whispers "...Or should I call you Shion?" Three months earlier, on their engagement night at the family's
+  cliff-top villa in a storm, Kaede poured a sleeping pill into his wine (Rei told her it was only so he could put
+  Shion's seal on a share transfer, and showed her fake photos of Shion with other women); Rei pushed him off the
+  cliff. Old fisherman Tetsu pulled him from the sea. Shion went back to the villa; Rei attacked him, the old railing
+  broke and Rei fell (Tetsu saw it: self-defense). Shion took Rei's phone and became Rei. Stepmother Kyoko (raised the
+  twins since they were nine) notices small things (no sugar in his tea). Kaede notices more (he says please to
+  waiters, writes left-handed) and confesses to "Rei" in tears. Messages from "K" keep coming. At the wedding Kyoko
+  objects ("That man is Shion! He murdered his brother!"); Shion texts K and Kyoko's purple handbag buzzes; Kaede
+  plays Rei's voice memo of Kyoko planning the cliff (Rei's "insurance"). Kyoko arrested. Court: self-defense for
+  Shion, suspended sentence for Kaede. On the cliff at sunset Shion drops Rei's earring into the sea and proposes
+  ("Left hand it is").
+- **Ended on (episode 2 door):** a little fishing-town hospital: a man wrapped in bandages, an earring hole in his
+  left ear, whispers "...Shion." Rei may be alive.
+- **Keyword:** FUTAGO. Promo: `promo.py`; thumbnail: `thumbnail.py`; description: `description.md`; chapter times:
+  `chapters.py`; readable script: `SCRIPT.md` (made by tools/script_md.py).
+- **Cast and voices (ElevenLabs v3):** Shion, Rei and the 3 narration cards: Chris; Kaede: Lily; Kyoko: Alice;
+  Tetsu: Bill; officiant: Daniel; officer: Roger; guest: Will; guest2/nurse: Laura. Character keys in build.py:
+  SHION (navy suit), SHION_HURT, SHION_COAT (long black coat), SHION_ASREI / REI (burgundy suit, side part, silver stud
+  in left ear), SHION_TUX, SHION_CASUAL, REI_BLACK, REI_RAIN, KAEDE (black dress; blunt bangs, amber eyes),
+  KAEDE_CASUAL (cream sweater), KAEDE_BRIDE, KYOKO (lavender kimono, silver-streaked bun, pearls), TETSU, HOST.
 
 ## MAWARU, episode 1 (manga dub, love story, male lead, cold open with no challenge intro)
 `projects/manga/mawaru/`, art and voices in `output/manga/mawaru/` (refs/ holds the portraits).
