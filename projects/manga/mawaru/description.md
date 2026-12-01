@@ -14,7 +14,18 @@ Want Part 2, the person who has been stuck in the same day for fifty years? Comm
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-{CHAPTERS}
+0:00 The 42nd 'I love you'
+1:18 December 24th, loop 1
+3:22 Living the same day
+6:16 Her notebook: 359
+7:20 The red charm
+7:55 Her first December 24th
+9:42 Let's fight it together
+10:25 3:12 a.m.
+12:20 December 25th
+13:26 Fifty years
+14:06 Next Christmas
+14:43 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
