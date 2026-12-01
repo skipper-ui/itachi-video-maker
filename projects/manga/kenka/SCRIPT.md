@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-130 panels. Cold open on the rooftop confession, then two weeks earlier.
+132 panels. Cold open on the rooftop confession, then two weeks earlier.
 
 
 ## Cold open: the rooftop
@@ -101,6 +101,9 @@
 - **RIN:** My gang's fight. My responsibility.
 - **TSUBAKI:** It was my gang's fight too, genius!
 
+- **TSUBAKI:** Besides, a patient needs a soft, cuddly nurse. Sorry, Kurosawa. You're more of an ironing board.
+- **RIN:** ...I will end you.
+
 - **MINATO:** *(thinking)* Nobody asked me.
 
 - **RIN:** Apple. Cut into rabbits. Eat.
@@ -119,11 +122,11 @@
 
 - **MINATO:** Please don't rip my only bag.
 
-- **TAICHI:** Minato... why are the Black Lily and the Red Fang walking you to school?!
+- **TAICHI:** Minato... why are the Black Lily and the Red Fang walking you to campus?!
 
 - **TAICHI:** I'm writing my will.
 
-- **MINATO:** *(thinking)* Overnight, I became the most feared boy in school. I did nothing.
+- **MINATO:** *(thinking)* Overnight, I became the most feared guy on campus. I did nothing.
 
 - **TSUBAKI:** It's FINE! Curry is supposed to be smoky!
 
@@ -173,9 +176,9 @@
 - **MINATO:** *(thinking)* Tsubaki's bag has the other half.
 
 
-## Six years ago
+## Eight years ago
 
-- *Six years ago.*
+- *Eight years ago.*
 - **TSUBAKI:** Rin-chan! Let's both become champions! Promise!
 
 - **RIN:** Promise. Best friends forever, Tsubaki.
@@ -203,15 +206,18 @@
 - **TSUBAKI:** ...Little Nagisa from the dojo. She said you asked her to.
 - **RIN:** She told me the same thing.
 
-- **RIN:** Nagisa has been my vice-captain for six years. She'd never... There has to be a mistake.
+- **RIN:** Nagisa has been my vice-captain for eight years. She'd never... There has to be a mistake.
 
-- **MINATO:** *(thinking)* The hand on the bridge had a navy sleeve. Rin's uniform. And something flashed in the sun... like glasses.
+- **MINATO:** *(thinking)* The hand on the bridge had a black sleeve. The Lilies' jackets. And something flashed in the sun... like glasses.
 
 
 ## The festival
 
 - **TSUBAKI:** Don't get the wrong idea! You need a bodyguard!
 - **RIN:** Two bodyguards. Obviously.
+
+- **TSUBAKI:** Admit it, Kurosawa. Some of us just fill out a yukata better.
+- **RIN:** Yukata are designed for a slim figure. Look it up.
 
 - **MINATO:** *(thinking)* ...Wow.
 
@@ -261,9 +267,9 @@
 
 - **NAGISA:** That brick was supposed to start a real war. The Lilies and the Fangs destroy each other, and Gouda-san takes the riverbank. Then YOU got in the way.
 
-- **MINATO:** And the letters six years ago?
+- **MINATO:** And the letters eight years ago?
 
-- **NAGISA:** Rin-senpai only ever looked at Tsubaki. So I made Tsubaki go away. Six years, I was the only one beside her. And now she looks at YOU!
+- **NAGISA:** Rin-senpai only ever looked at Tsubaki. So I made Tsubaki go away. Eight years, I was the only one beside her. And now she looks at YOU!
 
 - **GOUDA:** Enough talk. Break his other arm and send both of them a photo.
 
@@ -273,7 +279,7 @@
 
 - **NAGISA:** H-how?! I took your phone!
 
-- **TSUBAKI:** He texted me before he left. 'If I'm not back by eight, bring Rin.' So I called her. First time in six years.
+- **TSUBAKI:** He texted me before he left. 'If I'm not back by eight, bring Rin.' So I called her. First time in eight years.
 
 - **RIN:** I heard everything, Nagisa. The brick. The letters. All of it.
 
@@ -298,7 +304,7 @@
 - *One month later.*
 - **FANG:** So the Lilies and the Fangs are allies now? Weird.
 
-- **TSUBAKI:** Six years late. But it still fits.
+- **TSUBAKI:** Eight years late. But it still fits.
 - **RIN:** It always did.
 
 - **MINATO:** And my cast is off! I'm free!
@@ -325,9 +331,9 @@
 
 ## Episode 2 door
 
-- **TEACHER:** Everyone, we have a transfer student.
+- **TEACHER:** Everyone, a new transfer student is joining this seminar.
 
-- **HOTARU:** Hotaru Shirasagi. I heard there's a boy here who made the Black Lily and the Red Fang fall in love.
+- **HOTARU:** Hotaru Shirasagi. I heard there's a guy here who made the Black Lily and the Red Fang fall in love.
 
 - **HOTARU:** You. You're mine now.
 
