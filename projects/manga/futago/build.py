@@ -378,7 +378,7 @@ scenes = [
     S("an elegant purple handbag on a chapel pew buzzing loudly, glowing light inside it, guests staring at it",
       L("guest", "Whose bag is that?", "whisper"),
       L("guest2", "It's... Mrs. Mikami's!", "shocked whisper")),
-    S("only one person: {KYOKO} frozen, her face draining of color, clutching her pearl necklace, {CHAPEL}",
+    S("only one person: {KYOKO} frozen in shock, her face pale, eyes wide with fear and mouth open, not smiling, clutching her pearl necklace, {CHAPEL}",
       L("shion", "'Handle her before the wedding. Like you handled your brother.' That was you, Mother.", "cold, hurt")),
     S("only one person: {KYOKO} lifting her chin defiantly, {CHAPEL}",
       L("kyoko", "A text message proves nothing.", "icy")),
