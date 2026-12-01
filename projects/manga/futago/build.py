@@ -138,7 +138,7 @@ scenes = [
       (N, "Three months earlier.", "hushed")),
 
     # ---- The night I died ----
-    S("{SHION}, {KAEDE} and {REI} at a candlelit dinner table, wine glasses, {DINNER}",
+    S("exactly three people, two men and one woman, at a candlelit dinner table: {SHION} on the left, {KAEDE} in the middle and {REI} on the right, wine glasses, {DINNER}",
       L("kaede", "A storm on our engagement night. How romantic.", "dry, smiling"),
       L("shion", "Our family villa, the best wine, and you. I'll take the storm.", "warm")),
     S("only one person: {REI} standing and raising a wine glass with a mocking grin, {DINNER}",
@@ -392,7 +392,7 @@ scenes = [
       L("kaede", "I searched Rei's study for a month. He kept voice memos of everything. His 'insurance', he called it.", "steady, fierce")),
     S("a small digital voice recorder held up high in a woman's hand, the whole chapel silent",
       L("kyoko", "The cliff, Rei. Make it look like he was drunk. Then the company is ours.", "recording, cold, cruel")),
-    S("guests staring in horror at {KYOKO}, who steps backward, {CHAPEL}",
+    S("{KYOKO} backing away with a frightened pale face, the wedding guests on both sides turned toward her, staring in shock with wide eyes and open mouths, {CHAPEL}",
       L("guest", "That's Mrs. Mikami's voice!", "horrified")),
     S("only one person: {KYOKO} screaming with a twisted face, {CHAPEL}",
       L("kyoko", "I gave twenty years to that family! And your father left everything to you!", "screaming, unhinged"),
@@ -439,7 +439,7 @@ scenes = [
       (N, "Far down the coast, in a little fishing-town hospital...", "mysterious")),
     S("close-up of a bandaged man's eye opening in the moonlight, a small silver earring hole in his left ear",
       L("nurse", "Doctor! The man from the sea, the one with no name... he's awake!", "urgent")),
-    S("close-up of a bandaged man's lips whispering, moonlight",
+    S("extreme close-up of the lower half of a man's face, white bandages wrapped around his cheeks and jaw, his bare uncovered lips parted as he whispers, moonlight on his skin, dark hospital room",
       L("rei", "...Shion.", "weak, rasping whisper")),
 
     # ---- Ending ----
