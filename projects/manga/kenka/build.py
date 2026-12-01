@@ -381,7 +381,7 @@ scenes = [
       "{FESTIVAL}",
       L("tsubaki", "Five goldfish! Beat that!", "competitive"),
       L("rin", "Six.", "calm, smug")),
-    S("{MINATO_YUKATA} aiming a cork gun at a shooting gallery stall with his left hand, while {RIN_YUKATA} and "
+    S("exactly three people: {MINATO_YUKATA} aiming a cork gun at a shooting gallery stall with his left hand, while {RIN_YUKATA} and "
       "{TSUBAKI_YUKATA} cheer behind him, {FESTIVAL}",
       L("rin", "Left hand. Steady. Breathe out.", "coaching"),
       L("tsubaki", "Just SHOOT it!", "impatient")),
@@ -428,7 +428,7 @@ scenes = [
     S("only one person: {NAGISA} stepping into the moonlight with a sweet smile, holding up a phone, {WAREHOUSE}",
       L("nagisa", "Sorry, Minato-kun. Rin-senpai's phone is so easy to borrow.", "sweet, eerie")),
     S("only one person: {MINATO_HOME} looking straight ahead calmly, {WAREHOUSE}",
-      L("minato", "Round glasses. A navy sleeve. It was you on the bridge.", "calm, cold")),
+      L("minato", "Round glasses. A black sleeve. It was you on the bridge.", "calm, cold")),
     S("only one person: close-up of {NAGISA} with a cracked smile and wide eyes behind her glasses, {WAREHOUSE}",
       L("nagisa", "That brick was supposed to start a real war. The Lilies and the Fangs destroy each other, and "
         "Gouda-san takes the riverbank. Then YOU got in the way.", "sweet, then cracking")),
