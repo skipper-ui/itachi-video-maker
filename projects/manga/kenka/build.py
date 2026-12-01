@@ -32,8 +32,8 @@ MINATO_FACE = ("an 18-year-old Japanese high school boy with messy dark brown ha
                "sleepy dark eyes, a slim build and a plain kind face")
 RIN_FACE = ("an 18-year-old Japanese high school girl, tall, with long straight black hair in a high ponytail, sharp "
             "cold silver-gray eyes and a small beauty mark under her left eye")
-TSUBAKI_FACE = ("an 18-year-old Japanese high school girl with short messy bleached-blonde hair held by a red hairclip, "
-                "bright fierce amber eyes, a small bandage across her nose and one little fang showing when she grins")
+TSUBAKI_FACE = ("an 18-year-old Japanese high school girl with long wavy bleached-blonde hair down to her waist, worn "
+                "loose with a red hairclip, bright fierce amber eyes and one little fang showing when she grins")
 NAGISA_FACE = ("a 17-year-old Japanese high school girl with soft wavy light brown hair in a low side braid, round "
                "glasses, gentle droopy eyes and a sweet smile")
 CAST_ARM = "his right arm in a white plaster cast and a sling"
@@ -55,7 +55,7 @@ C = {
                   "wearing a white karate uniform with a belt)"),
     "TSUBAKI": f"Tsubaki ({TSUBAKI_FACE}, wearing {FANG_UNIFORM} and a red track jacket tied around her waist)",
     "TSUBAKI_YUKATA": f"Tsubaki ({TSUBAKI_FACE}, wearing a red summer yukata with a camellia flower pattern)",
-    "TSUBAKI_CHILD": ("young Tsubaki (a 12-year-old Japanese girl with short messy dark brown hair, bright amber eyes "
+    "TSUBAKI_CHILD": ("young Tsubaki (a 12-year-old Japanese girl with long messy dark brown hair, bright amber eyes "
                       "and a big grin, wearing a white karate uniform with a belt)"),
     "NAGISA": f"Nagisa ({NAGISA_FACE}, wearing {LILY_UNIFORM})",
     "NAGISA_CHILD": ("young Nagisa (an 11-year-old Japanese girl with a light brown side braid and round glasses, "
@@ -213,7 +213,7 @@ scenes = [
     S("only one person: {RIN} with a cold furious face, {RIVER}",
       L("rin", "My people don't throw bricks at children.", "icy, dangerous")),
     S("blurry first-person view looking up at two girls' faces leaning over the viewer against an orange sunset sky, "
-      "one with a long black ponytail and one with short blonde hair, dreamy and out of focus",
+      "one with a long black ponytail and one with long blonde hair, dreamy and out of focus",
       L("minato", "Two angry angels... arguing... about me...", "thinking, fading, weak")),
 
     # ---- The hospital ----
