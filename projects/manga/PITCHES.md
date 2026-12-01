@@ -129,6 +129,7 @@ she finds the ring box in his drawer, dated twelve years ago, and a photo of a s
 birthday Ayame takes the mic and exposes the fake engagement in front of 300 guests. Twists: the 2 a.m. hum was bait
 (cousin Seiji put her on his floor); Riku finds out and turns her into a double agent; at the party she goes
 off-script: the real traitor is his secretary of ten years, Onoda; she recognized Riku's scar the very first night.
+(The draft is still narration-heavy: rewrite it into speech bubbles before use, as FUTAGO was.)
 
 ## 6. TEGAMI: "For 7 Years I Hid a Letter in Every Book She Borrowed... Today She Came to My Book Signing"
 *Slow-burn, sweet tearjerker.*

@@ -17,8 +17,9 @@ buzzes. Kaede plays Rei's secret voice memo ("his insurance"), found in his stud
 twins gone, the company would have been hers. Everyone tells the police the truth, Kaede included (the pill).
 Ending: the court rules Rei's fall self-defense; on the cliff Shion gives the sea back Rei's earring and proposes as
 himself. Episode 2 door: in a small hospital far down the coast, a man with no memory wakes up and whispers "Shion".
-Same format as MAWARU: one illustrated panel per beat, Shion narrating in a white box at the top, the others in oval
-speech bubbles (blue for male speakers, pink for female ones), every line acted with ElevenLabs v3.
+Format: one illustrated panel per beat, the story told almost entirely in oval speech bubbles (Shion's thoughts too;
+narration only for three short time cards), blue words for male speakers, pink for female
+ones, every line acted with ElevenLabs v3.
 """
 import json
 import re
@@ -87,14 +88,16 @@ CAST = {
     "officiant": "onwK4e9ZLuTAKqWW03F9",  # Daniel
     "officer": "CwhRBWXzGAHq8TQ4Fs17",    # Roger
     "guest": "bIHbv24MWmeRgasZH58o",      # Will: a shocked wedding guest
+    "guest2": "FGY2WhTYpPnrIDTdsKH5",     # Laura: a female guest / the office receptionist
+    "nurse": "FGY2WhTYpPnrIDTdsKH5",      # Laura: the nurse in the episode 2 teaser
     "host": "vGQNBgLaiM3EdZtxIiuY",       # Aerisita (ElevenLabs voice library): the outro host
 }
 MALE = ["shion", "rei", "tetsu", "officiant", "officer", "guest"]
-FEMALE = ["kaede", "kyoko", "host"]
+FEMALE = ["kaede", "kyoko", "guest2", "nurse", "host"]
 # Local placeholder voices (Kokoro), used only if ElevenLabs can't voice a line.
 KOKORO = {"narrator": "am_michael", "shion": "am_michael", "rei": "am_michael", "kaede": "bf_emma",
           "kyoko": "bf_isabella", "tetsu": "bm_lewis", "officiant": "am_eric", "officer": "am_adam",
-          "guest": "am_puck", "host": "af_sky"}
+          "guest": "am_puck", "guest2": "af_nicole", "nurse": "af_nicole", "host": "af_sky"}
 
 
 def L(who, text, tone=None):
@@ -114,51 +117,54 @@ def S(image, *lines, pos=None):
 scenes = [
     # ---- Cold open: the wedding ----
     S("only one person: {SHION_TUX} standing alone at the altar waiting, guests watching, {CHAPEL}",
-      (N, "Today is my wedding day. And everyone in this chapel thinks I'm Rei Mikami.", "low, controlled")),
+      L("guest", "So that's Rei Mikami. Marrying his dead brother's fiancée, three months after the funeral...", "gossiping whisper"),
+      L("guest2", "Shh! They're both grieving. It's romantic.", "whisper")),
     S("only one person: close-up of {SHION_TUX} touching the silver earring in his left ear, cold eyes, {CHAPEL}",
-      (N, "My twin brother. The man who threw me off a cliff three months ago.", "cold")),
+      L("shion", "Grieving. Three months ago, Rei threw me off a cliff. Now I'm wearing his earring.", "thinking, cold, under his breath")),
     S("only one person: {KAEDE_BRIDE} walking slowly down the aisle holding a bouquet of white roses, {CHAPEL}",
-      (N, "And the bride walking toward me... is the woman who helped him do it.", "bitter, quiet")),
+      L("shion", "And the bride... is the woman who helped him do it.", "thinking, bitter, under his breath")),
     S("only one person: {KYOKO} sitting in the front pew dabbing her eyes with a handkerchief and smiling, {CHAPEL}",
-      (N, "My stepmother is crying happy tears. The whole world believes Shion Mikami is dead.", "dry")),
+      L("kyoko", "Oh, look at them. If only poor Shion could see this day.", "sniffling, sweet")),
     S("{KAEDE_BRIDE} reaching the altar and smiling up at {SHION_TUX}, {CHAPEL}",
       L("kaede", "You look handsome today, Rei.", "sweet, soft")),
     S("only one person: close-up of {SHION_TUX} smiling coldly, {CHAPEL}",
       L("shion", "So do you.", "smooth, cold"),
-      (N, "My name is Shion. And today, I'm going to take back everything they stole.", "steely")),
+      L("shion", "My name is Shion Mikami. And today, I take back everything they stole.", "thinking, steely, under his breath")),
     S("{KAEDE_BRIDE} leaning close to whisper into the ear of {SHION_TUX} with a sweet smile, {CHAPEL}",
       L("kaede", "...Or should I call you Shion?", "whispered, sweet, dangerous")),
     S("only one person: close-up of {SHION_TUX} frozen in shock, eyes wide, {CHAPEL}",
-      (N, "She knew.", "stunned whisper")),
+      L("shion", "...She knows?!", "thinking, stunned whisper")),
     S("a luxury villa on top of a black cliff at night in a violent thunderstorm, lightning over the sea",
-      (N, "To understand how I ended up marrying the woman who helped kill me... we have to go back to the night I "
-         "died.", "hushed, ominous")),
+      (N, "Three months earlier.", "hushed")),
 
     # ---- The night I died ----
     S("{SHION}, {KAEDE} and {REI} at a candlelit dinner table, wine glasses, {DINNER}",
-      (N, "Three months ago. Our family villa on the cliffs of Izu. A dinner for my engagement.", "remembering")),
+      L("kaede", "A storm on our engagement night. How romantic.", "dry, smiling"),
+      L("shion", "Our family villa, the best wine, and you. I'll take the storm.", "warm")),
     S("only one person: {REI} standing and raising a wine glass with a mocking grin, {DINNER}",
       L("rei", "To my big brother! Eleven minutes older, and he gets everything. The company. The house. The girl.", "cocky, drunk, mocking")),
     S("only one person: {SHION} sighing with a tired look, {DINNER}",
       L("shion", "Sit down, Rei. You're drunk.", "tired")),
     S("{SHION} with champagne dripping down his face while {KAEDE} holds an empty glass and glares at him, a "
       "glittering rooftop business party at night",
-      (N, "Kaede was the daughter of our biggest rival. The first time we met, she threw champagne in my face.", "amused, remembering"),
+      L("rei", "Remember how you two met? Our rival's daughter threw champagne in your face!", "laughing, mocking"),
       L("kaede", "That's for buying my father's hotel.", "furious, proud")),
     S("only one person: {SHION} wiping his face with a handkerchief and smiling for the first time, a glittering "
       "rooftop business party at night",
       L("shion", "It was for sale. ...Have dinner with me, and I'll tell you how to buy it back.", "dry, intrigued")),
     S("{SHION} and {KAEDE} laughing together on a beach in winter, wrapped in one big scarf, gray sea behind them",
-      (N, "Six months later she was wearing my ring. She was the only person who ever made me laugh.", "tender")),
+      L("kaede", "Yes. Yes, Shion, I'll marry you.", "laughing, tearful"),
+      L("shion", "Even though I bought your father's hotel?", "teasing"),
+      L("kaede", "Because you gave it back, idiot.", "laughing")),
     S("two identical twin boys about ten years old in matching school uniforms, an adult's hand resting on only one "
       "boy's head while the other boy looks away hurt, a big old Japanese house",
-      (N, "Rei and I had the same face. It was the only thing we ever shared.", "quiet"),
-      (N, "Father gave me the company. He gave Rei an allowance. Rei never forgave either of us.", "heavy")),
+      L("rei", "Same face. Same birthday. But Father only ever patted one head.", "bitter, drunk"),
+      L("rei", "He gave you the company. He gave me an allowance.", "bitter")),
     S("close-up of the hand of {KAEDE} pouring red wine into a glass, her hand trembling, candlelight",
-      (N, "Kaede poured my wine. Her hand was shaking.", "suspicious"),
-      (N, "I thought she was nervous about the wedding.", "rueful")),
+      L("shion", "Kaede? Your hand is shaking.", "concerned"),
+      L("kaede", "Just... wedding nerves. Drink up, Shion.", "forced smile, quiet")),
     S("only one person: {SHION} holding his head, dizzy, stumbling out a door into the storm, {TERRACE}",
-      (N, "Twenty minutes later, the room started spinning. I went outside for air.", "woozy")),
+      L("shion", "Everything's spinning... I need some air.", "woozy, slurring")),
     S("{REI_RAIN} standing behind {SHION} on the cliff edge in the rain, cold expression, {CLIFF}",
       L("rei", "You never noticed, did you? Every time Father looked at us, he only saw you.", "cold, bitter")),
     S("only one person: {SHION} on his knees in the rain, looking up, struggling to focus, {CLIFF}",
@@ -167,13 +173,14 @@ scenes = [
     S("{REI_RAIN} shoving {SHION} backward over the edge of the cliff, lightning, {CLIFF}",
       L("rei", "Goodbye, Shion. Don't worry. I'll take good care of everything.", "cold, almost gentle")),
     S("{SHION} falling backward through the rain toward the dark crashing waves far below, seen from above",
-      (N, "The last thing I saw was my own face... smiling down at me.", "fading, haunted")),
+      L("shion", "My own face... smiling down at me...", "fading, thinking")),
 
     # ---- The fisherman ----
     S("{TETSU} dragging a limp {SHION} out of the water onto the rocks with a rope, gray dawn, {HARBOR}",
       L("tetsu", "Oi! Oi, you alive? Tough one, ain't ya.", "gruff, surprised")),
     S("only one person: {SHION_HURT} waking up slowly on a futon, confused, {HUT}",
-      (N, "An old fisherman called Tetsu pulled me out of the sea. I slept for nine days.", "weak")),
+      L("tetsu", "Nine days you slept. Name's Tetsu. Pulled you out of the sea like a big ugly tuna.", "gruff, amused"),
+      L("shion", "Where... am I?", "weak, hoarse")),
     S("{TETSU} sitting cross-legged on the floor watching an old small TV while {SHION_HURT} lies on a futon behind "
       "him, {HUT}",
       L("tetsu", "TV says the Mikami heir fell off a cliff, drunk. Body never found.", "flat"),
@@ -181,22 +188,25 @@ scenes = [
     S("an old small TV screen showing {REI_BLACK} at a press conference holding the hand of {KAEDE}, camera flashes",
       L("rei", "My brother had been drinking. I tried to stop him. I'll never forgive myself.", "fake grief, on TV")),
     S("only one person: close-up of {SHION_HURT} gripping his blanket in a shaking fist, eyes burning, {HUT}",
-      (N, "Her hand. In his.", "shaking with rage")),
+      L("shion", "That's my fiancée. And my brother... holding her hand.", "shaking with rage")),
     S("{TETSU} pouring tea for {SHION_HURT}, both sitting on the tatami, {HUT}",
       L("tetsu", "You gonna call the police?", "gruff"),
       L("shion", "And tell them what? That my twin pushed me? He's the grieving brother. I'm the drunk who fell.", "bitter")),
     S("only one person: {SHION_HURT} clumsily mending a fishing net on a dock, sunlight, {HARBOR}",
-      (N, "So I stayed. I learned to walk again. I learned to fish... badly. And I watched.", "dry, quiet")),
+      L("tetsu", "Two months, and you still can't tie a knot, rich boy.", "gruff, teasing"),
+      L("shion", "I'm learning. And I'm watching.", "quiet, determined")),
     S("{TETSU} and {SHION_HURT} sitting side by side on a dock at sunset, Tetsu looking out at the sea, {HARBOR}",
       L("tetsu", "Sea took my son, twenty years back. Never gave him back.", "quiet, gruff"),
       L("tetsu", "Gave me you instead. Strange trade.", "softer, a small smile")),
     S("an old small TV screen showing {REI} smiling and cutting a ribbon in front of a luxury hotel",
-      (N, "Rei became president. And my engagement passed to him, like everything else of mine.", "bitter")),
+      L("tetsu", "Your brother's president now. Says he's marrying your girl next month.", "gruff"),
+      L("shion", "Of course he is. He takes everything that's mine.", "bitter")),
 
     # ---- Face to face ----
     S("{REI} turning around in shock in the dark villa terrace doorway, seeing {SHION_COAT} standing in the rain, "
       "{TERRACE}",
-      (N, "Two months later, Rei came back to the villa alone. I was waiting for him.", "cold")),
+      L("rei", "Who's there?!", "startled"),
+      L("shion", "Hello, little brother.", "cold")),
     S("only one person: close-up of {REI} pale with terror, rain on his face, {TERRACE}",
       L("rei", "No... no, no! You're dead! I watched you fall!", "terrified")),
     S("only one person: {SHION_COAT} stepping forward in the rain, {TERRACE}",
@@ -205,47 +215,47 @@ scenes = [
       L("rei", "Then I'll do it properly this time!", "screaming, rage")),
     S("{REI} and {SHION_COAT} struggling against an old metal railing that is snapping apart, rain, lightning, "
       "{TERRACE}",
-      (N, "He came at me. The old railing gave way.", "fast, tense")),
+      L("shion", "Rei, stop! The railing!", "shouting")),
     S("{SHION_COAT} reaching out his hand desperately as {REI} falls away into the dark stormy sea, seen from above",
       L("shion", "REI!", "desperate scream")),
     S("only one person: {SHION_COAT} on his knees at a broken railing in the rain, staring down at the sea, {TERRACE}",
-      (N, "I reached for him. I swear I reached for him. The sea took him anyway.", "broken")),
+      L("shion", "I reached for him... I reached for him...", "sobbing whisper")),
     S("{TETSU} standing behind {SHION_COAT} holding a flashlight in the rain, a grim face, {TERRACE}",
       L("tetsu", "I saw it, boy. He came at you. You didn't push him.", "grim, steady")),
     S("only one person: {SHION_COAT} sitting against the wall of the villa in the rain, staring at nothing, {TERRACE}",
-      (N, "If I went to the police now, the story would be: Shion Mikami comes back from the dead... and the same "
-         "night, his twin vanishes.", "hollow")),
+      L("tetsu", "Go to the police now, and what do they see? A dead man comes back, and the same night his twin vanishes.", "grim"),
+      L("shion", "They'd see a murderer.", "hollow")),
     S("a smartphone lying face up on a wet stone terrace floor, its screen glowing in the rain",
-      (N, "Rei's phone was lying on the terrace. Buzzing. One new message from someone called 'K'.", "tense")),
+      L("tetsu", "His phone. It's buzzing.", "gruff")),
     S("close-up of {SHION_COAT} reading a glowing phone screen in the dark, rain, his face lit from below",
-      (N, "'Is it handled? Don't call me. The wedding is in three weeks.'", "reading, chilling"),
-      (N, "K. Kaede.", "bitter, certain")),
+      L("shion", "'Is it handled? Don't call me. The wedding is in three weeks.' From someone called K.", "reading aloud, chilled"),
+      L("shion", "K... Kaede.", "bitter, certain")),
     S("only one person: {SHION_COAT} in front of a bathroom mirror, putting a small silver stud earring into his left "
       "ear, a dim bathroom at night",
-      (N, "So I made a choice. I put on my brother's earring. I parted my hair his way.", "determined")),
+      L("shion", "Rei's earring. Rei's hair. Rei's smile.", "quiet, determined")),
     S("only one person: {SHION_ASREI} smirking at his own reflection in a mirror, a dim bathroom at night",
       L("shion", "Hey, gorgeous. Miss me?", "practicing a cocky voice"),
-      (N, "And Shion Mikami stayed dead.", "cold")),
+      L("shion", "...Shion Mikami stays dead.", "cold")),
 
     # ---- Becoming Rei ----
     S("only one person: {SHION_ASREI} walking into a glass office lobby with his hands in his pockets while staff "
       "bow, daytime",
-      (N, "Being Rei was easy. Show up late. Smile too much. Sign whatever they give you.", "sardonic")),
+      L("guest2", "Good morning, President Mikami!", "bright, bowing"),
+      L("shion", "Being Rei is easy. Show up late. Smile too much.", "thinking, sardonic, under his breath")),
     S("{KYOKO} hugging {SHION_ASREI} warmly, {OFFICE}",
       L("kyoko", "Rei, darling, you look so pale. You're still grieving your brother, aren't you?", "sweet, motherly")),
     S("only one person: {KYOKO} smiling gently with her hands folded, {OFFICE}",
-      (N, "My stepmother, Kyoko. She raised us after Mom died.", "warm"),
-      (N, "She was the only one who ever told Rei she loved him.", "soft")),
+      L("kyoko", "I raised you boys since you were nine. A mother can tell when her son is hurting.", "gentle")),
     S("{KYOKO} pouring green tea for {SHION_ASREI} at a low table, watching him closely with a gentle smile, "
       "a traditional Japanese room",
       L("kyoko", "No sugar today? Hm. Your brother drank it like that too.", "light, watchful"),
-      (N, "Rei took three sugars. I made a note. I should have made a bigger one.", "uneasy")),
+      L("shion", "Rei took three sugars. Careful, Shion.", "thinking, uneasy, under his breath")),
     S("{KAEDE} closing the office door behind her and leaning on it with her arms crossed, {OFFICE}",
       L("kaede", "Where were you last night? You didn't answer a single call.", "cold, suspicious")),
     S("only one person: close-up of {KAEDE} walking toward the viewer with a cool, unreadable look, {OFFICE}",
-      (N, "And there she was. The woman who drugged my wine.", "bitter")),
+      L("shion", "The woman who poured my wine.", "thinking, bitter, under his breath")),
     S("{KAEDE} kissing {SHION_ASREI}, who stands stiffly with his eyes open, {OFFICE}",
-      (N, "She kissed me. I kissed her back. Because Rei would have.", "cold, conflicted")),
+      L("kaede", "Mm... I missed you, Rei.", "low, sultry, watching him")),
     S("only one person: close-up of {KAEDE} pulling back with narrowed eyes, studying him, {OFFICE}",
       L("kaede", "...You kiss differently lately.", "low, suspicious"),
       L("shion", "Grief changes a man.", "smooth"),
@@ -259,30 +269,30 @@ scenes = [
       L("shion", "Sprained my right wrist. Tennis.", "too quick"),
       L("kaede", "You hate tennis.", "flat")),
     S("only one person: {SHION_ASREI} sweating with a frozen smile, a chibi-style comic sweat drop, {RESTAURANT}",
-      (N, "Rule one of becoming your twin: know what he hates. I didn't.", "wry, embarrassed")),
+      L("shion", "Rei hates tennis?! Since when?!", "thinking, panicking, comic")),
     S("{KAEDE} pinning {SHION_ASREI} against a wall in a dim hallway, her face very close to his, at night",
       L("kaede", "Tell me something only we know, Rei. What did you whisper to me the night of the gala?", "low, testing")),
     S("only one person: close-up of {SHION_ASREI} with his back against a wall, bluffing with a smirk, a dim hallway",
       L("shion", "...That you were the most beautiful woman in the room.", "bluffing, smooth")),
     S("only one person: close-up of {KAEDE} smiling slowly, dangerously, a dim hallway",
       L("kaede", "Wrong. You didn't say anything. You were too drunk to stand.", "soft, dangerous"),
-      (N, "She walked away. My heart didn't slow down for an hour.", "shaken")),
+      L("shion", "Why is my heart still racing...?", "thinking, shaken")),
     S("{KAEDE_CASUAL} creeping into a dark study with a phone flashlight, searching the drawers of a desk, {STUDY}",
-      (N, "Some nights I followed her. She was searching Rei's study. Every drawer. Every shelf.", "suspicious")),
+      L("shion", "Rei's study, at two a.m.? What are you looking for, Kaede?", "whispered, suspicious")),
     S("only one person: {SHION_ASREI} watching from behind a half-open door in the dark, a dark hallway",
-      (N, "She's covering her tracks, I told myself. Destroying evidence before the wedding.", "cold, certain")),
+      L("shion", "Covering your tracks before the wedding?", "whispered, cold")),
 
     # ---- The confession ----
     S("only one person: {KAEDE_CASUAL} standing by a rainy window holding a glass of wine, her back to the viewer, "
       "{PENTHOUSE}",
-      (N, "One week before the wedding, she finally broke.", "quiet")),
+      L("kaede", "One week until the wedding, Rei. One week.", "quiet, hollow")),
     S("{KAEDE_CASUAL} turning around with tears in her eyes to face {SHION_ASREI}, {PENTHOUSE}",
       L("kaede", "Rei. I can't do this anymore.", "shaking")),
     S("only one person: close-up of {KAEDE_CASUAL} crying, {PENTHOUSE}",
       L("kaede", "You told me it was only a sleeping pill. You said you only needed him asleep for one night.", "tearful, angry"),
       L("kaede", "'Just long enough to put his seal on the share transfer,' you said. 'Nobody gets hurt.'", "bitter, mimicking")),
     S("only one person: close-up of {SHION_ASREI} stunned, lips parted, {PENTHOUSE}",
-      (N, "A sleeping pill. A forged signature. Not murder.", "stunned")),
+      L("shion", "A sleeping pill...? Not murder?", "thinking, stunned whisper")),
     S("only one person: {KAEDE_CASUAL} gripping her own arms, sobbing, {PENTHOUSE}",
       L("kaede", "And he walked out into that storm because of what I gave him. I killed him, Rei. I killed the man "
         "I...", "sobbing, breaking off")),
@@ -302,29 +312,27 @@ scenes = [
         "us.'", "broken, remembering"),
       L("kaede", "And I still poured the wine.", "whisper")),
     S("only one person: {SHION_ASREI} staring at the scattered photos, {PENTHOUSE}",
-      (N, "Fake photos. Rei had always been good with a camera.", "quiet fury")),
+      L("shion", "Fake. Rei was always good with a camera.", "thinking, quiet fury")),
     S("{KAEDE_CASUAL} slamming an engagement ring down on a glass table, {PENTHOUSE}",
       L("kaede", "After the wedding, I'm telling the police everything. Even if I go to prison too.", "determined, wrecked")),
     S("only one person: close-up of {SHION_ASREI} reaching toward her, about to speak, {PENTHOUSE}",
-      (N, "I almost told her. Right there. 'It's me, Kaede. I'm alive.'", "aching")),
+      L("shion", "Kaede... I—", "aching, about to confess")),
     S("close-up of a smartphone vibrating in the hand of {SHION_ASREI}, a new message glowing on the screen, "
       "{PENTHOUSE}",
-      (N, "Then Rei's phone buzzed in my pocket. A message from 'K'.", "tense")),
+      L("shion", "Rei's phone... a message from K?", "thinking, tense")),
     S("only one person: {KAEDE_CASUAL} standing with empty hands, crying, her own phone lying on the table behind "
       "her, {PENTHOUSE}",
-      (N, "And Kaede was standing right in front of me. Her phone was on the table.", "realizing")),
+      L("shion", "But Kaede is right here. And her phone is on the table...", "thinking, realizing")),
     S("only one person: extreme close-up of the wide eyes of {SHION_ASREI}, phone light on his face",
-      (N, "K wasn't Kaede.", "shocked whisper")),
+      L("shion", "K isn't Kaede.", "thinking, shocked whisper")),
     S("a glowing phone screen in the dark, rain-streaked window reflections",
-      (N, "'She's been in your study. Is she becoming a problem? Handle her before the wedding. Like you handled your "
-         "brother.'", "reading, chilling")),
+      L("shion", "'She's been in your study. Handle her before the wedding. Like you handled your brother.'", "reading aloud, horrified whisper")),
 
     # ---- Who is K ----
     S("only one person: {SHION_ASREI} alone in the dark, typing on a phone with a hard face, {PENTHOUSE}",
-      (N, "I answered as Rei: 'Let's talk in person.'", "cold")),
+      L("shion", "'Let's talk in person.' Send.", "typing, cold")),
     S("a phone screen glowing in a dark room, a single short reply",
-      (N, "The answer came one minute later. 'Not before the wedding. Be patient, darling.'", "reading, eerie"),
-      (N, "Then K went silent. I should have known I'd made a mistake.", "uneasy")),
+      L("shion", "'Not before the wedding. Be patient, darling.' ...Darling?", "reading aloud, uneasy")),
     S("{TETSU} and {SHION_ASREI} sitting on a dock at night, Tetsu smoking a pipe, {HARBOR}",
       L("tetsu", "So you're marrying a girl to catch a snake?", "gruff"),
       L("shion", "I'm marrying her to protect her. Whoever K is, they'll be at that wedding.", "determined")),
@@ -337,11 +345,11 @@ scenes = [
       L("kaede", "...Why?", "soft"),
       L("shion", "Because I need you to trust me. Just for one day.", "low, sincere")),
     S("only one person: {KAEDE_CASUAL} giving a small, strange smile as she turns away, {PENTHOUSE}",
-      (N, "She looked at my hand for a long time. Then she smiled. I didn't understand why.", "puzzled")),
+      L("kaede", "...Goodnight, Rei.", "soft, with a knowing smile")),
 
     # ---- The wedding ----
     S("wide view of a beautiful wedding ceremony, {CHAPEL}",
-      (N, "Which brings us back to the altar.", "tense")),
+      (N, "The wedding day.", "tense")),
     S("{KAEDE_BRIDE} whispering to {SHION_TUX} at the altar, both facing each other, {CHAPEL}",
       L("shion", "How long have you known?", "whispered"),
       L("kaede", "Since the restaurant. Rei never said please to anyone in his life.", "whispered, wry")),
@@ -361,15 +369,15 @@ scenes = [
       L("guest", "Shion?! But he's dead!", "shocked"),
       L("kyoko", "Officers! Arrest him!", "commanding")),
     S("only one person: close-up of {SHION_TUX} perfectly calm, {CHAPEL}",
-      (N, "Of course. Rei had stopped answering her the way Rei would. She'd worked it out.", "cold, calm"),
-      (N, "And with both twins gone, the whole company would fall to her.", "realizing")),
+      L("shion", "She worked it out. And with both twins gone, the whole company falls to her.", "thinking, cold")),
     S("only one person: {SHION_TUX} slowly taking a smartphone out of his jacket, {CHAPEL}",
       L("shion", "Stepmother. How did you know Rei was gone?", "quiet, dangerous"),
       L("kyoko", "A mother always knows.", "smooth")),
     S("close-up of a thumb pressing send on a smartphone held in a man's left hand, {CHAPEL}",
-      (N, "I sent one message to K.", "cold")),
+      L("shion", "Then let's ask K.", "quiet, dangerous")),
     S("an elegant purple handbag on a chapel pew buzzing loudly, glowing light inside it, guests staring at it",
-      (N, "Her handbag started buzzing.", "deadly calm")),
+      L("guest", "Whose bag is that?", "whisper"),
+      L("guest2", "It's... Mrs. Mikami's!", "shocked whisper")),
     S("only one person: {KYOKO} frozen, her face draining of color, clutching her pearl necklace, {CHAPEL}",
       L("shion", "'Handle her before the wedding. Like you handled your brother.' That was you, Mother.", "cold, hurt")),
     S("only one person: {KYOKO} lifting her chin defiantly, {CHAPEL}",
@@ -385,12 +393,12 @@ scenes = [
     S("a small digital voice recorder held up high in a woman's hand, the whole chapel silent",
       L("kyoko", "The cliff, Rei. Make it look like he was drunk. Then the company is ours.", "recording, cold, cruel")),
     S("guests staring in horror at {KYOKO}, who steps backward, {CHAPEL}",
-      (N, "Three hundred people heard my stepmother plan my death.", "grim")),
+      L("guest", "That's Mrs. Mikami's voice!", "horrified")),
     S("only one person: {KYOKO} screaming with a twisted face, {CHAPEL}",
       L("kyoko", "I gave twenty years to that family! And your father left everything to you!", "screaming, unhinged"),
       L("kyoko", "Rei was mine. You were always his father's boy!", "screaming")),
     S("two police officers leading {KYOKO} out of the chapel by the arms, {CHAPEL}",
-      (N, "Kyoko Mikami left her stepson's wedding in handcuffs.", "cold")),
+      L("guest2", "In handcuffs... at her own son's wedding.", "shocked whisper")),
     S("only one person: a police officer in uniform turning to the viewer with a stern face, {CHAPEL}",
       L("officer", "Mr. Mikami... Shion Mikami. You'll need to come with us too. About your brother.", "stern")),
     S("{TETSU} stepping out from the back of the chapel in his old work jacket and rubber boots, guests staring, "
@@ -403,15 +411,16 @@ scenes = [
     # ---- After ----
     S("only one person: {SHION} walking down the steps of a courthouse into sunlight, his hair without a side part, "
       "no earring",
-      (N, "Kaede told the police about the pill. Tetsu told them about the railing. I told them everything else.", "quiet"),
-      (N, "Rei's fall was ruled self-defense. Kaede got a suspended sentence. Kyoko didn't.", "measured")),
+      L("kaede", "Self-defense. The judge believed Tetsu.", "relieved"),
+      L("shion", "And you?", "quiet"),
+      L("kaede", "Suspended sentence. I'll pay for that pill for the rest of my life.", "quiet, steady")),
     S("{SHION_CASUAL} handing a heavy envelope to {TETSU} on a dock, Tetsu pushing it back with a gruff frown, "
       "{HARBOR}",
       L("tetsu", "Keep your money. Buy me a new boat if you must. And learn to fish properly.", "gruff, fond"),
       L("shion", "Deal. Two boats.", "warm")),
     S("only one person: {SHION_CASUAL} standing on a cliff edge at sunset, dropping a small silver earring into the "
       "sea, {SUNSET}",
-      (N, "I went back to the cliff one last time... and gave my brother back his earring.", "sad, tender")),
+      L("shion", "Here, Rei. I'm giving you back your name.", "sad, tender")),
     S("{KAEDE_CASUAL} standing beside {SHION_CASUAL} on the cliff, the wind in her hair, {SUNSET}",
       L("kaede", "Do you hate me?", "quiet"),
       L("shion", "I should.", "honest")),
@@ -421,22 +430,21 @@ scenes = [
       L("shion", "Then here's one. Marry me. Properly this time. As me.", "tender, steady")),
     S("only one person: {KAEDE_CASUAL} laughing and crying, {SUNSET}",
       L("kaede", "Only if you sign the papers with your left hand.", "laughing through tears")),
-    S("{SHION_CASUAL} and {KAEDE_CASUAL} kissing on the cliff top at sunset, {SUNSET}"),
+    S("{SHION_CASUAL} and {KAEDE_CASUAL} kissing on the cliff top at sunset, {SUNSET}",
+      L("shion", "Left hand it is.", "whispered, smiling")),
 
     # ---- Episode 2 door ----
     S("a small old rural hospital room at night, moonlight through the window, a man lying in bed with his head and "
       "face wrapped in bandages",
-      (N, "But three hundred kilometers down the coast, in a little fishing-town hospital...", "mysterious")),
+      (N, "Far down the coast, in a little fishing-town hospital...", "mysterious")),
     S("close-up of a bandaged man's eye opening in the moonlight, a small silver earring hole in his left ear",
-      (N, "...a man the sea had washed up weeks ago, a man with no name and no memory, opened his eyes.", "eerie")),
+      L("nurse", "Doctor! The man from the sea, the one with no name... he's awake!", "urgent")),
     S("close-up of a bandaged man's lips whispering, moonlight",
-      L("rei", "...Shion.", "weak, rasping whisper"),
-      (N, "But that's another story.", "mysterious")),
+      L("rei", "...Shion.", "weak, rasping whisper")),
 
     # ---- Ending ----
     S("{SHION} looking at the viewer with a small serious smile, the sea behind him at dusk",
-      (N, "Would you forgive someone who betrayed you... if they'd been lied to as well?", "intimate, direct"),
-      (N, "Tell me in the comments.", "warm"), pos="narrator:b"),
+      L("shion", "Would you forgive someone who betrayed you... if they'd been lied to as well? Tell me in the comments.", "intimate, direct"), pos="narrator:b"),
 
     # ---- Host outro ----
     S("close-up of {HOST} gasping with both hands on her cheeks, soft pink sparkly background",
@@ -452,7 +460,8 @@ spec = {
     "width": 1920, "height": 1080, "title_card": False,
     "tts": "kokoro", "cast": KOKORO, "speed": 0.95, "scene_pad": 0.7,
     "emotive": {"engine": "eleven_v3", "cast": CAST, "skip": [], "fallback": True,
-                "priority": ["narrator", "shion", "kaede", "rei", "kyoko", "tetsu", "officiant", "officer", "guest"]},
+                "priority": ["narrator", "shion", "kaede", "rei", "kyoko", "tetsu", "officiant", "officer", "guest", "guest2",
+                             "nurse"]},
     "caption": {"mode": "boxes", "font": "Comic Neue", "fonts_dir": "assets/fonts",
                 # dialogue in oval bubbles: blue words for male speakers, pink for female ones
                 "bubbles": {"male": MALE, "female": FEMALE}},

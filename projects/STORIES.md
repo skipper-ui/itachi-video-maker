@@ -14,6 +14,7 @@ Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, 
 ## Up next
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
+- **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
 - In progress: FUTAGO (PITCHES.md #14). Kept for later: YAKUSOKU spicy version (draft script in
   projects/manga/yakusoku/build.py) and SUPAI (#15).
 

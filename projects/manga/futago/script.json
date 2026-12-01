@@ -16,6 +16,8 @@
   "officiant": "am_eric",
   "officer": "am_adam",
   "guest": "am_puck",
+  "guest2": "af_nicole",
+  "nurse": "af_nicole",
   "host": "af_sky"
  },
  "speed": 0.95,
@@ -32,6 +34,8 @@
    "officiant": "onwK4e9ZLuTAKqWW03F9",
    "officer": "CwhRBWXzGAHq8TQ4Fs17",
    "guest": "bIHbv24MWmeRgasZH58o",
+   "guest2": "FGY2WhTYpPnrIDTdsKH5",
+   "nurse": "FGY2WhTYpPnrIDTdsKH5",
    "host": "vGQNBgLaiM3EdZtxIiuY"
   },
   "skip": [],
@@ -45,7 +49,9 @@
    "tetsu",
    "officiant",
    "officer",
-   "guest"
+   "guest",
+   "guest2",
+   "nurse"
   ]
  },
  "caption": {
@@ -64,6 +70,8 @@
    "female": [
     "kaede",
     "kyoko",
+    "guest2",
+    "nurse",
     "host"
    ]
   }
@@ -95,10 +103,17 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a white wedding tuxedo) standing alone at the altar waiting, guests watching, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Today is my wedding day. And everyone in this chapel thinks I'm Rei Mikami.",
+     "guest",
+     "So that's Rei Mikami. Marrying his dead brother's fiancée, three months after the funeral...",
      {
-      "tone": "low, controlled"
+      "tone": "gossiping whisper"
+     }
+    ],
+    [
+     "guest2",
+     "Shh! They're both grieving. It's romantic.",
+     {
+      "tone": "whisper"
      }
     ]
    ],
@@ -111,10 +126,10 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a white wedding tuxedo) touching the silver earring in his left ear, cold eyes, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "My twin brother. The man who threw me off a cliff three months ago.",
+     "shion",
+     "Grieving. Three months ago, Rei threw me off a cliff. Now I'm wearing his earring.",
      {
-      "tone": "cold"
+      "tone": "thinking, cold, under his breath"
      }
     ]
    ],
@@ -127,10 +142,10 @@
    "image": "only one person: Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a white wedding dress and a long lace veil) walking slowly down the aisle holding a bouquet of white roses, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "And the bride walking toward me... is the woman who helped him do it.",
+     "shion",
+     "And the bride... is the woman who helped him do it.",
      {
-      "tone": "bitter, quiet"
+      "tone": "thinking, bitter, under his breath"
      }
     ]
    ],
@@ -143,10 +158,10 @@
    "image": "only one person: Kyoko (an elegant 55-year-old Japanese woman with silver-streaked black hair in a neat bun, a pearl necklace and a gentle smile that doesn't reach her eyes, wearing a lavender kimono) sitting in the front pew dabbing her eyes with a handkerchief and smiling, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "My stepmother is crying happy tears. The whole world believes Shion Mikami is dead.",
+     "kyoko",
+     "Oh, look at them. If only poor Shion could see this day.",
      {
-      "tone": "dry"
+      "tone": "sniffling, sweet"
      }
     ]
    ],
@@ -183,10 +198,10 @@
      }
     ],
     [
-     "narrator",
-     "My name is Shion. And today, I'm going to take back everything they stole.",
+     "shion",
+     "My name is Shion Mikami. And today, I take back everything they stole.",
      {
-      "tone": "steely"
+      "tone": "thinking, steely, under his breath"
      }
     ]
    ],
@@ -216,10 +231,10 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a white wedding tuxedo) frozen in shock, eyes wide, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "She knew.",
+     "shion",
+     "...She knows?!",
      {
-      "tone": "stunned whisper"
+      "tone": "thinking, stunned whisper"
      }
     ]
    ],
@@ -233,9 +248,9 @@
    "lines": [
     [
      "narrator",
-     "To understand how I ended up marrying the woman who helped kill me... we have to go back to the night I died.",
+     "Three months earlier.",
      {
-      "tone": "hushed, ominous"
+      "tone": "hushed"
      }
     ]
    ],
@@ -246,10 +261,17 @@
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt), Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) and Rei (Shion's identical twin brother, a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear and a cocky smirk, wearing a burgundy suit with an open collar) at a candlelit dinner table, wine glasses, inside an elegant villa dining room at night, candles on the table, rain lashing the windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Three months ago. Our family villa on the cliffs of Izu. A dinner for my engagement.",
+     "kaede",
+     "A storm on our engagement night. How romantic.",
      {
-      "tone": "remembering"
+      "tone": "dry, smiling"
+     }
+    ],
+    [
+     "shion",
+     "Our family villa, the best wine, and you. I'll take the storm.",
+     {
+      "tone": "warm"
      }
     ]
    ],
@@ -295,10 +317,10 @@
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) with champagne dripping down his face while Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) holds an empty glass and glares at him, a glittering rooftop business party at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Kaede was the daughter of our biggest rival. The first time we met, she threw champagne in my face.",
+     "rei",
+     "Remember how you two met? Our rival's daughter threw champagne in your face!",
      {
-      "tone": "amused, remembering"
+      "tone": "laughing, mocking"
      }
     ],
     [
@@ -335,10 +357,24 @@
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) and Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) laughing together on a beach in winter, wrapped in one big scarf, gray sea behind them, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Six months later she was wearing my ring. She was the only person who ever made me laugh.",
+     "kaede",
+     "Yes. Yes, Shion, I'll marry you.",
      {
-      "tone": "tender"
+      "tone": "laughing, tearful"
+     }
+    ],
+    [
+     "shion",
+     "Even though I bought your father's hotel?",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "kaede",
+     "Because you gave it back, idiot.",
+     {
+      "tone": "laughing"
      }
     ]
    ],
@@ -352,17 +388,17 @@
    "image": "two identical twin boys about ten years old in matching school uniforms, an adult's hand resting on only one boy's head while the other boy looks away hurt, a big old Japanese house, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Rei and I had the same face. It was the only thing we ever shared.",
+     "rei",
+     "Same face. Same birthday. But Father only ever patted one head.",
      {
-      "tone": "quiet"
+      "tone": "bitter, drunk"
      }
     ],
     [
-     "narrator",
-     "Father gave me the company. He gave Rei an allowance. Rei never forgave either of us.",
+     "rei",
+     "He gave you the company. He gave me an allowance.",
      {
-      "tone": "heavy"
+      "tone": "bitter"
      }
     ]
    ],
@@ -373,17 +409,17 @@
    "image": "close-up of the hand of Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) pouring red wine into a glass, her hand trembling, candlelight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Kaede poured my wine. Her hand was shaking.",
+     "shion",
+     "Kaede? Your hand is shaking.",
      {
-      "tone": "suspicious"
+      "tone": "concerned"
      }
     ],
     [
-     "narrator",
-     "I thought she was nervous about the wedding.",
+     "kaede",
+     "Just... wedding nerves. Drink up, Shion.",
      {
-      "tone": "rueful"
+      "tone": "forced smile, quiet"
      }
     ]
    ],
@@ -396,10 +432,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) holding his head, dizzy, stumbling out a door into the storm, on the stone terrace of a cliff-top villa at night in a storm, an old metal railing, the dark sea far below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Twenty minutes later, the room started spinning. I went outside for air.",
+     "shion",
+     "Everything's spinning... I need some air.",
      {
-      "tone": "woozy"
+      "tone": "woozy, slurring"
      }
     ]
    ],
@@ -467,10 +503,10 @@
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) falling backward through the rain toward the dark crashing waves far below, seen from above, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "The last thing I saw was my own face... smiling down at me.",
+     "shion",
+     "My own face... smiling down at me...",
      {
-      "tone": "fading, haunted"
+      "tone": "fading, thinking"
      }
     ]
    ],
@@ -500,10 +536,17 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, pale, a bandage on his forehead, wearing a faded navy work jacket over a gray T-shirt) waking up slowly on a futon, confused, inside an old fisherman's house in a small seaside village, tatami floor, fishing nets on the wall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "An old fisherman called Tetsu pulled me out of the sea. I slept for nine days.",
+     "tetsu",
+     "Nine days you slept. Name's Tetsu. Pulled you out of the sea like a big ugly tuna.",
      {
-      "tone": "weak"
+      "tone": "gruff, amused"
+     }
+    ],
+    [
+     "shion",
+     "Where... am I?",
+     {
+      "tone": "weak, hoarse"
      }
     ]
    ],
@@ -557,8 +600,8 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, pale, a bandage on his forehead, wearing a faded navy work jacket over a gray T-shirt) gripping his blanket in a shaking fist, eyes burning, inside an old fisherman's house in a small seaside village, tatami floor, fishing nets on the wall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Her hand. In his.",
+     "shion",
+     "That's my fiancée. And my brother... holding her hand.",
      {
       "tone": "shaking with rage"
      }
@@ -597,10 +640,17 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, pale, a bandage on his forehead, wearing a faded navy work jacket over a gray T-shirt) clumsily mending a fishing net on a dock, sunlight, at a small fishing harbor at dawn, old wooden boats, seagulls, a calm gray sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "So I stayed. I learned to walk again. I learned to fish... badly. And I watched.",
+     "tetsu",
+     "Two months, and you still can't tie a knot, rich boy.",
      {
-      "tone": "dry, quiet"
+      "tone": "gruff, teasing"
+     }
+    ],
+    [
+     "shion",
+     "I'm learning. And I'm watching.",
+     {
+      "tone": "quiet, determined"
      }
     ]
    ],
@@ -637,8 +687,15 @@
    "image": "an old small TV screen showing Rei (Shion's identical twin brother, a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear and a cocky smirk, wearing a burgundy suit with an open collar) smiling and cutting a ribbon in front of a luxury hotel, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Rei became president. And my engagement passed to him, like everything else of mine.",
+     "tetsu",
+     "Your brother's president now. Says he's marrying your girl next month.",
+     {
+      "tone": "gruff"
+     }
+    ],
+    [
+     "shion",
+     "Of course he is. He takes everything that's mine.",
      {
       "tone": "bitter"
      }
@@ -653,8 +710,15 @@
    "image": "Rei (Shion's identical twin brother, a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear and a cocky smirk, wearing a burgundy suit with an open collar) turning around in shock in the dark villa terrace doorway, seeing Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) standing in the rain, on the stone terrace of a cliff-top villa at night in a storm, an old metal railing, the dark sea far below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Two months later, Rei came back to the villa alone. I was waiting for him.",
+     "rei",
+     "Who's there?!",
+     {
+      "tone": "startled"
+     }
+    ],
+    [
+     "shion",
+     "Hello, little brother.",
      {
       "tone": "cold"
      }
@@ -717,10 +781,10 @@
    "image": "Rei (Shion's identical twin brother, a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear and a cocky smirk, wearing a burgundy suit with an open collar) and Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) struggling against an old metal railing that is snapping apart, rain, lightning, on the stone terrace of a cliff-top villa at night in a storm, an old metal railing, the dark sea far below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "He came at me. The old railing gave way.",
+     "shion",
+     "Rei, stop! The railing!",
      {
-      "tone": "fast, tense"
+      "tone": "shouting"
      }
     ]
    ],
@@ -749,10 +813,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) on his knees at a broken railing in the rain, staring down at the sea, on the stone terrace of a cliff-top villa at night in a storm, an old metal railing, the dark sea far below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I reached for him. I swear I reached for him. The sea took him anyway.",
+     "shion",
+     "I reached for him... I reached for him...",
      {
-      "tone": "broken"
+      "tone": "sobbing whisper"
      }
     ]
    ],
@@ -782,8 +846,15 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) sitting against the wall of the villa in the rain, staring at nothing, on the stone terrace of a cliff-top villa at night in a storm, an old metal railing, the dark sea far below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "If I went to the police now, the story would be: Shion Mikami comes back from the dead... and the same night, his twin vanishes.",
+     "tetsu",
+     "Go to the police now, and what do they see? A dead man comes back, and the same night his twin vanishes.",
+     {
+      "tone": "grim"
+     }
+    ],
+    [
+     "shion",
+     "They'd see a murderer.",
      {
       "tone": "hollow"
      }
@@ -798,10 +869,10 @@
    "image": "a smartphone lying face up on a wet stone terrace floor, its screen glowing in the rain, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Rei's phone was lying on the terrace. Buzzing. One new message from someone called 'K'.",
+     "tetsu",
+     "His phone. It's buzzing.",
      {
-      "tone": "tense"
+      "tone": "gruff"
      }
     ]
    ],
@@ -812,15 +883,15 @@
    "image": "close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) reading a glowing phone screen in the dark, rain, his face lit from below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "'Is it handled? Don't call me. The wedding is in three weeks.'",
+     "shion",
+     "'Is it handled? Don't call me. The wedding is in three weeks.' From someone called K.",
      {
-      "tone": "reading, chilling"
+      "tone": "reading aloud, chilled"
      }
     ],
     [
-     "narrator",
-     "K. Kaede.",
+     "shion",
+     "K... Kaede.",
      {
       "tone": "bitter, certain"
      }
@@ -835,10 +906,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, a small scar on his forehead, wearing a long black coat) in front of a bathroom mirror, putting a small silver stud earring into his left ear, a dim bathroom at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "So I made a choice. I put on my brother's earring. I parted my hair his way.",
+     "shion",
+     "Rei's earring. Rei's hair. Rei's smile.",
      {
-      "tone": "determined"
+      "tone": "quiet, determined"
      }
     ]
    ],
@@ -858,8 +929,8 @@
      }
     ],
     [
-     "narrator",
-     "And Shion Mikami stayed dead.",
+     "shion",
+     "...Shion Mikami stays dead.",
      {
       "tone": "cold"
      }
@@ -874,10 +945,17 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) walking into a glass office lobby with his hands in his pockets while staff bow, daytime, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Being Rei was easy. Show up late. Smile too much. Sign whatever they give you.",
+     "guest2",
+     "Good morning, President Mikami!",
      {
-      "tone": "sardonic"
+      "tone": "bright, bowing"
+     }
+    ],
+    [
+     "shion",
+     "Being Rei is easy. Show up late. Smile too much.",
+     {
+      "tone": "thinking, sardonic, under his breath"
      }
     ]
    ],
@@ -907,17 +985,10 @@
    "image": "only one person: Kyoko (an elegant 55-year-old Japanese woman with silver-streaked black hair in a neat bun, a pearl necklace and a gentle smile that doesn't reach her eyes, wearing a lavender kimono) smiling gently with her hands folded, inside a modern luxury executive office high in a Tokyo skyscraper, daytime, the city through the glass, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "My stepmother, Kyoko. She raised us after Mom died.",
+     "kyoko",
+     "I raised you boys since you were nine. A mother can tell when her son is hurting.",
      {
-      "tone": "warm"
-     }
-    ],
-    [
-     "narrator",
-     "She was the only one who ever told Rei she loved him.",
-     {
-      "tone": "soft"
+      "tone": "gentle"
      }
     ]
    ],
@@ -937,10 +1008,10 @@
      }
     ],
     [
-     "narrator",
-     "Rei took three sugars. I made a note. I should have made a bigger one.",
+     "shion",
+     "Rei took three sugars. Careful, Shion.",
      {
-      "tone": "uneasy"
+      "tone": "thinking, uneasy, under his breath"
      }
     ]
    ],
@@ -970,10 +1041,10 @@
    "image": "only one person: close-up of Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) walking toward the viewer with a cool, unreadable look, inside a modern luxury executive office high in a Tokyo skyscraper, daytime, the city through the glass, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "And there she was. The woman who drugged my wine.",
+     "shion",
+     "The woman who poured my wine.",
      {
-      "tone": "bitter"
+      "tone": "thinking, bitter, under his breath"
      }
     ]
    ],
@@ -986,10 +1057,10 @@
    "image": "Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing an elegant black dress) kissing Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar), who stands stiffly with his eyes open, inside a modern luxury executive office high in a Tokyo skyscraper, daytime, the city through the glass, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "She kissed me. I kissed her back. Because Rei would have.",
+     "kaede",
+     "Mm... I missed you, Rei.",
      {
-      "tone": "cold, conflicted"
+      "tone": "low, sultry, watching him"
      }
     ]
    ],
@@ -1096,10 +1167,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) sweating with a frozen smile, a chibi-style comic sweat drop, inside an elegant French restaurant at night, candlelight, white tablecloths, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Rule one of becoming your twin: know what he hates. I didn't.",
+     "shion",
+     "Rei hates tennis?! Since when?!",
      {
-      "tone": "wry, embarrassed"
+      "tone": "thinking, panicking, comic"
      }
     ]
    ],
@@ -1152,10 +1223,10 @@
      }
     ],
     [
-     "narrator",
-     "She walked away. My heart didn't slow down for an hour.",
+     "shion",
+     "Why is my heart still racing...?",
      {
-      "tone": "shaken"
+      "tone": "thinking, shaken"
      }
     ]
    ],
@@ -1168,10 +1239,10 @@
    "image": "Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a cream knit sweater) creeping into a dark study with a phone flashlight, searching the drawers of a desk, inside a dim wood-paneled study at night, tall bookshelves, a single desk lamp, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Some nights I followed her. She was searching Rei's study. Every drawer. Every shelf.",
+     "shion",
+     "Rei's study, at two a.m.? What are you looking for, Kaede?",
      {
-      "tone": "suspicious"
+      "tone": "whispered, suspicious"
      }
     ]
    ],
@@ -1184,10 +1255,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) watching from behind a half-open door in the dark, a dark hallway, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "She's covering her tracks, I told myself. Destroying evidence before the wedding.",
+     "shion",
+     "Covering your tracks before the wedding?",
      {
-      "tone": "cold, certain"
+      "tone": "whispered, cold"
      }
     ]
    ],
@@ -1200,10 +1271,10 @@
    "image": "only one person: Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a cream knit sweater) standing by a rainy window holding a glass of wine, her back to the viewer, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "One week before the wedding, she finally broke.",
+     "kaede",
+     "One week until the wedding, Rei. One week.",
      {
-      "tone": "quiet"
+      "tone": "quiet, hollow"
      }
     ]
    ],
@@ -1256,10 +1327,10 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) stunned, lips parted, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "A sleeping pill. A forged signature. Not murder.",
+     "shion",
+     "A sleeping pill...? Not murder?",
      {
-      "tone": "stunned"
+      "tone": "thinking, stunned whisper"
      }
     ]
    ],
@@ -1373,10 +1444,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) staring at the scattered photos, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Fake photos. Rei had always been good with a camera.",
+     "shion",
+     "Fake. Rei was always good with a camera.",
      {
-      "tone": "quiet fury"
+      "tone": "thinking, quiet fury"
      }
     ]
    ],
@@ -1405,10 +1476,10 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) reaching toward her, about to speak, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I almost told her. Right there. 'It's me, Kaede. I'm alive.'",
+     "shion",
+     "Kaede... I—",
      {
-      "tone": "aching"
+      "tone": "aching, about to confess"
      }
     ]
    ],
@@ -1421,10 +1492,10 @@
    "image": "close-up of a smartphone vibrating in the hand of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar), a new message glowing on the screen, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Then Rei's phone buzzed in my pocket. A message from 'K'.",
+     "shion",
+     "Rei's phone... a message from K?",
      {
-      "tone": "tense"
+      "tone": "thinking, tense"
      }
     ]
    ],
@@ -1437,10 +1508,10 @@
    "image": "only one person: Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a cream knit sweater) standing with empty hands, crying, her own phone lying on the table behind her, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "And Kaede was standing right in front of me. Her phone was on the table.",
+     "shion",
+     "But Kaede is right here. And her phone is on the table...",
      {
-      "tone": "realizing"
+      "tone": "thinking, realizing"
      }
     ]
    ],
@@ -1453,10 +1524,10 @@
    "image": "only one person: extreme close-up of the wide eyes of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar), phone light on his face, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "K wasn't Kaede.",
+     "shion",
+     "K isn't Kaede.",
      {
-      "tone": "shocked whisper"
+      "tone": "thinking, shocked whisper"
      }
     ]
    ],
@@ -1469,10 +1540,10 @@
    "image": "a glowing phone screen in the dark, rain-streaked window reflections, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "'She's been in your study. Is she becoming a problem? Handle her before the wedding. Like you handled your brother.'",
+     "shion",
+     "'She's been in your study. Handle her before the wedding. Like you handled your brother.'",
      {
-      "tone": "reading, chilling"
+      "tone": "reading aloud, horrified whisper"
      }
     ]
    ],
@@ -1483,10 +1554,10 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a burgundy suit with an open collar) alone in the dark, typing on a phone with a hard face, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I answered as Rei: 'Let's talk in person.'",
+     "shion",
+     "'Let's talk in person.' Send.",
      {
-      "tone": "cold"
+      "tone": "typing, cold"
      }
     ]
    ],
@@ -1499,17 +1570,10 @@
    "image": "a phone screen glowing in a dark room, a single short reply, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "The answer came one minute later. 'Not before the wedding. Be patient, darling.'",
+     "shion",
+     "'Not before the wedding. Be patient, darling.' ...Darling?",
      {
-      "tone": "reading, eerie"
-     }
-    ],
-    [
-     "narrator",
-     "Then K went silent. I should have known I'd made a mistake.",
-     {
-      "tone": "uneasy"
+      "tone": "reading aloud, uneasy"
      }
     ]
    ],
@@ -1607,10 +1671,10 @@
    "image": "only one person: Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a cream knit sweater) giving a small, strange smile as she turns away, inside a dark luxury penthouse living room at night, rain streaming down tall windows, city lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "She looked at my hand for a long time. Then she smiled. I didn't understand why.",
+     "kaede",
+     "...Goodnight, Rei.",
      {
-      "tone": "puzzled"
+      "tone": "soft, with a knowing smile"
      }
     ]
    ],
@@ -1624,7 +1688,7 @@
    "lines": [
     [
      "narrator",
-     "Which brings us back to the altar.",
+     "The wedding day.",
      {
       "tone": "tense"
      }
@@ -1767,17 +1831,10 @@
    "image": "only one person: close-up of Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, his hair styled with a side part, a small silver stud earring in his left ear, wearing a white wedding tuxedo) perfectly calm, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Of course. Rei had stopped answering her the way Rei would. She'd worked it out.",
+     "shion",
+     "She worked it out. And with both twins gone, the whole company falls to her.",
      {
-      "tone": "cold, calm"
-     }
-    ],
-    [
-     "narrator",
-     "And with both twins gone, the whole company would fall to her.",
-     {
-      "tone": "realizing"
+      "tone": "thinking, cold"
      }
     ]
    ],
@@ -1813,10 +1870,10 @@
    "image": "close-up of a thumb pressing send on a smartphone held in a man's left hand, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I sent one message to K.",
+     "shion",
+     "Then let's ask K.",
      {
-      "tone": "cold"
+      "tone": "quiet, dangerous"
      }
     ]
    ],
@@ -1827,10 +1884,17 @@
    "image": "an elegant purple handbag on a chapel pew buzzing loudly, glowing light inside it, guests staring at it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Her handbag started buzzing.",
+     "guest",
+     "Whose bag is that?",
      {
-      "tone": "deadly calm"
+      "tone": "whisper"
+     }
+    ],
+    [
+     "guest2",
+     "It's... Mrs. Mikami's!",
+     {
+      "tone": "shocked whisper"
      }
     ]
    ],
@@ -1951,10 +2015,10 @@
    "image": "guests staring in horror at Kyoko (an elegant 55-year-old Japanese woman with silver-streaked black hair in a neat bun, a pearl necklace and a gentle smile that doesn't reach her eyes, wearing a lavender kimono), who steps backward, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Three hundred people heard my stepmother plan my death.",
+     "guest",
+     "That's Mrs. Mikami's voice!",
      {
-      "tone": "grim"
+      "tone": "horrified"
      }
     ]
    ],
@@ -1990,10 +2054,10 @@
    "image": "two police officers leading Kyoko (an elegant 55-year-old Japanese woman with silver-streaked black hair in a neat bun, a pearl necklace and a gentle smile that doesn't reach her eyes, wearing a lavender kimono) out of the chapel by the arms, inside a white seaside wedding chapel with tall windows overlooking the ocean, white flowers, guests in formal wear on wooden pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Kyoko Mikami left her stepson's wedding in handcuffs.",
+     "guest2",
+     "In handcuffs... at her own son's wedding.",
      {
-      "tone": "cold"
+      "tone": "shocked whisper"
      }
     ]
    ],
@@ -2060,17 +2124,24 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) walking down the steps of a courthouse into sunlight, his hair without a side part, no earring, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Kaede told the police about the pill. Tetsu told them about the railing. I told them everything else.",
+     "kaede",
+     "Self-defense. The judge believed Tetsu.",
+     {
+      "tone": "relieved"
+     }
+    ],
+    [
+     "shion",
+     "And you?",
      {
       "tone": "quiet"
      }
     ],
     [
-     "narrator",
-     "Rei's fall was ruled self-defense. Kaede got a suspended sentence. Kyoko didn't.",
+     "kaede",
+     "Suspended sentence. I'll pay for that pill for the rest of my life.",
      {
-      "tone": "measured"
+      "tone": "quiet, steady"
      }
     ]
    ],
@@ -2107,8 +2178,8 @@
    "image": "only one person: Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a white shirt and a dark gray cardigan) standing on a cliff edge at sunset, dropping a small silver earring into the sea, on a grassy cliff top at sunset, a calm golden sea, soft warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I went back to the cliff one last time... and gave my brother back his earring.",
+     "shion",
+     "Here, Rei. I'm giving you back your name.",
      {
       "tone": "sad, tender"
      }
@@ -2193,7 +2264,15 @@
   {
    "fx": [],
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a white shirt and a dark gray cardigan) and Kaede (a 27-year-old Japanese woman with long straight black hair with blunt bangs, sharp amber cat-like eyes, red lips and an elegant cool beauty, wearing a cream knit sweater) kissing on the cliff top at sunset, on a grassy cliff top at sunset, a calm golden sea, soft warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
-   "lines": [],
+   "lines": [
+    [
+     "shion",
+     "Left hand it is.",
+     {
+      "tone": "whispered, smiling"
+     }
+    ]
+   ],
    "refs": [
     "kaede",
     "shion"
@@ -2205,7 +2284,7 @@
    "lines": [
     [
      "narrator",
-     "But three hundred kilometers down the coast, in a little fishing-town hospital...",
+     "Far down the coast, in a little fishing-town hospital...",
      {
       "tone": "mysterious"
      }
@@ -2218,10 +2297,10 @@
    "image": "close-up of a bandaged man's eye opening in the moonlight, a small silver earring hole in his left ear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "...a man the sea had washed up weeks ago, a man with no name and no memory, opened his eyes.",
+     "nurse",
+     "Doctor! The man from the sea, the one with no name... he's awake!",
      {
-      "tone": "eerie"
+      "tone": "urgent"
      }
     ]
    ],
@@ -2237,13 +2316,6 @@
      {
       "tone": "weak, rasping whisper"
      }
-    ],
-    [
-     "narrator",
-     "But that's another story.",
-     {
-      "tone": "mysterious"
-     }
     ]
    ],
    "refs": []
@@ -2253,17 +2325,10 @@
    "image": "Shion (a 29-year-old Japanese man with short black hair, sharp dark eyes, a lean athletic build and a handsome serious face, wearing a navy suit and a white shirt) looking at the viewer with a small serious smile, the sea behind him at dusk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Would you forgive someone who betrayed you... if they'd been lied to as well?",
+     "shion",
+     "Would you forgive someone who betrayed you... if they'd been lied to as well? Tell me in the comments.",
      {
       "tone": "intimate, direct"
-     }
-    ],
-    [
-     "narrator",
-     "Tell me in the comments.",
-     {
-      "tone": "warm"
      }
     ]
    ],

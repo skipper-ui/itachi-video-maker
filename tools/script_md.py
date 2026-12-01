@@ -25,8 +25,8 @@ name = proj.name.upper()
 out = [f"# {name} — script (episode 1)", "", f"**Title:** {spec['title']}", ""]
 if cast:
     out += [f"**Cast:** {cast}", ""]
-out += ["*Italic lines = narration (in the box at the top). Bold names = speech bubbles. "
-        "(No dialogue) = a silent panel.*", "",
+out += ["*Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). "
+        "Italic lines = the narration box.*", "",
         f"{len(spec['scenes'])} panels. " + hook, ""]
 i = 0
 for _, kind, title in marks:
@@ -37,8 +37,9 @@ for _, kind, title in marks:
     i += 1
     if not sc["lines"]:
         out.append("- (No dialogue)")
-    for who, text, *_ in sc["lines"]:
-        out.append(f"- *{text}*" if who == "narrator" else f"- **{who.upper()}:** {text}")
+    for who, text, *rest in sc["lines"]:
+        thought = " *(thinking)*" if rest and "thinking" in rest[0].get("tone", "") else ""
+        out.append(f"- *{text}*" if who == "narrator" else f"- **{who.upper()}:**{thought} {text}")
     out.append("")
 (proj / "SCRIPT.md").write_text("\n".join(out).rstrip() + "\n")
 print(proj / "SCRIPT.md")

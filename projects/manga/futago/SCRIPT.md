@@ -2,57 +2,61 @@
 
 **Title:** My Twin Brother Stole My Fiancée and My Name... So I Became Him | Manga Dub
 
-**Cast:** Shion Mikami (29, narrator, heir to the Mikami resort group), Rei Mikami (his identical twin), Kaede (his fiancée), Kyoko (their stepmother), old Tetsu (a fisherman), an officiant, a police officer, a wedding guest, Hana (host).
+**Cast:** Shion Mikami (29, heir to the Mikami resort group), Rei Mikami (his identical twin), Kaede (his fiancée), Kyoko (their stepmother), old Tetsu (a fisherman), an officiant, a police officer, wedding guests, a nurse, Hana (host).
 
-*Italic lines = narration (in the box at the top). Bold names = speech bubbles. (No dialogue) = a silent panel.*
+*Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-124 panels. About 13–14 minutes. Hooks: at the altar, posing as his twin, he marries the woman who helped kill him (first 20 seconds); she whispers "Or should I call you Shion?" (by 0:45).
+124 panels. About 12 minutes. Told in speech bubbles: Shion's thoughts are in his own bubbles; the narration box is only used for three short time cards. Hooks: at the altar, posing as his twin, he marries the woman who helped kill him (first 20 seconds); she whispers "Or should I call you Shion?" (by 0:40).
 
 
 ## Cold open: the wedding
 
-- *Today is my wedding day. And everyone in this chapel thinks I'm Rei Mikami.*
+- **GUEST:** So that's Rei Mikami. Marrying his dead brother's fiancée, three months after the funeral...
+- **GUEST2:** Shh! They're both grieving. It's romantic.
 
-- *My twin brother. The man who threw me off a cliff three months ago.*
+- **SHION:** *(thinking)* Grieving. Three months ago, Rei threw me off a cliff. Now I'm wearing his earring.
 
-- *And the bride walking toward me... is the woman who helped him do it.*
+- **SHION:** *(thinking)* And the bride... is the woman who helped him do it.
 
-- *My stepmother is crying happy tears. The whole world believes Shion Mikami is dead.*
+- **KYOKO:** Oh, look at them. If only poor Shion could see this day.
 
 - **KAEDE:** You look handsome today, Rei.
 
 - **SHION:** So do you.
-- *My name is Shion. And today, I'm going to take back everything they stole.*
+- **SHION:** *(thinking)* My name is Shion Mikami. And today, I take back everything they stole.
 
 - **KAEDE:** ...Or should I call you Shion?
 
-- *She knew.*
+- **SHION:** *(thinking)* ...She knows?!
 
-- *To understand how I ended up marrying the woman who helped kill me... we have to go back to the night I died.*
+- *Three months earlier.*
 
 
 ## The night I died
 
-- *Three months ago. Our family villa on the cliffs of Izu. A dinner for my engagement.*
+- **KAEDE:** A storm on our engagement night. How romantic.
+- **SHION:** Our family villa, the best wine, and you. I'll take the storm.
 
 - **REI:** To my big brother! Eleven minutes older, and he gets everything. The company. The house. The girl.
 
 - **SHION:** Sit down, Rei. You're drunk.
 
-- *Kaede was the daughter of our biggest rival. The first time we met, she threw champagne in my face.*
+- **REI:** Remember how you two met? Our rival's daughter threw champagne in your face!
 - **KAEDE:** That's for buying my father's hotel.
 
 - **SHION:** It was for sale. ...Have dinner with me, and I'll tell you how to buy it back.
 
-- *Six months later she was wearing my ring. She was the only person who ever made me laugh.*
+- **KAEDE:** Yes. Yes, Shion, I'll marry you.
+- **SHION:** Even though I bought your father's hotel?
+- **KAEDE:** Because you gave it back, idiot.
 
-- *Rei and I had the same face. It was the only thing we ever shared.*
-- *Father gave me the company. He gave Rei an allowance. Rei never forgave either of us.*
+- **REI:** Same face. Same birthday. But Father only ever patted one head.
+- **REI:** He gave you the company. He gave me an allowance.
 
-- *Kaede poured my wine. Her hand was shaking.*
-- *I thought she was nervous about the wedding.*
+- **SHION:** Kaede? Your hand is shaking.
+- **KAEDE:** Just... wedding nerves. Drink up, Shion.
 
-- *Twenty minutes later, the room started spinning. I went outside for air.*
+- **SHION:** Everything's spinning... I need some air.
 
 - **REI:** You never noticed, did you? Every time Father looked at us, he only saw you.
 
@@ -61,36 +65,40 @@
 
 - **REI:** Goodbye, Shion. Don't worry. I'll take good care of everything.
 
-- *The last thing I saw was my own face... smiling down at me.*
+- **SHION:** *(thinking)* My own face... smiling down at me...
 
 
 ## The fisherman
 
 - **TETSU:** Oi! Oi, you alive? Tough one, ain't ya.
 
-- *An old fisherman called Tetsu pulled me out of the sea. I slept for nine days.*
+- **TETSU:** Nine days you slept. Name's Tetsu. Pulled you out of the sea like a big ugly tuna.
+- **SHION:** Where... am I?
 
 - **TETSU:** TV says the Mikami heir fell off a cliff, drunk. Body never found.
 - **TETSU:** ...That you?
 
 - **REI:** My brother had been drinking. I tried to stop him. I'll never forgive myself.
 
-- *Her hand. In his.*
+- **SHION:** That's my fiancée. And my brother... holding her hand.
 
 - **TETSU:** You gonna call the police?
 - **SHION:** And tell them what? That my twin pushed me? He's the grieving brother. I'm the drunk who fell.
 
-- *So I stayed. I learned to walk again. I learned to fish... badly. And I watched.*
+- **TETSU:** Two months, and you still can't tie a knot, rich boy.
+- **SHION:** I'm learning. And I'm watching.
 
 - **TETSU:** Sea took my son, twenty years back. Never gave him back.
 - **TETSU:** Gave me you instead. Strange trade.
 
-- *Rei became president. And my engagement passed to him, like everything else of mine.*
+- **TETSU:** Your brother's president now. Says he's marrying your girl next month.
+- **SHION:** Of course he is. He takes everything that's mine.
 
 
 ## Face to face
 
-- *Two months later, Rei came back to the villa alone. I was waiting for him.*
+- **REI:** Who's there?!
+- **SHION:** Hello, little brother.
 
 - **REI:** No... no, no! You're dead! I watched you fall!
 
@@ -98,44 +106,45 @@
 
 - **REI:** Then I'll do it properly this time!
 
-- *He came at me. The old railing gave way.*
+- **SHION:** Rei, stop! The railing!
 
 - **SHION:** REI!
 
-- *I reached for him. I swear I reached for him. The sea took him anyway.*
+- **SHION:** I reached for him... I reached for him...
 
 - **TETSU:** I saw it, boy. He came at you. You didn't push him.
 
-- *If I went to the police now, the story would be: Shion Mikami comes back from the dead... and the same night, his twin vanishes.*
+- **TETSU:** Go to the police now, and what do they see? A dead man comes back, and the same night his twin vanishes.
+- **SHION:** They'd see a murderer.
 
-- *Rei's phone was lying on the terrace. Buzzing. One new message from someone called 'K'.*
+- **TETSU:** His phone. It's buzzing.
 
-- *'Is it handled? Don't call me. The wedding is in three weeks.'*
-- *K. Kaede.*
+- **SHION:** 'Is it handled? Don't call me. The wedding is in three weeks.' From someone called K.
+- **SHION:** K... Kaede.
 
-- *So I made a choice. I put on my brother's earring. I parted my hair his way.*
+- **SHION:** Rei's earring. Rei's hair. Rei's smile.
 
 - **SHION:** Hey, gorgeous. Miss me?
-- *And Shion Mikami stayed dead.*
+- **SHION:** ...Shion Mikami stays dead.
 
 
 ## Becoming Rei
 
-- *Being Rei was easy. Show up late. Smile too much. Sign whatever they give you.*
+- **GUEST2:** Good morning, President Mikami!
+- **SHION:** *(thinking)* Being Rei is easy. Show up late. Smile too much.
 
 - **KYOKO:** Rei, darling, you look so pale. You're still grieving your brother, aren't you?
 
-- *My stepmother, Kyoko. She raised us after Mom died.*
-- *She was the only one who ever told Rei she loved him.*
+- **KYOKO:** I raised you boys since you were nine. A mother can tell when her son is hurting.
 
 - **KYOKO:** No sugar today? Hm. Your brother drank it like that too.
-- *Rei took three sugars. I made a note. I should have made a bigger one.*
+- **SHION:** *(thinking)* Rei took three sugars. Careful, Shion.
 
 - **KAEDE:** Where were you last night? You didn't answer a single call.
 
-- *And there she was. The woman who drugged my wine.*
+- **SHION:** *(thinking)* The woman who poured my wine.
 
-- *She kissed me. I kissed her back. Because Rei would have.*
+- **KAEDE:** Mm... I missed you, Rei.
 
 - **KAEDE:** ...You kiss differently lately.
 - **SHION:** Grief changes a man.
@@ -149,30 +158,30 @@
 - **SHION:** Sprained my right wrist. Tennis.
 - **KAEDE:** You hate tennis.
 
-- *Rule one of becoming your twin: know what he hates. I didn't.*
+- **SHION:** *(thinking)* Rei hates tennis?! Since when?!
 
 - **KAEDE:** Tell me something only we know, Rei. What did you whisper to me the night of the gala?
 
 - **SHION:** ...That you were the most beautiful woman in the room.
 
 - **KAEDE:** Wrong. You didn't say anything. You were too drunk to stand.
-- *She walked away. My heart didn't slow down for an hour.*
+- **SHION:** *(thinking)* Why is my heart still racing...?
 
-- *Some nights I followed her. She was searching Rei's study. Every drawer. Every shelf.*
+- **SHION:** Rei's study, at two a.m.? What are you looking for, Kaede?
 
-- *She's covering her tracks, I told myself. Destroying evidence before the wedding.*
+- **SHION:** Covering your tracks before the wedding?
 
 
 ## The confession
 
-- *One week before the wedding, she finally broke.*
+- **KAEDE:** One week until the wedding, Rei. One week.
 
 - **KAEDE:** Rei. I can't do this anymore.
 
 - **KAEDE:** You told me it was only a sleeping pill. You said you only needed him asleep for one night.
 - **KAEDE:** 'Just long enough to put his seal on the share transfer,' you said. 'Nobody gets hurt.'
 
-- *A sleeping pill. A forged signature. Not murder.*
+- **SHION:** *(thinking)* A sleeping pill...? Not murder?
 
 - **KAEDE:** And he walked out into that storm because of what I gave him. I killed him, Rei. I killed the man I...
 
@@ -187,27 +196,26 @@
 - **KAEDE:** You know what he said to me that night, before dinner? 'Next winter, let's go back to the sea. Just us.'
 - **KAEDE:** And I still poured the wine.
 
-- *Fake photos. Rei had always been good with a camera.*
+- **SHION:** *(thinking)* Fake. Rei was always good with a camera.
 
 - **KAEDE:** After the wedding, I'm telling the police everything. Even if I go to prison too.
 
-- *I almost told her. Right there. 'It's me, Kaede. I'm alive.'*
+- **SHION:** Kaede... I—
 
-- *Then Rei's phone buzzed in my pocket. A message from 'K'.*
+- **SHION:** *(thinking)* Rei's phone... a message from K?
 
-- *And Kaede was standing right in front of me. Her phone was on the table.*
+- **SHION:** *(thinking)* But Kaede is right here. And her phone is on the table...
 
-- *K wasn't Kaede.*
+- **SHION:** *(thinking)* K isn't Kaede.
 
-- *'She's been in your study. Is she becoming a problem? Handle her before the wedding. Like you handled your brother.'*
+- **SHION:** 'She's been in your study. Handle her before the wedding. Like you handled your brother.'
 
 
 ## Who is K
 
-- *I answered as Rei: 'Let's talk in person.'*
+- **SHION:** 'Let's talk in person.' Send.
 
-- *The answer came one minute later. 'Not before the wedding. Be patient, darling.'*
-- *Then K went silent. I should have known I'd made a mistake.*
+- **SHION:** 'Not before the wedding. Be patient, darling.' ...Darling?
 
 - **TETSU:** So you're marrying a girl to catch a snake?
 - **SHION:** I'm marrying her to protect her. Whoever K is, they'll be at that wedding.
@@ -220,12 +228,12 @@
 - **KAEDE:** ...Why?
 - **SHION:** Because I need you to trust me. Just for one day.
 
-- *She looked at my hand for a long time. Then she smiled. I didn't understand why.*
+- **KAEDE:** ...Goodnight, Rei.
 
 
 ## The wedding
 
-- *Which brings us back to the altar.*
+- *The wedding day.*
 
 - **SHION:** How long have you known?
 - **KAEDE:** Since the restaurant. Rei never said please to anyone in his life.
@@ -244,15 +252,15 @@
 - **GUEST:** Shion?! But he's dead!
 - **KYOKO:** Officers! Arrest him!
 
-- *Of course. Rei had stopped answering her the way Rei would. She'd worked it out.*
-- *And with both twins gone, the whole company would fall to her.*
+- **SHION:** *(thinking)* She worked it out. And with both twins gone, the whole company falls to her.
 
 - **SHION:** Stepmother. How did you know Rei was gone?
 - **KYOKO:** A mother always knows.
 
-- *I sent one message to K.*
+- **SHION:** Then let's ask K.
 
-- *Her handbag started buzzing.*
+- **GUEST:** Whose bag is that?
+- **GUEST2:** It's... Mrs. Mikami's!
 
 - **SHION:** 'Handle her before the wedding. Like you handled your brother.' That was you, Mother.
 
@@ -268,12 +276,12 @@
 
 - **KYOKO:** The cliff, Rei. Make it look like he was drunk. Then the company is ours.
 
-- *Three hundred people heard my stepmother plan my death.*
+- **GUEST:** That's Mrs. Mikami's voice!
 
 - **KYOKO:** I gave twenty years to that family! And your father left everything to you!
 - **KYOKO:** Rei was mine. You were always his father's boy!
 
-- *Kyoko Mikami left her stepson's wedding in handcuffs.*
+- **GUEST2:** In handcuffs... at her own son's wedding.
 
 - **OFFICER:** Mr. Mikami... Shion Mikami. You'll need to come with us too. About your brother.
 
@@ -285,13 +293,14 @@
 
 ## After
 
-- *Kaede told the police about the pill. Tetsu told them about the railing. I told them everything else.*
-- *Rei's fall was ruled self-defense. Kaede got a suspended sentence. Kyoko didn't.*
+- **KAEDE:** Self-defense. The judge believed Tetsu.
+- **SHION:** And you?
+- **KAEDE:** Suspended sentence. I'll pay for that pill for the rest of my life.
 
 - **TETSU:** Keep your money. Buy me a new boat if you must. And learn to fish properly.
 - **SHION:** Deal. Two boats.
 
-- *I went back to the cliff one last time... and gave my brother back his earring.*
+- **SHION:** Here, Rei. I'm giving you back your name.
 
 - **KAEDE:** Do you hate me?
 - **SHION:** I should.
@@ -302,23 +311,21 @@
 
 - **KAEDE:** Only if you sign the papers with your left hand.
 
-- (No dialogue)
+- **SHION:** Left hand it is.
 
 
 ## Episode 2 door
 
-- *But three hundred kilometers down the coast, in a little fishing-town hospital...*
+- *Far down the coast, in a little fishing-town hospital...*
 
-- *...a man the sea had washed up weeks ago, a man with no name and no memory, opened his eyes.*
+- **NURSE:** Doctor! The man from the sea, the one with no name... he's awake!
 
 - **REI:** ...Shion.
-- *But that's another story.*
 
 
 ## Ending
 
-- *Would you forgive someone who betrayed you... if they'd been lied to as well?*
-- *Tell me in the comments.*
+- **SHION:** Would you forgive someone who betrayed you... if they'd been lied to as well? Tell me in the comments.
 
 
 ## Host outro
