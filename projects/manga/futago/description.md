@@ -14,7 +14,17 @@ Want Episode 2, the secret in the little seaside hospital? Comment "FUTAGO"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-(filled in after the render)
+0:00 The wedding of my twin
+0:41 The night I died
+2:02 The old fisherman
+3:06 Face to face with Rei
+4:06 Becoming my brother
+5:35 Her confession
+7:11 Who is K?
+7:50 I object!
+10:06 After the storm
+10:46 ...Shion.
+11:03 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
