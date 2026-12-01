@@ -216,7 +216,7 @@ scenes = [
     S("{REI} and {SHION_COAT} struggling against an old metal railing that is snapping apart, rain, lightning, "
       "{TERRACE}",
       L("shion", "Rei, stop! The railing!", "shouting")),
-    S("{SHION_COAT} reaching out his hand desperately as {REI} falls away into the dark stormy sea, seen from above",
+    S("dramatic high view looking down a black cliff in a night storm: {SHION_COAT} leaning out over a broken metal railing at the top, reaching down desperately with one arm, while far below {REI} falls through the rain toward the crashing waves, lightning",
       L("shion", "REI!", "desperate scream")),
     S("only one person: {SHION_COAT} on his knees at a broken railing in the rain, staring down at the sea, {TERRACE}",
       L("shion", "I reached for him... I reached for him...", "sobbing whisper")),
