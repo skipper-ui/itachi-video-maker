@@ -2019,7 +2019,7 @@
   },
   {
    "fx": [],
-   "image": "the big warehouse door bursting open, two girls standing as silhouettes in the moonlight, inside a dark abandoned warehouse by the harbor at night, rusty steel beams, broken windows, moonlight, wooden crates, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "the big warehouse door bursting open, two young women standing as dark silhouettes in the moonlight: on the left a tall one with a long high ponytail and a long coat flowing like a cape, on the right one with long wavy hair down to her waist in a bomber jacket and jeans, inside a dark abandoned warehouse by the harbor at night, rusty steel beams, broken windows, moonlight, wooden crates, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "rin",
@@ -2122,7 +2122,7 @@
   },
   {
    "fx": [],
-   "image": "a dynamic comic-style anime fight, two girls knocking down a crowd of delinquent boys in a big dust cloud, inside a dark abandoned warehouse by the harbor at night, rusty steel beams, broken windows, moonlight, wooden crates, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "a dynamic comic-style anime fight, Rin (a 20-year-old Japanese woman, tall and slender with a slim model-like figure, with long straight black hair in a high ponytail, sharp cold silver-gray eyes and a small beauty mark under her left eye, wearing a black turtleneck, a long black pleated skirt and a long black coat draped over her shoulders like a cape) and Tsubaki (a 20-year-old Japanese woman with long wavy bleached-blonde hair down to her waist, worn loose with a red hairclip, bright fierce amber eyes, one little fang showing when she grins, and a curvier figure with a fuller bust than Rin, wearing a red bomber jacket over a high-necked fitted white top that fully covers her chest and collarbone, and dark jeans) knocking down a crowd of delinquent boys in a big dust cloud, inside a dark abandoned warehouse by the harbor at night, rusty steel beams, broken windows, moonlight, wooden crates, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "gouda",
@@ -2132,7 +2132,10 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [
+    "rin",
+    "tsubaki"
+   ]
   },
   {
    "fx": [],
@@ -2408,7 +2411,7 @@
   },
   {
    "fx": [],
-   "image": "a lecture hall door opening, a tall young woman standing in the doorway with bright light behind her, inside a Japanese university lecture hall in the morning, rising rows of long desks, a big blackboard, sunlight through big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "a lecture hall door opening, a tall young woman with long straight silver-white hair and a long purple coat standing in the doorway with bright light behind her, inside a Japanese university lecture hall in the morning, rising rows of long desks, a big blackboard, sunlight through big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "teacher",

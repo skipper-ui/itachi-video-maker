@@ -436,7 +436,9 @@ scenes = [
         "beside her. And now she looks at YOU!", "laughing, crying, unhinged")),
     S("only one person: {GOUDA} cracking his knuckles and walking toward the viewer, {WAREHOUSE}",
       L("gouda", "Enough talk. Break his other arm and send both of them a photo.", "bored, menacing")),
-    S("the big warehouse door bursting open, two girls standing as silhouettes in the moonlight, {WAREHOUSE}",
+    S("the big warehouse door bursting open, two young women standing as dark silhouettes in the moonlight: on the left a tall "
+      "one with a long high ponytail and a long coat flowing like a cape, on the right one with long wavy hair down to her "
+      "waist in a bomber jacket and jeans, {WAREHOUSE}",
       L("rin", "Touch him, and you won't have any arms left to break.", "ice cold")),
     S("{RIN} and {TSUBAKI} standing side by side in the doorway with {LILIES} and {FANGS} behind them, {WAREHOUSE}",
       L("tsubaki", "Nobody messes with our patient!", "fierce, grinning")),
@@ -450,8 +452,8 @@ scenes = [
     S("{RIN} and {TSUBAKI} standing back to back in fighting stances, surrounded by delinquent boys, {WAREHOUSE}",
       L("tsubaki", "Like old times, Rin-chan?", "grinning"),
       L("rin", "Don't slow me down, Tsubaki.", "small smile")),
-    S("a dynamic comic-style anime fight, two girls knocking down a crowd of delinquent boys in a big dust cloud, "
-      "{WAREHOUSE}",
+    S("a dynamic comic-style anime fight, {RIN} and {TSUBAKI} knocking down a crowd of delinquent boys in a big dust "
+      "cloud, {WAREHOUSE}",
       L("gouda", "What ARE these two?! Monsters?!", "panicking")),
     S("{GOUDA} grabbing {MINATO_HOME} by the collar from behind, {WAREHOUSE}",
       L("gouda", "Nobody move, or the boy gets it!", "desperate")),
@@ -494,7 +496,8 @@ scenes = [
       L("minato", "I...", "nervous breath")),
 
     # ---- Episode 2 door ----
-    S("a lecture hall door opening, a tall young woman standing in the doorway with bright light behind her, {CLASS}",
+    S("a lecture hall door opening, a tall young woman with long straight silver-white hair and a long purple coat standing in the doorway with "
+      "bright light behind her, {CLASS}",
       L("teacher", "Everyone, a new transfer student is joining this seminar.", "dull, tired")),
     S("only one person: {HOTARU} smiling calmly at the front of the lecture hall, {CLASS}",
       L("hotaru", "Hotaru Shirasagi. I heard there's a guy here who made the Black Lily and the Red Fang fall in "
