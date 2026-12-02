@@ -18,7 +18,21 @@ Want Episode 2, who burned the old greenhouse? Comment "KAKINE"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-(filled in after the render)
+0:00 You're late, Kaito
+0:39 The gap in the hedge
+1:27 The fireworks night
+2:23 Seven years later
+3:25 Two mothers at war
+4:05 The face-off
+5:38 Two secrets
+6:12 My best friend's engagement
+7:11 The photo
+8:17 The banner
+9:16 The betrayal
+10:20 The party
+12:12 The new hedge
+13:01 Who burned the greenhouse?
+13:16 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
