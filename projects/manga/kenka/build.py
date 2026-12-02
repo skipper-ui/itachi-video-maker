@@ -35,7 +35,7 @@ MINATO_FACE = ("a 20-year-old Japanese university student, a young man with mess
 RIN_FACE = ("a 20-year-old Japanese woman, tall and slender with a slim model-like figure, with long straight black hair in a high ponytail, sharp "
             "cold silver-gray eyes and a small beauty mark under her left eye")
 TSUBAKI_FACE = ("a 20-year-old Japanese woman with long wavy bleached-blonde hair down to her waist, worn loose with a "
-                "red hairclip, bright fierce amber eyes, one little fang showing when she grins, and a curvier figure "
+                "red hairclip, a clean forehead with no bandage, bright fierce amber eyes, one little fang showing when she grins, and a curvier figure "
                 "with a fuller bust than Rin")
 NAGISA_FACE = ("a 19-year-old Japanese woman with soft wavy light brown hair in a low side braid, round "
                "glasses, gentle droopy eyes and a sweet smile")
