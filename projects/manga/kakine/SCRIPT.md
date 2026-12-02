@@ -234,7 +234,7 @@
 
 - **KAITO:** ...Our gap. Mother made it.
 
-- **TOME:** Twenty-five years ago, the week of your mother's thirtieth birthday, it all ended.
+- **TOME:** Twenty-five years ago, the week of your mother's twentieth birthday, it all ended.
 
 - **TOME:** Someone brought her photos. Mrs. Tojo, meeting your father in secret. At a hotel. Three times.
 
@@ -254,7 +254,7 @@
 
 - **AYAKA:** Kaito. What's that?
 
-- **KAITO:** 'Happy thirtieth, Kimie. From your two best friends.'
+- **KAITO:** 'Happy twentieth, Kimie. From your two best friends.'
 
 - **AYAKA:** Your father... and my mother. The hotel meetings...
 
@@ -316,7 +316,7 @@
 
 - **KURODA:** I'm sure I don't.
 
-- **KAITO:** They were planning your thirtieth birthday, Mother.
+- **KAITO:** They were planning your twentieth birthday, Mother.
 
 - **KIMIE:** That's... Sayuri's handwriting.
 

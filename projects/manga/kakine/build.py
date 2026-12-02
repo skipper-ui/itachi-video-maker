@@ -12,7 +12,7 @@ for thirty years.
 Twists: (1) the mothers were best friends; Kimie cut the gap in the hedge herself, the year she married in;
 (2) 25 years ago Kimie got photos of her husband meeting Sayuri at a hotel, and Sayuri got a cheque "signed" by
 Kimie's husband that sank her store's big deal, both brought by the kind lawyer Kuroda; the hotel meetings were her
-husband and Sayuri planning Kimie's surprise 30th birthday (the banner is still in his study), and his diary says
+husband and Sayuri planning Kimie's surprise 20th birthday (the banner is still in his study), and his diary says
 the cheque was forged; (3) Kuroda has been robbing both families' accounts for 25 years, which only works while the
 mothers never talk; (4) Sho is the one who told the mothers about the gap at 17, and is marrying Ayaka for her
 shares. Ayaka records them. At the engagement party Kaito climbs the wall, both mothers face each other, the banner
@@ -36,10 +36,10 @@ KAITO_FACE = ("a tall 24-year-old Japanese man with neat short black hair and a 
               "eyes and a kind serious face")
 AYAKA_FACE = ("a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia "
               "hairpin, bright hazel eyes and a playful smile")
-KIMIE_FACE = ("a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp "
-              "narrow eyes and a cold beautiful face")
-SAYURI_FACE = ("a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large "
-               "pearl earrings and sunglasses pushed up on her head")
+KIMIE_FACE = ("a beautiful mature Japanese woman in her late thirties with a curvy hourglass figure, black hair in a "
+              "neat low bun with a silver hairpin, sharp narrow eyes and a cold elegant face")
+SAYURI_FACE = ("a glamorous mature Japanese woman in her late thirties with a curvy hourglass figure, big voluminous "
+               "wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head")
 SHO_FACE = ("a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an "
             "easy charming smile")
 AYAKA_DRESS = "a long-sleeved high-necked cream blouse and a long navy skirt"
@@ -61,10 +61,10 @@ C = {
                    "pale yellow cardigan)"),
     "AYAKA_KID": ("7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing "
                   "a red dress with a white collar and white knee socks)"),
-    "KIMIE": f"Kimie ({KIMIE_FACE}, wearing a dark purple kimono with a white crane pattern)",
+    "KIMIE": f"Kimie ({KIMIE_FACE}, wearing a neatly fitted dark purple kimono with a white crane pattern, closed high at the neck)",
     "KIMIE_YOUNG": ("17-year-old Kimie (a Japanese teenage girl with long straight black hair and sharp narrow eyes, "
                     "smiling, wearing a navy sailor school uniform)"),
-    "SAYURI": (f"Sayuri ({SAYURI_FACE}, wearing a long-sleeved high-necked emerald green dress and a gold shawl)"),
+    "SAYURI": (f"Sayuri ({SAYURI_FACE}, wearing a fitted long-sleeved high-necked emerald green dress that covers her completely, and a gold shawl)"),
     "SAYURI_YOUNG": ("17-year-old Sayuri (a Japanese teenage girl with big wavy auburn hair and a huge grin, wearing a "
                      "navy sailor school uniform)"),
     "SHO": f"Sho ({SHO_FACE}, wearing a beige suit and a light blue tie)",
@@ -420,12 +420,12 @@ scenes = [
     S("only one person: close-up of {KAITO_HOME} wide-eyed, dust in the sunlight, {KURA}",
       L("kaito", "...Our gap. Mother made it.", "whispering, shaken")),
     S("{TOME} sitting on an old wooden box with a serious face, {KAITO_HOME} kneeling to listen, {KURA}",
-      L("tome", "Twenty-five years ago, the week of your mother's thirtieth birthday, it all ended.", "grave")),
-    S("only one person: a 30-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a "
+      L("tome", "Twenty-five years ago, the week of your mother's twentieth birthday, it all ended.", "grave")),
+    S("only one person: a 20-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a "
       "dark purple kimono, tearing photos in half with a cold furious face, alone at a low table, {SAIONJI}, a sepia memory",
       L("tome", "Someone brought her photos. Mrs. Tojo, meeting your father in secret. At a hotel. Three times.",
         "grave, quiet")),
-    S("only one person: a 30-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a "
+    S("only one person: a 20-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a "
       "long-sleeved green dress, crumpling a cheque in her fist with a furious glare, {TOJO}, a sepia memory",
       L("tome", "And that same week, the Tojo store lost its biggest deal. Mrs. Tojo was shown a cheque. Signed by "
                 "your father.", "grave")),
@@ -447,7 +447,7 @@ scenes = [
       L("ayaka", "Kaito. What's that?", "whispering, curious")),
     S("{KAITO_HOME} and {AYAKA_COAT} unrolling a long hand-painted cloth banner decorated with painted camellias and "
       "balloons, {STUDY}",
-      L("kaito", "'Happy thirtieth, Kimie. From your two best friends.'", "reading slowly, stunned")),
+      L("kaito", "'Happy twentieth, Kimie. From your two best friends.'", "reading slowly, stunned")),
     S("only one person: close-up of {AYAKA_COAT} with her hand over her mouth, eyes filling with tears, {STUDY}",
       L("ayaka", "Your father... and my mother. The hotel meetings...", "realizing, emotional")),
     S("only one person: {KAITO_HOME} staring at the banner, {STUDY}",
@@ -520,7 +520,7 @@ scenes = [
       L("kuroda", "I'm sure I don't.", "smooth, dismissive")),
     S("{KAITO_SUIT} and {AYAKA_PARTY} unrolling the long hand-painted camellia banner in front of everyone, "
       "{GUESTS} staring, {PARTY}",
-      L("kaito", "They were planning your thirtieth birthday, Mother.", "gentle, clear")),
+      L("kaito", "They were planning your twentieth birthday, Mother.", "gentle, clear")),
     S("only one person: close-up of {KIMIE} staring at the banner, her cold face cracking, {PARTY}",
       L("kimie", "That's... Sayuri's handwriting.", "whispering, shaking")),
     S("only one person: close-up of {SAYURI} crying, her mascara running, {PARTY}",
