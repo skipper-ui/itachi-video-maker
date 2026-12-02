@@ -149,7 +149,8 @@ def S(image, *lines, pos=None):
 scenes = [
     # ---- Cold open: the rooftop ----
     S("exactly three people: {RIN} and {TSUBAKI} standing face to face and glaring, with {MINATO_CAST} squeezed "
-      "between them, his white cast clearly visible, {ROOF}",
+      "between them, his right forearm in a white cast bent across the front of his chest, held in a white sling "
+      "hanging from his neck, Rin and Tsubaki not touching him, {ROOF}",
       L("tsubaki", "Back off, Kurosawa. I saw him first.", "fierce, grinning"),
       L("rin", "You saw him first? You knocked him down a riverbank.", "cold, dry")),
     S("only one person: close-up of {TSUBAKI} blushing furiously and pointing, {ROOF}",
