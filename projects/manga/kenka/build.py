@@ -33,7 +33,7 @@ N = "narrator"
 MINATO_FACE = ("a 20-year-old Japanese university student, a young man with messy dark brown hair falling over his forehead, gentle "
                "sleepy dark eyes, a slim build and a plain kind face")
 RIN_FACE = ("a 20-year-old Japanese woman, tall and slender with a slim model-like figure, with long straight black hair in a high ponytail, sharp "
-            "cold silver-gray eyes and a small beauty mark under her left eye")
+            "cold silver-gray eyes, a small beauty mark under her left eye and a clean forehead with no bandage")
 TSUBAKI_FACE = ("a 20-year-old Japanese woman with long wavy bleached-blonde hair down to her waist, worn loose with a "
                 "red hairclip, a clean forehead with no bandage, bright fierce amber eyes, one little fang showing when she grins, and a curvier figure "
                 "with a fuller bust than Rin")
@@ -59,7 +59,7 @@ C = {
     "RIN_CHILD": ("young Rin (a 12-year-old Japanese girl with a long black ponytail and serious silver-gray eyes, "
                   "wearing a white karate uniform with a belt)"),
     "TSUBAKI": f"Tsubaki ({TSUBAKI_FACE}, wearing {FANG_UNIFORM})",
-    "TSUBAKI_YUKATA": f"Tsubaki ({TSUBAKI_FACE}, wearing a red summer yukata with a camellia flower pattern, neatly closed up to the neck)",
+    "TSUBAKI_YUKATA": f"Tsubaki ({TSUBAKI_FACE}, wearing a red summer yukata with a camellia flower pattern over a white high-necked undershirt that covers her chest and collarbone completely, the yukata collar overlapping tightly at the neck)",
     "TSUBAKI_CHILD": ("young Tsubaki (a 12-year-old Japanese girl with long messy dark brown hair, bright amber eyes "
                       "and a big grin, wearing a white karate uniform with a belt)"),
     "NAGISA": f"Nagisa ({NAGISA_FACE}, wearing {LILY_UNIFORM})",
@@ -381,7 +381,7 @@ scenes = [
       "{FESTIVAL}",
       L("tsubaki", "Five goldfish! Beat that!", "competitive"),
       L("rin", "Six.", "calm, smug")),
-    S("exactly three people: {MINATO_YUKATA} aiming a cork gun at a shooting gallery stall with his left hand, while {RIN_YUKATA} and "
+    S("exactly three people: {MINATO_YUKATA} aiming a cork gun away from them toward a shooting gallery stall on the left with his left hand, while {RIN_YUKATA} and "
       "{TSUBAKI_YUKATA} cheer behind him, {FESTIVAL}",
       L("rin", "Left hand. Steady. Breathe out.", "coaching"),
       L("tsubaki", "Just SHOOT it!", "impatient")),
