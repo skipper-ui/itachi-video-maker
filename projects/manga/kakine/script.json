@@ -1282,13 +1282,13 @@
   },
   {
    "fx": [],
-   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) alone at her table staring at the camellia painting with wet eyes, the anger gone from her face, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) snapping her auction paddle in half with a furious glare at the camellia painting, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "sayuri",
-     "...",
+     "I don't want her leftovers. Burn it!",
      {
-      "tone": "silent, hurt"
+      "tone": "seething, venomous"
      }
     ]
    ],
@@ -1298,18 +1298,73 @@
   },
   {
    "fx": [],
-   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) whispering to Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) at the edge of the ballroom, both watching their mothers, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) whispering to Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) at the edge of the ballroom, both pale, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "ayaka",
-     "Did you see my mother's face? That wasn't hate, Kaito. That was hurt.",
+     "Twenty-five years, and it only gets worse. What did they DO to each other?",
      {
-      "tone": "whispering, thoughtful"
+      "tone": "whispering, shaken"
+     }
+    ],
+    [
+     "kaito",
+     "Whatever it was... it's going to bury us too.",
+     {
+      "tone": "grim"
      }
     ]
    ],
    "refs": [
     "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "workers on ladders adding an extra row of concrete blocks to the top of the tall gray wall, Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) supervising with folded arms, a sunny morning, in a quiet Japanese garden beside a tall plain gray concrete wall between two mansions, a small drain gap at the bottom of the wall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "One more meter. I don't want to see her roof.",
+     {
+      "tone": "icy, satisfied"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) on her balcony at night pointing at huge bright floodlights aimed over the wall at the house next door, with a wicked grin, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Then let's see her sleep with THESE on all night!",
+     {
+      "tone": "gleeful, vicious"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) in his bedroom at night, squinting and covering his eyes from a blinding white light pouring through the window, comic anime style, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Every week the war got worse. And Ayaka and I were standing in the middle of it.",
+     {
+      "tone": "thinking, under his breath, weary"
+     }
+    ]
+   ],
+   "refs": [
     "kaito"
    ]
   },
@@ -1332,13 +1387,13 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) holding a teacup, her hand trembling slightly, her face cold, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: close-up of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) setting down her teacup with a sharp click, her eyes hard as ice, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "kimie",
-     "Some things are never forgiven, Kaito. Never.",
+     "Some things are never forgiven, Kaito. Speak her name in this house again, and you'll regret it.",
      {
-      "tone": "quiet, cold, a crack of pain"
+      "tone": "cold, steady, threatening"
      }
     ]
    ],
@@ -1365,20 +1420,13 @@
   },
   {
    "fx": [],
-   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) staring out of a tall window with a sad faraway face, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) sitting up sharply on the sofa with blazing eyes, gripping a cushion, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "sayuri",
-     "That woman took something I can never get back.",
+     "That snake stabbed me in the back! And I was stupid enough to call her my best friend!",
      {
-      "tone": "bitter, quiet"
-     }
-    ],
-    [
-     "ayaka",
-     "What?",
-     {
-      "tone": "curious, off-screen"
+      "tone": "furious, loud"
      }
     ]
    ],
@@ -1388,13 +1436,13 @@
   },
   {
    "fx": [],
-   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) catching herself and waving her hand briskly with a forced smile, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) throwing the cushion across the room, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "sayuri",
-     "...My best friend. Never mind! Eat your salad.",
+     "Never again. Now eat your salad!",
      {
-      "tone": "slipping, then brisk and loud"
+      "tone": "snapping, vicious"
      }
     ]
    ],
@@ -1691,7 +1739,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: a 30-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a dark purple kimono, looking at photos with a shattered face, alone at a low table, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: a 30-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a dark purple kimono, tearing photos in half with a cold furious face, alone at a low table, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "tome",
@@ -1705,7 +1753,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: a 30-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a long-sleeved green dress, holding a cheque and crying with rage, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: a 30-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a long-sleeved green dress, crumpling a cheque in her fist with a furious glare, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "tome",
@@ -2185,20 +2233,20 @@
   },
   {
    "fx": [],
-   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) face to face for the first time in years, the lanterns between them, guests in formal suits and long-sleeved evening dresses holding their breath, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) face to face glaring with pure hatred, the lanterns between them, guests in formal suits and long-sleeved evening dresses holding their breath, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "sayuri",
-     "...Kimie.",
+     "You. In MY garden.",
      {
-      "tone": "stiff, shaken"
+      "tone": "venomous"
      }
     ],
     [
      "kimie",
-     "Sayuri.",
+     "Don't flatter yourself. I came for my son.",
      {
-      "tone": "stiff, cold"
+      "tone": "icy, contemptuous"
      }
     ]
    ],

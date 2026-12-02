@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-150 panels. Cold open at the engagement party, then seventeen years earlier.
+153 panels. Cold open at the engagement party, then seventeen years earlier.
 
 
 ## Cold open: the engagement party
@@ -171,23 +171,29 @@
 
 - **KIMIE:** Let her have it. Camellias always suited a liar.
 
-- **SAYURI:** ...
+- **SAYURI:** I don't want her leftovers. Burn it!
 
-- **AYAKA:** Did you see my mother's face? That wasn't hate, Kaito. That was hurt.
+- **AYAKA:** Twenty-five years, and it only gets worse. What did they DO to each other?
+- **KAITO:** Whatever it was... it's going to bury us too.
+
+- **KIMIE:** One more meter. I don't want to see her roof.
+
+- **SAYURI:** Then let's see her sleep with THESE on all night!
+
+- **KAITO:** *(thinking)* Every week the war got worse. And Ayaka and I were standing in the middle of it.
 
 
 ## Two secrets
 
 - **KAITO:** Mother. Why do you hate Mrs. Tojo?
 
-- **KIMIE:** Some things are never forgiven, Kaito. Never.
+- **KIMIE:** Some things are never forgiven, Kaito. Speak her name in this house again, and you'll regret it.
 
 - **AYAKA:** Mama, what did Mrs. Saionji ever do to you?
 
-- **SAYURI:** That woman took something I can never get back.
-- **AYAKA:** What?
+- **SAYURI:** That snake stabbed me in the back! And I was stupid enough to call her my best friend!
 
-- **SAYURI:** ...My best friend. Never mind! Eat your salad.
+- **SAYURI:** Never again. Now eat your salad!
 
 - **AYAKA:** Her best friend, Kaito. She said 'best friend'.
 - **KAITO:** Then who? My mother doesn't have friends. She has staff.
@@ -301,8 +307,8 @@
 
 - **KIMIE:** Touch my son, Sayuri, and I will buy this house and turn it into a parking lot.
 
-- **SAYURI:** ...Kimie.
-- **KIMIE:** Sayuri.
+- **SAYURI:** You. In MY garden.
+- **KIMIE:** Don't flatter yourself. I came for my son.
 
 - **KURODA:** Ladies, ladies. Please. Kaito-kun, this is very inappropriate.
 

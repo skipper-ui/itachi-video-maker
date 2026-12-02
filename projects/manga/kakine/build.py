@@ -345,24 +345,37 @@ scenes = [
       L("ayaka", "Mama! People are filming!", "panicked")),
     S("only one person: {KIMIE} turning away with her head high, her kimono sleeves swinging, {GALA}",
       L("kimie", "Let her have it. Camellias always suited a liar.", "icy, final")),
-    S("only one person: {SAYURI} alone at her table staring at the camellia painting with wet eyes, the anger gone "
-      "from her face, {GALA}",
-      L("sayuri", "...", "silent, hurt")),
-    S("{AYAKA} whispering to {KAITO} at the edge of the ballroom, both watching their mothers, {GALA}",
-      L("ayaka", "Did you see my mother's face? That wasn't hate, Kaito. That was hurt.", "whispering, thoughtful")),
+    S("only one person: {SAYURI} snapping her auction paddle in half with a furious glare at the camellia painting, "
+      "{GALA}",
+      L("sayuri", "I don't want her leftovers. Burn it!", "seething, venomous")),
+    S("{AYAKA} whispering to {KAITO} at the edge of the ballroom, both pale, {GALA}",
+      L("ayaka", "Twenty-five years, and it only gets worse. What did they DO to each other?", "whispering, shaken"),
+      L("kaito", "Whatever it was... it's going to bury us too.", "grim")),
+    S("workers on ladders adding an extra row of concrete blocks to the top of the tall gray wall, {KIMIE} "
+      "supervising with folded arms, a sunny morning, {WALL}",
+      L("kimie", "One more meter. I don't want to see her roof.", "icy, satisfied")),
+    S("only one person: {SAYURI} on her balcony at night pointing at huge bright floodlights aimed over the wall at "
+      "the house next door, with a wicked grin",
+      L("sayuri", "Then let's see her sleep with THESE on all night!", "gleeful, vicious")),
+    S("only one person: {KAITO_HOME} in his bedroom at night, squinting and covering his eyes from a blinding white "
+      "light pouring through the window, comic anime style",
+      L("kaito", "Every week the war got worse. And Ayaka and I were standing in the middle of it.",
+        "thinking, under his breath, weary")),
 
     # ---- Two secrets ----
     S("{KIMIE} kneeling at a low table pouring tea, {KAITO_HOME} sitting across from her, {SAIONJI}",
       L("kaito", "Mother. Why do you hate Mrs. Tojo?", "careful")),
-    S("only one person: close-up of {KIMIE} holding a teacup, her hand trembling slightly, her face cold, {SAIONJI}",
-      L("kimie", "Some things are never forgiven, Kaito. Never.", "quiet, cold, a crack of pain")),
+    S("only one person: close-up of {KIMIE} setting down her teacup with a sharp click, her eyes hard as ice, "
+      "{SAIONJI}",
+      L("kimie", "Some things are never forgiven, Kaito. Speak her name in this house again, and you'll regret it.",
+        "cold, steady, threatening")),
     S("{SAYURI} lying dramatically on a gold sofa with {AYAKA} sitting beside her, {TOJO}",
       L("ayaka", "Mama, what did Mrs. Saionji ever do to you?", "gentle")),
-    S("only one person: {SAYURI} staring out of a tall window with a sad faraway face, {TOJO}",
-      L("sayuri", "That woman took something I can never get back.", "bitter, quiet"),
-      L("ayaka", "What?", "curious, off-screen")),
-    S("only one person: {SAYURI} catching herself and waving her hand briskly with a forced smile, {TOJO}",
-      L("sayuri", "...My best friend. Never mind! Eat your salad.", "slipping, then brisk and loud")),
+    S("only one person: {SAYURI} sitting up sharply on the sofa with blazing eyes, gripping a cushion, {TOJO}",
+      L("sayuri", "That snake stabbed me in the back! And I was stupid enough to call her my best friend!",
+        "furious, loud")),
+    S("only one person: {SAYURI} throwing the cushion across the room, {TOJO}",
+      L("sayuri", "Never again. Now eat your salad!", "snapping, vicious")),
     S("{AYAKA} and {KAITO} side by side in the greenhouse, Ayaka wide-eyed, {GREENHOUSE}",
       L("ayaka", "Her best friend, Kaito. She said 'best friend'.", "excited, whispering"),
       L("kaito", "Then who? My mother doesn't have friends. She has staff.", "puzzled, dry")),
@@ -409,11 +422,11 @@ scenes = [
     S("{TOME} sitting on an old wooden box with a serious face, {KAITO_HOME} kneeling to listen, {KURA}",
       L("tome", "Twenty-five years ago, the week of your mother's thirtieth birthday, it all ended.", "grave")),
     S("only one person: a 30-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a "
-      "dark purple kimono, looking at photos with a shattered face, alone at a low table, {SAIONJI}, a sepia memory",
+      "dark purple kimono, tearing photos in half with a cold furious face, alone at a low table, {SAIONJI}, a sepia memory",
       L("tome", "Someone brought her photos. Mrs. Tojo, meeting your father in secret. At a hotel. Three times.",
         "grave, quiet")),
     S("only one person: a 30-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a "
-      "long-sleeved green dress, holding a cheque and crying with rage, {TOJO}, a sepia memory",
+      "long-sleeved green dress, crumpling a cheque in her fist with a furious glare, {TOJO}, a sepia memory",
       L("tome", "And that same week, the Tojo store lost its biggest deal. Mrs. Tojo was shown a cheque. Signed by "
                 "your father.", "grave")),
     S("only one person: a 33-year-old Japanese lawyer with black hair combed back and a thin black mustache, in a "
@@ -493,10 +506,10 @@ scenes = [
       "{PARTY}",
       L("kimie", "Touch my son, Sayuri, and I will buy this house and turn it into a parking lot.",
         "icy, regal, dangerous")),
-    S("{KIMIE} and {SAYURI} face to face for the first time in years, the lanterns between them, {GUESTS} holding "
+    S("{KIMIE} and {SAYURI} face to face glaring with pure hatred, the lanterns between them, {GUESTS} holding "
       "their breath, {PARTY}",
-      L("sayuri", "...Kimie.", "stiff, shaken"),
-      L("kimie", "Sayuri.", "stiff, cold"),
+      L("sayuri", "You. In MY garden.", "venomous"),
+      L("kimie", "Don't flatter yourself. I came for my son.", "icy, contemptuous"),
       pos="sayuri:r,kimie:l"),
     S("{KURODA} stepping between the two mothers with his hands raised kindly, {PARTY}",
       L("kuroda", "Ladies, ladies. Please. Kaito-kun, this is very inappropriate.", "soothing, smooth")),
