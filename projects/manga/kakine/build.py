@@ -140,10 +140,14 @@ def L(who, text, tone=None):
     return [who, text, {"tone": tone}] if tone else [who, text]
 
 
-def S(image, *lines, pos=None):
-    """One panel. pos="kimie:l,sayuri:r" puts those speakers' bubbles on that side (default: bottom centre)."""
+def S(image, *lines, pos=None, ayaka_face=None):
+    """One panel. pos="kimie:l,sayuri:r" puts those speakers' bubbles on that side (default: bottom centre).
+    ayaka_face replaces Ayaka's default "playful smile" when the panel needs another expression."""
     lines = [l if isinstance(l, list) else L(*l) for l in lines]
-    sc = {"image": image.format(**C, **P, GUESTS=GUESTS) + ", " + STYLE,
+    img = image.format(**C, **P, GUESTS=GUESTS)
+    if ayaka_face:
+        img = img.replace("bright hazel eyes and a playful smile", "bright hazel eyes and " + ayaka_face)
+    sc = {"image": img + ", " + STYLE,
           "lines": [list(l) for l in lines],
           "refs": sorted({REFS[k] for k in re.findall(r"\{(\w+)\}", image) if k in REFS})}
     if pos:
@@ -156,8 +160,10 @@ scenes = [
     S("only one person: {SAYURI} on a small stage raising a champagne glass with a dazzling smile, {PARTY}",
       L("sayuri", "Thank you all for coming! Tonight, my daughter Ayaka is engaged to Sho Kuroda!",
         "theatrical, proud, loud")),
-    S("{AYAKA_PARTY} standing with a stiff polite smile beside {SHO}, who smiles at the guests, {PARTY}",
-      L("sho", "I'll make her happy, Mrs. Tojo. I promise.", "smooth, charming")),
+    S("{AYAKA_PARTY} standing stiffly beside {SHO}, who smiles at the guests, Ayaka looking away from him with sad "
+      "eyes and a forced, empty little smile, her hands clenched, {PARTY}",
+      L("sho", "I'll make her happy, Mrs. Tojo. I promise.", "smooth, charming"),
+      ayaka_face="a sad, unhappy face"),
     S("only one person: {KAITO_SUIT} sitting on top of a tall gray garden wall at night, looking down at a glowing "
       "garden party below with a pained face",
       L("kaito", "My best friend. Engaged to the girl I've loved since I was seven.",
@@ -166,8 +172,8 @@ scenes = [
       "the wall next door, Tome smiling",
       L("kimie", "Tome. Why is my son sitting on the wall?", "icy, disbelieving"),
       L("tome", "Love, madam. It makes young men climb things.", "dry, amused")),
-    S("{KAITO_SUIT} landing on the grass in a crouch in the middle of the party, {GUESTS} gasping and stepping back, "
-      "{PARTY}",
+    S("{KAITO_SUIT} standing up straight on the grass in the middle of the party, calmly straightening his tie, "
+      "{GUESTS} gasping and stepping back, {PARTY}",
       L("kaito", "Sorry to interrupt. I have something to say.", "calm, determined")),
     S("only one person: close-up of {SAYURI} shrieking and pointing, her glass shaking, {PARTY}",
       L("sayuri", "SAIONJI?! Who let a Saionji into my garden?!", "shrieking, outraged")),
@@ -486,9 +492,10 @@ scenes = [
         "uneasy, low")),
     S("only one person: {KURODA} smiling coldly with a glass of whiskey in his hand, a modern office at night",
       L("kuroda", "Feelings don't pay the bills, son.", "cold, fatherly")),
-    S("only one person: {AYAKA_COAT} in the dark hallway with tears in her eyes, her phone screen glowing red as it "
-      "records, {OFFICE}",
-      L("ayaka", "Sho... it was you.", "thinking, whispering, heartbroken")),
+    S("only one person: {AYAKA_COAT} in the dark hallway, frozen in shock with wide eyes and her lips pressed "
+      "together in anger, no tears, holding her phone low as its screen glows red while it records, {OFFICE}",
+      L("ayaka", "Sho... it was you.", "thinking, whispering, heartbroken"),
+      ayaka_face="a shocked, angry face"),
     S("{AYAKA_COAT} holding the hands of {KAITO}, who sits stunned on the bench, {GREENHOUSE}",
       L("kaito", "Twenty years. He was my best friend for twenty years.", "broken, quiet"),
       L("ayaka", "And he chose money. We choose each other.", "gentle, fierce")),
