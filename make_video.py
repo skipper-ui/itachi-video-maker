@@ -852,9 +852,8 @@ def oval_path(a, b):
     return out
 
 
-def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
-    """One spoken line as a white oval speech bubble (black outline, no tail) with the words in `ink`, near the bottom
-    of the panel on the speaker's side."""
+def oval_size(text, size, font_file):
+    """Rows of words and the half-width/half-height of the oval that holds them."""
     # short lines wrap narrow, like a comic bubble; long ones wrap wider so the oval stays low (at most ~3-4 rows)
     rows = wrap_text(text.upper(), min(40, max(18, round(len(text) / 3.2))))
     try:  # measure the words when Pillow is installed; else Comic Neue Bold capitals average ~0.56 em
@@ -864,10 +863,92 @@ def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
     except (ImportError, OSError):
         w = max(len(row) for row in rows) * size * 0.56
     h = len(rows) * size * 1.08
-    a, b = w / 2 * 1.2 + size * 0.55, h / 2 * 1.22 + size * 0.5
-    xs = {"l": 0.27, "c": 0.5, "r": 0.73}
-    x = min(max(width * xs.get(side, 0.5), a + edge + 12), width - a - edge - 12)
-    y = height * 0.955 - b
+    return rows, w / 2 * 1.2 + size * 0.55, h / 2 * 1.22 + size * 0.5
+
+
+OVAL_X = {"l": 0.0, "c": 0.5, "r": 1.0}  # l and r hug the panel's edge (clamped just inside it)
+
+
+def oval_center(side, a, b, width, height, edge):
+    """Where an oval goes for a side code: "l"/"c"/"r" (bottom row) or "tl"/"tc"/"tr"/"bl"/"bc"/"br"."""
+    row, col = (side[0], side[1]) if len(side) == 2 else ("t" if side == "t" else "b", "c" if side in "tb" else side)
+    x = min(max(width * OVAL_X.get(col, 0.5), a + edge + 12), width - a - edge - 12)
+    y = height * 0.045 + b + edge if row == "t" else height * 0.955 - b
+    return x, y
+
+
+def detail_map(image, gw=96, gh=54):
+    """How much an oval would hide in each part of a panel, on a gw x gh grid: skin (faces, hands), which flat cel
+    shading leaves with few lines, counts most; then line-art edges (eyes, hair, objects), weighted toward the middle
+    of the picture, where the action usually is. None if the image can't be read."""
+    W, H = gw * 2, gh * 2
+    try:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(image), "-vf", f"scale={W}:{H}:flags=area,format=rgb24",
+                              "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    except (subprocess.CalledProcessError, OSError):
+        return None
+    if len(raw) < W * H * 3:
+        return None
+    lum = [[0.0] * W for _ in range(H)]
+    skin = [[0] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            r, g, b = raw[(y * W + x) * 3:(y * W + x) * 3 + 3]
+            lum[y][x] = 0.3 * r + 0.59 * g + 0.11 * b
+            # anime skin: light, warm, red > green > blue but not a strong orange or a gray
+            skin[y][x] = int(r > 135 and r > g > b and r - b > 25 and r - b < 120 and g > 90)
+    edge = lambda x, y: abs(lum[y][min(x + 1, W - 1)] - lum[y][x]) + abs(lum[min(y + 1, H - 1)][x] - lum[y][x])
+    cell_e = [[sum(edge(2 * i + dx, 2 * j + dy) for dx in (0, 1) for dy in (0, 1)) / 4 for i in range(gw)] for j in range(gh)]
+    cell_s = [[sum(skin[2 * j + dy][2 * i + dx] for dx in (0, 1) for dy in (0, 1)) / 4 for i in range(gw)] for j in range(gh)]
+    import math
+    out = []
+    for j in range(gh):
+        row = []
+        for i in range(gw):
+            near = [(jj, ii) for jj in range(max(0, j - 1), min(gh, j + 2)) for ii in range(max(0, i - 1), min(gw, i + 2))]
+            e = sum(cell_e[jj][ii] for jj, ii in near) / len(near)
+            sk = max(cell_s[jj][ii] for jj, ii in near)  # a little margin around faces and hands
+            u, v = (i + 0.5) / gw, (j + 0.5) / gh
+            row.append(e * (0.5 + math.exp(-((u - 0.5) / 0.3) ** 2 - ((v - 0.45) / 0.4) ** 2)) + 90 * sk)
+        out.append(row)
+    return out
+
+
+def oval_cost(dmap, x, y, a, b, width, height, top):
+    """How much an oval at (x, y) would hide; a top-row oval costs a little more (bubbles read best low)."""
+    gh, gw = len(dmap), len(dmap[0])
+    vals = []
+    for j in range(max(0, int((y - b) / height * gh)), min(gh, int((y + b) / height * gh) + 1)):
+        for i in range(max(0, int((x - a) / width * gw)), min(gw, int((x + a) / width * gw) + 1)):
+            cx, cy = (i + 0.5) / gw * width, (j + 0.5) / gh * height
+            if ((cx - x) / a) ** 2 + ((cy - y) / b) ** 2 <= 1:
+                vals.append(dmap[j][i])
+    if not vals:
+        return 0.0
+    vals.sort()
+    # the average, plus the busiest part under the oval: covering even part of a face or a hand costs a lot
+    return (sum(vals) / len(vals) + vals[int(len(vals) * 0.9)]) * (1.3 if top else 1.0)
+
+
+def pick_oval_side(dmap, text, wanted, taken, size, font_file, width, height, edge):
+    """The emptiest corner for this line's oval. `wanted` narrows it: "l"/"c"/"r" keeps that column (top or bottom
+    row, whichever is emptier), a two-letter code ("tl", "br", ...) is used as is. Spots in `taken` (other speakers'
+    in this panel) are skipped while another spot is free."""
+    if wanted and len(wanted) == 2:
+        return wanted
+    _, a, b = oval_size(text, size, font_file)
+    cols = [wanted] if wanted in ("l", "c", "r") else ["l", "r"]  # the middle is where the main characters stand
+    spots = [r + c for c in cols for r in "bt"]
+    free = [s for s in spots if s not in taken] or spots
+    return min(free, key=lambda s: oval_cost(dmap, *oval_center(s, a, b, width, height, edge), a, b, width, height,
+                                             s[0] == "t"))
+
+
+def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
+    """One spoken line as a white oval speech bubble (black outline, no tail) with the words in `ink`, at `side`:
+    "l"/"c"/"r" near the bottom of the panel, or a two-letter spot such as "tl" (top left) or "br" (bottom right)."""
+    rows, a, b = oval_size(text, size, font_file)
+    x, y = oval_center(side, a, b, width, height, edge)
     fx = "\\fad(120,100)"
     out = []
     for layer, (rad_a, rad_b, colour) in enumerate(((a + edge, b + edge, "&H00141414&"), (a, b, "&H00FFFFFF&"))):
@@ -878,7 +959,8 @@ def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
     return out
 
 
-def write_boxes(scenes, scene_lines, scene_starts, durations, width, height, path, style=None, narrators=("narrator",)):
+def write_boxes(scenes, scene_lines, scene_starts, durations, width, height, path, style=None, narrators=("narrator",),
+                images=None):
     """Manga-dub captions: each line in a white box with a black border, shown while it is spoken.
 
     Narration sits in a box at the top of the panel; dialogue in a box near the bottom, on the speaker's side if the
@@ -887,7 +969,9 @@ def write_boxes(scenes, scene_lines, scene_starts, durations, width, height, pat
 
     With "bubbles": {"male": ["ren", ...], "female": ["hikari", ...]} in the caption style, dialogue is drawn in a white
     oval with a black outline and no tail instead of a box, its words blue for male speakers and pink for female ones
-    ("male_ink" / "female_ink" change the colours). Narration keeps its box.
+    ("male_ink" / "female_ink" change the colours). Narration keeps its box. With `images` (each scene's picture), an
+    oval goes wherever the panel is emptiest (a corner or edge with no faces, hands or key objects), within the
+    speaker's column if "pos" gives one; each speaker keeps one spot per panel.
     """
     cap = {"font": "Comic Neue", "size": 0.04, **(style or {})}
     size = round(height * cap["size"])
@@ -922,16 +1006,23 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     bubble_ink = {**{w: cap.get("male_ink", "#1238E0") for w in bub.get("male", [])},
                   **{w: cap.get("female_ink", "#E8188F") for w in bub.get("female", [])}}
     font_file = Path(cap.get("fonts_dir", "assets/fonts")) / cap.get("font_file", "ComicNeue-Bold.ttf")
-    for scene, lines, start, dur in zip(scenes, scene_lines, scene_starts, durations):
+    for k, (scene, lines, start, dur) in enumerate(zip(scenes, scene_lines, scene_starts, durations)):
         spoken = [l for l in lines if re.search(r"[A-Za-z0-9]", l[1])]
+        dmap = detail_map(images[k]) if images and bubble_ink and any(bubble_ink.get(l[0]) for l in spoken) else None
+        spots = {}
         for j, (who, text, a, _) in enumerate(spoken):
             # Each box stays up until the next line starts (the last one until the scene fades out).
             t0, t1 = start + a, start + (spoken[j + 1][2] if j + 1 < len(spoken) else dur - 0.15)
             narr = who in narrators
             ink = None if narr else bubble_ink.get(who)
             if ink:
-                events += oval_events(text, ink, t0, t1, scene.get("pos", {}).get(who, "c"), width, height, round(size * 1.5),
-                                      edge, font_file)
+                side = scene.get("pos", {}).get(who, "c")
+                if dmap:
+                    if who not in spots:
+                        spots[who] = pick_oval_side(dmap, text, scene.get("pos", {}).get(who), set(spots.values()),
+                                                    round(size * 1.5), font_file, width, height, edge)
+                    side = spots[who]
+                events += oval_events(text, ink, t0, t1, side, width, height, round(size * 1.5), edge, font_file)
                 continue
             rows = wrap_text(text.upper(), 46 if narr else 34)
             h_box = len(rows) * size * 1.18 + 2 * pad
@@ -1188,7 +1279,8 @@ def main():
     if cap_style.get("mode") == "boxes":
         write_boxes(scenes, [json.loads((out_dir / f"scene{i:02d}.lines.json").read_text()) for i in range(len(scenes))],
                     starts, durations, width, height, captions, style=cap_style,
-                    narrators=spec.get("caption_speakers", ["narrator"]))
+                    narrators=spec.get("caption_speakers", ["narrator"]),
+                    images=[out_dir / f"scene{i:02d}.png" for i in range(len(scenes))])
     else:
         write_captions(caption_words, starts, width, height, captions,
                        keywords=spec.get("keywords", []),
