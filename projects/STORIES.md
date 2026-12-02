@@ -16,8 +16,34 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
-- In progress: KENKA (projects/manga/kenka/, the channel owner's own premise: two rival girl gang leaders nurse the boy hurt in their fight).
 - Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
+
+## KENKA, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~11 min, narration only on 3 time cards)
+`projects/manga/kenka/`, art and voices in `output/manga/kenka/` (refs/ holds the portraits). The channel owner's own
+premise. Title: "I Got Caught in a War Between Two Girl Gang Leaders... Now They Both Want Me"
+
+- **Story:** Cold open on the university rooftop: Rin and Tsubaki face to face, Minato (arm in a cast) between them:
+  "Choose, Minato." Earlier: Minato Aizawa (20, lives alone) takes the riverbank shortcut for cheap eggs and walks into
+  the Friday fight between Rin Kurosawa's Black Lilies and Tsubaki Hino's Red Fangs. A brick thrown from the bridge;
+  he shields little Koharu and breaks his right arm. Both leaders insist on nursing him for a month, arguing the whole
+  time (bag tug-of-war, burnt-looking curry that tastes amazing vs. a perfect bento with salt for sugar, two spoons at
+  once). Each has half of the same heart charm: best friends at a karate dojo until, eight years ago, each got a
+  letter "from the other" ending it. Neither wrote it; both were delivered by little Nagisa, now Rin's sweet
+  vice-captain. Summer festival: both almost confess, the fireworks drown it out. Twist: Nagisa forged the letters
+  (she wanted Rin to herself), threw the brick for the boys' gang leader Gouda, and lures Minato to a harbor warehouse
+  with Rin's phone. Minato saw through it and texted Tsubaki ("bring Rin") and Taichi ("eggs" = call the police).
+  Rin and Tsubaki fight back to back for the first time in eight years. One month later the gangs are allies, the
+  charm is whole, and on the rooftop both confess at once: "Me... or her!"
+- **Ended on (episode 2 door):** transfer student Hotaru, leader of the strongest gang in the next district (silver-white
+  hair, purple coat): "You're mine now."
+- **Rules for this one:** university setting, adult cast (Minato, Rin, Tsubaki 20; Nagisa 19; Gouda 22; Koharu 7).
+  Tsubaki is curvier, used only for light jokes; her tops and yukata are always high-necked and fully covering. No kisses.
+- **Keyword:** KENKA. Promo: `promo.py`; thumbnail: `thumbnail.py`; description: `description.md`; chapter times:
+  `chapters.py`; readable script: `SCRIPT.md`; character notes: `CHARACTERS.md`.
+- **Cast and voices (ElevenLabs v3):** Minato and the 3 narration cards: Liam; Rin: Lily; Tsubaki: Jessica; Nagisa:
+  Sarah; Gouda: Callum; Taichi: Charlie; Koharu/Red Fang: Laura; nurse/Black Lily: Matilda; Hotaru: Alice; teacher:
+  Daniel; host: Hana (Aerisita). Character keys in build.py: MINATO, MINATO_HURT, MINATO_CAST, MINATO_PJ, MINATO_HOME,
+  MINATO_YUKATA, RIN, RIN_YUKATA, TSUBAKI, TSUBAKI_YUKATA, NAGISA, plus the rest in `C`.
 
 ## FUTAGO, episode 1 (manga dub, betrayal/revenge, male lead, ~11 min, narration only on 3 time cards)
 `projects/manga/futago/`, art and voices in `output/manga/futago/` (refs/ holds the portraits; Rei uses Shion's).
