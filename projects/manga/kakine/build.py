@@ -325,7 +325,7 @@ scenes = [
       L("kaito", "Oh no. Here we go.", "thinking, under his breath, dread")),
     S("only one person: {SAYURI} slamming her hand on the table, her glass jumping, {GALA}",
       L("sayuri", "TWENTY million!", "shouting")),
-    S("only one person: the auctioneer at the podium sweating nervously and loosening his collar, {GALA}",
+    S("only one person: a chubby bald middle-aged auctioneer with round glasses and a gray mustache at the podium sweating nervously and loosening his collar, {GALA}",
       L("auctioneer", "T-twenty million... to Mrs. Tojo?", "nervous, squeaky")),
     S("only one person: {KIMIE} rising slowly from her chair and turning around to face the room, {GALA}",
       L("kimie", "Fifty.", "quiet, deadly")),
@@ -357,8 +357,8 @@ scenes = [
     S("{AYAKA} whispering to {KAITO} at the edge of the ballroom, both pale, {GALA}",
       L("ayaka", "Twenty-five years, and it only gets worse. What did they DO to each other?", "whispering, shaken"),
       L("kaito", "Whatever it was... it's going to bury us too.", "grim")),
-    S("workers on ladders adding an extra row of concrete blocks to the top of the tall gray wall, {KIMIE} "
-      "supervising with folded arms, a sunny morning, {WALL}",
+    S("only one person: {KIMIE} standing alone with folded arms, looking up coldly at the tall gray wall, which has a "
+      "fresh extra row of concrete blocks on top and two empty ladders leaning against it, a sunny morning, {WALL}",
       L("kimie", "One more meter. I don't want to see her roof.", "icy, satisfied")),
     S("only one person: {SAYURI} on her balcony at night pointing at huge bright floodlights aimed over the wall at "
       "the house next door, with a wicked grin",
@@ -395,7 +395,7 @@ scenes = [
     S("{KURODA} walking up behind {KAITO} and {SHO} at the bar and patting Kaito's shoulder kindly, {BAR}",
       L("kuroda", "Kaito-kun! Give my regards to your mother. And stay away from the Tojo girl, hm? For everyone's "
                   "peace.", "warm, grandfatherly")),
-    S("only one person: {KAITO} looking after the old lawyer with a polite smile, {BAR}",
+    S("only one person: {KAITO} sitting at the bar counter, glancing over his shoulder with a polite, thoughtful smile, {BAR}",
       L("kaito", "Mr. Kuroda. Sho's father. He's handled both our families' money for thirty years.",
         "thinking, under his breath")),
     S("{SAYURI} proudly holding up a photo of a young man to {AYAKA}, who looks horrified, {TOJO}",
