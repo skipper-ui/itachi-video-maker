@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-164 panels. Cold open on the festival face-off, then three years earlier: the wedding that never happened.
+179 panels. Cold open on the festival face-off, then three years earlier: the wedding that never happened.
 
 
 ## Cold open: the festival
@@ -18,9 +18,9 @@
 
 - **NAO:** Try it. I dare you.
 
-- **SOSUKE:** *(thinking)* My wife. My ex-fiancée. And me, holding candy apples.
+- **KINU:** Oh, this is better than television!
 
-- **SOSUKE:** *(thinking)* To understand how it got this bad... you need to know about the wedding that never happened.
+- **SOSUKE:** ...How did my life turn into this?
 
 
 ## The wedding that never happened
@@ -31,13 +31,18 @@
 
 - **JUNPEI:** Relax, groom. I've got it. I've got everything.
 
-- **SOSUKE:** *(thinking)* Ten o'clock. Ten thirty. Eleven.
+- **OFFICIANT:** Mr. Arima... it's already eleven.
 
-- **SOSUKE:** *(thinking)* Not one message. Not one call. Her phone was switched off.
+- **GUEST2:** The bride isn't coming?
+- **GUEST:** Shh! He can hear you.
 
-- **SOSUKE:** *(thinking)* No call. No reason. She just... vanished.
+- **SOSUKE:** Karen, pick up. Please. Just tell me what's wrong.
 
-- **JUNPEI:** I heard she got on a plane to Paris this morning. Forget her, man. I'm here.
+- **JUNPEI:** Man... I heard she got on a plane to Paris this morning.
+
+- **SOSUKE:** She didn't even say goodbye.
+
+- **JUNPEI:** Forget her. I'm here. I'll always be here.
 
 
 ## Nao
@@ -48,41 +53,72 @@
 
 - **SOSUKE:** It has... three eyes.
 
-- **NAO:** That's your glasses! Eat it with love!
+- **NAO:** Those are your glasses! Eat it with love!
 
-- **SOSUKE:** *(thinking)* Nao. Six months married. She glued my heart back together and never asked what broke it.
+- **SOSUKE:** Mm. Delicious. A three-eyed masterpiece.
+- **NAO:** Six months married and you still lie so sweetly.
 
-- **JUNPEI:** To the happiest couple in Tokyo! I introduced them, you know. You're welcome.
+- **JUNPEI:** To the happiest couple in Tokyo! I introduced you two, remember? You're welcome.
 
-- **JUNPEI:** And I still have the spare key. For emergencies. Like when you run out of beer.
+- **JUNPEI:** And I'm keeping the spare key. For emergencies. Like when you run out of beer.
 
-- **SOSUKE:** *(thinking)* Junpei. My best friend since we were nine. When my life fell apart, he picked up every piece.
+- **NAO:** You trust him with everything, huh?
+- **SOSUKE:** He carried me home the day my life fell apart. He can keep the key.
 
-- **NAO:** Ooh, the new neighbor! Let's be nice, okay?
+- **NAO:** Ooh, the new neighbor! Be nice, okay? First impressions!
 
-- **KAREN:** Hello. I just moved in next door. I'm Karen Shiraishi.
 
-- **SOSUKE:** Karen.
+## The doorway
 
-- **KAREN:** ...Sosuke?
+- **KAREN:** Hello. I just moved in next door. Karen Shiraishi.
+
+- **SOSUKE:** ...Karen.
+
+- **KAREN:** Sosuke?
 
 - **NAO:** You two... know each other?
 
-- **KAREN:** Oh, we know each other very well. I almost married him.
+- **KAREN:** Oh, very well. I almost married him.
+
+- **NAO:** Almost. What a sad little word.
+
+- **KAREN:** Strawberry shortcake. Your favorite. I remembered.
+
+- **NAO:** How thoughtful! He has a new favorite now. My pancakes.
 
 - **KAREN:** You still look so cute when you're nervous.
 
 - **SOSUKE:** I-I'm not nervous. It's warm. The hallway is warm.
 
-- **NAO:** Almost. What a sad little word.
-- **KAREN:** Mm. Cute. Your wife bites.
+- **NAO:** Touch my husband's collar again and I'll gift-wrap you.
+- **KAREN:** Mm. Your wife bites. Cute.
 
-- **NAO:** Thanks for the gift. Touch my husband's collar again and I'll gift-wrap you.
+- **KAREN:** See you around, neighbors.
+
+- **NAO:** 'I almost married him.' Who SAYS that?!
 
 
-## The war begins
+## That night
 
-- **SOSUKE:** *(thinking)* Day one. The elevator. Thirty floors of silence.
+- **NAO:** ...She's really pretty.
+
+- **SOSUKE:** Nao...
+
+- **NAO:** Prettier than me?
+
+- **SOSUKE:** Nobody's prettier than you.
+- **NAO:** You hesitated!
+- **SOSUKE:** I did NOT!
+
+- **NAO:** Hmph. I'm still eating her cake.
+
+
+## The elevator
+
+- **KAREN:** Good morning.
+- **NAO:** ...Good morning.
+
+- **KINU:** Oh my. Thirty floors of this. Lucky me.
 
 - **KAREN:** Your husband still hums when he's nervous. Does he do that with you?
 
@@ -92,54 +128,82 @@
 
 - **NAO:** It's MY cologne now. I bought him a new bottle. Two bottles.
 
-- **KINU:** Oh my. Oh my my my. This building just got interesting.
+- **SOSUKE:** Have a nice day, everyone!
 
-- **SOSUKE:** *(thinking)* Day three. The balcony yoga war.
+
+## The balcony
+
+- **KAREN:** You still talk to your plants?
+- **SOSUKE:** They're good listeners.
+
+- **NAO:** ...They're chatting over the wall.
+
+- **NAO:** If she's out here, I'm out here.
+
+- **KAREN:** Good morning, little tree.
 
 - **NAO:** Tree pose. Thirty minutes. Easy.
 
-- **KAREN:** Cute tree. Mine bends.
+- **KAREN:** Cute. Mine bends.
 
 - **NAO:** Show-off.
 - **KAREN:** Thank you.
 
-- **SOSUKE:** Good morning, ladies?
+- **SOSUKE:** Good morning, ladies...?
 
-- **KAREN:** Sosuke, my back is so stiff. Could you help me stretch? Like old times?
+- **KAREN:** Sosuke, my back is so stiff. Help me stretch? Like old times?
 
-- **SOSUKE:** Old times were... a long time ago!
+- **SOSUKE:** Old times were a long time ago!
 
 - **NAO:** He only stretches with his WIFE.
 
 - **NAO:** STAY INSIDE!
 - **KAREN:** Stay inside, darling.
 
-- **SOSUKE:** *(thinking)* Day five. The last box of strawberries.
+
+## The strawberries
+
+- **NAO:** Shortcake tonight. His favorite.
+- **KAREN:** I know his favorite. I'm the one who made him try it.
 
 - **NAO:** I touched it first!
 - **KAREN:** You touched it. I'm buying it.
 
 - **KINU:** Pull, young lady! Pull with your hips!
 
-- **GUEST2:** My strawberries!
+- **GUEST2:** My floor!
 
-- **SOSUKE:** *(thinking)* Day eight. Two bentos on my desk. No names. I knew anyway.
+- **KAREN:** Half each?
+- **NAO:** Fine. The squished ones are yours.
 
-- **GUEST2:** Arima-san, which one are you going to eat?
+
+## Two bentos
+
+- **GUEST2:** Arima-san, two lunches? Somebody's popular!
+
+- **SOSUKE:** One has a note. 'From your WIFE.' In capital letters.
 
 - **SOSUKE:** Both. I'm eating both. I want to live.
 
+
+## Sugar at midnight
+
 - **KAREN:** Sorry to bother you so late. Can I borrow some sugar?
 
-- **SOSUKE:** *(thinking)* Look at the ceiling. Look at the ceiling. The ceiling is very interesting.
+- **SOSUKE:** Look at the ceiling. The ceiling is very interesting.
 
 - **KAREN:** You used to make me tea with three sugars at midnight. Remember?
 
 - **NAO:** We're out of sugar. Forever. Good night!
 
-- **KINU:** Ooh. Round six to the wife.
+- **KAREN:** ...Rude.
 
-- **NAO:** So that's how it is. Fine. Two can play.
+- **KINU:** Ooh. That round goes to the wife.
+
+
+## Nao's counter-attack
+
+- **NAO:** So that's how she plays. Fine. Two can play.
 
 - **NAO:** Husband. Look at me. Only me.
 
@@ -147,29 +211,12 @@
 
 - **NAO:** Then look MORE. She doesn't get one single glance.
 
-- **KINU:** Day ten! The election for building association president! Two candidates!
-
-- **NAO:** I promise a cleaner lobby, a quieter gym, and NO yoga on shared balconies!
-
-- **KAREN:** I promise to pay for a new rooftop pool. Out of my own pocket.
-
-- **GUEST:** A new pool?! Karen! Karen! Karen!
-
-- **NAO:** You can't BUY a building!
-
-- **KAREN:** Watch me.
-
-- **NAO:** Let go of the mic.
-- **KAREN:** You let go of the mic.
-
-- **SOSUKE:** *(thinking)* Karen won by four votes. Nao didn't speak to the doorman for a week.
-
 
 ## The anniversary dinner
 
 - **NAO:** Six months! Happy anniversary, husband. No neighbors. No exes. Just us.
 
-- **KAREN:** What a coincidence.
+- **KAREN:** Oh! What a coincidence.
 
 - **JUNPEI:** Small world! Karen called, I said I knew the best place in town!
 
@@ -178,7 +225,7 @@
 - **KAREN:** To old love.
 - **NAO:** To new love.
 
-- **SOSUKE:** *(thinking)* That was a forty-thousand-yen glass.
+- **SOSUKE:** That glass costs more than my suit...
 
 - **JUNPEI:** Nao. Be careful with Karen. She always gets what she wants. Always.
 
@@ -191,7 +238,7 @@
 
 - **KINU:** And the wife wore red! Somebody get me a chair!
 
-- **KAREN:** Remember our first date, Sosuke? You spilled coffee on my shoes and apologized for an hour.
+- **KAREN:** Remember our first date? You spilled coffee on my shoes and apologized for an hour.
 
 - **KAREN:** Still a messy eater. Some things never change.
 
@@ -213,20 +260,31 @@
 - **NAO:** This isn't over.
 - **KAREN:** Sweetie, it hasn't started.
 
-- **KAREN:** *(thinking)* Three years, and I still couldn't throw it away.
 
-- **KAREN:** *(thinking)* 'Don't come. I never loved you.' I read it a hundred times.
+## Karen's side
 
-- **KAREN:** *(thinking)* So I ran as far as I could. Paris. And then...
+- **KINU:** Couldn't sleep either, dear?
+
+- **KAREN:** Do you ever stop watching?
+- **KINU:** At my age, dear, it's this or crosswords.
+
+- **KINU:** You still love him.
+
+- **KAREN:** I hate him. He sent me one text on our wedding morning. That's all I got.
+
+- **KAREN:** 'Don't come. I never loved you.' At 9:02.
+
+- **KAREN:** So I ran. As far as Paris.
 
 - **JUNPEI:** Sosuke never loved you, Karen. But I always did.
 
-- **KAREN:** *(thinking)* I said no. I never understood why he flew all that way just to tell me that.
+- **KAREN:** His best friend flew all the way to Paris to tell me that. I said no.
+- **KINU:** All the way to Paris? My. What a helpful friend.
 
 
 ## The photos
 
-- **NAO:** *(thinking)* An unknown number. Photos.
+- **NAO:** Who is this...?
 
 - **NAO:** 'Your husband and his ex. Last night. Ask him where he was.'
 
@@ -236,24 +294,27 @@
 
 - **NAO:** Then why does it look like THAT?!
 
+- **SOSUKE:** Nao... please open the door.
+- **NAO:** Sleep on the sofa!
+
 - **JUNPEI:** Nao? It's Junpei. He told me you two fought. Want to talk? I'm always here for you.
 
 
-## Karen's side
+## The stairwell
 
 - **KAREN:** Why did you send it, Sosuke?
 
 - **SOSUKE:** Send what?
 
-- **KAREN:** 'Don't come. I never loved you.' 9:02 a.m. On our wedding day. From your phone.
+- **KAREN:** 'Don't come. I never loved you.' 9:02. On our wedding day. From your phone.
 
-- **SOSUKE:** I never wrote that. Karen, I waited at that altar until the lights went out.
+- **SOSUKE:** I never wrote that. Karen, I waited at that altar until they turned off the lights.
 
-- **KAREN:** Three years in Paris I believed it. Don't you DARE make me doubt it now.
+- **KAREN:** Three years I believed it. Don't you DARE make me doubt it now.
 
-- **KAREN:** And tell your little wife: the next time she touches my dress, I touch something of hers.
+- **KAREN:** And tell your little wife: next time she touches my dress, I touch something of hers.
 
-- **SOSUKE:** *(thinking)* 9:02. Where was I at 9:02?
+- **SOSUKE:** 9:02...?
 
 
 ## The festival
@@ -279,7 +340,10 @@
 - **NAO:** Don't talk to me!
 - **KAREN:** Don't follow me.
 
-- **SOSUKE:** *(thinking)* Two women who hate each other. And both of them hurt by someone they couldn't see.
+- **KINU:** Those two aren't really fighting over you, you know.
+- **SOSUKE:** Then over what?
+
+- **KINU:** Over whoever hurt them. Find out who that is, young man.
 
 - **JUNPEI:** Leave him, Nao. You deserve someone who only looks at you.
 
@@ -290,21 +354,25 @@
 
 ## 9:02
 
-- **SOSUKE:** *(thinking)* The wedding photos. The groom's room. 9:00. 9:05.
+- **SOSUKE:** Yes, every photo from the groom's room. With the times. Thank you.
 
-- **SOSUKE:** *(thinking)* 9:02. I'm fixing my tie. And Junpei is holding my phone.
+- **SOSUKE:** 9:02. I'm fixing my tie... and Junpei is holding my phone.
 
-- **SOSUKE:** *(thinking)* 'Relax, groom. I've got everything.'
+- **SOSUKE:** 'I've got everything.'
 
-- **NAO:** *(thinking)* Wait. These photos were taken from inside OUR apartment. From the shoe cabinet.
+- **NAO:** Wait. This was taken from inside our apartment. From behind the shoe cabinet.
 
 - **NAO:** Only one other person has our key.
 
-- **KAREN:** *(thinking)* Paris. He flew all the way there. 'Sosuke never loved you. I always did.'
-
-- **KAREN:** Junpei.
-
 - **NAO:** Junpei.
+- **SOSUKE:** Junpei.
+
+- **NAO:** I'm sorry I doubted you.
+- **SOSUKE:** I'm sorry I never saw it.
+
+- **KAREN:** 'What a helpful friend...' Junpei.
+
+- **NAO:** You figured it out too.
 - **KAREN:** Junpei.
 
 - **KAREN:** I still hate you.
@@ -326,15 +394,15 @@
 
 - **NAO:** How do you know so much about Karen?
 
-- **JUNPEI:** Because I'm the reason she left. One text at 9:02. 'Don't come.' Then I deleted it from his phone.
+- **JUNPEI:** Because I'm the reason she left. One text at 9:02. 'Don't come.' Then I deleted it.
 
 - **JUNPEI:** And she still picked HIM. So now I'll take you instead. Fair's fair.
 
-- **NAO:** Recording.
+- **NAO:** Got it.
 
 - **KAREN:** Hello, Junpei. Remember me?
 
-- **JUNPEI:** K-Karen?! I did it for you! I loved you first! He didn't deserve you!
+- **JUNPEI:** K-Karen?! I did it for you! He didn't deserve you!
 
 - **KAREN:** You stole three years of my life.
 
@@ -354,15 +422,15 @@
 - **KAREN:** For the record, your slap was weak.
 - **NAO:** For the record, your water was lukewarm.
 
-- **SOSUKE:** *(thinking)* They high-fived. I will remember it forever.
+- **KINU:** A high five! Somebody frame that!
 
-- **SOSUKE:** Nao. I'm sorry you got hurt in a war that wasn't yours.
+- **SOSUKE:** Nao. I'm sorry you got dragged into a war that wasn't yours.
 
 - **NAO:** You ate the three-eyed pancake. I was always going to forgive you.
 
-- **KAREN:** Sosuke. Three years I hated you. Turns out you never let me go.
+- **KAREN:** Three years I hated you, Sosuke. Turns out I never let you go.
 
-- **SOSUKE:** I did, Karen. I'm married. I chose Nao. I'd choose her again.
+- **SOSUKE:** I'm married, Karen. I chose Nao. I'd choose her again.
 
 - **KAREN:** Mm. Then I'll just have to make you choose again.
 

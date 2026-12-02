@@ -2,25 +2,28 @@
 episode 1.
 
 Run: python3 projects/manga/tonari/build.py
-Original story and characters (the channel owner's pick, PITCHES.md #18). Male lead, told by Sosuke. Three years ago
-Sosuke Arima (29) waited at the altar and his bride, Karen Shiraishi, never came: only a text, "I'm sorry." Now he's
+Original story and characters (the channel owner's pick, PITCHES.md #18). Male lead, Sosuke. Three years ago Sosuke
+Arima (29) waited at the altar and his bride, Karen Shiraishi, never came: no call, her phone switched off. Now he's
 six months married to fiery, cute Nao (27), and the new neighbor on the 30th floor, sharing their balcony wall, is
-Karen, glamorous and back from Paris. The two women hate each other on sight, and it only gets worse: a doorway
-stare-down, the elevator, a balcony yoga war, the last box of strawberries, a bento war at his office, a rooftop pool
-brawl, a festival face-off in yukata.
+Karen, glamorous and back from Paris. The two women hate each other on sight, and it grows the way real jealousy
+does: a cake that is "his favorite", a whisper in the elevator, chatting over the balcony wall, a stiff back that
+needs stretching, sugar at midnight; Nao's "Prettier than me?" in bed; then the war: strawberries, two bentos, a
+toast that cracks a glass, a pool brawl, a festival face-off in yukata.
 Twists: (1) three years ago Karen got a text from Sosuke's phone at 9:02 on the wedding morning: "Don't come. I never
-loved you." He never sent it; at 9:02 his best friend Junpei was holding his phone; (2) Junpei is now sending Nao
-photos of Sosuke and Karen, cut so they look like an affair, taken from Junpei's spare key to the apartment; (3) he
-did it all because he wanted Karen for himself, and she turned him down in Paris. Nao and Karen work it out at the same
-moment, team up for one night and trap him on the roof; he confesses on Nao's phone. Sosuke takes back the key.
+loved you." He never sent it; at 9:02 his best friend Junpei was holding his phone, and deleted it; (2) Junpei is now
+sending Nao photos of Sosuke and Karen, cut so they look like an affair, taken with his spare key to the apartment;
+(3) he did it all because he wanted Karen for himself, and she turned him down in Paris. Mrs. Kinu, the nosy
+neighbor, gets Karen talking on the balcony and sends Sosuke looking. Nao, Sosuke and Karen work it out the same
+night, team up and trap Junpei on the roof; he confesses on Nao's phone. Sosuke takes back the key.
 Ending: Sosuke chooses Nao, but Karen isn't giving up: she declares she'll make him hers, and the two women end nose
 to nose, chest to chest, Sosuke sighing between them.
-Episode 2 door: Karen bought Sosuke's design company. "Your new president starts Monday."
+Episode 2 door: Karen bought Sosuke's design company. "Meet your new president."
 Adult cast only (27-75). Glamorous and spicy but YouTube-safe: stylish outfits, a little skin at most (shoulders,
-collarbone, modest necklines), nothing explicit, no kisses. Sosuke stays loyal to his wife.
-Format: one illustrated panel per beat, the story told almost entirely in oval speech bubbles (Sosuke's thoughts too;
-narration only for three short time cards), blue words for male speakers, pink for female ones, every line acted
-with ElevenLabs v3.
+collarbone, legs, a dress slit, modest necklines), nothing explicit, no kisses. Sosuke stays loyal to his wife.
+Format: one illustrated panel per beat; the story is told in what the characters say to each other, in oval speech
+bubbles (no inner monologue; narration only for three short time cards), blue words for male speakers, pink for
+female ones, every line acted with ElevenLabs v3. Each scene stays in one place and one time, its panels following
+each other shot by shot.
 """
 import json
 import re
@@ -91,6 +94,18 @@ P = {
     "PARIS": "on a rainy evening street in Paris, warm cafe lights, the Eiffel Tower in the distance",
     "BAR": "in a dim stylish bar at night, a long wooden counter, warm lights, bottles on shelves",
     "STAIRS": "in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign",
+    "BALCONY_EVENING": ("on two side-by-side apartment balconies on the 30th floor, separated only by a thin white "
+                        "partition panel, potted plants, the Tokyo skyline behind, orange sunset light"),
+    "BALCONY_NIGHT": ("on two side-by-side apartment balconies on the 30th floor at night, separated only by a thin "
+                      "white partition panel, the glittering Tokyo skyline behind"),
+    "HALLWAY_NIGHT": ("in the dim carpeted 30th-floor hallway of a luxury apartment tower late at night, two front "
+                      "doors side by side, warm wall lamps"),
+    "APT_NIGHT": ("in a cozy modern apartment living room at night with a gray sofa, plants, warm lamplight and big "
+                  "windows over the Tokyo night skyline"),
+    "BEDROOM": "in a cozy dim bedroom at night, a double bed with white sheets, moonlight through the curtains",
+    "RESTAURANT": "in an elegant candlelit restaurant at night, white tablecloths, city lights in the windows",
+    "ROOF": ("on the quiet empty rooftop terrace of an apartment tower late at night, a closed pool glowing blue, "
+             "a bench, potted plants, the Tokyo skyline lights"),
 }
 GUESTS = "guests in stylish party clothes"
 STYLE = ("modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, "
@@ -124,7 +139,7 @@ def L(who, text, tone=None):
 
 
 def S(image, *lines, pos=None):
-    """One panel. pos="nao:l,karen:r" puts those speakers' bubbles on that side (default: bottom centre)."""
+    """One panel. pos="nao:l,karen:r" keeps those speakers' bubbles on that side (default: the emptiest corner)."""
     lines = [l if isinstance(l, list) else L(*l) for l in lines]
     sc = {"image": image.format(**C, **P, GUESTS=GUESTS) + ", " + STYLE,
           "lines": [list(l) for l in lines],
@@ -145,30 +160,35 @@ scenes = [
       L("karen", "And I always finish what I start.", "purring, dangerous")),
     S("only one person: close-up of {NAO_YUKATA} with blazing eyes and clenched teeth, {FESTIVAL}",
       L("nao", "Try it. I dare you.", "growling")),
+    S("only one person: {KINU} in the festival crowd eating takoyaki and watching through tiny opera glasses with "
+      "delight, {FESTIVAL}",
+      L("kinu", "Oh, this is better than television!", "delighted, whispering")),
     S("only one person: {SOSUKE_YUKATA} standing frozen in the crowd holding two candy apples, sweating, "
       "{FESTIVAL}",
-      L("sosuke", "My wife. My ex-fiancée. And me, holding candy apples.", "thinking, under his breath, dazed")),
-    S("only one person: {SOSUKE_YUKATA} looking up at the fireworks with a tired sigh, {FESTIVAL}",
-      L("sosuke", "To understand how it got this bad... you need to know about the wedding that never happened.",
-        "thinking, under his breath, wry")),
+      L("sosuke", "...How did my life turn into this?", "dazed, under his breath")),
 
     # ---- The wedding that never happened ----
-    S("a wide view of {CHAPEL} with only a few guests whispering in the pews, morning light",
+    S("a wide view of {CHAPEL} with guests waiting in the pews, morning light",
       L(N, "Three years earlier.", "calm, low")),
     S("only one person: {SOSUKE_TUX} sitting in a chair checking the time on his watch with a nervous smile, "
       "{GROOM_ROOM}",
       L("sosuke", "Junpei, hold my phone. If I check it one more time, I'll throw up.", "nervous, laughing")),
     S("only one person: {JUNPEI_SUIT} catching a smartphone in one hand with a big grin, {GROOM_ROOM}",
       L("junpei", "Relax, groom. I've got it. I've got everything.", "cheerful, easy")),
-    S("only one person: {SOSUKE_TUX} standing alone at the altar looking toward the closed chapel doors, {CHAPEL}",
-      L("sosuke", "Ten o'clock. Ten thirty. Eleven.", "thinking, under his breath, hollow")),
-    S("close-up of a smartphone screen in a man's hand showing an empty message thread, in a chapel",
-      L("sosuke", "Not one message. Not one call. Her phone was switched off.", "thinking, under his breath, broken")),
-    S("only one person: {SOSUKE_TUX} sitting alone on the altar steps with his head down, white petals on the "
-      "floor, {CHAPEL}",
-      L("sosuke", "No call. No reason. She just... vanished.", "thinking, under his breath, numb")),
-    S("{JUNPEI_SUIT} sitting beside {SOSUKE_TUX} on the altar steps with an arm around his shoulders, {CHAPEL}",
-      L("junpei", "I heard she got on a plane to Paris this morning. Forget her, man. I'm here.", "soft, sympathetic")),
+    S("only one person: {SOSUKE_TUX} standing at the altar looking toward the closed chapel doors, {CHAPEL}",
+      L("officiant", "Mr. Arima... it's already eleven.", "gentle, uneasy, off-screen")),
+    S("guests in the chapel pews whispering behind their hands and glancing at the empty aisle, {CHAPEL}",
+      L("guest2", "The bride isn't coming?", "whispering"),
+      L("guest", "Shh! He can hear you.", "whispering")),
+    S("only one person: {SOSUKE_TUX} at the altar holding a phone to his ear, eyes shut tight, {CHAPEL}",
+      L("sosuke", "Karen, pick up. Please. Just tell me what's wrong.", "pleading, quiet")),
+    S("{JUNPEI_SUIT} sitting beside {SOSUKE_TUX} on the altar steps with an arm around his shoulders, white petals "
+      "on the floor, {CHAPEL}",
+      L("junpei", "Man... I heard she got on a plane to Paris this morning.", "soft, sympathetic")),
+    S("only one person: {SOSUKE_TUX} sitting on the altar steps with his head down, {CHAPEL}",
+      L("sosuke", "She didn't even say goodbye.", "broken, barely audible")),
+    S("{JUNPEI_SUIT} squeezing the shoulder of {SOSUKE_TUX} with a warm smile, {CHAPEL}",
+      L("junpei", "Forget her. I'm here. I'll always be here.", "warm")),
 
     # ---- Nao ----
     S("a wide view of {TOWER}, a sunny morning",
@@ -178,31 +198,40 @@ scenes = [
     S("only one person: {SOSUKE_HOME} holding a plate with a lumpy pancake and smiling helplessly, {KITCHEN}",
       L("sosuke", "It has... three eyes.", "gentle, amused")),
     S("only one person: {NAO} pointing her spatula at him with puffed cheeks, {KITCHEN}",
-      L("nao", "That's your glasses! Eat it with love!", "pouting, playful")),
-    S("{NAO} sitting beside {SOSUKE_HOME} on the sofa, leaning her head on his shoulder, {APT}",
-      L("sosuke", "Nao. Six months married. She glued my heart back together and never asked what broke it.",
-        "thinking, under his breath, warm")),
+      L("nao", "Those are your glasses! Eat it with love!", "pouting, playful")),
+    S("{NAO} feeding {SOSUKE_HOME} a bite of pancake with a fork at the small kitchen table, both smiling, "
+      "{KITCHEN}",
+      L("sosuke", "Mm. Delicious. A three-eyed masterpiece.", "warm, teasing"),
+      L("nao", "Six months married and you still lie so sweetly.", "giggling")),
     S("{JUNPEI} sitting at a small dinner table raising a glass of beer with a big grin, {NAO} laughing beside "
       "him, {APT}",
-      L("junpei", "To the happiest couple in Tokyo! I introduced them, you know. You're welcome.", "loud, cheerful")),
+      L("junpei", "To the happiest couple in Tokyo! I introduced you two, remember? You're welcome.", "loud, cheerful")),
     S("only one person: {JUNPEI} winking and dangling a small key on his finger, {APT}",
-      L("junpei", "And I still have the spare key. For emergencies. Like when you run out of beer.", "teasing")),
-    S("only one person: {SOSUKE_HOME} smiling and shaking his head, {APT}",
-      L("sosuke", "Junpei. My best friend since we were nine. When my life fell apart, he picked up every piece.",
-        "thinking, under his breath, fond")),
+      L("junpei", "And I'm keeping the spare key. For emergencies. Like when you run out of beer.", "teasing")),
+    S("{SOSUKE_HOME} smiling and shaking his head at the dinner table, {NAO} leaning on his shoulder, {APT}",
+      L("nao", "You trust him with everything, huh?", "fond"),
+      L("sosuke", "He carried me home the day my life fell apart. He can keep the key.", "warm, sincere")),
     S("close-up of a front door with a smart doorbell screen glowing, in a bright apartment hallway",
-      L("nao", "Ooh, the new neighbor! Let's be nice, okay?", "excited, off-screen")),
-    S("only one person: {KAREN} standing at an apartment door holding an elegant gift box, a cool smile, "
+      L("nao", "Ooh, the new neighbor! Be nice, okay? First impressions!", "excited, off-screen")),
+
+    # ---- The doorway ----
+    S("only one person: {KAREN} standing at an apartment door holding an elegant cake box, a cool polite smile, "
       "{HALLWAY}",
-      L("karen", "Hello. I just moved in next door. I'm Karen Shiraishi.", "smooth, polite")),
-    S("only one person: {SOSUKE_HOME} frozen in the doorway behind his wife, his face going pale, {HALLWAY}",
-      L("sosuke", "Karen.", "barely a whisper")),
-    S("only one person: {KAREN} with wide eyes, the gift box slipping in her hands, {HALLWAY}",
-      L("karen", "...Sosuke?", "shocked, quiet")),
-    S("only one person: {NAO} looking between two people with a big smile that slowly freezes, {HALLWAY}",
+      L("karen", "Hello. I just moved in next door. Karen Shiraishi.", "smooth, polite")),
+    S("only one person: {SOSUKE_HOME} frozen in the doorway, his face going pale, {HALLWAY}",
+      L("sosuke", "...Karen.", "barely a whisper")),
+    S("only one person: {KAREN} with wide eyes, the cake box slipping in her hands, {HALLWAY}",
+      L("karen", "Sosuke?", "shocked, quiet")),
+    S("only one person: {NAO} looking from side to side with a big smile that slowly freezes, {HALLWAY}",
       L("nao", "You two... know each other?", "sweet, suspicious")),
     S("only one person: {KAREN} recovering with a slow smile, tucking her hair behind her ear, {HALLWAY}",
-      L("karen", "Oh, we know each other very well. I almost married him.", "silky, cruel")),
+      L("karen", "Oh, very well. I almost married him.", "silky, cruel")),
+    S("only one person: {NAO} smiling with a twitching eyebrow, {HALLWAY}",
+      L("nao", "Almost. What a sad little word.", "sweet, deadly")),
+    S("{KAREN} holding out the cake box to {SOSUKE_HOME} and ignoring the woman beside him, {HALLWAY}",
+      L("karen", "Strawberry shortcake. Your favorite. I remembered.", "soft, pointed")),
+    S("{NAO} snatching the cake box with a bright smile before {SOSUKE_HOME} can touch it, {HALLWAY}",
+      L("nao", "How thoughtful! He has a new favorite now. My pancakes.", "bright, sharp")),
     S("{KAREN} stepping close to {SOSUKE_HOME} in the doorway and straightening his collar with one finger, "
       "smiling up at him through her lashes, {HALLWAY}",
       L("karen", "You still look so cute when you're nervous.", "low, purring")),
@@ -211,16 +240,40 @@ scenes = [
       L("sosuke", "I-I'm not nervous. It's warm. The hallway is warm.", "flustered, stammering")),
     S("{NAO} stepping between {KAREN} and the door, the two women standing chest to chest and nose to nose, "
       "glaring, sparks flying between their eyes, comic anime style, {HALLWAY}",
-      L("nao", "Almost. What a sad little word.", "sweet, deadly"),
-      L("karen", "Mm. Cute. Your wife bites.", "amused, cold"),
+      L("nao", "Touch my husband's collar again and I'll gift-wrap you.", "sugary, vicious"),
+      L("karen", "Mm. Your wife bites. Cute.", "amused, cold"),
       pos="nao:l,karen:r"),
-    S("only one person: close-up of {NAO} pressing forward with a sweet smile and murderous eyes, {HALLWAY}",
-      L("nao", "Thanks for the gift. Touch my husband's collar again and I'll gift-wrap you.", "sugary, vicious")),
+    S("only one person: {KAREN} walking away down the hallway, glancing back over her shoulder with a smirk, "
+      "{HALLWAY}",
+      L("karen", "See you around, neighbors.", "breezy, wicked")),
+    S("only one person: {NAO} leaning back against the closed front door hugging the cake box, cheeks puffed, "
+      "{APT}",
+      L("nao", "'I almost married him.' Who SAYS that?!", "fuming")),
 
-    # ---- The war begins ----
+    # ---- That night ----
+    S("{NAO_CUTE} lying in bed with her back to {SOSUKE_HOME}, her eyes wide open, {BEDROOM}",
+      L("nao", "...She's really pretty.", "small, quiet")),
+    S("only one person: {SOSUKE_HOME} lying in bed propped on one elbow, looking down with a gentle worried face, "
+      "{BEDROOM}",
+      L("sosuke", "Nao...", "soft")),
+    S("only one person: {NAO_CUTE} peeking at him over her shoulder from under the blanket, {BEDROOM}",
+      L("nao", "Prettier than me?", "tiny, testing")),
+    S("{SOSUKE_HOME} and {NAO_CUTE} in bed, Nao sitting up and pointing at him with an outraged face, Sosuke "
+      "panicking, comic anime style, {BEDROOM}",
+      L("sosuke", "Nobody's prettier than you.", "quick, sincere"),
+      L("nao", "You hesitated!", "outraged"),
+      L("sosuke", "I did NOT!", "panicking")),
+    S("only one person: {NAO_CUTE} with the blanket pulled up to her nose, only her narrowed eyes showing, {BEDROOM}",
+      L("nao", "Hmph. I'm still eating her cake.", "muffled, pouting")),
+
+    # ---- The elevator ----
+    S("{SOSUKE} and {NAO} stopping in front of opening elevator doors in the morning, {KAREN} already standing "
+      "inside, {ELEVATOR}",
+      L("karen", "Good morning.", "cool, pleasant"),
+      L("nao", "...Good morning.", "icy")),
     S("{NAO} and {KAREN} standing shoulder to shoulder in an elevator, both staring straight ahead with icy faces, "
-      "their reflections glaring in the mirrors, {ELEVATOR}",
-      L("sosuke", "Day one. The elevator. Thirty floors of silence.", "thinking, under his breath, dread")),
+      "{KINU} squeezed into the corner, {ELEVATOR}",
+      L("kinu", "Oh my. Thirty floors of this. Lucky me.", "delighted, whispering")),
     S("only one person: {KAREN} pressing the elevator button with one red fingernail, {ELEVATOR}",
       L("karen", "Your husband still hums when he's nervous. Does he do that with you?", "casual, sharp")),
     S("only one person: {NAO} smiling with a twitching eyebrow, {ELEVATOR}",
@@ -228,30 +281,40 @@ scenes = [
     S("{KAREN} leaning close to the ear of {SOSUKE} in the elevator and whispering, his face turning red, "
       "{ELEVATOR}",
       L("karen", "You still wear the cologne I picked for you.", "whispering, sultry")),
-    S("{NAO} squeezing in between {SOSUKE} and {KAREN} and hugging her husband's arm tightly against herself, "
-      "glaring, {ELEVATOR}",
+    S("{NAO} squeezing in between {SOSUKE} and {KAREN} and hugging her husband's arm tightly, glaring, {ELEVATOR}",
       L("nao", "It's MY cologne now. I bought him a new bottle. Two bottles.", "fierce, possessive")),
-    S("only one person: {KINU} in the corner of an elevator watching through tiny opera glasses with delight, "
-      "{ELEVATOR}",
-      L("kinu", "Oh my. Oh my my my. This building just got interesting.", "delighted, whispering")),
-    S("{NAO_YOGA} on one balcony doing a yoga pose, {KAREN_YOGA} on the next balcony doing a higher pose, a thin "
-      "partition between them, {BALCONY}",
-      L("sosuke", "Day three. The balcony yoga war.", "thinking, under his breath, weary")),
+    S("only one person: {SOSUKE} hurrying out of elevator doors into a marble lobby with a stiff smile, {LOBBY}",
+      L("sosuke", "Have a nice day, everyone!", "too loud, escaping")),
+
+    # ---- The balcony ----
+    S("{SOSUKE_HOME} watering potted plants on his balcony in the evening, {KAREN} leaning on the railing of the "
+      "next balcony with a glass of wine, smiling at him, {BALCONY_EVENING}",
+      L("karen", "You still talk to your plants?", "amused, soft"),
+      L("sosuke", "They're good listeners.", "awkward, polite"),
+      pos="sosuke:l,karen:r"),
+    S("only one person: {NAO} standing in the balcony doorway behind the curtain, arms crossed, watching with "
+      "narrowed eyes, {BALCONY_EVENING}",
+      L("nao", "...They're chatting over the wall.", "quiet, jealous")),
+    S("only one person: {NAO_YOGA} stepping out onto her balcony at dawn with a yoga mat under her arm and a "
+      "determined face, {BALCONY}",
+      L("nao", "If she's out here, I'm out here.", "determined, muttering")),
+    S("only one person: {KAREN_YOGA} unrolling a yoga mat on the next balcony with a smirk, {BALCONY}",
+      L("karen", "Good morning, little tree.", "smug, breezy")),
     S("only one person: {NAO_YOGA} balancing on one leg in tree pose with a fierce look, {BALCONY}",
       L("nao", "Tree pose. Thirty minutes. Easy.", "strained, proud")),
     S("only one person: {KAREN_YOGA} doing a perfect deep backbend with a smug face, {BALCONY}",
-      L("karen", "Cute tree. Mine bends.", "smug, breezy")),
+      L("karen", "Cute. Mine bends.", "smug")),
     S("{NAO_YOGA} and {KAREN_YOGA} leaning over the balcony partition, faces inches apart, glaring, {BALCONY}",
       L("nao", "Show-off.", "hissing"),
       L("karen", "Thank you.", "smug"),
       pos="nao:l,karen:r"),
     S("only one person: {SOSUKE_HOME} peeking out from the balcony door with a coffee mug, {BALCONY}",
-      L("sosuke", "Good morning, ladies?", "nervous, polite")),
+      L("sosuke", "Good morning, ladies...?", "nervous, polite")),
     S("only one person: {KAREN_YOGA} stretching her arms over her head on her balcony with a sweet smile, "
       "{BALCONY}",
-      L("karen", "Sosuke, my back is so stiff. Could you help me stretch? Like old times?", "sweet, sultry")),
+      L("karen", "Sosuke, my back is so stiff. Help me stretch? Like old times?", "sweet, sultry")),
     S("only one person: {SOSUKE_HOME} choking on his coffee, his face bright red, comic anime style, {BALCONY}",
-      L("sosuke", "Old times were... a long time ago!", "coughing, flustered")),
+      L("sosuke", "Old times were a long time ago!", "coughing, flustered")),
     S("{NAO_YOGA} hugging {SOSUKE_HOME} tightly from behind and dragging him backward toward the door, glaring "
       "over his shoulder, {BALCONY}",
       L("nao", "He only stretches with his WIFE.", "growling, possessive")),
@@ -259,8 +322,12 @@ scenes = [
       L("nao", "STAY INSIDE!", "shouting"),
       L("karen", "Stay inside, darling.", "cool, at the same time"),
       pos="nao:l,karen:r"),
+
+    # ---- The strawberries ----
     S("{NAO} and {KAREN} both grabbing the same last box of strawberries from opposite sides, {SUPERMARKET}",
-      L("sosuke", "Day five. The last box of strawberries.", "thinking, under his breath, flat")),
+      L("nao", "Shortcake tonight. His favorite.", "sweet, warning"),
+      L("karen", "I know his favorite. I'm the one who made him try it.", "cool"),
+      pos="nao:l,karen:r"),
     S("{NAO} and {KAREN} pulling a box of strawberries back and forth, shoppers staring, {SUPERMARKET}",
       L("nao", "I touched it first!", "fierce"),
       L("karen", "You touched it. I'm buying it.", "cold, calm"),
@@ -269,84 +336,74 @@ scenes = [
       L("kinu", "Pull, young lady! Pull with your hips!", "cheering, excited")),
     S("strawberries flying up in the air above a supermarket aisle as a box bursts open, comic anime style, "
       "{SUPERMARKET}",
-      L("guest2", "My strawberries!", "wailing, off-screen")),
-    S("only one person: {SOSUKE} at his desk staring at two bento boxes placed side by side, {OFFICE}",
-      L("sosuke", "Day eight. Two bentos on my desk. No names. I knew anyway.", "thinking, under his breath, dazed")),
-    S("close-up of two open bento boxes, one with cute hand-made rice shaped like a heart, one an elegant "
+      L("guest2", "My floor!", "wailing, off-screen")),
+    S("{NAO} and {KAREN} crouching on the supermarket floor picking up strawberries, still glaring at each other, "
+      "{SUPERMARKET}",
+      L("karen", "Half each?", "flat"),
+      L("nao", "Fine. The squished ones are yours.", "flat"),
+      pos="karen:l,nao:r"),
+
+    # ---- Two bentos ----
+    S("{SOSUKE} at his desk staring at two bento boxes, a female coworker leaning over his shoulder with a grin, "
+      "{OFFICE}",
+      L("guest2", "Arima-san, two lunches? Somebody's popular!", "teasing")),
+    S("close-up of two open bento boxes on a desk, one with cute hand-made heart-shaped rice, one an elegant "
       "restaurant-style box with sushi and a red flower",
-      L("guest2", "Arima-san, which one are you going to eat?", "curious, teasing")),
+      L("sosuke", "One has a note. 'From your WIFE.' In capital letters.", "reading, weak")),
     S("only one person: {SOSUKE} eating from both bento boxes at once with a desperate face, comic anime style, "
       "{OFFICE}",
       L("sosuke", "Both. I'm eating both. I want to live.", "panicked, mumbling")),
+
+    # ---- Sugar at midnight ----
     S("only one person: {KAREN_ROBE} leaning against an apartment doorframe late at night holding an empty cup, "
-      "with a slow smile, {HALLWAY}",
+      "with a slow smile, {HALLWAY_NIGHT}",
       L("karen", "Sorry to bother you so late. Can I borrow some sugar?", "low, sweet, sultry")),
     S("only one person: {SOSUKE_HOME} holding a sugar jar in the doorway, staring at the ceiling with a red face, "
-      "comic anime style, {HALLWAY}",
-      L("sosuke", "Look at the ceiling. Look at the ceiling. The ceiling is very interesting.",
-        "thinking, panicking")),
-    S("only one person: {KAREN_ROBE} stepping closer and tracing a finger along the sugar jar, {HALLWAY}",
+      "comic anime style, {HALLWAY_NIGHT}",
+      L("sosuke", "Look at the ceiling. The ceiling is very interesting.", "muttering to himself, panicking")),
+    S("only one person: {KAREN_ROBE} stepping closer and tracing a finger along the sugar jar, {HALLWAY_NIGHT}",
       L("karen", "You used to make me tea with three sugars at midnight. Remember?", "soft, teasing")),
     S("{NAO_CUTE} appearing behind {SOSUKE_HOME}, snatching the sugar jar out of his hands with a dark smile, "
-      "{HALLWAY}",
+      "{HALLWAY_NIGHT}",
       L("nao", "We're out of sugar. Forever. Good night!", "sweet, deadly")),
-    S("an apartment front door slamming shut in the face of {KAREN_ROBE}, comic anime style, {HALLWAY}",
-      L("kinu", "Ooh. Round six to the wife.", "whispering, off-screen, delighted")),
+    S("an apartment front door slamming shut in the face of {KAREN_ROBE}, comic anime style, {HALLWAY_NIGHT}",
+      L("karen", "...Rude.", "amused, unbothered")),
+    S("only one person: {KINU} in a nightcap peeking out of her own door down the hallway with opera glasses, "
+      "{HALLWAY_NIGHT}",
+      L("kinu", "Ooh. That round goes to the wife.", "whispering, delighted")),
+
+    # ---- Nao's counter-attack ----
     S("only one person: {NAO_CUTE} standing in front of the sofa with her hands on her hips and a determined "
-      "pout, {APT}",
-      L("nao", "So that's how it is. Fine. Two can play.", "determined, fired up")),
+      "pout, {APT_NIGHT}",
+      L("nao", "So that's how she plays. Fine. Two can play.", "determined, fired up")),
     S("{NAO_CUTE} sitting sideways on the lap of {SOSUKE_HOME} on the sofa, her arms around his neck, looking "
-      "into his eyes, {APT}",
+      "into his eyes, {APT_NIGHT}",
       L("nao", "Husband. Look at me. Only me.", "soft, sultry, a little shy")),
     S("only one person: close-up of {SOSUKE_HOME} with a bright red face and spinning eyes, comic anime style, "
-      "{APT}",
+      "{APT_NIGHT}",
       L("sosuke", "I-I always look at you! You're my wife!", "flustered, squeaking")),
-    S("only one person: close-up of {NAO_CUTE} with a pout and pink cheeks, {APT}",
+    S("only one person: close-up of {NAO_CUTE} with a pout and pink cheeks, {APT_NIGHT}",
       L("nao", "Then look MORE. She doesn't get one single glance.", "pouting, fierce")),
-    S("a meeting room in an apartment tower with rows of chairs full of residents, a small podium at the front, "
-      "{NAO} and {KAREN} standing on either side of it",
-      L("kinu", "Day ten! The election for building association president! Two candidates!", "announcer, thrilled")),
-    S("only one person: {NAO} at a podium waving her fist, {LOBBY}",
-      L("nao", "I promise a cleaner lobby, a quieter gym, and NO yoga on shared balconies!", "fiery, campaigning")),
-    S("only one person: {KAREN} at a podium with a calm smile, flipping her hair, {LOBBY}",
-      L("karen", "I promise to pay for a new rooftop pool. Out of my own pocket.", "smooth, confident")),
-    S("residents in rows of chairs cheering and clapping, comic anime style, {LOBBY}",
-      L("guest", "A new pool?! Karen! Karen! Karen!", "chanting")),
-    S("only one person: {NAO} gripping the podium so hard it creaks, a vein on her forehead, comic anime style, "
-      "{LOBBY}",
-      L("nao", "You can't BUY a building!", "outraged")),
-    S("only one person: {KAREN} examining her red fingernails with a tiny smirk, {LOBBY}",
-      L("karen", "Watch me.", "bored, wicked")),
-    S("{NAO} and {KAREN} meeting in front of the podium, nose to nose, both gripping the same microphone, {LOBBY}",
-      L("nao", "Let go of the mic.", "through her teeth"),
-      L("karen", "You let go of the mic.", "through her teeth"),
-      pos="nao:l,karen:r"),
-    S("only one person: {SOSUKE_HOME} sinking low in a chair in the back row, covering his face with a pamphlet, "
-      "{LOBBY}",
-      L("sosuke", "Karen won by four votes. Nao didn't speak to the doorman for a week.",
-        "thinking, under his breath, weary")),
 
     # ---- The anniversary dinner ----
-    S("{NAO_PARTY} and {SOSUKE} sitting at a candlelit table in an elegant restaurant, Nao beaming",
+    S("{NAO_PARTY} and {SOSUKE} sitting at a candlelit table, Nao beaming, {RESTAURANT}",
       L("nao", "Six months! Happy anniversary, husband. No neighbors. No exes. Just us.", "happy, sweet")),
-    S("only one person: {KAREN_PARTY} being seated at the very next table with a gracious smile, an elegant "
-      "candlelit restaurant",
-      L("karen", "What a coincidence.", "sweet, innocent")),
-    S("only one person: {JUNPEI} sitting at a candlelit restaurant table across from an empty chair, waving with a "
-      "grin",
-      L("junpei", "Small world! Karen called, I said I knew the best place in town!", "cheerful, oblivious")),
+    S("only one person: {KAREN_PARTY} being seated at the very next table with a gracious smile, {RESTAURANT}",
+      L("karen", "Oh! What a coincidence.", "sweet, innocent")),
+    S("only one person: {JUNPEI} sitting at the next candlelit table, waving with a grin, {RESTAURANT}",
+      L("junpei", "Small world! Karen called, I said I knew the best place in town!", "cheerful")),
     S("only one person: {NAO_PARTY} cutting a steak with tiny furious strokes, the knife screeching on the plate, "
-      "an elegant candlelit restaurant",
+      "{RESTAURANT}",
       L("nao", "Coincidence. Sure.", "muttering, seething")),
     S("{NAO_PARTY} and {KAREN_PARTY} at neighboring tables raising their wine glasses toward each other at the "
-      "same moment, eyes locked, an elegant candlelit restaurant",
+      "same moment, eyes locked, {RESTAURANT}",
       L("karen", "To old love.", "silky"),
       L("nao", "To new love.", "sharp"),
       pos="karen:l,nao:r"),
     S("close-up of two wine glasses clinking so hard that a crack runs down one of them, red wine dripping, "
       "comic anime style",
-      L("sosuke", "That was a forty-thousand-yen glass.", "thinking, under his breath, dying inside")),
-    S("only one person: {JUNPEI} leaning close to whisper with a worried face, an elegant candlelit restaurant",
+      L("sosuke", "That glass costs more than my suit...", "whispering, dying inside")),
+    S("only one person: {JUNPEI} leaning close to whisper with a worried face, {RESTAURANT}",
       L("junpei", "Nao. Be careful with Karen. She always gets what she wants. Always.", "low, concerned")),
 
     # ---- The rooftop pool ----
@@ -357,7 +414,7 @@ scenes = [
     S("only one person: {NAO_PARTY} stepping out in red with her chin up and fire in her eyes, {POOL}",
       L("kinu", "And the wife wore red! Somebody get me a chair!", "whispering, ecstatic")),
     S("{KAREN_PARTY} resting a hand on the arm of {SOSUKE} with a sweet smile, {POOL}",
-      L("karen", "Remember our first date, Sosuke? You spilled coffee on my shoes and apologized for an hour.",
+      L("karen", "Remember our first date? You spilled coffee on my shoes and apologized for an hour.",
         "soft, nostalgic, deliberate")),
     S("{KAREN_PARTY} leaning in close and brushing a bit of cake off the cheek of {SOSUKE} with her thumb, "
       "smiling, {POOL}",
@@ -385,52 +442,70 @@ scenes = [
       L("nao", "This isn't over.", "spitting water, furious"),
       L("karen", "Sweetie, it hasn't started.", "dripping, cold"),
       pos="nao:l,karen:r"),
-    S("only one person: {KAREN} alone in a dark walk-in closet at night, touching a white wedding dress in a "
-      "garment bag, her face sad, elegant apartment",
-      L("karen", "Three years, and I still couldn't throw it away.", "thinking, whispering, bitter")),
+
+    # ---- Karen's side ----
+    S("only one person: {KAREN_ROBE} sitting alone on her balcony late at night with wet hair and a glass of "
+      "wine, looking at an old photo on her phone, {BALCONY_NIGHT}",
+      L("kinu", "Couldn't sleep either, dear?", "gentle, off-screen")),
+    S("{KINU} leaning over the balcony partition with a cup of tea, {KAREN_ROBE} on the other side rolling her "
+      "eyes, {BALCONY_NIGHT}",
+      L("karen", "Do you ever stop watching?", "tired, dry"),
+      L("kinu", "At my age, dear, it's this or crosswords.", "cheerful"),
+      pos="kinu:l,karen:r"),
+    S("only one person: {KINU} sipping tea and looking at her with kind knowing eyes, {BALCONY_NIGHT}",
+      L("kinu", "You still love him.", "soft")),
+    S("only one person: {KAREN_ROBE} looking down at her glass, her cool mask slipping, {BALCONY_NIGHT}",
+      L("karen", "I hate him. He sent me one text on our wedding morning. That's all I got.", "bitter, quiet")),
     S("only one person: {KAREN_BRIDE} sitting on a hotel bed on her wedding morning staring at a phone, her face "
       "crumbling, morning light",
-      L("karen", "'Don't come. I never loved you.' I read it a hundred times.", "thinking, whispering, broken")),
+      L("karen", "'Don't come. I never loved you.' At 9:02.", "breaking, quiet")),
     S("only one person: {KAREN} standing alone in the rain without an umbrella, mascara running, {PARIS}",
-      L("karen", "So I ran as far as I could. Paris. And then...", "thinking, whispering, hollow")),
+      L("karen", "So I ran. As far as Paris.", "hollow")),
     S("{JUNPEI} holding an umbrella over {KAREN} on a rainy street, smiling gently, {PARIS}",
       L("junpei", "Sosuke never loved you, Karen. But I always did.", "soft, tender")),
-    S("only one person: {KAREN} pushing an umbrella away and walking off into the rain, {PARIS}",
-      L("karen", "I said no. I never understood why he flew all that way just to tell me that.",
-        "thinking, whispering, cold")),
+    S("{KINU} and {KAREN_ROBE} at the balcony partition at night, Kinu raising her eyebrows over her glasses, "
+      "{BALCONY_NIGHT}",
+      L("karen", "His best friend flew all the way to Paris to tell me that. I said no.", "flat"),
+      L("kinu", "All the way to Paris? My. What a helpful friend.", "slow, thoughtful"),
+      pos="karen:r,kinu:l"),
 
     # ---- The photos ----
-    S("only one person: {NAO} sitting on the sofa at night staring at her phone, her face going white, {APT}",
-      L("nao", "An unknown number. Photos.", "thinking, whispering, uneasy")),
+    S("only one person: {NAO} sitting on the sofa at night staring at her phone, her face going white, {APT_NIGHT}",
+      L("nao", "Who is this...?", "uneasy, whispering")),
     S("close-up of a smartphone screen showing an anime photo of a man in glasses and a woman with long black hair "
       "standing close together in a hallway",
       L("nao", "'Your husband and his ex. Last night. Ask him where he was.'", "reading, shaking")),
-    S("only one person: {NAO} throwing a sofa cushion at the door with tears in her eyes, {APT}",
+    S("{SOSUKE} coming in the front door with his briefcase as {NAO} throws a sofa cushion at him, tears in her "
+      "eyes, {APT_NIGHT}",
       L("nao", "You said you were working late!", "hurt, shouting")),
-    S("only one person: {SOSUKE_HOME} standing in the living room holding up both hands, shocked, {APT}",
+    S("only one person: {SOSUKE} in the living room holding up both hands, shocked, {APT_NIGHT}",
       L("sosuke", "She stopped me in the hallway for ten seconds! That's all!", "desperate, honest")),
-    S("only one person: {NAO} turning her back with her arms tightly crossed, {APT}",
+    S("only one person: {NAO} turning her back with her arms tightly crossed, crying, {APT_NIGHT}",
       L("nao", "Then why does it look like THAT?!", "crying, angry")),
+    S("only one person: {SOSUKE} standing at a closed bedroom door with his forehead against it, {APT_NIGHT}",
+      L("sosuke", "Nao... please open the door.", "soft, hurting"),
+      L("nao", "Sleep on the sofa!", "muffled, crying, off-screen")),
     S("only one person: {JUNPEI} sitting at a bar counter with a drink, smiling warmly at his phone, {BAR}",
       L("junpei", "Nao? It's Junpei. He told me you two fought. Want to talk? I'm always here for you.",
         "soft, caring")),
 
-    # ---- Karen's side ----
+    # ---- The stairwell ----
     S("only one person: {KAREN} standing in a dark stairwell with her arms crossed and wet eyes, {STAIRS}",
       L("karen", "Why did you send it, Sosuke?", "low, shaking")),
-    S("only one person: {SOSUKE_HOME} on the stairs looking confused, {STAIRS}",
+    S("only one person: {SOSUKE} on the stairs looking confused, {STAIRS}",
       L("sosuke", "Send what?", "confused")),
     S("close-up of an old smartphone screen held out in a woman's hand with red nails, a message bubble on it",
-      L("karen", "'Don't come. I never loved you.' 9:02 a.m. On our wedding day. From your phone.", "cold, trembling")),
-    S("only one person: close-up of {SOSUKE_HOME} staring at a phone screen, stunned, {STAIRS}",
-      L("sosuke", "I never wrote that. Karen, I waited at that altar until the lights went out.", "stunned, quiet")),
+      L("karen", "'Don't come. I never loved you.' 9:02. On our wedding day. From your phone.", "cold, trembling")),
+    S("only one person: close-up of {SOSUKE} staring at a phone screen, stunned, {STAIRS}",
+      L("sosuke", "I never wrote that. Karen, I waited at that altar until they turned off the lights.",
+        "stunned, quiet")),
     S("only one person: {KAREN} laughing bitterly, a tear on her cheek, {STAIRS}",
-      L("karen", "Three years in Paris I believed it. Don't you DARE make me doubt it now.", "bitter, furious")),
+      L("karen", "Three years I believed it. Don't you DARE make me doubt it now.", "bitter, furious")),
     S("only one person: {KAREN} walking up the stairs away from him, not looking back, {STAIRS}",
-      L("karen", "And tell your little wife: the next time she touches my dress, I touch something of hers.",
+      L("karen", "And tell your little wife: next time she touches my dress, I touch something of hers.",
         "icy, threatening")),
-    S("only one person: {SOSUKE_HOME} alone on the stairs, staring at nothing, {STAIRS}",
-      L("sosuke", "9:02. Where was I at 9:02?", "thinking, under his breath, puzzled")),
+    S("only one person: {SOSUKE} alone on the stairs, staring at nothing, {STAIRS}",
+      L("sosuke", "9:02...?", "whispering, puzzled")),
 
     # ---- The festival ----
     S("a wide view of {FESTIVAL}, red lanterns glowing",
@@ -453,128 +528,137 @@ scenes = [
       L("karen", "I didn't run. He threw me away. Ask him.", "quiet, shaking")),
     S("only one person: {NAO_YUKATA} freezing, her anger cracking into confusion, {FESTIVAL}",
       L("nao", "...What?", "thrown, quiet")),
-    S("only one person: {SOSUKE_YUKATA} pushing through the crowd, {FESTIVAL}",
+    S("only one person: {SOSUKE_YUKATA} pushing through the crowd holding two candy apples, {FESTIVAL}",
       L("sosuke", "Nao! Karen! Both of you, stop!", "shouting")),
     S("{NAO_YUKATA} and {KAREN_YUKATA} turning away from each other and walking off in opposite directions, "
       "{FESTIVAL}",
       L("nao", "Don't talk to me!", "crying, angry"),
-      L("karen", "Don't follow me.", "cold, hurt")),
-    S("only one person: {SOSUKE_YUKATA} standing alone between the stalls holding two candy apples, fireworks "
-      "behind him, {FESTIVAL}",
-      L("sosuke", "Two women who hate each other. And both of them hurt by someone they couldn't see.",
-        "thinking, under his breath, heavy")),
-    S("{JUNPEI} sitting next to {NAO} on the sofa handing her a tissue box, {APT}",
+      L("karen", "Don't follow me.", "cold, hurt"),
+      pos="nao:l,karen:r"),
+    S("{KINU} standing beside {SOSUKE_YUKATA} between the stalls, Sosuke holding two candy apples, fireworks "
+      "above, {FESTIVAL}",
+      L("kinu", "Those two aren't really fighting over you, you know.", "gentle"),
+      L("sosuke", "Then over what?", "lost")),
+    S("only one person: {KINU} tapping his chest with her opera glasses, her eyes sharp behind her round glasses, "
+      "{FESTIVAL}",
+      L("kinu", "Over whoever hurt them. Find out who that is, young man.", "wise, firm")),
+    S("{JUNPEI} sitting next to {NAO} on the sofa handing her a tissue box, {APT_NIGHT}",
       L("junpei", "Leave him, Nao. You deserve someone who only looks at you.", "gentle, warm")),
-    S("only one person: {NAO} pulling away with a tissue, her face confused and uneasy, {APT}",
+    S("only one person: {NAO} pulling away with a tissue, her face confused and uneasy, {APT_NIGHT}",
       L("nao", "Junpei... he's your best friend.", "quiet, uneasy")),
-    S("only one person: {JUNPEI} smiling as he stands up to leave, his eyes not smiling, {APT}",
+    S("only one person: {JUNPEI} smiling as he stands up to leave, his eyes not smiling, {APT_NIGHT}",
       L("junpei", "I'm just saying what everyone's thinking.", "light, cold underneath")),
 
     # ---- 9:02 ----
-    S("only one person: {SOSUKE_HOME} at night scrolling through old wedding photos on a laptop, {APT}",
-      L("sosuke", "The wedding photos. The groom's room. 9:00. 9:05.", "thinking, under his breath, focused")),
+    S("only one person: {SOSUKE} sitting on the sofa at night with a laptop, holding a phone to his ear, "
+      "{APT_NIGHT}",
+      L("sosuke", "Yes, every photo from the groom's room. With the times. Thank you.", "focused, low")),
     S("close-up of a laptop screen showing an anime photo of a groom in a white tuxedo laughing, and behind him a "
       "man with light brown hair looking down at a phone",
-      L("sosuke", "9:02. I'm fixing my tie. And Junpei is holding my phone.", "thinking, under his breath, cold")),
-    S("only one person: close-up of {SOSUKE_HOME} with the laptop light on his glasses, his face hardening, {APT}",
-      L("sosuke", "'Relax, groom. I've got everything.'", "thinking, quiet, chilling")),
-    S("only one person: {NAO} on the balcony at night looking at the photos on her phone, then frowning closer, "
-      "{BALCONY}",
-      L("nao", "Wait. These photos were taken from inside OUR apartment. From the shoe cabinet.",
-        "thinking, whispering, sharp")),
-    S("only one person: {NAO} staring wide-eyed at a small spare key on a hook by a front door, {APT}",
+      L("sosuke", "9:02. I'm fixing my tie... and Junpei is holding my phone.", "slow, cold")),
+    S("only one person: close-up of {SOSUKE} with the laptop light on his glasses, his face hardening, {APT_NIGHT}",
+      L("sosuke", "'I've got everything.'", "quiet, chilling")),
+    S("only one person: {NAO_CUTE} sitting on the bed at night zooming in on the photos on her phone, frowning, "
+      "{BEDROOM}",
+      L("nao", "Wait. This was taken from inside our apartment. From behind the shoe cabinet.", "whispering, sharp")),
+    S("only one person: {NAO_CUTE} standing by the front door staring wide-eyed at the empty spare key hook, "
+      "{APT_NIGHT}",
       L("nao", "Only one other person has our key.", "whispering, chilled")),
-    S("only one person: {KAREN} sitting alone on her balcony at night with a glass, looking at an old photo on her "
-      "phone, {BALCONY}",
-      L("karen", "Paris. He flew all the way there. 'Sosuke never loved you. I always did.'",
-        "thinking, quiet, realizing")),
-    S("only one person: close-up of {KAREN} slowly lowering her glass, her eyes going sharp, {BALCONY}",
-      L("karen", "Junpei.", "barely a whisper, ice cold")),
-    S("{NAO} and {KAREN} each stepping out onto their own balcony at the same moment at night, the thin partition "
-      "between them, turning to face each other, {BALCONY}",
-      L("nao", "Junpei.", "quiet, certain"),
-      L("karen", "Junpei.", "at the same time, cold"),
+    S("{NAO_CUTE} at the bedroom door and {SOSUKE} on the sofa with the laptop, both looking up at each other at "
+      "the same moment, {APT_NIGHT}",
+      L("nao", "Junpei.", "certain"),
+      L("sosuke", "Junpei.", "at the same time, certain"),
+      pos="nao:l,sosuke:r"),
+    S("{NAO_CUTE} hugging {SOSUKE} tightly, her face buried in his chest, his arms around her, {APT_NIGHT}",
+      L("nao", "I'm sorry I doubted you.", "crying, soft"),
+      L("sosuke", "I'm sorry I never saw it.", "soft, holding her")),
+    S("only one person: close-up of {KAREN_ROBE} on her balcony at night slowly lowering her wine glass, her eyes "
+      "going sharp, {BALCONY_NIGHT}",
+      L("karen", "'What a helpful friend...' Junpei.", "barely a whisper, ice cold")),
+    S("{NAO_CUTE} stepping out onto her balcony at night as {KAREN_ROBE} turns on the next balcony, the thin "
+      "partition between them, {BALCONY_NIGHT}",
+      L("nao", "You figured it out too.", "quiet"),
+      L("karen", "Junpei.", "cold"),
       pos="nao:l,karen:r"),
-    S("{NAO} and {KAREN} leaning over the balcony partition, face to face, serious and calm for the first time, "
-      "{BALCONY}",
+    S("{NAO_CUTE} and {KAREN_ROBE} leaning over the balcony partition, face to face, serious for the first time, "
+      "{BALCONY_NIGHT}",
       L("karen", "I still hate you.", "flat"),
       L("nao", "Good. I hate you more. Now help me catch him.", "fierce, determined"),
-      pos="karen:l,nao:r"),
+      pos="karen:r,nao:l"),
 
     # ---- The trap ----
-    S("{NAO}, {KAREN} and {SOSUKE_HOME} sitting around a coffee table at night, planning, {APT}",
+    S("{NAO}, {KAREN} and {SOSUKE_HOME} sitting around a coffee table at night, planning, {APT_NIGHT}",
       L("sosuke", "So the plan is... you two pretend to hate each other.", "dry")),
-    S("{NAO} and {KAREN} glaring at each other across a coffee table, {APT}",
+    S("{NAO} and {KAREN} glaring at each other across a coffee table, {APT_NIGHT}",
       L("nao", "Who's pretending?", "flat"),
       L("karen", "Who's pretending?", "at the same time, flat"),
       pos="nao:l,karen:r"),
-    S("only one person: {NAO} sitting alone on a bench on the roof at night, wiping her eyes, phone face up beside "
-      "her, the city lights behind, {POOL}",
+    S("only one person: {NAO} sitting alone on a bench on the dark rooftop, wiping her eyes, phone face up beside "
+      "her, the city lights behind, {ROOF}",
       L("nao", "Junpei... I think my marriage is over.", "fake crying, convincing")),
-    S("only one person: {JUNPEI} walking onto the dark rooftop with a gentle smile and two cans of coffee, {POOL}",
+    S("only one person: {JUNPEI} walking onto the dark rooftop with a gentle smile and two cans of coffee, {ROOF}",
       L("junpei", "Hey. Hey. I'm here. I told you he'd hurt you, didn't I?", "soft, comforting")),
-    S("only one person: {JUNPEI} sitting on a bench with an easy grin, the city lights behind him, {POOL}",
+    S("{JUNPEI} sitting on the bench beside {NAO} with an easy grin, {ROOF}",
       L("junpei", "Some men just aren't good enough. Ask Karen.", "casual")),
-    S("only one person: {NAO} looking up with big innocent wet eyes, {POOL}",
+    S("only one person: {NAO} looking up with big innocent wet eyes, {ROOF}",
       L("nao", "How do you know so much about Karen?", "soft, innocent")),
-    S("only one person: {JUNPEI} leaning back on the bench with a proud smirk, {POOL}",
-      L("junpei", "Because I'm the reason she left. One text at 9:02. 'Don't come.' Then I deleted it from his phone.",
+    S("only one person: {JUNPEI} leaning back on the bench with a proud smirk, {ROOF}",
+      L("junpei", "Because I'm the reason she left. One text at 9:02. 'Don't come.' Then I deleted it.",
         "smug, bragging")),
-    S("only one person: close-up of {JUNPEI} with a cold smile, {POOL}",
+    S("only one person: close-up of {JUNPEI} with a cold smile, {ROOF}",
       L("junpei", "And she still picked HIM. So now I'll take you instead. Fair's fair.", "cold, ugly")),
     S("close-up of a smartphone lying face up on a bench, its screen showing a red recording dot",
-      L("nao", "Recording.", "quiet, off-screen, satisfied")),
-    S("only one person: {KAREN_PARTY} stepping out of the shadows on the rooftop with a terrifying smile, {POOL}",
+      L("nao", "Got it.", "quiet, off-screen, satisfied")),
+    S("only one person: {KAREN} stepping out of the shadows on the rooftop with a terrifying smile, {ROOF}",
       L("karen", "Hello, Junpei. Remember me?", "silky, deadly")),
-    S("only one person: {JUNPEI} jumping up from the bench, his face white, {POOL}",
-      L("junpei", "K-Karen?! I did it for you! I loved you first! He didn't deserve you!", "panicking, pleading")),
-    S("{KAREN_PARTY} throwing a glass of water in the face of {JUNPEI}, {POOL}",
+    S("only one person: {JUNPEI} jumping up from the bench, his face white, {ROOF}",
+      L("junpei", "K-Karen?! I did it for you! He didn't deserve you!", "panicking, pleading")),
+    S("{KAREN} throwing a glass of water in the face of {JUNPEI}, {ROOF}",
       L("karen", "You stole three years of my life.", "cold, shaking with rage")),
-    S("{NAO} slapping {JUNPEI} across the cheek, comic anime style, {POOL}",
+    S("{NAO} slapping {JUNPEI} across the cheek, comic anime style, {ROOF}",
       L("nao", "And you used MY spare key!", "furious")),
     S("only one person: {SOSUKE_HOME} walking onto the rooftop, his face calm and cold, holding out his open hand, "
-      "{POOL}",
+      "{ROOF}",
       L("sosuke", "Twenty years, Junpei. Give me the key.", "quiet, final")),
-    S("only one person: {JUNPEI} dropping a small key into an open hand, his head down, {POOL}",
+    S("only one person: {JUNPEI} dropping a small key into an open hand, his head down, {ROOF}",
       L("junpei", "...Sosuke. I...", "small, ashamed")),
-    S("only one person: {SOSUKE_HOME} turning away from him toward the city lights, {POOL}",
+    S("only one person: {SOSUKE_HOME} turning away from him toward the city lights, {ROOF}",
       L("sosuke", "Don't. We're done.", "flat, hurt")),
     S("only one person: {KINU} peeking out from behind a potted plant on the rooftop with her opera glasses and a "
-      "phone, {POOL}",
+      "phone, {ROOF}",
       L("kinu", "I filmed all of it. The building group chat will LOVE this.", "gleeful")),
 
     # ---- Ending ----
     S("{NAO} and {KAREN} standing side by side on the rooftop, both crossing their arms and looking away from each "
-      "other, {POOL}",
+      "other, {ROOF}",
       L("karen", "For the record, your slap was weak.", "dry"),
       L("nao", "For the record, your water was lukewarm.", "dry"),
       pos="karen:l,nao:r"),
-    S("{NAO} and {KAREN} giving each other a quick high five without looking at each other, {POOL}",
-      L("sosuke", "They high-fived. I will remember it forever.", "thinking, under his breath, amazed")),
-    S("{SOSUKE_HOME} holding both hands of {NAO} on the rooftop at night, {POOL}",
-      L("sosuke", "Nao. I'm sorry you got hurt in a war that wasn't yours.", "gentle, sincere")),
-    S("only one person: {NAO} sniffling and smiling up at him, {POOL}",
+    S("{NAO} and {KAREN} giving each other a quick high five without looking at each other, {ROOF}",
+      L("kinu", "A high five! Somebody frame that!", "delighted, off-screen")),
+    S("{SOSUKE_HOME} holding both hands of {NAO} on the rooftop at night, {ROOF}",
+      L("sosuke", "Nao. I'm sorry you got dragged into a war that wasn't yours.", "gentle, sincere")),
+    S("only one person: {NAO} sniffling and smiling up at him, {ROOF}",
       L("nao", "You ate the three-eyed pancake. I was always going to forgive you.", "teary, laughing")),
-    S("only one person: {KAREN_PARTY} standing alone at the railing, her hair blowing, a soft sad smile, {POOL}",
-      L("karen", "Sosuke. Three years I hated you. Turns out you never let me go.", "soft, quiet")),
-    S("only one person: {SOSUKE_HOME} shaking his head gently with a kind but firm face, {POOL}",
-      L("sosuke", "I did, Karen. I'm married. I chose Nao. I'd choose her again.", "gentle, firm")),
-    S("only one person: close-up of {KAREN_PARTY} smiling slowly, her eyes lighting up with a challenge, {POOL}",
+    S("only one person: {KAREN} standing alone at the railing, her hair blowing, a soft sad smile, {ROOF}",
+      L("karen", "Three years I hated you, Sosuke. Turns out I never let you go.", "soft, quiet")),
+    S("only one person: {SOSUKE_HOME} shaking his head gently with a kind but firm face, {ROOF}",
+      L("sosuke", "I'm married, Karen. I chose Nao. I'd choose her again.", "gentle, firm")),
+    S("only one person: close-up of {KAREN} smiling slowly, her eyes lighting up with a challenge, {ROOF}",
       L("karen", "Mm. Then I'll just have to make you choose again.", "purring, determined")),
-    S("only one person: {KAREN_PARTY} pointing at the viewer with a confident smirk, the city lights behind her, "
-      "{POOL}",
+    S("only one person: {KAREN} pointing at the viewer with a confident smirk, the city lights behind her, {ROOF}",
       L("karen", "I'm not giving up. One day you'll be mine, Sosuke Arima.", "confident, playful, fierce")),
-    S("only one person: {NAO} rolling up her sleeves with a fierce grin, {POOL}",
+    S("only one person: {NAO} rolling up her sleeves with a fierce grin, {ROOF}",
       L("nao", "Over my dead pancake.", "fierce, playful")),
-    S("{NAO} and {KAREN_PARTY} standing chest to chest and nose to nose, glaring and smirking, sparks between "
-      "their eyes, the city lights behind, comic anime style, {POOL}",
+    S("{NAO} and {KAREN} standing chest to chest and nose to nose, glaring and smirking, sparks between their eyes, "
+      "the city lights behind, comic anime style, {ROOF}",
       L("nao", "He's MINE.", "growling"),
       L("karen", "For now, sweetie.", "purring"),
       pos="nao:l,karen:r"),
-    S("only one person: {SOSUKE_HOME} with his face in his hand and a tired smile, {POOL}",
+    S("only one person: {SOSUKE_HOME} with his face in his hand and a tired smile, {ROOF}",
       L("sosuke", "I'm standing right here...", "sighing")),
-    S("{NAO} and {KAREN_PARTY} both turning their heads toward the viewer at the same moment, still chest to chest, "
-      "{POOL}",
+    S("{NAO} and {KAREN} both turning their heads toward the viewer at the same moment, still chest to chest, "
+      "{ROOF}",
       L("nao", "STAY OUT OF THIS!", "shouting"),
       L("karen", "Stay out of this, darling.", "at the same time, cool"),
       pos="nao:l,karen:r"),
