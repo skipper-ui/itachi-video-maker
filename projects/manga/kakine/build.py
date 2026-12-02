@@ -55,7 +55,7 @@ C = {
     "AYAKA": f"Ayaka ({AYAKA_FACE}, wearing {AYAKA_DRESS})",
     "AYAKA_COAT": f"Ayaka ({AYAKA_FACE}, wearing a long beige trench coat buttoned up to the neck)",
     "AYAKA_PARTY": (f"Ayaka ({AYAKA_FACE}, her hair up, wearing a pale blue long-sleeved evening gown with a high "
-                    "lace neckline that covers her chest and shoulders completely)"),
+                    "neckline of lace lined with solid pale blue fabric, nothing see-through, covering her chest and shoulders completely)"),
     "AYAKA_TEEN": ("17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia "
                    "hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a "
                    "pale yellow cardigan)"),
@@ -484,7 +484,7 @@ scenes = [
     S("only one person: {SHO} looking down at his glass with a guilty face, a modern office at night",
       L("sho", "Seven years ago I told the mothers about the gap, just like you said. I still feel sick about it.",
         "uneasy, low")),
-    S("only one person: {KURODA} patting Sho's shoulder, a modern office at night",
+    S("only one person: {KURODA} smiling coldly with a glass of whiskey in his hand, a modern office at night",
       L("kuroda", "Feelings don't pay the bills, son.", "cold, fatherly")),
     S("only one person: {AYAKA_COAT} in the dark hallway with tears in her eyes, her phone screen glowing red as it "
       "records, {OFFICE}",
@@ -511,9 +511,9 @@ scenes = [
       L("sayuri", "You. In MY garden.", "venomous"),
       L("kimie", "Don't flatter yourself. I came for my son.", "icy, contemptuous"),
       pos="sayuri:r,kimie:l"),
-    S("{KURODA} stepping between the two mothers with his hands raised kindly, {PARTY}",
+    S("only one person: {KURODA} raising both hands with a soothing smile, {PARTY}",
       L("kuroda", "Ladies, ladies. Please. Kaito-kun, this is very inappropriate.", "soothing, smooth")),
-    S("only one person: {KAITO_SUIT} staring at the old lawyer coldly, {PARTY}",
+    S("only one person: {KAITO_SUIT} staring coldly to the side, {PARTY}",
       L("kaito", "Mr. Kuroda. Twenty-five years ago you brought my mother photos of my father with Mrs. Tojo. Do you "
                  "know why they met?", "cold, controlled")),
     S("only one person: {KURODA} smiling politely, {PARTY}",
@@ -538,7 +538,7 @@ scenes = [
       L("sho", "Seven years ago I told the mothers about the gap.", "recorded, tinny")),
     S("only one person: {SHO} looking down, ashamed, his face pale, {PARTY}",
       L("sho", "Kaito... I...", "ashamed, quiet")),
-    S("only one person: {KAITO_SUIT} turning his face away from his old friend, {PARTY}",
+    S("only one person: {KAITO_SUIT} turning his face away with his eyes closed in pain, {PARTY}",
       L("kaito", "Don't. Not today.", "low, hurt, final")),
     S("{SAYURI} turning slowly toward {KURODA} with a terrifying glare, {PARTY}",
       L("sayuri", "Twenty-five years you sat at my table.", "low, furious")),
