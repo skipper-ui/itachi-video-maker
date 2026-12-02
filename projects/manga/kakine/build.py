@@ -252,8 +252,8 @@ scenes = [
       "the window across the wall, {WINDOW}",
       L(N, "Seven years later.", "calm"),
       L("kaito", "That window... it's been dark for seven years.", "thinking, under his breath, stunned")),
-    S("only one person: {AYAKA} at her lit window across the wall at night, holding up a sketchbook page and smiling, "
-      "seen from the window opposite",
+    S("only one person: {AYAKA} standing behind the glass of her lit bedroom window at night, holding up a sketchbook "
+      "page and smiling, seen from outside the house",
       L("ayaka", "Still awake?", "whispering, teasing")),
     S("only one person: {KAITO_HOME} grinning and holding up a notebook page at his window, {WINDOW}",
       L("kaito", "You're back.", "breathless, happy")),
@@ -572,14 +572,14 @@ scenes = [
       "arguing, {HEDGE}",
       L("sayuri", "Red camellias. Obviously.", "bossy"),
       L("kimie", "White. Red is vulgar.", "cool")),
-    S("{TOME} watching the two mothers bicker with a happy smile, {HEDGE}",
+    S("only one person: {TOME} with her hands folded, smiling fondly at something off to the side, {HEDGE}",
       L("tome", "They've been arguing for an hour. Just like old times.", "fond, chuckling")),
     S("{KAITO} kneeling at a small gap in a young camellia hedge, holding up a small ring box, {AYAKA} in front of "
       "him with her hands over her mouth, {HEDGE}",
       L("kaito", "Seventeen years ago, you made me a ring in this hedge. Now it's my turn.", "nervous, tender")),
     S("only one person: {AYAKA} laughing through happy tears, {HEDGE}",
       L("ayaka", "Kaito Saionji. Are you proposing in a hedge?", "laughing, crying")),
-    S("only one person: {KAITO} smiling up at her, {HEDGE}",
+    S("only one person: {KAITO} kneeling on one knee in front of the hedge, looking up with a warm smile, {HEDGE}",
       L("kaito", "We'll make room.", "warm, smiling")),
     S("{AYAKA} hugging {KAITO} as he stands up, red petals falling around them, {HEDGE}",
       L("ayaka", "Yes! Yes, you idiot!", "joyful, crying")),
