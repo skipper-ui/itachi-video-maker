@@ -32,7 +32,7 @@ N = "narrator"
 SOSUKE_FACE = ("a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired "
                "dark eyes and a kind handsome face")
 NAO_FACE = ("a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one "
-            "side, big round brown eyes and a fiery expression")
+            "side, big round brown eyes, a fiery expression and a curvy hourglass figure")
 KAREN_FACE = ("a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp "
               "cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy "
               "figure")
@@ -41,7 +41,7 @@ C = {
     "SOSUKE_HOME": f"Sosuke ({SOSUKE_FACE}, wearing a soft gray sweater and dark trousers)",
     "SOSUKE_TUX": f"Sosuke ({SOSUKE_FACE}, wearing a white wedding tuxedo with a white rose on the lapel)",
     "SOSUKE_YUKATA": f"Sosuke ({SOSUKE_FACE}, wearing a dark navy yukata)",
-    "NAO": f"Nao ({NAO_FACE}, wearing an oversized yellow knit sweater and blue jeans)",
+    "NAO": f"Nao ({NAO_FACE}, wearing a fitted yellow knit sweater and fitted blue jeans)",
     "NAO_YOGA": f"Nao ({NAO_FACE}, wearing a fitted pink long-sleeved yoga top and black yoga leggings)",
     "NAO_CUTE": (f"Nao ({NAO_FACE}, wearing an oversized cream knit sweater slipping off one shoulder and short "
                  "denim shorts)"),
