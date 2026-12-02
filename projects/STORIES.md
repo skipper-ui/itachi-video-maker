@@ -16,9 +16,31 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
-- In progress: KAKINE (projects/manga/kakine/, the channel owner's own premise: childhood neighbors from two rich families whose mothers are sworn enemies). Script and character sketch sent for review.
-- Next: TONARI (projects/manga/tonari/, PITCHES.md #18: his ex-fiancée moves in next door and his wife declares war). Script and character sketch sent for review. Backups the channel owner picked: PITCHES.md #19-#21 (bride vs. his mother, two office queens, young stepmother vs. fiancée).
+- In progress: TONARI (projects/manga/tonari/, PITCHES.md #18: his ex-fiancée moves in next door and his wife declares war). Script v3 (dialogue, no inner monologue) approved; portraits approved; panels drawing. Backups the channel owner picked: PITCHES.md #19-#21 (bride vs. his mother, two office queens, young stepmother vs. fiancée).
 - Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
+
+## KAKINE, episode 1 (manga dub, romance with a betrayal twist, male lead, ~13.5 min, narration only on 3 time cards)
+`projects/manga/kakine/`, art and voices in `output/manga/kakine/` (refs/ holds the portraits). The channel owner's own
+premise. Title: "Our Mothers Are Sworn Enemies... Now My Best Friend Is Engaged to the Girl I Love"
+
+- **Story:** Cold open: Sayuri announces Ayaka's engagement to Sho; Kaito climbs the wall into the party; "Kaito...
+  you're late." Kaito Saionji and Ayaka Tojo grew up in mansions side by side; a gap in the camellia hedge (one cookie
+  a day toll), a camellia ring. At 17 the mothers caught them; the hedge became a concrete wall and Ayaka went to
+  London. Seven years later: sketchbook pages in the windows, the half-burned greenhouse. The mothers' war (cars nose
+  to nose for forty minutes, the 50-million-yen camellia painting, the higher wall, floodlights). Sayuri engages
+  Ayaka to Sho, Kaito's best friend. Tome shows Kaito a photo: the mothers were best friends at 17. Twenty-five years
+  ago Mr. Kuroda, lawyer to both families, brought Kimie photos of her husband with Sayuri at a hotel and Sayuri a
+  forged cheque. The banner in the late father's study: "Happy twentieth, Kimie. From your two best friends." Ayaka
+  records Kuroda and Sho ("her shares come under our management"; Sho told the mothers about the gap at 17). At the
+  party the mothers face off, the banner and recording come out, both splash their drinks on Kuroda; arrested. The
+  wall comes down, the mothers plant a new hedge, Kaito proposes at the new gap: "We'll make room."
+- **Ended on (episode 2 door):** Kuroda from the police car: "Ask your mothers who burned the old greenhouse."
+- **Rules for this one:** adult romance (24-25), children only in the flashback; Sayuri's cleavage kept as drawn (the
+  channel owner's call); no kisses. Speech bubbles placed automatically in the emptiest corner (first video with it).
+- **Keyword:** KAKINE. Promo: `promo.py`; thumbnail: `thumbnail.py`; description: `description.md`; chapter times:
+  `chapters.py`; readable script: `SCRIPT.md`; character notes: `CHARACTERS.md`.
+- **Cast and voices (ElevenLabs v3):** Kaito and the 3 narration cards: Will; Ayaka: Sarah; Kimie: Alice; Sayuri:
+  Lily; Sho: Chris; Kuroda: George; Tome: Grandma; host: Hana (Aerisita).
 
 ## KENKA, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~11 min, narration only on 3 time cards)
 `projects/manga/kenka/`, art and voices in `output/manga/kenka/` (refs/ holds the portraits). The channel owner's own
