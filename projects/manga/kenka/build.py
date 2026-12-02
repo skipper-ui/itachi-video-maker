@@ -48,6 +48,8 @@ C = {
     "MINATO": f"Minato ({MINATO_FACE}, wearing a navy zip-up jacket over a white T-shirt and jeans)",
     "MINATO_HURT": f"Minato ({MINATO_FACE}, a white bandage around his forehead, {CAST_ARM}, wearing a white T-shirt "
                    "and jeans with a navy jacket draped over his shoulders)",
+    "MINATO_CAST": f"Minato ({MINATO_FACE}, {CAST_ARM}, wearing a white T-shirt and jeans with a navy jacket draped "
+                   "over his shoulders)",
     "MINATO_PJ": f"Minato ({MINATO_FACE}, a white bandage around his forehead, {CAST_ARM}, wearing a light blue "
                  "hospital gown)",
     "MINATO_HOME": f"Minato ({MINATO_FACE}, a small bandage on his forehead, {CAST_ARM}, wearing a gray hoodie)",
@@ -146,7 +148,8 @@ def S(image, *lines, pos=None):
 
 scenes = [
     # ---- Cold open: the rooftop ----
-    S("{RIN} and {TSUBAKI} standing face to face and glaring, with {MINATO_HURT} squeezed between them, {ROOF}",
+    S("exactly three people: {RIN} and {TSUBAKI} standing face to face and glaring, with {MINATO_CAST} squeezed "
+      "between them, his white cast clearly visible, {ROOF}",
       L("tsubaki", "Back off, Kurosawa. I saw him first.", "fierce, grinning"),
       L("rin", "You saw him first? You knocked him down a riverbank.", "cold, dry")),
     S("only one person: close-up of {TSUBAKI} blushing furiously and pointing, {ROOF}",
