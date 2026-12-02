@@ -56,6 +56,9 @@ C = {
     "AYAKA_COAT": f"Ayaka ({AYAKA_FACE}, wearing a long beige trench coat buttoned up to the neck)",
     "AYAKA_PARTY": (f"Ayaka ({AYAKA_FACE}, her hair up, wearing a pale blue long-sleeved evening gown with a high "
                     "neckline of lace lined with solid pale blue fabric, nothing see-through, covering her chest and shoulders completely)"),
+    "AYAKA_GOWN": (f"Ayaka ({AYAKA_FACE}, her hair up, wearing a pale blue long-sleeved evening gown with a high round "
+                   "collar, the collar and bodice made of solid opaque pale blue satin embroidered with small pale blue "
+                   "flowers, no lace, nothing see-through, covering her chest and shoulders completely)"),
     "AYAKA_TEEN": ("17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia "
                    "hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a "
                    "pale yellow cardigan)"),
@@ -561,7 +564,7 @@ scenes = [
     S("a police officer in uniform leading {KURODA} away by the arm, a police car with flashing lights at the gate, "
       "{PARTY}",
       L("officer", "Mr. Kuroda. We'd like to talk about twenty-five years of forged accounts.", "firm, formal")),
-    S("{SHO} stopping in front of {AYAKA_PARTY} on his way out, his head down, {PARTY}",
+    S("{SHO} stopping in front of {AYAKA_GOWN} on his way out, his head down, {PARTY}",
       L("sho", "For what it's worth... I really thought you'd be happier with me.", "quiet, regretful"),
       L("ayaka", "I was never yours, Sho.", "calm, firm")),
 
