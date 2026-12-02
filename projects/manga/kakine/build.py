@@ -296,11 +296,10 @@ scenes = [
       "front bumpers almost touching, headlights to headlights, neither able to pass, a chauffeur in white gloves in "
       "each driver's seat, a sunny morning, two large mansions on the hill behind",
       L("kaito", "In our neighborhood, even the cars are at war.", "thinking, under his breath, weary")),
-    S("side view of two black luxury sedans facing each other head-on on a narrow hillside road, their front bumpers "
-      "almost touching; on the left, {KIMIE} sits in the back seat of the left car and glares out of its open rear "
-      "window toward the right; on the right, {SAYURI} sits in the back seat of the right car and glares out of its "
-      "open rear window toward the left; the two women stare each other down across the two touching hoods, a "
-      "chauffeur in each driver's seat, a sunny morning",
+    S("exactly two people: close-up of {KIMIE} on the left and {SAYURI} on the right, each leaning out of the open "
+      "rear window of her own black car, the two cars stopped nose to nose so the women face each other in profile, "
+      "glaring at each other across the two black hoods, nobody else visible, tinted front windows, a narrow hillside road, "
+      "a sunny morning",
       L("kimie", "Back up, Sayuri.", "icy, without looking"),
       L("sayuri", "YOU back up. This road is older than your marriage!", "loud, sneering"),
       pos="kimie:l,sayuri:r"),
