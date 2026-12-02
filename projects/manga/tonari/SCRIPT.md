@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-146 panels. Cold open on the festival face-off, then three years earlier: the wedding that never happened.
+164 panels. Cold open on the festival face-off, then three years earlier: the wedding that never happened.
 
 
 ## Cold open: the festival
@@ -70,8 +70,14 @@
 
 - **KAREN:** Oh, we know each other very well. I almost married him.
 
+- **KAREN:** You still look so cute when you're nervous.
+
+- **SOSUKE:** I-I'm not nervous. It's warm. The hallway is warm.
+
 - **NAO:** Almost. What a sad little word.
 - **KAREN:** Mm. Cute. Your wife bites.
+
+- **NAO:** Thanks for the gift. Touch my husband's collar again and I'll gift-wrap you.
 
 
 ## The war begins
@@ -81,6 +87,10 @@
 - **KAREN:** Your husband still hums when he's nervous. Does he do that with you?
 
 - **NAO:** He hums when he's happy. You wouldn't know.
+
+- **KAREN:** You still wear the cologne I picked for you.
+
+- **NAO:** It's MY cologne now. I bought him a new bottle. Two bottles.
 
 - **KINU:** Oh my. Oh my my my. This building just got interesting.
 
@@ -94,6 +104,12 @@
 - **KAREN:** Thank you.
 
 - **SOSUKE:** Good morning, ladies?
+
+- **KAREN:** Sosuke, my back is so stiff. Could you help me stretch? Like old times?
+
+- **SOSUKE:** Old times were... a long time ago!
+
+- **NAO:** He only stretches with his WIFE.
 
 - **NAO:** STAY INSIDE!
 - **KAREN:** Stay inside, darling.
@@ -112,6 +128,24 @@
 - **GUEST2:** Arima-san, which one are you going to eat?
 
 - **SOSUKE:** Both. I'm eating both. I want to live.
+
+- **KAREN:** Sorry to bother you so late. Can I borrow some sugar?
+
+- **SOSUKE:** *(thinking)* Look at the ceiling. Look at the ceiling. The ceiling is very interesting.
+
+- **KAREN:** You used to make me tea with three sugars at midnight. Remember?
+
+- **NAO:** We're out of sugar. Forever. Good night!
+
+- **KINU:** Ooh. Round six to the wife.
+
+- **NAO:** So that's how it is. Fine. Two can play.
+
+- **NAO:** Husband. Look at me. Only me.
+
+- **SOSUKE:** I-I always look at you! You're my wife!
+
+- **NAO:** Then look MORE. She doesn't get one single glance.
 
 - **KINU:** Day ten! The election for building association president! Two candidates!
 
@@ -158,6 +192,8 @@
 - **KINU:** And the wife wore red! Somebody get me a chair!
 
 - **KAREN:** Remember our first date, Sosuke? You spilled coffee on my shoes and apologized for an hour.
+
+- **KAREN:** Still a messy eater. Some things never change.
 
 - **SOSUKE:** Karen. Please. Not here.
 
