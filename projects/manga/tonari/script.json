@@ -1,0 +1,2633 @@
+{
+ "title": "My Ex-Fiancée Moved In Next Door... and My Wife Declared War | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "sosuke": "am_michael",
+  "nao": "af_nicole",
+  "karen": "af_bella",
+  "junpei": "am_puck",
+  "kinu": "bf_isabella",
+  "officiant": "am_eric",
+  "guest": "am_eric",
+  "guest2": "bf_isabella",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "cjVigY5qzO86Huf0OWal",
+   "sosuke": "cjVigY5qzO86Huf0OWal",
+   "nao": "cgSgspJ2msm6clMCkdW9",
+   "karen": "pFZP5JQG7iQjIQuC4Bku",
+   "junpei": "iP95p4xoKVk53GoZ742B",
+   "kinu": "vFLqXa8bgbofGarf6fZh",
+   "officiant": "onwK4e9ZLuTAKqWW03F9",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "guest2": "FGY2WhTYpPnrIDTdsKH5",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "sosuke",
+   "nao",
+   "karen",
+   "junpei",
+   "kinu",
+   "officiant",
+   "guest",
+   "guest2"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "sosuke",
+    "junpei",
+    "officiant",
+    "guest"
+   ],
+   "female": [
+    "nao",
+    "karen",
+    "kinu",
+    "guest2",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "sosuke": "character reference portrait, waist-up front view of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "nao": "character reference portrait, waist-up front view of Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "karen": "character reference portrait, waist-up front view of Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "junpei": "character reference portrait, waist-up front view of Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kinu": "character reference portrait, waist-up front view of Mrs. Kinu (a tiny 75-year-old Japanese woman with a curly lilac-dyed perm, round glasses and a nosy delighted grin, wearing a purple cardigan and holding small opera glasses), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) standing nose to nose in the middle of a crowded festival street, glaring, sparks between their eyes, the crowd stepping back, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Back off. He's my husband.",
+     {
+      "tone": "low, fierce"
+     }
+    ],
+    [
+     "karen",
+     "He was my fiancé first, sweetie.",
+     {
+      "tone": "cool, mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) with a slow dangerous smile, red lanterns behind her, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "And I always finish what I start.",
+     {
+      "tone": "purring, dangerous"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) with blazing eyes and clenched teeth, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Try it. I dare you.",
+     {
+      "tone": "growling"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a dark navy yukata) standing frozen in the crowd holding two candy apples, sweating, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "My wife. My ex-fiancée. And me, holding candy apples.",
+     {
+      "tone": "thinking, under his breath, dazed"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a dark navy yukata) looking up at the fireworks with a tired sigh, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "To understand how it got this bad... you need to know about the wedding that never happened.",
+     {
+      "tone": "thinking, under his breath, wry"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wide view of in a white wedding chapel with tall windows and white flowers, empty guest pews with only a few guests whispering in the pews, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three years earlier.",
+     {
+      "tone": "calm, low"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a white wedding tuxedo with a white rose on the lapel) sitting in a chair checking the time on his watch with a nervous smile, in a small groom's waiting room at a wedding chapel, a mirror, a chair and white flowers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Junpei, hold my phone. If I check it one more time, I'll throw up.",
+     {
+      "tone": "nervous, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a gray suit with a white flower on the lapel) catching a smartphone in one hand with a big grin, in a small groom's waiting room at a wedding chapel, a mirror, a chair and white flowers, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Relax, groom. I've got it. I've got everything.",
+     {
+      "tone": "cheerful, easy"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a white wedding tuxedo with a white rose on the lapel) standing alone at the altar looking toward the closed chapel doors, in a white wedding chapel with tall windows and white flowers, empty guest pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Ten o'clock. Ten thirty. Eleven.",
+     {
+      "tone": "thinking, under his breath, hollow"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a smartphone screen in a man's hand showing an empty message thread, in a chapel, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Not one message. Not one call. Her phone was switched off.",
+     {
+      "tone": "thinking, under his breath, broken"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a white wedding tuxedo with a white rose on the lapel) sitting alone on the altar steps with his head down, white petals on the floor, in a white wedding chapel with tall windows and white flowers, empty guest pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "No call. No reason. She just... vanished.",
+     {
+      "tone": "thinking, under his breath, numb"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a gray suit with a white flower on the lapel) sitting beside Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a white wedding tuxedo with a white rose on the lapel) on the altar steps with an arm around his shoulders, in a white wedding chapel with tall windows and white flowers, empty guest pews, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "I heard she got on a plane to Paris this morning. Forget her, man. I'm here.",
+     {
+      "tone": "soft, sympathetic"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wide view of a tall modern glass apartment tower in Tokyo against a blue sky, a sunny morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three years later.",
+     {
+      "tone": "calm, warm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) flipping a pancake high in the air with a big proud grin, in a small bright apartment kitchen in the morning, sunlight, a frying pan on the stove, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Good morning, husband! Today's pancake is shaped like your face!",
+     {
+      "tone": "bright, bubbly"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) holding a plate with a lumpy pancake and smiling helplessly, in a small bright apartment kitchen in the morning, sunlight, a frying pan on the stove, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "It has... three eyes.",
+     {
+      "tone": "gentle, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) pointing her spatula at him with puffed cheeks, in a small bright apartment kitchen in the morning, sunlight, a frying pan on the stove, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "That's your glasses! Eat it with love!",
+     {
+      "tone": "pouting, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) sitting beside Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) on the sofa, leaning her head on his shoulder, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Nao. Six months married. She glued my heart back together and never asked what broke it.",
+     {
+      "tone": "thinking, under his breath, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "nao",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) sitting at a small dinner table raising a glass of beer with a big grin, Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) laughing beside him, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "To the happiest couple in Tokyo! I introduced them, you know. You're welcome.",
+     {
+      "tone": "loud, cheerful"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) winking and dangling a small key on his finger, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "And I still have the spare key. For emergencies. Like when you run out of beer.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) smiling and shaking his head, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Junpei. My best friend since we were nine. When my life fell apart, he picked up every piece.",
+     {
+      "tone": "thinking, under his breath, fond"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a front door with a smart doorbell screen glowing, in a bright apartment hallway, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Ooh, the new neighbor! Let's be nice, okay?",
+     {
+      "tone": "excited, off-screen"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing at an apartment door holding an elegant gift box, a cool smile, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Hello. I just moved in next door. I'm Karen Shiraishi.",
+     {
+      "tone": "smooth, polite"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) frozen in the doorway behind his wife, his face going pale, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Karen.",
+     {
+      "tone": "barely a whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) with wide eyes, the gift box slipping in her hands, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "...Sosuke?",
+     {
+      "tone": "shocked, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) looking between two people with a big smile that slowly freezes, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "You two... know each other?",
+     {
+      "tone": "sweet, suspicious"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) recovering with a slow smile, tucking her hair behind her ear, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Oh, we know each other very well. I almost married him.",
+     {
+      "tone": "silky, cruel"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing in the doorway staring straight into each other's eyes, the air crackling, in the bright carpeted 30th-floor hallway of a luxury apartment tower, two front doors side by side, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Almost. What a sad little word.",
+     {
+      "tone": "sweet, deadly"
+     }
+    ],
+    [
+     "karen",
+     "Mm. Cute. Your wife bites.",
+     {
+      "tone": "amused, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing shoulder to shoulder in an elevator, both staring straight ahead with icy faces, their reflections glaring in the mirrors, inside a mirrored luxury apartment elevator with gold buttons, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Day one. The elevator. Thirty floors of silence.",
+     {
+      "tone": "thinking, under his breath, dread"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) pressing the elevator button with one red fingernail, inside a mirrored luxury apartment elevator with gold buttons, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Your husband still hums when he's nervous. Does he do that with you?",
+     {
+      "tone": "casual, sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) smiling with a twitching eyebrow, inside a mirrored luxury apartment elevator with gold buttons, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "He hums when he's happy. You wouldn't know.",
+     {
+      "tone": "sugary, vicious"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mrs. Kinu (a tiny 75-year-old Japanese woman with a curly lilac-dyed perm, round glasses and a nosy delighted grin, wearing a purple cardigan and holding small opera glasses) in the corner of an elevator watching through tiny opera glasses with delight, inside a mirrored luxury apartment elevator with gold buttons, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "Oh my. Oh my my my. This building just got interesting.",
+     {
+      "tone": "delighted, whispering"
+     }
+    ]
+   ],
+   "refs": [
+    "kinu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted pink long-sleeved yoga top and black yoga leggings) on one balcony doing a yoga pose, Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted black long-sleeved yoga top and black yoga leggings) on the next balcony doing a higher pose, a thin partition between them, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Day three. The balcony yoga war.",
+     {
+      "tone": "thinking, under his breath, weary"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted pink long-sleeved yoga top and black yoga leggings) balancing on one leg in tree pose with a fierce look, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Tree pose. Thirty minutes. Easy.",
+     {
+      "tone": "strained, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted black long-sleeved yoga top and black yoga leggings) doing a perfect deep backbend with a smug face, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Cute tree. Mine bends.",
+     {
+      "tone": "smug, breezy"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted pink long-sleeved yoga top and black yoga leggings) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted black long-sleeved yoga top and black yoga leggings) leaning over the balcony partition, faces inches apart, glaring, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Show-off.",
+     {
+      "tone": "hissing"
+     }
+    ],
+    [
+     "karen",
+     "Thank you.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) peeking out from the balcony door with a coffee mug, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Good morning, ladies?",
+     {
+      "tone": "nervous, polite"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted pink long-sleeved yoga top and black yoga leggings) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted black long-sleeved yoga top and black yoga leggings) both turning at the same time and pointing at the balcony door, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "STAY INSIDE!",
+     {
+      "tone": "shouting"
+     }
+    ],
+    [
+     "karen",
+     "Stay inside, darling.",
+     {
+      "tone": "cool, at the same time"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) both grabbing the same last box of strawberries from opposite sides, in a bright supermarket fruit section, shelves of fruit, price tags, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Day five. The last box of strawberries.",
+     {
+      "tone": "thinking, under his breath, flat"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) pulling a box of strawberries back and forth, shoppers staring, in a bright supermarket fruit section, shelves of fruit, price tags, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "I touched it first!",
+     {
+      "tone": "fierce"
+     }
+    ],
+    [
+     "karen",
+     "You touched it. I'm buying it.",
+     {
+      "tone": "cold, calm"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mrs. Kinu (a tiny 75-year-old Japanese woman with a curly lilac-dyed perm, round glasses and a nosy delighted grin, wearing a purple cardigan and holding small opera glasses) with a shopping basket cheering behind a fruit stand, in a bright supermarket fruit section, shelves of fruit, price tags, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "Pull, young lady! Pull with your hips!",
+     {
+      "tone": "cheering, excited"
+     }
+    ]
+   ],
+   "refs": [
+    "kinu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "strawberries flying up in the air above a supermarket aisle as a box bursts open, comic anime style, in a bright supermarket fruit section, shelves of fruit, price tags, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "My strawberries!",
+     {
+      "tone": "wailing, off-screen"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) at his desk staring at two bento boxes placed side by side, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Day eight. Two bentos on my desk. No names. I knew anyway.",
+     {
+      "tone": "thinking, under his breath, dazed"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of two open bento boxes, one with cute hand-made rice shaped like a heart, one an elegant restaurant-style box with sushi and a red flower, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "Arima-san, which one are you going to eat?",
+     {
+      "tone": "curious, teasing"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) eating from both bento boxes at once with a desperate face, comic anime style, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Both. I'm eating both. I want to live.",
+     {
+      "tone": "panicked, mumbling"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a meeting room in an apartment tower with rows of chairs full of residents, a small podium at the front, Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing on either side of it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "Day ten! The election for building association president! Two candidates!",
+     {
+      "tone": "announcer, thrilled"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) at a podium waving her fist, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "I promise a cleaner lobby, a quieter gym, and NO yoga on shared balconies!",
+     {
+      "tone": "fiery, campaigning"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) at a podium with a calm smile, flipping her hair, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "I promise to pay for a new rooftop pool. Out of my own pocket.",
+     {
+      "tone": "smooth, confident"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "residents in rows of chairs cheering and clapping, comic anime style, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest",
+     "A new pool?! Karen! Karen! Karen!",
+     {
+      "tone": "chanting"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) gripping the podium so hard it creaks, a vein on her forehead, comic anime style, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "You can't BUY a building!",
+     {
+      "tone": "outraged"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) examining her red fingernails with a tiny smirk, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Watch me.",
+     {
+      "tone": "bored, wicked"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) meeting in front of the podium, nose to nose, both gripping the same microphone, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Let go of the mic.",
+     {
+      "tone": "through her teeth"
+     }
+    ],
+    [
+     "karen",
+     "You let go of the mic.",
+     {
+      "tone": "through her teeth"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) sinking low in a chair in the back row, covering his face with a pamphlet, in a marble apartment tower lobby with a concierge desk and tall plants, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Karen won by four votes. Nao didn't speak to the doorman for a week.",
+     {
+      "tone": "thinking, under his breath, weary"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) and Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) sitting at a candlelit table in an elegant restaurant, Nao beaming, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Six months! Happy anniversary, husband. No neighbors. No exes. Just us.",
+     {
+      "tone": "happy, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "nao",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) being seated at the very next table with a gracious smile, an elegant candlelit restaurant, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "What a coincidence.",
+     {
+      "tone": "sweet, innocent"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) sitting at a candlelit restaurant table across from an empty chair, waving with a grin, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Small world! Karen called, I said I knew the best place in town!",
+     {
+      "tone": "cheerful, oblivious"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) cutting a steak with tiny furious strokes, the knife screeching on the plate, an elegant candlelit restaurant, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Coincidence. Sure.",
+     {
+      "tone": "muttering, seething"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) at neighboring tables raising their wine glasses toward each other at the same moment, eyes locked, an elegant candlelit restaurant, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "To old love.",
+     {
+      "tone": "silky"
+     }
+    ],
+    [
+     "nao",
+     "To new love.",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "karen": "l",
+    "nao": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of two wine glasses clinking so hard that a crack runs down one of them, red wine dripping, comic anime style, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "That was a forty-thousand-yen glass.",
+     {
+      "tone": "thinking, under his breath, dying inside"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) leaning close to whisper with a worried face, an elegant candlelit restaurant, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Nao. Be careful with Karen. She always gets what she wants. Always.",
+     {
+      "tone": "low, concerned"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wide view of at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, guests in stylish party clothes laughing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest",
+     "The tower's summer pool party! Free drinks!",
+     {
+      "tone": "cheerful"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) walking out onto the rooftop with every head turning, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "Oh my. The ex wore black. That's a declaration of war.",
+     {
+      "tone": "whispering, thrilled"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) stepping out in red with her chin up and fire in her eyes, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "And the wife wore red! Somebody get me a chair!",
+     {
+      "tone": "whispering, ecstatic"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) resting a hand on the arm of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) with a sweet smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Remember our first date, Sosuke? You spilled coffee on my shoes and apologized for an hour.",
+     {
+      "tone": "soft, nostalgic, deliberate"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) stepping back with an awkward smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Karen. Please. Not here.",
+     {
+      "tone": "uncomfortable, low"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) walking up with a glass of red juice and a terrifying smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Oh, coffee on shoes? Like this?",
+     {
+      "tone": "sweet, dangerous"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) flicking a glass of red juice onto the black dress of Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone), guests gasping, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "She did NOT!",
+     {
+      "tone": "gasping"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) looking down at her wet dress, then up with a slow icy smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "That was silk.",
+     {
+      "tone": "very quiet, deadly"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) standing chest to chest at the edge of the pool, nose to nose, glaring, a lightning bolt effect between their eyes, comic anime style, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "You're lucky I like this building.",
+     {
+      "tone": "hissing"
+     }
+    ],
+    [
+     "nao",
+     "You're lucky I like this dress.",
+     {
+      "tone": "hissing back"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) both pushing each other's shoulders at the same moment, both tipping backward toward the pool, comic anime style, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Wait, wait, the pool!",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a huge splash of blue water at a rooftop pool at night, guests leaping back, comic anime style, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "BOTH OF THEM! Best party in twenty years!",
+     {
+      "tone": "cackling with joy"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing a fitted red knee-length cocktail dress with short sleeves and a modest square neckline) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) standing waist-deep in the pool, soaked, hair dripping, still glaring at each other, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "This isn't over.",
+     {
+      "tone": "spitting water, furious"
+     }
+    ],
+    [
+     "karen",
+     "Sweetie, it hasn't started.",
+     {
+      "tone": "dripping, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) alone in a dark walk-in closet at night, touching a white wedding dress in a garment bag, her face sad, elegant apartment, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Three years, and I still couldn't throw it away.",
+     {
+      "tone": "thinking, whispering, bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up, wearing a white wedding dress with long lace sleeves and a high neckline lined with solid white fabric, a veil) sitting on a hotel bed on her wedding morning staring at a phone, her face crumbling, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "'Don't come. I never loved you.' I read it a hundred times.",
+     {
+      "tone": "thinking, whispering, broken"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing alone in the rain without an umbrella, mascara running, on a rainy evening street in Paris, warm cafe lights, the Eiffel Tower in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "So I ran as far as I could. Paris. And then...",
+     {
+      "tone": "thinking, whispering, hollow"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) holding an umbrella over Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) on a rainy street, smiling gently, on a rainy evening street in Paris, warm cafe lights, the Eiffel Tower in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Sosuke never loved you, Karen. But I always did.",
+     {
+      "tone": "soft, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) pushing an umbrella away and walking off into the rain, on a rainy evening street in Paris, warm cafe lights, the Eiffel Tower in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "I said no. I never understood why he flew all that way just to tell me that.",
+     {
+      "tone": "thinking, whispering, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) sitting on the sofa at night staring at her phone, her face going white, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "An unknown number. Photos.",
+     {
+      "tone": "thinking, whispering, uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a smartphone screen showing an anime photo of a man in glasses and a woman with long black hair standing close together in a hallway, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "'Your husband and his ex. Last night. Ask him where he was.'",
+     {
+      "tone": "reading, shaking"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) throwing a sofa cushion at the door with tears in her eyes, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "You said you were working late!",
+     {
+      "tone": "hurt, shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) standing in the living room holding up both hands, shocked, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "She stopped me in the hallway for ten seconds! That's all!",
+     {
+      "tone": "desperate, honest"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) turning her back with her arms tightly crossed, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Then why does it look like THAT?!",
+     {
+      "tone": "crying, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) sitting at a bar counter with a drink, smiling warmly at his phone, in a dim stylish bar at night, a long wooden counter, warm lights, bottles on shelves, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Nao? It's Junpei. He told me you two fought. Want to talk? I'm always here for you.",
+     {
+      "tone": "soft, caring"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing in a dark stairwell with her arms crossed and wet eyes, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Why did you send it, Sosuke?",
+     {
+      "tone": "low, shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) on the stairs looking confused, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Send what?",
+     {
+      "tone": "confused"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old smartphone screen held out in a woman's hand with red nails, a message bubble on it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "'Don't come. I never loved you.' 9:02 a.m. On our wedding day. From your phone.",
+     {
+      "tone": "cold, trembling"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) staring at a phone screen, stunned, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "I never wrote that. Karen, I waited at that altar until the lights went out.",
+     {
+      "tone": "stunned, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) laughing bitterly, a tear on her cheek, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Three years in Paris I believed it. Don't you DARE make me doubt it now.",
+     {
+      "tone": "bitter, furious"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) walking up the stairs away from him, not looking back, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "And tell your little wife: the next time she touches my dress, I touch something of hers.",
+     {
+      "tone": "icy, threatening"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) alone on the stairs, staring at nothing, in a quiet concrete emergency stairwell in an apartment tower at night, a green exit sign, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "9:02. Where was I at 9:02?",
+     {
+      "tone": "thinking, under his breath, puzzled"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wide view of at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, red lanterns glowing, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The summer festival.",
+     {
+      "tone": "calm, low"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) both reaching for the same goldfish scoop at a goldfish stall, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Of course it's you.",
+     {
+      "tone": "flat, irritated"
+     }
+    ],
+    [
+     "karen",
+     "Of course it's me.",
+     {
+      "tone": "cool, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) crouching at a goldfish pool racing to scoop fish, water splashing, comic anime style, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "Three fish! Four fish! The ex is pulling ahead!",
+     {
+      "tone": "commentating, excited"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) standing nose to nose in the middle of the festival street, glaring, the crowd parting, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Back off. He's my husband.",
+     {
+      "tone": "low, fierce"
+     }
+    ],
+    [
+     "karen",
+     "He was my fiancé first, sweetie.",
+     {
+      "tone": "cool, mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) raising her hand to slap, her eyes blazing, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "You ran away from him! You don't get to come back now!",
+     {
+      "tone": "furious, shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) catching a hand by the wrist in mid-air, her eyes cold and wet, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "I didn't run. He threw me away. Ask him.",
+     {
+      "tone": "quiet, shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) freezing, her anger cracking into confusion, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "...What?",
+     {
+      "tone": "thrown, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a dark navy yukata) pushing through the crowd, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Nao! Karen! Both of you, stop!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, her hair up with a silver hairpin, wearing a black yukata with a purple iris pattern and a purple obi) turning away from each other and walking off in opposite directions, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Don't talk to me!",
+     {
+      "tone": "crying, angry"
+     }
+    ],
+    [
+     "karen",
+     "Don't follow me.",
+     {
+      "tone": "cold, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a dark navy yukata) standing alone between the stalls holding two candy apples, fireworks behind him, at a busy summer night festival, rows of food stalls with red paper lanterns, crowds in yukata, fireworks in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Two women who hate each other. And both of them hurt by someone they couldn't see.",
+     {
+      "tone": "thinking, under his breath, heavy"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) sitting next to Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) on the sofa handing her a tissue box, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Leave him, Nao. You deserve someone who only looks at you.",
+     {
+      "tone": "gentle, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) pulling away with a tissue, her face confused and uneasy, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Junpei... he's your best friend.",
+     {
+      "tone": "quiet, uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) smiling as he stands up to leave, his eyes not smiling, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "I'm just saying what everyone's thinking.",
+     {
+      "tone": "light, cold underneath"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) at night scrolling through old wedding photos on a laptop, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "The wedding photos. The groom's room. 9:00. 9:05.",
+     {
+      "tone": "thinking, under his breath, focused"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a laptop screen showing an anime photo of a groom in a white tuxedo laughing, and behind him a man with light brown hair looking down at a phone, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "9:02. I'm fixing my tie. And Junpei is holding my phone.",
+     {
+      "tone": "thinking, under his breath, cold"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) with the laptop light on his glasses, his face hardening, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "'Relax, groom. I've got everything.'",
+     {
+      "tone": "thinking, quiet, chilling"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) on the balcony at night looking at the photos on her phone, then frowning closer, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Wait. These photos were taken from inside OUR apartment. From the shoe cabinet.",
+     {
+      "tone": "thinking, whispering, sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) staring wide-eyed at a small spare key on a hook by a front door, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Only one other person has our key.",
+     {
+      "tone": "whispering, chilled"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) sitting alone on her balcony at night with a glass, looking at an old photo on her phone, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Paris. He flew all the way there. 'Sosuke never loved you. I always did.'",
+     {
+      "tone": "thinking, quiet, realizing"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) slowly lowering her glass, her eyes going sharp, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Junpei.",
+     {
+      "tone": "barely a whisper, ice cold"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) each stepping out onto their own balcony at the same moment at night, the thin partition between them, turning to face each other, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Junpei.",
+     {
+      "tone": "quiet, certain"
+     }
+    ],
+    [
+     "karen",
+     "Junpei.",
+     {
+      "tone": "at the same time, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) leaning over the balcony partition, face to face, serious and calm for the first time, on two side-by-side apartment balconies on the 30th floor, separated only by a thin white partition panel, the Tokyo skyline behind, morning sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "I still hate you.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "nao",
+     "Good. I hate you more. Now help me catch him.",
+     {
+      "tone": "fierce, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "karen": "l",
+    "nao": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans), Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) and Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) sitting around a coffee table at night, planning, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "So the plan is... you two pretend to hate each other.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) glaring at each other across a coffee table, in a cozy modern apartment living room with a gray sofa, plants, framed wedding photo on a shelf and big windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Who's pretending?",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "karen",
+     "Who's pretending?",
+     {
+      "tone": "at the same time, flat"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) sitting alone on a bench on the roof at night, wiping her eyes, phone face up beside her, the city lights behind, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Junpei... I think my marriage is over.",
+     {
+      "tone": "fake crying, convincing"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) walking onto the dark rooftop with a gentle smile and two cans of coffee, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Hey. Hey. I'm here. I told you he'd hurt you, didn't I?",
+     {
+      "tone": "soft, comforting"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) sitting on a bench with an easy grin, the city lights behind him, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Some men just aren't good enough. Ask Karen.",
+     {
+      "tone": "casual"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) looking up with big innocent wet eyes, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "How do you know so much about Karen?",
+     {
+      "tone": "soft, innocent"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) leaning back on the bench with a proud smirk, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "Because I'm the reason she left. One text at 9:02. 'Don't come.' Then I deleted it from his phone.",
+     {
+      "tone": "smug, bragging"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) with a cold smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "And she still picked HIM. So now I'll take you instead. Fair's fair.",
+     {
+      "tone": "cold, ugly"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a smartphone lying face up on a bench, its screen showing a red recording dot, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Recording.",
+     {
+      "tone": "quiet, off-screen, satisfied"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) stepping out of the shadows on the rooftop with a terrifying smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Hello, Junpei. Remember me?",
+     {
+      "tone": "silky, deadly"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) jumping up from the bench, his face white, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "K-Karen?! I did it for you! I loved you first! He didn't deserve you!",
+     {
+      "tone": "panicking, pleading"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) throwing a glass of water in the face of Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt), at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "You stole three years of my life.",
+     {
+      "tone": "cold, shaking with rage"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) slapping Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) across the cheek, comic anime style, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "And you used MY spare key!",
+     {
+      "tone": "furious"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) walking onto the rooftop, his face calm and cold, holding out his open hand, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Twenty years, Junpei. Give me the key.",
+     {
+      "tone": "quiet, final"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) dropping a small key into an open hand, his head down, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "junpei",
+     "...Sosuke. I...",
+     {
+      "tone": "small, ashamed"
+     }
+    ]
+   ],
+   "refs": [
+    "junpei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) turning away from him toward the city lights, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Don't. We're done.",
+     {
+      "tone": "flat, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mrs. Kinu (a tiny 75-year-old Japanese woman with a curly lilac-dyed perm, round glasses and a nosy delighted grin, wearing a purple cardigan and holding small opera glasses) peeking out from behind a potted plant on the rooftop with her opera glasses and a phone, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kinu",
+     "I filmed all of it. The building group chat will LOVE this.",
+     {
+      "tone": "gleeful"
+     }
+    ]
+   ],
+   "refs": [
+    "kinu"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) standing side by side on the rooftop, both crossing their arms and looking away from each other, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "For the record, your slap was weak.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "nao",
+     "For the record, your water was lukewarm.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "karen": "l",
+    "nao": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) giving each other a quick high five without looking at each other, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "They high-fived. I will remember it forever.",
+     {
+      "tone": "thinking, under his breath, amazed"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) holding both hands of Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) on the rooftop at night, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Nao. I'm sorry you got hurt in a war that wasn't yours.",
+     {
+      "tone": "gentle, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "nao",
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) sniffling and smiling up at him, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "You ate the three-eyed pancake. I was always going to forgive you.",
+     {
+      "tone": "teary, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) standing alone at the railing, her hair blowing, a soft sad smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Sosuke. Three years I hated you. Turns out you never let me go.",
+     {
+      "tone": "soft, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) shaking his head gently with a kind but firm face, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "I did, Karen. I'm married. I chose Nao. I'd choose her again.",
+     {
+      "tone": "gentle, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) smiling slowly, her eyes lighting up with a challenge, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Mm. Then I'll just have to make you choose again.",
+     {
+      "tone": "purring, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) pointing at the viewer with a confident smirk, the city lights behind her, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "I'm not giving up. One day you'll be mine, Sosuke Arima.",
+     {
+      "tone": "confident, playful, fierce"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) rolling up her sleeves with a fierce grin, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "Over my dead pancake.",
+     {
+      "tone": "fierce, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "nao"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) standing chest to chest and nose to nose, glaring and smirking, sparks between their eyes, the city lights behind, comic anime style, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "He's MINE.",
+     {
+      "tone": "growling"
+     }
+    ],
+    [
+     "karen",
+     "For now, sweetie.",
+     {
+      "tone": "purring"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a soft gray sweater and dark trousers) with his face in his hand and a tired smile, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "I'm standing right here...",
+     {
+      "tone": "sighing"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes and a fiery expression, wearing an oversized yellow knit sweater and blue jeans) and Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a long black off-the-shoulder evening dress with a modest neckline showing her shoulders and collarbone) both turning their heads toward the viewer at the same moment, still chest to chest, at a rooftop pool party at night on top of an apartment tower, glowing blue pool water, string lights, guests in party clothes, the Tokyo skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nao",
+     "STAY OUT OF THIS!",
+     {
+      "tone": "shouting"
+     }
+    ],
+    [
+     "karen",
+     "Stay out of this, darling.",
+     {
+      "tone": "at the same time, cool"
+     }
+    ]
+   ],
+   "refs": [
+    "karen",
+    "nao"
+   ],
+   "pos": {
+    "nao": "l",
+    "karen": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) walking into his office in the morning, coffee in hand, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "Arima-san! Did you hear? Our company was bought over the weekend!",
+     {
+      "tone": "excited, gossiping"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a fitted white long-sleeved turtleneck dress that reaches her knees and a long camel coat over her shoulders) sitting in a leather chair at the head of a meeting table with her legs crossed and a sweet smile, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "karen",
+     "Good morning, Sosuke. Meet your new president.",
+     {
+      "tone": "sweet, wicked"
+     }
+    ]
+   ],
+   "refs": [
+    "karen"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) dropping his coffee cup in shock, comic anime style, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "...Nao is going to kill us both.",
+     {
+      "tone": "horrified, whispering"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a navy suit, a white shirt and a light gray tie) looking at the viewer with a wry, tired smile, in a bright modern design office with drafting tables, models of houses and big windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sosuke",
+     "Team Nao or Team Karen? Be honest. Tell me in the comments.",
+     {
+      "tone": "intimate, direct"
+     }
+    ]
+   ],
+   "refs": [
+    "sosuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) gasping with both hands on her cheeks, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "She BOUGHT his company?! Nao is going to explode!",
+     {
+      "tone": "shocked, dramatic"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Who wins round two? For episode two, comment TONARI!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}

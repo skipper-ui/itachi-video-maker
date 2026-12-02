@@ -218,3 +218,34 @@ undercover detective. Episode 2 door: why she was really assigned to him.
 She walks out mid-ceremony into his boss's car. Three years later both bow before his desk. Twists: the boss framed
 him for embezzlement; the assistant who stood by him is the boss's estranged daughter, with the evidence; the bride
 was blackmailed into leaving. Episode 2 door: who sent the blackmail.
+
+---
+## "Two women at war" pitches (the channel owner's picks: #18 is being written; #19-#21 kept as backups)
+The two women hate each other and clash face to face (nose to nose, wine splashes, slaps, stare-downs); their hate
+only grows until the truth comes out; a male lead in the middle; a betrayal twist; a wholesome ending. Glamorous and
+spicy but YouTube-safe: stylish outfits, a little skin at most (shoulders, collarbone), nothing explicit.
+
+## 18. TONARI (being written: projects/manga/tonari/): "My Ex-Fiancée Moved In Next Door... and My Wife Declared War"
+Three years ago his bride never came to the wedding. Now he's happily married to fiery Nao, and the new neighbor is
+glamorous Karen, his ex. Balcony yoga war, elevator stare-downs, a rooftop pool brawl, a festival face-off. Twist:
+his best friend Junpei sent Karen the fake "Don't come" message and is now sending Nao fake photos. Ending: the two
+women expose him together, then Karen declares she'll still make Sosuke hers: nose to nose, chest to chest.
+
+## 19. (backup) Bride vs. his mother: "My Mother and My Fiancée Declared War... and Neither of Them Plays Fair"
+Setsuko (45, looks 35), a glamorous widowed CEO in black dresses and red lipstick, vs. Mika (26), a bold chef in a
+cropped leather jacket. Fights: first dinner, two dishes slid toward Ren at once; a wine splash at the engagement
+party; the family pool party (red swimsuit vs. bigger hat; both end up in the pool); a slap at the dress fitting.
+Twist: Ren's charming cousin fed both women lies and sent Setsuko an old photo of Mika with another man. Ending: they
+destroy the cousin together and cook the wedding dinner side by side, still fighting about salt.
+
+## 20. (backup) Two office queens: "The Two Most Dangerous Women in the Company Want Me as Their Assistant"
+Director Kurenai (cold, fitted white suit, stilettos) vs. Director Akane (hot-tempered, red blazer, big curls), and
+their shared new assistant Daichi. Fights: both pull him by the tie in the elevator; a sabotaged presentation duel;
+one bottle of wine at the company dinner (Daichi ends up wearing it); palms slammed on a glass wall at the same
+moment. Twist: the CEO's nephew stole both their projects and framed each for the other's ruin, and hired Daichi to
+spy. Ending: Daichi confesses and helps expose the nephew; they become co-directors and both ask him to dinner.
+
+## 21. (backup) Young stepmother vs. his fiancée: "My Young Stepmother Hates My Fiancée"
+His father's new wife (32, curvy, glamorous) clashes with his fiancée at every family dinner: a vicious tennis match,
+a pearl necklace "accidentally" broken, a face-off at his father's birthday party. Twist: the stepmother is secretly
+protecting the family from his uncle. Ending: the two women walk arm in arm at the wedding.
