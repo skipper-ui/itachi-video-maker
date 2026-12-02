@@ -61,10 +61,10 @@ C = {
                    "pale yellow cardigan)"),
     "AYAKA_KID": ("7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing "
                   "a red dress with a white collar and white knee socks)"),
-    "KIMIE": f"Kimie ({KIMIE_FACE}, wearing a neatly fitted dark purple kimono with a white crane pattern, closed high at the neck)",
+    "KIMIE": f"Kimie ({KIMIE_FACE}, wearing a fitted dark purple kimono with a white crane pattern, the collar worn elegantly low at the back and slightly open at the front to show her neck and collarbone, a modest neckline)",
     "KIMIE_YOUNG": ("17-year-old Kimie (a Japanese teenage girl with long straight black hair and sharp narrow eyes, "
                     "smiling, wearing a navy sailor school uniform)"),
-    "SAYURI": (f"Sayuri ({SAYURI_FACE}, wearing a fitted long-sleeved high-necked emerald green dress that covers her completely, and a gold shawl)"),
+    "SAYURI": (f"Sayuri ({SAYURI_FACE}, wearing a fitted off-the-shoulder emerald green evening dress with a modest neckline showing her shoulders and collarbone, and a gold shawl draped over her arms)"),
     "SAYURI_YOUNG": ("17-year-old Sayuri (a Japanese teenage girl with big wavy auburn hair and a huge grin, wearing a "
                      "navy sailor school uniform)"),
     "SHO": f"Sho ({SHO_FACE}, wearing a beige suit and a light blue tie)",
