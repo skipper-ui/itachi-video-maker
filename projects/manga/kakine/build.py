@@ -291,11 +291,16 @@ scenes = [
       L("ayaka", "Then we end the war. We find out why they hate each other.", "determined")),
 
     # ---- Two mothers ----
-    S("two black luxury cars stopped nose to nose on a narrow hillside road between {HOUSES}, neither able to pass, "
-      "a sunny morning",
+    S("side view of a narrow one-lane hillside road with stone walls on both sides, two black luxury sedans facing each "
+      "other head-on in the middle of the road, the left car pointing right and the right car pointing left, their "
+      "front bumpers almost touching, headlights to headlights, neither able to pass, a chauffeur in white gloves in "
+      "each driver's seat, a sunny morning, two large mansions on the hill behind",
       L("kaito", "In our neighborhood, even the cars are at war.", "thinking, under his breath, weary")),
-    S("{KIMIE} glaring out of the open back window of one black car at {SAYURI} glaring out of the other, the two "
-      "cars bumper to bumper on a narrow hillside road",
+    S("side view of two black luxury sedans facing each other head-on on a narrow hillside road, their front bumpers "
+      "almost touching; on the left, {KIMIE} sits in the back seat of the left car and glares out of its open rear "
+      "window toward the right; on the right, {SAYURI} sits in the back seat of the right car and glares out of its "
+      "open rear window toward the left; the two women stare each other down across the two touching hoods, a "
+      "chauffeur in each driver's seat, a sunny morning",
       L("kimie", "Back up, Sayuri.", "icy, without looking"),
       L("sayuri", "YOU back up. This road is older than your marriage!", "loud, sneering"),
       pos="kimie:l,sayuri:r"),
