@@ -74,7 +74,7 @@ def draw():
             subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN), str(art)], check=True, cwd=ROOT)
 
 
-PICK = {"tl": 0, "bl": 0, "r": 0}  # which of the three tries to use for each panel
+PICK = {"tl": 1, "bl": 1, "r": 1}  # which of the three tries to use for each panel
 
 
 def text():
