@@ -18,6 +18,7 @@
   "kid_ayaka": "af_sky",
   "guest": "am_eric",
   "guest2": "bf_isabella",
+  "auctioneer": "am_eric",
   "officer": "bm_lewis",
   "host": "af_sky"
  },
@@ -37,6 +38,7 @@
    "kid_ayaka": "FGY2WhTYpPnrIDTdsKH5",
    "guest": "onwK4e9ZLuTAKqWW03F9",
    "guest2": "XrExE9yKIg1WjnnlVkGX",
+   "auctioneer": "onwK4e9ZLuTAKqWW03F9",
    "officer": "CwhRBWXzGAHq8TQ4Fs17",
    "host": "vGQNBgLaiM3EdZtxIiuY"
   },
@@ -54,6 +56,7 @@
    "kid_ayaka",
    "guest",
    "guest2",
+   "auctioneer",
    "officer"
   ]
  },
@@ -67,6 +70,7 @@
     "sho",
     "kuroda",
     "guest",
+    "auctioneer",
     "officer"
    ],
    "female": [
@@ -877,6 +881,94 @@
   },
   {
    "fx": [],
+   "image": "two black luxury cars stopped nose to nose on a narrow hillside road between two large elegant Japanese mansions side by side on a quiet green hillside street in Tokyo, one traditional with a tiled roof, one Western-style with white walls, gardens behind them, neither able to pass, a sunny morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "In our neighborhood, even the cars are at war.",
+     {
+      "tone": "thinking, under his breath, weary"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) glaring out of the open back window of one black car at Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) glaring out of the other, the two cars bumper to bumper on a narrow hillside road, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Back up, Sayuri.",
+     {
+      "tone": "icy, without looking"
+     }
+    ],
+    [
+     "sayuri",
+     "YOU back up. This road is older than your marriage!",
+     {
+      "tone": "loud, sneering"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "kimie": "l",
+    "sayuri": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) folding her hands calmly in the back seat of a black car, eyes closed, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Driver. Turn off the engine. We'll wait.",
+     {
+      "tone": "serene, deadly"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) in the back seat of a black car holding up a box of chocolates with a defiant grin, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Fine! I have all day. I brought snacks!",
+     {
+      "tone": "triumphant, childish"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a long line of honking cars and a garbage truck stuck behind the two black cars on the narrow hillside road, comic anime style, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Forty minutes. Neither of them moved. The garbage truck gave up and went home.",
+     {
+      "tone": "thinking, under his breath, deadpan"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
    "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) entering a ballroom from opposite sides, both turning their backs at the exact same moment, guests in formal suits and long-sleeved evening dresses staring, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
@@ -923,6 +1015,302 @@
    ],
    "refs": [
     "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "an auctioneer in a tuxedo at a podium beside a framed painting of red camellias on an easel, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "auctioneer",
+     "Lot twelve. 'Camellias in the Garden.' We'll start at one million yen.",
+     {
+      "tone": "formal, pleasant"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) calmly raising a white auction paddle without looking up, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Two million.",
+     {
+      "tone": "calm, bored"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) shooting up from her chair and thrusting her paddle in the air, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "FIVE million!",
+     {
+      "tone": "loud, fierce"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) at separate tables across the ballroom exchanging horrified looks, guests in formal suits and long-sleeved evening dresses between them, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Ten.",
+     {
+      "tone": "icy, off-screen"
+     }
+    ],
+    [
+     "kaito",
+     "Oh no. Here we go.",
+     {
+      "tone": "thinking, under his breath, dread"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) slamming her hand on the table, her glass jumping, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "TWENTY million!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: the auctioneer at the podium sweating nervously and loosening his collar, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "auctioneer",
+     "T-twenty million... to Mrs. Tojo?",
+     {
+      "tone": "nervous, squeaky"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) rising slowly from her chair and turning around to face the room, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Fifty.",
+     {
+      "tone": "quiet, deadly"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) walking toward each other across the ballroom floor as guests in formal suits and long-sleeved evening dresses step back to clear a path, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "They're... they're actually going to face each other!",
+     {
+      "tone": "whispering, shocked"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) standing face to face in the middle of the ballroom, glaring, sparks between their eyes, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Fifty million, just to take something from me. Again.",
+     {
+      "tone": "low, shaking with anger"
+     }
+    ],
+    [
+     "kimie",
+     "I take nothing, Sayuri. You simply lose things.",
+     {
+      "tone": "cold, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "kimie": "l",
+    "sayuri": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) with a cold thin smile, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Your fortune. Your taste. Your friends.",
+     {
+      "tone": "slow, merciless"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) with fury in her eyes and a sharp smile, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "At least I HAD friends! Who stands next to you, Kimie? Your tea set?",
+     {
+      "tone": "furious, mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) nose to nose, both raising their wine glasses, a lightning bolt effect between them, comic anime style, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Careful. Peacocks who shriek get plucked.",
+     {
+      "tone": "hissing"
+     }
+    ],
+    [
+     "sayuri",
+     "And snakes who hiss get stepped on.",
+     {
+      "tone": "hissing back"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "kimie": "l",
+    "sayuri": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) grabbing the arm of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) grabbing the arm of Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl), pulling them apart, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mother. Enough.",
+     {
+      "tone": "firm, low"
+     }
+    ],
+    [
+     "ayaka",
+     "Mama! People are filming!",
+     {
+      "tone": "panicked"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito",
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) turning away with her head high, her kimono sleeves swinging, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Let her have it. Camellias always suited a liar.",
+     {
+      "tone": "icy, final"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) alone at her table staring at the camellia painting with wet eyes, the anger gone from her face, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "...",
+     {
+      "tone": "silent, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) whispering to Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) at the edge of the ballroom, both watching their mothers, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Did you see my mother's face? That wasn't hate, Kaito. That was hurt.",
+     {
+      "tone": "whispering, thoughtful"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
    ]
   },
   {

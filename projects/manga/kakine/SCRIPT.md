@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-129 panels. Cold open at the engagement party, then seventeen years earlier.
+150 panels. Cold open at the engagement party, then seventeen years earlier.
 
 
 ## Cold open: the engagement party
@@ -119,11 +119,64 @@
 
 ## Two mothers
 
+- **KAITO:** *(thinking)* In our neighborhood, even the cars are at war.
+
+- **KIMIE:** Back up, Sayuri.
+- **SAYURI:** YOU back up. This road is older than your marriage!
+
+- **KIMIE:** Driver. Turn off the engine. We'll wait.
+
+- **SAYURI:** Fine! I have all day. I brought snacks!
+
+- **KAITO:** *(thinking)* Forty minutes. Neither of them moved. The garbage truck gave up and went home.
+
 - **GUEST:** There they go. Twenty-five years, and they still can't look at each other.
 
 - **KIMIE:** Tome. The peacock is wearing my color again.
 
 - **SAYURI:** Darling, I wore green first. In nineteen ninety-nine.
+
+
+## The face-off
+
+- **AUCTIONEER:** Lot twelve. 'Camellias in the Garden.' We'll start at one million yen.
+
+- **KIMIE:** Two million.
+
+- **SAYURI:** FIVE million!
+
+- **KIMIE:** Ten.
+- **KAITO:** *(thinking)* Oh no. Here we go.
+
+- **SAYURI:** TWENTY million!
+
+- **AUCTIONEER:** T-twenty million... to Mrs. Tojo?
+
+- **KIMIE:** Fifty.
+
+- **GUEST2:** They're... they're actually going to face each other!
+
+- **SAYURI:** Fifty million, just to take something from me. Again.
+- **KIMIE:** I take nothing, Sayuri. You simply lose things.
+
+- **KIMIE:** Your fortune. Your taste. Your friends.
+
+- **SAYURI:** At least I HAD friends! Who stands next to you, Kimie? Your tea set?
+
+- **KIMIE:** Careful. Peacocks who shriek get plucked.
+- **SAYURI:** And snakes who hiss get stepped on.
+
+- **KAITO:** Mother. Enough.
+- **AYAKA:** Mama! People are filming!
+
+- **KIMIE:** Let her have it. Camellias always suited a liar.
+
+- **SAYURI:** ...
+
+- **AYAKA:** Did you see my mother's face? That wasn't hate, Kaito. That was hurt.
+
+
+## Two secrets
 
 - **KAITO:** Mother. Why do you hate Mrs. Tojo?
 

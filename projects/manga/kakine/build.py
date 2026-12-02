@@ -124,15 +124,16 @@ CAST = {
     "kid_ayaka": "FGY2WhTYpPnrIDTdsKH5",  # Laura: Ayaka at seven
     "guest": "onwK4e9ZLuTAKqWW03F9",      # Daniel: a party guest
     "guest2": "XrExE9yKIg1WjnnlVkGX",     # Matilda: a party guest
+    "auctioneer": "onwK4e9ZLuTAKqWW03F9", # Daniel: the gala auctioneer
     "officer": "CwhRBWXzGAHq8TQ4Fs17",    # Roger: the police officer
     "host": "vGQNBgLaiM3EdZtxIiuY",       # Aerisita (ElevenLabs voice library): the outro host
 }
-MALE = ["kaito", "sho", "kuroda", "guest", "officer"]
+MALE = ["kaito", "sho", "kuroda", "guest", "auctioneer", "officer"]
 FEMALE = ["ayaka", "kimie", "sayuri", "tome", "kid_ayaka", "guest2", "host"]
 # Local placeholder voices (Kokoro), used only if ElevenLabs can't voice a line.
 KOKORO = {"narrator": "am_michael", "kaito": "am_michael", "ayaka": "af_nicole", "kimie": "bf_emma",
           "sayuri": "af_bella", "sho": "am_puck", "kuroda": "bm_george", "tome": "bf_isabella", "kid_ayaka": "af_sky",
-          "guest": "am_eric", "guest2": "bf_isabella", "officer": "bm_lewis", "host": "af_sky"}
+          "guest": "am_eric", "guest2": "bf_isabella", "auctioneer": "am_eric", "officer": "bm_lewis", "host": "af_sky"}
 
 
 def L(who, text, tone=None):
@@ -281,6 +282,22 @@ scenes = [
       L("ayaka", "Then we end the war. We find out why they hate each other.", "determined")),
 
     # ---- Two mothers ----
+    S("two black luxury cars stopped nose to nose on a narrow hillside road between {HOUSES}, neither able to pass, "
+      "a sunny morning",
+      L("kaito", "In our neighborhood, even the cars are at war.", "thinking, under his breath, weary")),
+    S("{KIMIE} glaring out of the open back window of one black car at {SAYURI} glaring out of the other, the two "
+      "cars bumper to bumper on a narrow hillside road",
+      L("kimie", "Back up, Sayuri.", "icy, without looking"),
+      L("sayuri", "YOU back up. This road is older than your marriage!", "loud, sneering"),
+      pos="kimie:l,sayuri:r"),
+    S("only one person: {KIMIE} folding her hands calmly in the back seat of a black car, eyes closed",
+      L("kimie", "Driver. Turn off the engine. We'll wait.", "serene, deadly")),
+    S("only one person: {SAYURI} in the back seat of a black car holding up a box of chocolates with a defiant grin",
+      L("sayuri", "Fine! I have all day. I brought snacks!", "triumphant, childish")),
+    S("a long line of honking cars and a garbage truck stuck behind the two black cars on the narrow hillside road, "
+      "comic anime style",
+      L("kaito", "Forty minutes. Neither of them moved. The garbage truck gave up and went home.",
+        "thinking, under his breath, deadpan")),
     S("{KIMIE} and {SAYURI} entering a ballroom from opposite sides, both turning their backs at the exact same "
       "moment, {GUESTS} staring, {GALA}",
       L("guest", "There they go. Twenty-five years, and they still can't look at each other.", "whispering, amused")),
@@ -288,6 +305,53 @@ scenes = [
       L("kimie", "Tome. The peacock is wearing my color again.", "icy, disgusted")),
     S("{SAYURI} flipping her hair dramatically with her back turned, {GALA}",
       L("sayuri", "Darling, I wore green first. In nineteen ninety-nine.", "loud, theatrical, smug")),
+
+    # ---- The face-off ----
+    S("an auctioneer in a tuxedo at a podium beside a framed painting of red camellias on an easel, {GALA}",
+      L("auctioneer", "Lot twelve. 'Camellias in the Garden.' We'll start at one million yen.", "formal, pleasant")),
+    S("only one person: {KIMIE} calmly raising a white auction paddle without looking up, {GALA}",
+      L("kimie", "Two million.", "calm, bored")),
+    S("only one person: {SAYURI} shooting up from her chair and thrusting her paddle in the air, {GALA}",
+      L("sayuri", "FIVE million!", "loud, fierce")),
+    S("{KAITO} and {AYAKA} at separate tables across the ballroom exchanging horrified looks, {GUESTS} between them, "
+      "{GALA}",
+      L("kimie", "Ten.", "icy, off-screen"),
+      L("kaito", "Oh no. Here we go.", "thinking, under his breath, dread")),
+    S("only one person: {SAYURI} slamming her hand on the table, her glass jumping, {GALA}",
+      L("sayuri", "TWENTY million!", "shouting")),
+    S("only one person: the auctioneer at the podium sweating nervously and loosening his collar, {GALA}",
+      L("auctioneer", "T-twenty million... to Mrs. Tojo?", "nervous, squeaky")),
+    S("only one person: {KIMIE} rising slowly from her chair and turning around to face the room, {GALA}",
+      L("kimie", "Fifty.", "quiet, deadly")),
+    S("{KIMIE} and {SAYURI} walking toward each other across the ballroom floor as {GUESTS} step back to clear a "
+      "path, {GALA}",
+      L("guest2", "They're... they're actually going to face each other!", "whispering, shocked")),
+    S("{KIMIE} and {SAYURI} standing face to face in the middle of the ballroom, glaring, sparks between their eyes, "
+      "{GALA}",
+      L("sayuri", "Fifty million, just to take something from me. Again.", "low, shaking with anger"),
+      L("kimie", "I take nothing, Sayuri. You simply lose things.", "cold, cutting"),
+      pos="kimie:l,sayuri:r"),
+    S("only one person: close-up of {KIMIE} with a cold thin smile, {GALA}",
+      L("kimie", "Your fortune. Your taste. Your friends.", "slow, merciless")),
+    S("only one person: close-up of {SAYURI} with fury in her eyes and a sharp smile, {GALA}",
+      L("sayuri", "At least I HAD friends! Who stands next to you, Kimie? Your tea set?", "furious, mocking")),
+    S("{KIMIE} and {SAYURI} nose to nose, both raising their wine glasses, a lightning bolt effect between them, "
+      "comic anime style, {GALA}",
+      L("kimie", "Careful. Peacocks who shriek get plucked.", "hissing"),
+      L("sayuri", "And snakes who hiss get stepped on.", "hissing back"),
+      pos="kimie:l,sayuri:r"),
+    S("{KAITO} grabbing the arm of {KIMIE} and {AYAKA} grabbing the arm of {SAYURI}, pulling them apart, {GALA}",
+      L("kaito", "Mother. Enough.", "firm, low"),
+      L("ayaka", "Mama! People are filming!", "panicked")),
+    S("only one person: {KIMIE} turning away with her head high, her kimono sleeves swinging, {GALA}",
+      L("kimie", "Let her have it. Camellias always suited a liar.", "icy, final")),
+    S("only one person: {SAYURI} alone at her table staring at the camellia painting with wet eyes, the anger gone "
+      "from her face, {GALA}",
+      L("sayuri", "...", "silent, hurt")),
+    S("{AYAKA} whispering to {KAITO} at the edge of the ballroom, both watching their mothers, {GALA}",
+      L("ayaka", "Did you see my mother's face? That wasn't hate, Kaito. That was hurt.", "whispering, thoughtful")),
+
+    # ---- Two secrets ----
     S("{KIMIE} kneeling at a low table pouring tea, {KAITO_HOME} sitting across from her, {SAIONJI}",
       L("kaito", "Mother. Why do you hate Mrs. Tojo?", "careful")),
     S("only one person: close-up of {KIMIE} holding a teacup, her hand trembling slightly, her face cold, {SAIONJI}",
@@ -540,7 +604,7 @@ spec = {
     "tts": "kokoro", "cast": KOKORO, "speed": 0.95, "scene_pad": 0.7,
     "emotive": {"engine": "eleven_v3", "cast": CAST, "skip": [], "fallback": True,
                 "priority": ["narrator", "kaito", "ayaka", "kimie", "sayuri", "sho", "kuroda", "tome", "kid_ayaka",
-                             "guest", "guest2", "officer"]},
+                             "guest", "guest2", "auctioneer", "officer"]},
     "caption": {"mode": "boxes", "font": "Comic Neue", "fonts_dir": "assets/fonts",
                 # dialogue in oval bubbles: blue words for male speakers, pink for female ones
                 "bubbles": {"male": MALE, "female": FEMALE}},

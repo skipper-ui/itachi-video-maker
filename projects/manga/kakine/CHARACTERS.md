@@ -1,7 +1,7 @@
 # KAKINE — character sketch (for review before drawing)
 
 Title: **Our Mothers Are Sworn Enemies... Now My Best Friend Is Engaged to the Girl I Love | Manga Dub**
-Comment keyword: KAKINE ("the hedge"). About 11–12 minutes, 129 panels, narration only on 3 time cards.
+Comment keyword: KAKINE ("the hedge"). About 12–13 minutes, 150 panels, narration only on 3 time cards.
 Setting: two wealthy families in mansions side by side on a quiet hillside street in Tokyo. A camellia hedge
 separated the gardens, with a small gap at the bottom of it. Everyone in the romance is an adult (24–25); children
 appear only in the flashback. Clothes are always fully covering, and the romance stays wholesome (no kisses).
@@ -36,11 +36,13 @@ appear only in the flashback. Clothes are always fully covering, and the romance
 2. **The hedge (age 7):** Kaito gets stuck in the gap; Ayaka charges "one cookie a day". The cookie tin becomes their "post office". She makes him a ring from a camellia flower and says they'll marry "right here in the hedge".
 3. **The fireworks (age 17):** They confess inside the gap and the mothers catch them with flashlights. The hedge is torn out and a concrete wall goes up, and Ayaka is sent to London. Sho: "Who could've told them?"
 4. **Seven years later:** Her window lights up again. They talk by holding up sketchbook pages and find the old cookie tin with the dried ring still in it. They meet in secret in the half-burned old greenhouse ("Jealous?" / "Furious.").
-5. **Two mothers:** Comic feud at a charity gala. Then each mother slips: Kimie's hand shakes, and Sayuri says "she took... my best friend."
-6. **Sho:** Sayuri engages Ayaka to Sho, Kaito's best friend: "You never could protect her, Kaito. Maybe I can."
-7. **The photo:** Tome shows Kaito the mothers at 17, best friends. Kimie cut the hedge gap herself. Twenty-five years ago, Kimie got photos of her husband with Sayuri at a hotel, and Sayuri got a cheque that seemed to prove Kimie's husband sank her store's deal. Both were brought by Kuroda.
-8. **The banner:** In his late father's study, Kaito finds the banner "Happy thirtieth, Kimie. From your two best friends". The hotel meetings were for her surprise party. His diary says the cheque was forged.
-9. **The betrayal:** Ayaka records Kuroda and Sho: "her shares come under our management", and "Seven years ago I told the mothers about the gap."
-10. **The party (climax):** Kimie walks into the Tojo garden. The two mothers face each other for the first time in 25 years. The banner and the recording come out, both mothers splash their drinks on Kuroda together, and he's arrested. Ayaka tells Sho: "I was never yours, Sho."
-11. **Ending:** The wall comes down and the mothers plant a new hedge together (still arguing: red or white). Kaito proposes at the new gap: "We'll make room."
-12. **Episode 2 door:** From the police car, Kuroda says: "I only kept the fire going. Ask your mothers who burned the old greenhouse." The two mothers freeze and swap a guilty look.
+5. **Two mothers:** The open war. Their cars meet nose to nose on the narrow hill road and neither backs up for forty minutes ("I brought snacks!").
+6. **The face-off:** At a charity auction, a painting of camellias goes up. The bidding goes 2 million, 5, 10, 20, 50, then the two mothers walk across the ballroom and stand face to face: "You simply lose things. Your fortune. Your taste. Your friends." / "Who stands next to you, Kimie? Your tea set?" / "Peacocks who shriek get plucked." / "And snakes who hiss get stepped on." Kaito and Ayaka pull them apart. Alone, Sayuri stares at the camellias with wet eyes: Ayaka sees it's hurt, not hate.
+7. **Two secrets:** Each mother slips at home: Kimie's hand shakes, and Sayuri says "she took... my best friend."
+8. **Sho:** Sayuri engages Ayaka to Sho, Kaito's best friend: "You never could protect her, Kaito. Maybe I can."
+9. **The photo:** Tome shows Kaito the mothers at 17, best friends. Kimie cut the hedge gap herself. Twenty-five years ago, Kimie got photos of her husband with Sayuri at a hotel, and Sayuri got a cheque that seemed to prove Kimie's husband sank her store's deal. Both were brought by Kuroda.
+10. **The banner:** In his late father's study, Kaito finds the banner "Happy thirtieth, Kimie. From your two best friends". The hotel meetings were for her surprise party. His diary says the cheque was forged.
+11. **The betrayal:** Ayaka records Kuroda and Sho: "her shares come under our management", and "Seven years ago I told the mothers about the gap."
+12. **The party (climax):** Kimie walks into the Tojo garden. The two mothers face each other again. The banner and the recording come out, both mothers splash their drinks on Kuroda together, and he's arrested. Ayaka tells Sho: "I was never yours, Sho."
+13. **Ending:** The wall comes down and the mothers plant a new hedge together (still arguing: red or white). Kaito proposes at the new gap: "We'll make room."
+14. **Episode 2 door:** From the police car, Kuroda says: "I only kept the fire going. Ask your mothers who burned the old greenhouse." The two mothers freeze and swap a guilty look.
