@@ -7,7 +7,7 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru,
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru, Kaito, Ayaka, Kimie, Sayuri, Sho, Kuroda, Tome,
 and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 
 ---
@@ -16,6 +16,7 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
+- In progress: KAKINE (projects/manga/kakine/, the channel owner's own premise: childhood neighbors from two rich families whose mothers are sworn enemies). Script and character sketch sent for review.
 - Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
 
 ## KENKA, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~11 min, narration only on 3 time cards)

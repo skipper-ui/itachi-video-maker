@@ -1,0 +1,2449 @@
+{
+ "title": "Our Mothers Are Sworn Enemies... Now My Best Friend Is Engaged to the Girl I Love | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "kaito": "am_michael",
+  "ayaka": "af_nicole",
+  "kimie": "bf_emma",
+  "sayuri": "af_bella",
+  "sho": "am_puck",
+  "kuroda": "bm_george",
+  "tome": "bf_isabella",
+  "kid_ayaka": "af_sky",
+  "guest": "am_eric",
+  "guest2": "bf_isabella",
+  "officer": "bm_lewis",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "bIHbv24MWmeRgasZH58o",
+   "kaito": "bIHbv24MWmeRgasZH58o",
+   "ayaka": "EXAVITQu4vr4xnSDxMaL",
+   "kimie": "Xb7hH8MSUJpSbSDYk0k2",
+   "sayuri": "pFZP5JQG7iQjIQuC4Bku",
+   "sho": "iP95p4xoKVk53GoZ742B",
+   "kuroda": "JBFqnCBsd6RMkjVDRZzb",
+   "tome": "vFLqXa8bgbofGarf6fZh",
+   "kid_ayaka": "FGY2WhTYpPnrIDTdsKH5",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "guest2": "XrExE9yKIg1WjnnlVkGX",
+   "officer": "CwhRBWXzGAHq8TQ4Fs17",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "kaito",
+   "ayaka",
+   "kimie",
+   "sayuri",
+   "sho",
+   "kuroda",
+   "tome",
+   "kid_ayaka",
+   "guest",
+   "guest2",
+   "officer"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "kaito",
+    "sho",
+    "kuroda",
+    "guest",
+    "officer"
+   ],
+   "female": [
+    "ayaka",
+    "kimie",
+    "sayuri",
+    "tome",
+    "kid_ayaka",
+    "guest2",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "kaito": "character reference portrait, waist-up front view of Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "ayaka": "character reference portrait, waist-up front view of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kimie": "character reference portrait, waist-up front view of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "sayuri": "character reference portrait, waist-up front view of Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "sho": "character reference portrait, waist-up front view of Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kuroda": "character reference portrait, waist-up front view of Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "tome": "character reference portrait, waist-up front view of Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) on a small stage raising a champagne glass with a dazzling smile, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Thank you all for coming! Tonight, my daughter Ayaka is engaged to Sho Kuroda!",
+     {
+      "tone": "theatrical, proud, loud"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) standing with a stiff polite smile beside Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie), who smiles at the guests, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "I'll make her happy, Mrs. Tojo. I promise.",
+     {
+      "tone": "smooth, charming"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) sitting on top of a tall gray garden wall at night, looking down at a glowing garden party below with a pained face, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "My best friend. Engaged to the girl I've loved since I was seven.",
+     {
+      "tone": "thinking, under his breath, bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) standing on the balcony of a traditional Japanese mansion at night, Kimie frowning toward the wall next door, Tome smiling, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Tome. Why is my son sitting on the wall?",
+     {
+      "tone": "icy, disbelieving"
+     }
+    ],
+    [
+     "tome",
+     "Love, madam. It makes young men climb things.",
+     {
+      "tone": "dry, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) landing on the grass in a crouch in the middle of the party, guests in formal suits and long-sleeved evening dresses gasping and stepping back, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Sorry to interrupt. I have something to say.",
+     {
+      "tone": "calm, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) shrieking and pointing, her glass shaking, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "SAIONJI?! Who let a Saionji into my garden?!",
+     {
+      "tone": "shrieking, outraged"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) looking at the viewer with teary eyes and a small brave smile, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Kaito... you're late.",
+     {
+      "tone": "soft, relieved, trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) standing in the lantern light facing the stage, the wall behind him, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "To understand how we got here... you have to know about the hedge.",
+     {
+      "tone": "thinking, under his breath, wistful"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a wide view of two large elegant Japanese mansions side by side on a quiet green hillside street in Tokyo, one traditional with a tiled roof, one Western-style with white walls, gardens behind them, a tall camellia hedge with red flowers between the two gardens, a sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Seventeen years earlier.",
+     {
+      "tone": "calm, warm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts) stuck halfway through a small gap at the bottom of a camellia hedge, 7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) crouching in front of him holding a round cookie tin, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kid_ayaka",
+     "You're stuck.",
+     {
+      "tone": "little girl, matter-of-fact"
+     }
+    ],
+    [
+     "kaito",
+     "I'm not stuck. I'm... exploring.",
+     {
+      "tone": "as a small boy, proud, embarrassed"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) pulling 7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts) out of the hedge by both hands, both covered in leaves and laughing, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kid_ayaka",
+     "I'm Ayaka. This gap is mine. If you use it, you pay a toll.",
+     {
+      "tone": "little girl, bossy, giggling"
+     }
+    ],
+    [
+     "kaito",
+     "...A toll?",
+     {
+      "tone": "as a small boy, worried"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: 7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) holding up one finger with a serious face, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kid_ayaka",
+     "One cookie. Every day.",
+     {
+      "tone": "little girl, very serious"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts) and 7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) sitting inside the hedge gap sharing cookies from a round tin, drawings on paper between them, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "So every day after school, I paid the toll. We called the cookie tin our post office.",
+     {
+      "tone": "thinking, under his breath, fond"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) whispering behind her hand to 7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts), both giggling, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kid_ayaka",
+     "Mama says your mama is a snake in a kimono.",
+     {
+      "tone": "little girl, whispering, giggling"
+     }
+    ],
+    [
+     "kaito",
+     "Mine says yours is a peacock with a credit card.",
+     {
+      "tone": "as a small boy, whispering, giggling"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: 7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) proudly holding out a little ring made from a camellia stem and a red flower, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kid_ayaka",
+     "When we grow up, we'll get married. Right here in the hedge!",
+     {
+      "tone": "little girl, beaming"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts) looking doubtfully at the small gap in the hedge while 7-year-old Ayaka (a small Japanese girl with chestnut-brown pigtails and bright hazel eyes, wearing a red dress with a white collar and white knee socks) puts the flower ring on his finger, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "In the hedge? There's no room.",
+     {
+      "tone": "as a small boy, doubtful"
+     }
+    ],
+    [
+     "kid_ayaka",
+     "Then we'll MAKE room!",
+     {
+      "tone": "little girl, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: 7-year-old Kaito (a small Japanese boy with short black hair, big dark brown eyes, wearing a white polo shirt and navy shorts) smiling shyly at the flower ring on his finger, red petals falling, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "I said yes. I was seven. I meant it.",
+     {
+      "tone": "thinking, under his breath, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) and 17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan) sitting side by side inside the gap of the camellia hedge, watching fireworks far away, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Ten years later.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan) glancing nervously toward the mansions while 17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) smiles, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Kaito... if our mothers ever find out about this gap...",
+     {
+      "tone": "whispering, worried"
+     }
+    ],
+    [
+     "kaito",
+     "They won't. Only Sho knows about it.",
+     {
+      "tone": "reassuring"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of 17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan) blushing deeply, fireworks reflected in her eyes, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Then... I'll say it first. I like you. I always have.",
+     {
+      "tone": "shy, brave, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) and 17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan) holding hands and both blushing, fireworks behind them, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "That's not fair. I was going to say it first.",
+     {
+      "tone": "flustered, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "bright flashlight beams suddenly hitting 17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) and 17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan), both frozen in shock, still holding hands, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "KAITO. Step away from that girl.",
+     {
+      "tone": "icy, furious, off-screen"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) in a silk robe over pajamas pointing a flashlight through the hedge, furious, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Ayaka! Get away from the Saionji boy this instant!",
+     {
+      "tone": "shrieking"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) on either side of the camellia hedge, glaring at each other with flashlights, in a dark garden beside a tall camellia hedge with red flowers on a summer night, fireworks bursting over the city lights in the distance, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Your son has been sneaking into my garden for TEN YEARS?!",
+     {
+      "tone": "outraged"
+     }
+    ],
+    [
+     "kimie",
+     "Your daughter has been luring him for ten years.",
+     {
+      "tone": "cold, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "sayuri": "r",
+    "kimie": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "workers tearing out the camellia hedge with machines, red flowers scattered on the ground, 17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) watching from the garden, gray morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "The next morning, they tore out the hedge.",
+     {
+      "tone": "thinking, under his breath, numb"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "workers building a tall plain gray concrete wall between the two gardens, cement mixers, gray sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "And they built a wall.",
+     {
+      "tone": "thinking, under his breath, hollow"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "17-year-old Ayaka (a Japanese teenage girl with long chestnut-brown hair and a red camellia hairpin, bright hazel eyes, wearing a white long-sleeved summer dress buttoned to the collar and a pale yellow cardigan) in the back seat of a black car pressing her hand against the window, crying, Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) beside her looking away, in front of a mansion gate at dawn, a black car with the back door open, gray sky, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "London. Boarding school. You'll forget him.",
+     {
+      "tone": "firm, cold"
+     }
+    ],
+    [
+     "ayaka",
+     "Never.",
+     {
+      "tone": "crying, defiant"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "17-year-old Sho (a Japanese teenage boy with light brown hair and narrow fox-like eyes, wearing a gray hoodie) putting a hand on the shoulder of 17-year-old Kaito (a slim Japanese teenage boy with neat short black hair and a soft side fringe, warm dark brown eyes, wearing a white T-shirt under an open light blue shirt and jeans) beside the new gray wall, both sad, in a quiet Japanese garden beside a tall plain gray concrete wall between two mansions, a small drain gap at the bottom of the wall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "I'm sorry, Kaito. Who could've told them?",
+     {
+      "tone": "sympathetic, gentle"
+     }
+    ],
+    [
+     "kaito",
+     "I don't know. But one day I'll find out.",
+     {
+      "tone": "quiet, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) at his bedroom window at night looking up in surprise as a light turns on in the window across the wall, at the open window of an elegant bedroom at night, a tall gray wall below and the lit window of the mansion next door across it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Seven years later.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "kaito",
+     "That window... it's been dark for seven years.",
+     {
+      "tone": "thinking, under his breath, stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) at her lit window across the wall at night, holding up a sketchbook page and smiling, seen from the window opposite, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Still awake?",
+     {
+      "tone": "whispering, teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) grinning and holding up a notebook page at his window, at the open window of an elegant bedroom at night, a tall gray wall below and the lit window of the mansion next door across it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "You're back.",
+     {
+      "tone": "breathless, happy"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) leaning on her windowsill with her chin in her hand, smiling, seen from the window opposite at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Seven years. Did you miss me?",
+     {
+      "tone": "playful"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) holding up a notebook with a serious face, at the open window of an elegant bedroom at night, a tall gray wall below and the lit window of the mansion next door across it, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Every single day.",
+     {
+      "tone": "quiet, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) hiding her blushing face behind her sketchbook, only her eyes showing, seen from the window opposite at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "...Idiot. You can't just say that.",
+     {
+      "tone": "muffled, flustered, happy"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) crouching by a small drain gap at the bottom of the gray wall, pulling out an old round cookie tin, in a quiet Japanese garden beside a tall plain gray concrete wall between two mansions, a small drain gap at the bottom of the wall, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "The next morning, the old cookie tin was waiting in the gap under the wall.",
+     {
+      "tone": "thinking, under his breath, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of hands opening an old round cookie tin, inside a dried camellia flower ring on a folded piece of paper, morning light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "She kept it. All this time.",
+     {
+      "tone": "thinking, under his breath, moved"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) meeting secretly inside an old half-burned greenhouse, Ayaka smiling, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Nobody comes to the old greenhouse. It burned down before we were born.",
+     {
+      "tone": "whispering, excited"
+     }
+    ],
+    [
+     "kaito",
+     "Perfect. Our mothers have spies everywhere else.",
+     {
+      "tone": "dry, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) sighing and sitting on an old wooden bench, Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) beside her, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Mama wants me married by summer. To 'a sensible man'.",
+     {
+      "tone": "tired, mocking her mother"
+     }
+    ],
+    [
+     "kaito",
+     "My mother put eleven marriage interview photos on my desk this morning.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) turning to him with narrowed jealous eyes and puffed cheeks, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Eleven?! ...Were they pretty?",
+     {
+      "tone": "jealous, pouting"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) smirking and leaning closer to Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck), who looks away blushing, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Jealous?",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "ayaka",
+     "Furious.",
+     {
+      "tone": "flustered, honest"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) taking the hand of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck), both serious, moonlight through the cracked glass, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Ayaka. This time I won't let them decide for us.",
+     {
+      "tone": "firm, tender"
+     }
+    ],
+    [
+     "ayaka",
+     "Then we end the war. We find out why they hate each other.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) entering a ballroom from opposite sides, both turning their backs at the exact same moment, guests in formal suits and long-sleeved evening dresses staring, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest",
+     "There they go. Twenty-five years, and they still can't look at each other.",
+     {
+      "tone": "whispering, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) sipping tea with a cold face while Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) stands behind her, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Tome. The peacock is wearing my color again.",
+     {
+      "tone": "icy, disgusted"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) flipping her hair dramatically with her back turned, in a grand hotel ballroom at a charity gala, crystal chandeliers, guests in formal wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Darling, I wore green first. In nineteen ninety-nine.",
+     {
+      "tone": "loud, theatrical, smug"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) kneeling at a low table pouring tea, Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) sitting across from her, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mother. Why do you hate Mrs. Tojo?",
+     {
+      "tone": "careful"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) holding a teacup, her hand trembling slightly, her face cold, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Some things are never forgiven, Kaito. Never.",
+     {
+      "tone": "quiet, cold, a crack of pain"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) lying dramatically on a gold sofa with Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) sitting beside her, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Mama, what did Mrs. Saionji ever do to you?",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) staring out of a tall window with a sad faraway face, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "That woman took something I can never get back.",
+     {
+      "tone": "bitter, quiet"
+     }
+    ],
+    [
+     "ayaka",
+     "What?",
+     {
+      "tone": "curious, off-screen"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) catching herself and waving her hand briskly with a forced smile, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "...My best friend. Never mind! Eat your salad.",
+     {
+      "tone": "slipping, then brisk and loud"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) and Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) side by side in the greenhouse, Ayaka wide-eyed, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Her best friend, Kaito. She said 'best friend'.",
+     {
+      "tone": "excited, whispering"
+     }
+    ],
+    [
+     "kaito",
+     "Then who? My mother doesn't have friends. She has staff.",
+     {
+      "tone": "puzzled, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) sitting at a bar counter with drinks, Sho laughing, in a quiet stylish bar in the evening, warm lights, a long wooden counter, bottles on shelves, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "She's back, Sho.",
+     {
+      "tone": "quiet, happy"
+     }
+    ],
+    [
+     "sho",
+     "Ayaka? ...Good for you. Just be careful. Your mothers will bury you both.",
+     {
+      "tone": "warm, joking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) raising his glass with a friendly grin, in a quiet stylish bar in the evening, warm lights, a long wooden counter, bottles on shelves, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "Twenty years of friendship, Kaito. If you need anything, I'm here.",
+     {
+      "tone": "warm, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) walking up behind Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) at the bar and patting Kaito's shoulder kindly, in a quiet stylish bar in the evening, warm lights, a long wooden counter, bottles on shelves, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Kaito-kun! Give my regards to your mother. And stay away from the Tojo girl, hm? For everyone's peace.",
+     {
+      "tone": "warm, grandfatherly"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kuroda",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) looking after the old lawyer with a polite smile, in a quiet stylish bar in the evening, warm lights, a long wooden counter, bottles on shelves, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mr. Kuroda. Sho's father. He's handled both our families' money for thirty years.",
+     {
+      "tone": "thinking, under his breath"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) proudly holding up a photo of a young man to Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt), who looks horrified, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "I've arranged your engagement! Sho Kuroda. Good family, a lawyer, and he's neutral!",
+     {
+      "tone": "delighted, loud"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) in shock, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "SHO?! He's Kaito's best friend!",
+     {
+      "tone": "shocked"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) smiling coldly while filing her nails, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Exactly. Then that boy will finally give up. The party is in three weeks.",
+     {
+      "tone": "sweet, ruthless"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) grabbing the collar of Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) outside the bar at night, Sho calm with his hands up, a dark street, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "You said YES?!",
+     {
+      "tone": "angry, betrayed"
+     }
+    ],
+    [
+     "sho",
+     "Mrs. Tojo asked my father. What was I supposed to do?",
+     {
+      "tone": "calm, defensive"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) straightening his tie with a cold little smile, a dark street at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "Besides... you never could protect her, Kaito. Maybe I can.",
+     {
+      "tone": "cool, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) standing alone under a street lamp, fists clenched, a dark street at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "That was the first time my best friend looked at me like a stranger.",
+     {
+      "tone": "thinking, under his breath, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) handing an old photo album to Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers), inside an old Japanese storehouse with wooden shelves, old boxes and dusty beams of sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Young master. If you want to know about the war... start here.",
+     {
+      "tone": "low, knowing"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old faded photo held in a hand: 17-year-old Kimie (a Japanese teenage girl with long straight black hair and sharp narrow eyes, smiling, wearing a navy sailor school uniform) and 17-year-old Sayuri (a Japanese teenage girl with big wavy auburn hair and a huge grin, wearing a navy sailor school uniform) with their arms around each other, laughing in front of a camellia hedge, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mother... and Mrs. Tojo? Laughing? Together?!",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) nodding gently to Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers), inside an old Japanese storehouse with wooden shelves, old boxes and dusty beams of sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Best friends since they were seven. When your mother married into this house, the first thing she did... was cut a gap in that hedge.",
+     {
+      "tone": "warm, sad"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) wide-eyed, dust in the sunlight, inside an old Japanese storehouse with wooden shelves, old boxes and dusty beams of sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Our gap. Mother made it.",
+     {
+      "tone": "whispering, shaken"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) sitting on an old wooden box with a serious face, Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) kneeling to listen, inside an old Japanese storehouse with wooden shelves, old boxes and dusty beams of sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Twenty-five years ago, the week of your mother's thirtieth birthday, it all ended.",
+     {
+      "tone": "grave"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: a 30-year-old elegant Japanese woman with black hair in a low bun and sharp narrow eyes, in a dark purple kimono, looking at photos with a shattered face, alone at a low table, in an elegant traditional Japanese tatami room with sliding shoji doors, a low table with green tea, a garden view, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Someone brought her photos. Mrs. Tojo, meeting your father in secret. At a hotel. Three times.",
+     {
+      "tone": "grave, quiet"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: a 30-year-old glamorous Japanese woman with big wavy auburn hair and red lipstick, in a long-sleeved green dress, holding a cheque and crying with rage, in a lavish Western-style living room with a crystal chandelier, gold furniture and tall windows, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "And that same week, the Tojo store lost its biggest deal. Mrs. Tojo was shown a cheque. Signed by your father.",
+     {
+      "tone": "grave"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: a 33-year-old Japanese lawyer with black hair combed back and a thin black mustache, in a dark three-piece suit, handing over an envelope with a kind concerned face, a sepia memory, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "The photos and the cheque were brought by the same kind man. Mr. Kuroda.",
+     {
+      "tone": "slow, bitter"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) clenching the old photo, inside an old Japanese storehouse with wooden shelves, old boxes and dusty beams of sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Sho's father. The man who never let them speak again.",
+     {
+      "tone": "thinking, under his breath, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) kneeling over old papers by flashlight, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Mama still keeps the cheque. Your father's signature, paid to the rival who stole her deal.",
+     {
+      "tone": "serious, whispering"
+     }
+    ],
+    [
+     "kaito",
+     "My father was the kindest man alive. He'd never do that.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) sneaking into a dark study with a flashlight, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Nobody has opened Father's study since he died. Five years.",
+     {
+      "tone": "whispering"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) pulling a long rolled-up cloth banner out of a cabinet, Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) holding the flashlight, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Kaito. What's that?",
+     {
+      "tone": "whispering, curious"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) unrolling a long hand-painted cloth banner decorated with painted camellias and balloons, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "'Happy thirtieth, Kimie. From your two best friends.'",
+     {
+      "tone": "reading slowly, stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) with her hand over her mouth, eyes filling with tears, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Your father... and my mother. The hotel meetings...",
+     {
+      "tone": "realizing, emotional"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) staring at the banner, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "They weren't an affair. They were planning her surprise party.",
+     {
+      "tone": "quiet, overwhelmed"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of hands holding an old leather diary open under a desk lamp, neat handwriting on the pages, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "'The cheque Kuroda showed Sayuri is not mine. My name, but not my hand. I'll tell Kimie after the party.'",
+     {
+      "tone": "reading, his voice catching"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) and Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) looking at each other in the lamp light, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "But the party never happened.",
+     {
+      "tone": "sad"
+     }
+    ],
+    [
+     "kaito",
+     "Because the photos arrived first.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a white knit sweater and dark trousers) thinking hard with a cold expression, in a quiet Western-style study with tall bookshelves, a wooden desk, a green desk lamp and a framed photo of a gentle man with glasses, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Kuroda manages both families' money. As long as our mothers never talk... nobody ever compares the accounts.",
+     {
+      "tone": "cold, slow, piecing it together"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) and Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) in the greenhouse, Ayaka with a bold smile, Kaito unhappy, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "We need proof. Let me get close to Sho. I'm his fiancée, after all.",
+     {
+      "tone": "bold"
+     }
+    ],
+    [
+     "kaito",
+     "...I hate this plan.",
+     {
+      "tone": "flat, jealous"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) winking at him with a teasing smile, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Jealous?",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) looking away with a sulky blush, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Furious.",
+     {
+      "tone": "deadpan, sulky"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) standing very still in a dark hallway holding her phone low, listening at a slightly open door, in the dim hallway of a modern law office at night, a frosted glass door left slightly open with light spilling out, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Sho's office. Voices. Two of them.",
+     {
+      "tone": "thinking, whispering, tense"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) and Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) talking in a modern office at night, Kuroda pouring whisky with a cold smile, city lights behind them, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Once you marry the Tojo girl, her shares come under our management. The Saionji money is already ours.",
+     {
+      "tone": "smooth, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) sitting back in a leather chair, swirling a glass, a modern office at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "And Kaito?",
+     {
+      "tone": "casual"
+     }
+    ]
+   ],
+   "refs": [
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) smiling thinly, a modern office at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "A sentimental fool. Just like his father.",
+     {
+      "tone": "contemptuous, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) looking down at his glass with a guilty face, a modern office at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "Seven years ago I told the mothers about the gap, just like you said. I still feel sick about it.",
+     {
+      "tone": "uneasy, low"
+     }
+    ]
+   ],
+   "refs": [
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) patting Sho's shoulder, a modern office at night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Feelings don't pay the bills, son.",
+     {
+      "tone": "cold, fatherly"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) in the dark hallway with tears in her eyes, her phone screen glowing red as it records, in the dim hallway of a modern law office at night, a frosted glass door left slightly open with light spilling out, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Sho... it was you.",
+     {
+      "tone": "thinking, whispering, heartbroken"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) holding the hands of Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie), who sits stunned on the bench, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Twenty years. He was my best friend for twenty years.",
+     {
+      "tone": "broken, quiet"
+     }
+    ],
+    [
+     "ayaka",
+     "And he chose money. We choose each other.",
+     {
+      "tone": "gentle, fierce"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) standing up with a determined look, Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) beside him, inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "The engagement party. Both mothers, Kuroda, everyone. We end it there.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long beige trench coat buttoned up to the neck) smiling slyly at Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie), inside an old half-burned glass greenhouse at night, cracked glass panes, blackened wooden beams, overgrown green plants, string lights, moonlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "But your mother will never let a Saionji through the gate.",
+     {
+      "tone": "doubtful"
+     }
+    ],
+    [
+     "ayaka",
+     "Then don't use the gate.",
+     {
+      "tone": "sly, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) facing Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) in the middle of the party, guests in formal suits and long-sleeved evening dresses watching, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mrs. Tojo. Before your daughter gets engaged, there's something you need to see.",
+     {
+      "tone": "calm, firm"
+     }
+    ],
+    [
+     "sayuri",
+     "Security! Throw him out!",
+     {
+      "tone": "shrieking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) walking through the garden gate in her kimono with Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) behind her, guests in formal suits and long-sleeved evening dresses parting in shock, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Touch my son, Sayuri, and I will buy this house and turn it into a parking lot.",
+     {
+      "tone": "icy, regal, dangerous"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) face to face for the first time in years, the lanterns between them, guests in formal suits and long-sleeved evening dresses holding their breath, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "...Kimie.",
+     {
+      "tone": "stiff, shaken"
+     }
+    ],
+    [
+     "kimie",
+     "Sayuri.",
+     {
+      "tone": "stiff, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "sayuri": "r",
+    "kimie": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) stepping between the two mothers with his hands raised kindly, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Ladies, ladies. Please. Kaito-kun, this is very inappropriate.",
+     {
+      "tone": "soothing, smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) staring at the old lawyer coldly, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mr. Kuroda. Twenty-five years ago you brought my mother photos of my father with Mrs. Tojo. Do you know why they met?",
+     {
+      "tone": "cold, controlled"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) smiling politely, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "I'm sure I don't.",
+     {
+      "tone": "smooth, dismissive"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) unrolling the long hand-painted camellia banner in front of everyone, guests in formal suits and long-sleeved evening dresses staring, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "They were planning your thirtieth birthday, Mother.",
+     {
+      "tone": "gentle, clear"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) staring at the banner, her cold face cracking, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "That's... Sayuri's handwriting.",
+     {
+      "tone": "whispering, shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) crying, her mascara running, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "I painted it with your husband. We were going to surprise you. And then you... you never spoke to me again.",
+     {
+      "tone": "crying, raw"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) with tears falling down her face, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "And you... you believed he would cheat you. Over a cheque.",
+     {
+      "tone": "breaking, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) stepping forward holding up an old leather diary, Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) behind her, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "The cheque was forged, Mr. Kuroda. Mr. Saionji wrote it in his own diary.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "kuroda",
+     "A dead man's diary proves nothing.",
+     {
+      "tone": "smooth, a little tight"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) holding up her phone with a fierce smile, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Then how about a living man's voice?",
+     {
+      "tone": "fierce, triumphant"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) holding up her phone as sound plays, guests in formal suits and long-sleeved evening dresses gasping, Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) going pale, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Once you marry the Tojo girl, her shares come under our management.",
+     {
+      "tone": "recorded, tinny"
+     }
+    ],
+    [
+     "sho",
+     "Seven years ago I told the mothers about the gap.",
+     {
+      "tone": "recorded, tinny"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) looking down, ashamed, his face pale, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "Kaito... I...",
+     {
+      "tone": "ashamed, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a navy three-piece suit with a dark red tie) turning his face away from his old friend, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Don't. Not today.",
+     {
+      "tone": "low, hurt, final"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) turning slowly toward Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) with a terrifying glare, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Twenty-five years you sat at my table.",
+     {
+      "tone": "low, furious"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) stepping up beside Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl), both glaring at Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain), at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "And at mine. Drinking my tea.",
+     {
+      "tone": "icy, deadly"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "kuroda",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) side by side, exchanging a quick sideways glance, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "Sayuri. Shall we?",
+     {
+      "tone": "cool"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) with a fierce smile, rolling up her sleeves, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "For once in your life, Kimie... yes.",
+     {
+      "tone": "fierce, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) both splashing their drinks in the face of Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) at the same time, guests in formal suits and long-sleeved evening dresses gasping, comic anime style, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "Oh my! Both of them!",
+     {
+      "tone": "shocked, delighted"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "kuroda",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a police officer in uniform leading Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) away by the arm, a police car with flashing lights at the gate, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "officer",
+     "Mr. Kuroda. We'd like to talk about twenty-five years of forged accounts.",
+     {
+      "tone": "firm, formal"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Sho (a 25-year-old Japanese man with neatly styled light brown hair, narrow friendly fox-like eyes and an easy charming smile, wearing a beige suit and a light blue tie) stopping in front of Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, her hair up, wearing a pale blue long-sleeved evening gown with a high lace neckline that covers her chest and shoulders completely) on his way out, his head down, at an elegant garden party at night in a lavish Western-style garden, glowing lanterns, a small stage, guests in formal wear, a tall gray wall at the edge of the garden, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sho",
+     "For what it's worth... I really thought you'd be happier with me.",
+     {
+      "tone": "quiet, regretful"
+     }
+    ],
+    [
+     "ayaka",
+     "I was never yours, Sho.",
+     {
+      "tone": "calm, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "sho"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "workers knocking down the tall gray wall between two gardens, dust and sunlight, a sunny morning, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "One month later, the wall came down.",
+     {
+      "tone": "thinking, under his breath, happy"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) kneeling side by side planting young camellia bushes, both wearing gardening gloves and arguing, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "Red camellias. Obviously.",
+     {
+      "tone": "bossy"
+     }
+    ],
+    [
+     "kimie",
+     "White. Red is vulgar.",
+     {
+      "tone": "cool"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Tome (a small 70-year-old Japanese housekeeper with gray hair in a bun, a round kind wrinkled face and sharp twinkling eyes, wearing a plain brown kimono with a white apron) watching the two mothers bicker with a happy smile, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tome",
+     "They've been arguing for an hour. Just like old times.",
+     {
+      "tone": "fond, chuckling"
+     }
+    ]
+   ],
+   "refs": [
+    "tome"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) kneeling at a small gap in a young camellia hedge, holding up a small ring box, Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) in front of him with her hands over her mouth, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Seventeen years ago, you made me a ring in this hedge. Now it's my turn.",
+     {
+      "tone": "nervous, tender"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) laughing through happy tears, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Kaito Saionji. Are you proposing in a hedge?",
+     {
+      "tone": "laughing, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) smiling up at her, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "We'll make room.",
+     {
+      "tone": "warm, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) hugging Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) as he stands up, red petals falling around them, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "ayaka",
+     "Yes! Yes, you idiot!",
+     {
+      "tone": "joyful, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) popping up from behind the hedge at the same time, both pointing at each other, comic anime style, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "sayuri",
+     "The wedding is at OUR house!",
+     {
+      "tone": "loud"
+     }
+    ],
+    [
+     "kimie",
+     "Over my dead body. It's at ours.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ],
+   "pos": {
+    "sayuri": "r",
+    "kimie": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) and Ayaka (a 24-year-old Japanese woman with long slightly wavy chestnut-brown hair down her back, a red camellia hairpin, bright hazel eyes and a playful smile, wearing a long-sleeved high-necked cream blouse and a long navy skirt) shouting together with exasperated faces, comic anime style, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "It's in the hedge!",
+     {
+      "tone": "shouting, exasperated"
+     }
+    ],
+    [
+     "ayaka",
+     "It's in the hedge!",
+     {
+      "tone": "shouting, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "ayaka",
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) sitting together at a garden table drinking tea and still bickering, Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) watching from a distance, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Our mothers still argue every day. But now... they do it over tea.",
+     {
+      "tone": "thinking, under his breath, content"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) in the back seat of a police car at night, looking out of the window with a sly smile, flashing lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "You think I started this war, boy? I only kept the fire going.",
+     {
+      "tone": "quiet, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kuroda (a 58-year-old Japanese lawyer with silver hair combed back, a neat silver mustache and a gentle grandfatherly smile, wearing a dark three-piece suit with a gold watch chain) smiling in the dark police car, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kuroda",
+     "Ask your mothers who burned the old greenhouse.",
+     {
+      "tone": "soft, sinister"
+     }
+    ]
+   ],
+   "refs": [
+    "kuroda"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Kimie (a 55-year-old elegant Japanese woman with black hair in a neat low bun with a silver hairpin, sharp narrow eyes and a cold beautiful face, wearing a dark purple kimono with a white crane pattern) and Sayuri (a 55-year-old glamorous Japanese woman with big voluminous wavy auburn hair, bold red lipstick, large pearl earrings and sunglasses pushed up on her head, wearing a long-sleeved high-necked emerald green dress and a gold shawl) freezing mid-sip at a garden table and exchanging a guilty sideways look, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kimie",
+     "...",
+     {
+      "tone": "silent, guilty"
+     }
+    ]
+   ],
+   "refs": [
+    "kimie",
+    "sayuri"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a tall 24-year-old Japanese man with neat short black hair and a soft side fringe, calm warm dark brown eyes and a kind serious face, wearing a charcoal gray suit with a white shirt and no tie) looking at the viewer with a wry smile, in a beautiful Japanese garden beside a tall thick camellia hedge full of red flowers, a small gap at the bottom of the hedge, sunny afternoon, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Would you ever forgive Sho? Tell me in the comments.",
+     {
+      "tone": "intimate, direct"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) gasping with both hands on her cheeks, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "SHO, how could you?! And those moms... what did they BURN?!",
+     {
+      "tone": "shocked, dramatic"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Team Kimie or Team Sayuri? Tell me below! And for episode two, comment KAKINE!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}
