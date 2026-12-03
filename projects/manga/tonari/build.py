@@ -51,7 +51,7 @@ C = {
     "NAO_PARTY": (f"Nao ({NAO_FACE}, wearing a fitted red off-the-shoulder knee-length cocktail dress showing her "
                   "shoulders and collarbone, a modest neckline)"),
     "NAO_YUKATA": f"Nao ({NAO_FACE}, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi)",
-    "KAREN": (f"Karen ({KAREN_FACE}, wearing a fitted white knee-length knit dress with a high round crew neckline "
+    "KAREN": (f"Karen ({KAREN_FACE}, wearing a white knee-length turtleneck sweater dress that covers her neck "
               "and a long camel coat over her shoulders)"),
     "KAREN_ROBE": (f"Karen ({KAREN_FACE}, her hair loose, wearing a long black silk robe tied at the waist that reaches "
                    "her ankles)"),
