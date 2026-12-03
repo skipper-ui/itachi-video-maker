@@ -20,7 +20,28 @@ Want Episode 2? Comment "TONARI"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-(paste the output of: python3 projects/manga/tonari/chapters.py)
+0:00 Back off, he's my husband
+0:21 The bride never came
+0:56 Three years later
+1:43 The new neighbor
+2:39 Prettier than me?
+2:54 The elevator
+3:25 Balcony yoga war
+4:11 The last strawberries
+4:34 Two lunches
+4:48 Sugar at midnight
+5:15 Two can play
+5:34 The anniversary dinner
+6:06 The pool party
+7:05 Karen's side
+7:48 The photos
+8:21 The stairwell
+9:00 The summer festival
+9:59 9:02
+10:48 The trap
+11:53 The end
+12:55 The new president
+13:13 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.

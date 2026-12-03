@@ -16,8 +16,33 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
-- In progress: TONARI (projects/manga/tonari/, PITCHES.md #18: his ex-fiancée moves in next door and his wife declares war). Script v3 (dialogue, no inner monologue) approved; portraits approved; panels drawing. Backups the channel owner picked: PITCHES.md #19-#21 (bride vs. his mother, two office queens, young stepmother vs. fiancée).
+- Backups the channel owner picked for the next video: PITCHES.md #19-#21 (bride vs. his mother, two office queens, young stepmother vs. fiancée).
 - Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
+
+## TONARI, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~13.4 min, narration only on 3 time cards)
+`projects/manga/tonari/`, art and voices in `output/manga/tonari/` (refs/ holds the portraits). PITCHES.md #18.
+Title: "My Ex-Fiancée Moved In Next Door... and My Wife Declared War"
+
+- **Story:** Cold open: "Back off, he's my husband." Three years ago Sosuke Arima (29) waited at the altar until they
+  turned off the lights; his bride Karen Shiraishi never came (one text, a plane to Paris). Now he's six months
+  married to fiery, cute Nao (27, three-eyed pancakes). The new neighbor on the 30th floor, sharing their balcony wall,
+  is Karen, with a strawberry shortcake: "I almost married him." The jealousy grows: the elevator whisper, balcony
+  yoga war, the last strawberries, two lunches, sugar at midnight, "Prettier than me?", the anniversary dinner, the
+  tower pool party (both women end up in the pool). Mrs. Kinu, the nosy neighbor, gets Karen talking: at 9:02 on the
+  wedding morning she got "Don't come. I never loved you." from Sosuke's phone. At 9:02 best friend Junpei was holding
+  his phone and deleted it; he's now sending Nao cut photos of Sosuke and Karen (taken with his spare key), because
+  Karen turned him down in Paris. Nao, Sosuke and Karen trap him on the roof; he confesses on Nao's phone; Sosuke takes
+  back the key. Sosuke chooses Nao; Karen: "One day you'll be mine." The two women end chest to chest: "STAY OUT OF THIS!"
+- **Ended on (episode 2 door):** Karen bought Sosuke's design company: "Good morning, Sosuke. Meet your new president."
+  "...Nao is going to kill us both."
+- **Rules for this one:** adult cast only (27-75). Outfits kept as drawn on the channel owner's call (Nao's
+  off-shoulder sweater and shorts, the off-shoulder party dresses with Karen's slit, Karen's sleeveless yoga top, Nao
+  on Sosuke's lap in panel 75); don't "fix" them. No kisses; Sosuke stays loyal to Nao. Panel 172 (chest-to-chest
+  standoff) is hand-made (a FLUX edit plus a warp) and can't be redrawn from its prompt.
+- **Keyword:** TONARI. Promo: `promo.py`; thumbnail options: `thumb_options.py`; description: `description.md`;
+  chapter times: `chapters.py`; readable script: `SCRIPT.md`; character notes: `CHARACTERS.md`.
+- **Cast and voices (ElevenLabs v3):** Sosuke and the 3 narration cards: Eric; Nao: Jessica; Karen: Lily; Junpei:
+  Chris; Mrs. Kinu: Grandma; officiant/party guest: Daniel; party guest/office worker: Laura; host: Hana (Aerisita).
 
 ## KAKINE, episode 1 (manga dub, romance with a betrayal twist, male lead, ~13.5 min, narration only on 3 time cards)
 `projects/manga/kakine/`, art and voices in `output/manga/kakine/` (refs/ holds the portraits). The channel owner's own
