@@ -120,5 +120,6 @@ def options(project, opts, tries=2, seed=7300, host=True):
                            + [str(work / f"scene{i:02d}.png") for i in range(tries)], check=True, cwd=root)
         for i in range(tries):
             made.append(poster(work / f"scene{i:02d}.png", words, out / f"{name}-{i + 1}.png", side=side, focus=focus,
-                               host=root / "output" / "channel" / "art-square.png" if host else None))
+                               host=root / "output" / "channel" / "art-square.png" if host else None,
+                               host_corner="tl" if "b" in side and "r" not in side else "bl"))
     return made

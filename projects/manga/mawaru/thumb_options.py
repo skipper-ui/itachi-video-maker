@@ -25,7 +25,7 @@ OPTS = {
     "clock": ("exactly two people: {YUTO_COAT} and {IZUMI_COAT} holding hands in the snow, seen from the waist up, "
               "behind them a giant glowing clock face with its hands spinning backwards, cracks of light across the "
               "night sky, Christmas lights, both faces large in the right two thirds of the picture",
-              [("SAME DAY", "w"), ("359 TIMES", "y")], "lt", (0.6, 0.35)),
+              [("SAME DAY", "w"), ("359 TIMES", "y")], "lb", (0.6, 0.35)),
 }
 
 if __name__ == "__main__":
