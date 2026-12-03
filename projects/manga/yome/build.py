@@ -34,8 +34,8 @@ YUSEI_FACE = ("a tall 26-year-old Japanese man with neat short black hair swept 
               "gentle smile and a lean build, no glasses")
 AOI_FACE = ("a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, "
             "sharp confident brown eyes, a cocky grin and a toned curvy figure")
-SETSUKO_FACE = ("a glamorous Japanese woman who looks about 35, with glossy black hair in an elegant low bun and one "
-                "loose strand framing her face, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, "
+SETSUKO_FACE = ("a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid "
+                "draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, "
                 "pearl earrings and an elegant curvy figure")
 SHUJI_FACE = ("a 30-year-old Japanese man with wavy chestnut hair parted in the middle, a charming dimpled smile "
               "and sly narrow eyes")
