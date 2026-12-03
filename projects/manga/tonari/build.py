@@ -66,6 +66,9 @@ C = {
                "grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt)"),
     "JUNPEI_SUIT": ("Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big "
                     "easy grin and friendly narrow eyes, wearing a gray suit with a white flower on the lapel)"),
+    "JUNPEI_SCARED": ("Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring and narrow "
+                      "eyes, wearing a beige jacket over a black T-shirt, NOT smiling, his face pale and panicked, "
+                      "sweating)"),
     "KINU": ("Mrs. Kinu (a tiny 75-year-old Japanese woman with a curly lilac-dyed perm, round glasses and a nosy "
              "delighted grin, wearing a purple cardigan and holding small opera glasses)"),
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
@@ -622,13 +625,16 @@ scenes = [
       L("nao", "Got it.", "quiet, off-screen, satisfied")),
     S("only one person: {KAREN} stepping out of the shadows on the rooftop with a terrifying smile, {ROOF}",
       L("karen", "Hello, Junpei. Remember me?", "silky, deadly")),
-    S("only one person: {JUNPEI} jumping up from the bench, his face white, {ROOF}",
+    S("only one person: {JUNPEI_SCARED} stumbling backward off the bench onto his feet, eyes wide in terror, mouth "
+      "open, both hands raised in front of him, {ROOF}",
       L("junpei", "K-Karen?! I did it for you! He didn't deserve you!", "panicking, pleading")),
-    S("{KAREN} splashing a glass of water into the face of {JUNPEI}, the water flying out of the glass and "
-      "drenching his face, Junpei flinching, comic anime style, {ROOF}",
+    S("{KAREN} with a furious face throwing a glass of water into the face of {JUNPEI_SCARED}, the water splashing "
+      "over his face and hair, Junpei flinching back with his eyes squeezed shut and mouth open in shock, comic "
+      "anime style, {ROOF}",
       L("karen", "You stole three years of my life.", "cold, shaking with rage")),
-    S("{NAO} slapping {JUNPEI} across the cheek with a big comic impact flash, his head snapping to the side, a red "
-      "handprint on his cheek, comic anime style, {ROOF}",
+    S("{NAO} with an angry face slapping {JUNPEI_SCARED} across the cheek with a big comic impact flash, his head "
+      "snapping to the side, eyes squeezed shut in pain, mouth open, a red handprint on his cheek, water dripping "
+      "from his hair, comic anime style, {ROOF}",
       L("nao", "And you used MY spare key!", "furious")),
     S("only one person: {SOSUKE_HOME} walking onto the rooftop, his face calm and cold, holding out his open hand, "
       "{ROOF}",
