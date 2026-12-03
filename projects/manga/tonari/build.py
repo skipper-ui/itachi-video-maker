@@ -202,7 +202,8 @@ scenes = [
       L("nao", "Good morning, husband! Today's pancake is shaped like your face!", "bright, bubbly")),
     S("only one person: {SOSUKE_HOME} holding a plate with a lumpy pancake and smiling helplessly, {KITCHEN}",
       L("sosuke", "It has... three eyes.", "gentle, amused")),
-    S("only one person: {NAO} pointing her spatula at him with puffed cheeks, {KITCHEN}",
+    S("only one person: {NAO} standing alone at the stove, pointing her spatula straight at the viewer with puffed "
+      "cheeks, {KITCHEN}",
       L("nao", "Those are your glasses! Eat it with love!", "pouting, playful")),
     S("{NAO} feeding {SOSUKE_HOME} a bite of pancake with a fork at the small kitchen table, both smiling, "
       "{KITCHEN}",
@@ -563,8 +564,8 @@ scenes = [
     S("only one person: {SOSUKE} sitting on the sofa at night with a laptop, holding a phone to his ear, "
       "{APT_NIGHT}",
       L("sosuke", "Yes, every photo from the groom's room. With the times. Thank you.", "focused, low")),
-    S("close-up of a laptop screen showing an anime photo of a groom in a white tuxedo laughing, and behind him a "
-      "man with light brown hair looking down at a phone",
+    S("close-up of a laptop screen showing a photo of {SOSUKE_TUX} laughing while fixing his bow tie at a mirror, "
+      "and behind him {JUNPEI_SUIT} secretly looking down at a phone in his hand, in a groom's waiting room",
       L("sosuke", "9:02. I'm fixing my tie... and Junpei is holding my phone.", "slow, cold")),
     S("only one person: close-up of {SOSUKE} with the laptop light on his glasses, his face hardening, {APT_NIGHT}",
       L("sosuke", "'I've got everything.'", "quiet, chilling")),
@@ -623,9 +624,11 @@ scenes = [
       L("karen", "Hello, Junpei. Remember me?", "silky, deadly")),
     S("only one person: {JUNPEI} jumping up from the bench, his face white, {ROOF}",
       L("junpei", "K-Karen?! I did it for you! He didn't deserve you!", "panicking, pleading")),
-    S("{KAREN} throwing a glass of water in the face of {JUNPEI}, {ROOF}",
+    S("{KAREN} splashing a glass of water into the face of {JUNPEI}, the water flying out of the glass and "
+      "drenching his face, Junpei flinching, comic anime style, {ROOF}",
       L("karen", "You stole three years of my life.", "cold, shaking with rage")),
-    S("{NAO} slapping {JUNPEI} across the cheek, comic anime style, {ROOF}",
+    S("{NAO} slapping {JUNPEI} across the cheek with a big comic impact flash, his head snapping to the side, a red "
+      "handprint on his cheek, comic anime style, {ROOF}",
       L("nao", "And you used MY spare key!", "furious")),
     S("only one person: {SOSUKE_HOME} walking onto the rooftop, his face calm and cold, holding out his open hand, "
       "{ROOF}",

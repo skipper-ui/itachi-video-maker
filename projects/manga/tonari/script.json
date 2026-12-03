@@ -380,7 +380,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes, a fiery expression and a curvy hourglass figure, wearing a fitted yellow knit sweater and fitted blue jeans) pointing her spatula at him with puffed cheeks, in a small bright apartment kitchen in the morning, sunlight, a frying pan on the stove, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes, a fiery expression and a curvy hourglass figure, wearing a fitted yellow knit sweater and fitted blue jeans) standing alone at the stove, pointing her spatula straight at the viewer with puffed cheeks, in a small bright apartment kitchen in the morning, sunlight, a frying pan on the stove, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "nao",
@@ -2507,7 +2507,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of a laptop screen showing an anime photo of a groom in a white tuxedo laughing, and behind him a man with light brown hair looking down at a phone, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "close-up of a laptop screen showing a photo of Sosuke (a tall 29-year-old Japanese man with neat short dark brown hair, black-rimmed glasses, gentle tired dark eyes and a kind handsome face, wearing a white wedding tuxedo with a white rose on the lapel) laughing while fixing his bow tie at a mirror, and behind him Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a gray suit with a white flower on the lapel) secretly looking down at a phone in his hand, in a groom's waiting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "sosuke",
@@ -2517,7 +2517,10 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [
+    "junpei",
+    "sosuke"
+   ]
   },
   {
    "fx": [],
@@ -2882,7 +2885,7 @@
   },
   {
    "fx": [],
-   "image": "Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a white knee-length turtleneck sweater dress that covers her neck and a long camel coat over her shoulders) throwing a glass of water in the face of Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt), on the quiet empty rooftop terrace of an apartment tower late at night, a closed pool glowing blue, a bench, potted plants, the Tokyo skyline lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Karen (a glamorous 29-year-old Japanese woman with long sleek jet-black hair and straight bangs, sharp cat-like dark eyes with long lashes, red lipstick, a small beauty mark beside her lips and a curvy figure, wearing a white knee-length turtleneck sweater dress that covers her neck and a long camel coat over her shoulders) splashing a glass of water into the face of Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt), the water flying out of the glass and drenching his face, Junpei flinching, comic anime style, on the quiet empty rooftop terrace of an apartment tower late at night, a closed pool glowing blue, a bench, potted plants, the Tokyo skyline lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "karen",
@@ -2899,7 +2902,7 @@
   },
   {
    "fx": [],
-   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes, a fiery expression and a curvy hourglass figure, wearing a fitted yellow knit sweater and fitted blue jeans) slapping Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) across the cheek, comic anime style, on the quiet empty rooftop terrace of an apartment tower late at night, a closed pool glowing blue, a bench, potted plants, the Tokyo skyline lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Nao (a cute 27-year-old Japanese woman with fluffy shoulder-length light brown hair with a small braid on one side, big round brown eyes, a fiery expression and a curvy hourglass figure, wearing a fitted yellow knit sweater and fitted blue jeans) slapping Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt) across the cheek with a big comic impact flash, his head snapping to the side, a red handprint on his cheek, comic anime style, on the quiet empty rooftop terrace of an apartment tower late at night, a closed pool glowing blue, a bench, potted plants, the Tokyo skyline lights, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "nao",
