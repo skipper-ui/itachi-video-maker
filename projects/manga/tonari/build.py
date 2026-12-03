@@ -520,8 +520,10 @@ scenes = [
       L("nao", "Of course it's you.", "flat, irritated"),
       L("karen", "Of course it's me.", "cool, amused"),
       pos="nao:l,karen:r"),
-    S("{NAO_YUKATA} and {KAREN_YUKATA} crouching at a goldfish pool racing to scoop fish, water splashing, "
-      "comic anime style, {FESTIVAL}",
+    S("{NAO_YUKATA} and {KAREN_YUKATA} kneeling side by side at a goldfish-scooping stall, a long shallow blue "
+      "plastic tub of water full of little orange goldfish in front of them, each holding a small round paper scoop "
+      "and a small plastic bowl, scooping fast with fierce competitive faces, water droplets flying, comic anime "
+      "style, {FESTIVAL}",
       L("kinu", "Three fish! Four fish! The ex is pulling ahead!", "commentating, excited")),
     S("{NAO_YUKATA} and {KAREN_YUKATA} standing nose to nose in the middle of the festival street, glaring, the "
       "crowd parting, {FESTIVAL}",
@@ -536,8 +538,10 @@ scenes = [
       L("nao", "...What?", "thrown, quiet")),
     S("only one person: {SOSUKE_YUKATA} pushing through the crowd holding two candy apples, {FESTIVAL}",
       L("sosuke", "Nao! Karen! Both of you, stop!", "shouting")),
-    S("{NAO_YUKATA} and {KAREN_YUKATA} turning away from each other and walking off in opposite directions, "
-      "{FESTIVAL}",
+    S("{NAO_YUKATA} and {KAREN_YUKATA} seen from behind, walking away from each other in opposite directions "
+      "through the festival crowd, Nao on the left side of the picture walking to the left and wiping a tear, Karen "
+      "on the right side walking to the right with her chin up, both glancing back over their shoulders, a wide gap "
+      "of crowd between them, {FESTIVAL}",
       L("nao", "Don't talk to me!", "crying, angry"),
       L("karen", "Don't follow me.", "cold, hurt"),
       pos="nao:l,karen:r"),
