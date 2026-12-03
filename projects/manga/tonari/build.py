@@ -322,8 +322,9 @@ scenes = [
     S("only one person: {NAO} standing in the balcony doorway behind the curtain, arms crossed, watching with "
       "narrowed eyes, {BALCONY_EVENING}",
       L("nao", "...They're chatting over the wall.", "quiet, jealous")),
-    S("only one person: {KAREN_YOGA} rolling out a yoga mat on her balcony at dawn and stretching her arms up, "
-      "{BALCONY}",
+    S("only one person: full-body view of {KAREN_YOGA} standing upright on a yoga mat on her balcony at dawn, "
+      "both arms stretched straight up over her head in a simple standing stretch, straight back, calm face, eyes "
+      "closed, natural graceful pose, the sunrise city behind her, {BALCONY}",
       L("nao", "Six a.m. and she's out there. Doing YOGA.", "whispering, outraged, off-screen")),
     S("only one person: {NAO_YOGA} stepping out onto her balcony at dawn with a yoga mat under her arm and a "
       "determined face, {BALCONY}",
