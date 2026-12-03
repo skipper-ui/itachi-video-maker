@@ -687,10 +687,10 @@ scenes = [
       pos="nao:l,karen:r"),
     S("only one person: {SOSUKE_HOME} with his face in his hand and a tired smile, {ROOF}",
       L("sosuke", "I'm standing right here...", "sighing")),
-    S("waist-up side view close shot of {NAO} on the left and {KAREN} on the right facing each other in profile, "
-      "their bodies pressed flat against each other with no gap at all between them, chest bumping chest, "
-      "foreheads pushed together, both shouting at the same time with fierce faces, sparks between their eyes, "
-      "comic anime catfight standoff, {ROOF}",
+    S("chest-up close shot of {NAO} on the left and {KAREN} on the right, both puffing out their chests and "
+      "slamming them together in a chest bump, their chests squashed against each other, their bodies touching and "
+      "overlapping, no space between them, foreheads pressed together, both shouting at the same time with fierce "
+      "faces, sparks between their eyes, comic anime rivalry standoff, {ROOF}",
       L("nao", "STAY OUT OF THIS!", "shouting"),
       L("karen", "Stay out of this, darling.", "at the same time, cool"),
       pos="nao:l,karen:r"),
