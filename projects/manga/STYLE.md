@@ -32,6 +32,10 @@ A comic page, not a single picture with a headline:
 - Each scene stays in one place and one time. Start it with a panel that shows who is where, then follow the
   action shot by shot: if one panel hands over a box, the next shows it being taken. Keep outfits and time of day
   the same within a scene.
+- Never cut straight from one place or time to another. Every change of place gets a bridge panel the viewer can
+  follow: someone leaving with a reason ("She stole my morning. Fine. I'm going shopping."), arriving ("Table for two,
+  under Arima."), a phone lighting up, a doorbell, a poster for the party. The line should say where we are going
+  or why. (TONARI's first cut jumped from balcony yoga straight to the supermarket and confused viewers.)
 - Jealousy and rivalry grow the way they do in real life: small and specific first (a cake that is "his
   favorite", a hand on his collar, chatting over the wall), a private moment where the jealous one shows the hurt
   ("Prettier than me?"), then open fights.

@@ -37,7 +37,7 @@ Title: "My Ex-Fiancée Moved In Next Door... and My Wife Declared War"
   "...Nao is going to kill us both."
 - **Rules for this one:** adult cast only (27-75). Outfits kept as drawn on the channel owner's call (Nao's
   off-shoulder sweater and shorts, the off-shoulder party dresses with Karen's slit, Karen's sleeveless yoga top, Nao
-  on Sosuke's lap in panel 75); don't "fix" them. No kisses; Sosuke stays loyal to Nao. Panel 172 (chest-to-chest
+  on Sosuke's lap in panel 87); don't "fix" them. No kisses; Sosuke stays loyal to Nao. Panel 192 (chest-to-chest
   standoff) is hand-made (a FLUX edit plus a warp) and can't be redrawn from its prompt.
 - **Keyword:** TONARI. Promo: `promo.py`; thumbnail options: `thumb_options.py`; description: `description.md`;
   chapter times: `chapters.py`; readable script: `SCRIPT.md`; character notes: `CHARACTERS.md`.

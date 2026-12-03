@@ -25,7 +25,7 @@ FG_Y = 656  # where the 16:9 picture sits (1080x608)
 
 # scenes from the video, in order: "Back off. He's my husband.", "I almost married him.", "What a sad little word.",
 # the collar threat, the pool-side standoff, the splash, then Karen reading the 9:02 text
-SCENES = [0, 27, 28, 33, 94, 96, 102]
+SCENES = [0, 29, 30, 35, 106, 108, 115]
 TOP = [("MY EX-FIANCÉE", "#FFFFFF", 96), ("MOVED IN NEXT DOOR", "#FF5CC8", 84), ("AND MY WIFE DECLARED WAR", "#FFD43B", 56)]
 END_LINE = ("His ex-fiancée moved in next door, and his wife declared war. But who really sent the text that ended "
             "his first wedding? Watch the full story on the channel!")
@@ -34,7 +34,7 @@ MALE = {"sosuke", "junpei", "officiant", "guest"}
 FEMALE = {"nao", "karen", "kinu", "guest2", "host"}
 END_TOP = [("WHO SENT", "#FFFFFF", 110), ("THE 9:02 TEXT?!", "#FF5CC8", 104)]
 END_BOTTOM = [("WATCH THE FULL VIDEO", "#FFFFFF", 80), ("ON THE CHANNEL!", "#FFD43B", 104)]
-END_ART = OUT / "scene172.png"  # Nao and Karen chest to chest on the rooftop
+END_ART = OUT / "scene192.png"  # Nao and Karen chest to chest on the rooftop
 
 
 def run(*cmd):
