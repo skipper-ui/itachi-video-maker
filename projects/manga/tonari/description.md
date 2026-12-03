@@ -22,26 +22,26 @@ Want Episode 2? Comment "TONARI"!
 CHAPTERS
 0:00 Back off, he's my husband
 0:21 The bride never came
-0:56 Three years later
-1:43 The new neighbor
-2:39 Prettier than me?
-2:54 The elevator
-3:25 Balcony yoga war
-4:11 The last strawberries
-4:34 Two lunches
-4:48 Sugar at midnight
-5:15 Two can play
-5:34 The anniversary dinner
-6:06 The pool party
-7:05 Karen's side
-7:48 The photos
-8:21 The stairwell
-9:00 The summer festival
-9:59 9:02
-10:48 The trap
-11:53 The end
-12:55 The new president
-13:13 Thanks for watching!
+1:01 Three years later
+1:53 The new neighbor
+2:48 Prettier than me?
+3:06 The elevator
+3:41 Balcony yoga war
+4:39 The last strawberries
+5:15 Two lunches
+5:35 Sugar at midnight
+6:05 Two can play
+6:24 The anniversary dinner
+7:00 The pool party
+8:05 Karen's side
+8:54 The photos
+9:35 The stairwell
+10:20 The summer festival
+11:24 9:02
+12:18 The trap
+13:35 The end
+14:37 The new president
+15:00 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
