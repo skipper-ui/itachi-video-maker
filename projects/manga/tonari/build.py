@@ -447,8 +447,9 @@ scenes = [
       L("karen", "You're lucky I like this building.", "hissing"),
       L("nao", "You're lucky I like this dress.", "hissing back"),
       pos="nao:l,karen:r"),
-    S("{NAO_PARTY} and {KAREN_PARTY} grabbing each other's shoulders at the very edge of the pool and losing their "
-      "balance together, both leaning sideways over the water, one high heel slipping off the edge, arms flailing, "
+    S("{NAO_PARTY} and {KAREN_PARTY} grabbing each other's shoulders while standing on the dry stone pool deck, "
+      "both feet still on the deck, the pool water just behind them, both tipping backward toward the water and "
+      "losing their balance together, arms flailing, "
       "shocked faces with wide eyes, comic anime style, {POOL}",
       L("sosuke", "Wait, wait, the pool!", "panicking")),
     S("{NAO_PARTY} and {KAREN_PARTY} falling backward into the pool together with a huge splash of blue water, "
