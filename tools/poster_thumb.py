@@ -112,7 +112,8 @@ def options(project, opts, tries=2, seed=7300, host=True):
                 shutil.copy(f, work / "refs" / f.name)
         refs = sorted({b["REFS"][k] for k in re.findall(r"\{(\w+)\}", prompt) if k in b["REFS"]})
         image = prompt.format(**places, **b["C"]) + ", " + style
-        (work / "script.json").write_text(json.dumps({"scenes": [{"image": image, "refs": refs}] * tries}, indent=1))
+        (work / "script.json").write_text(json.dumps({"characters": {r: r for r in refs},  # flux_local loads only listed refs
+                                                  "scenes": [{"image": image, "refs": refs}] * tries}, indent=1))
         if not all((work / f"scene{i:02d}.png").exists() for i in range(tries)):
             subprocess.run([str(py), str(root / "tools" / "flux_local.py"), str(work / "script.json"), str(work),
                             "--seed", str(seed)], check=True, cwd=root)
