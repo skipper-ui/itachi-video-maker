@@ -46,18 +46,19 @@ C = {
     "SOSUKE_YUKATA": f"Sosuke ({SOSUKE_FACE}, wearing a dark navy cotton yukata robe with a black obi sash, no suit, no tie)",
     "NAO": f"Nao ({NAO_FACE}, wearing a fitted yellow knit sweater and fitted blue jeans)",
     "NAO_YOGA": f"Nao ({NAO_FACE}, wearing a fitted pink long-sleeved yoga top and black yoga leggings)",
-    "NAO_CUTE": (f"Nao ({NAO_FACE}, wearing an oversized cream knit sweater slipping off one shoulder and short "
-                 "denim shorts)"),
-    "NAO_PARTY": (f"Nao ({NAO_FACE}, wearing a fitted red off-the-shoulder knee-length cocktail dress showing her "
-                  "shoulders and collarbone, a modest neckline)"),
+    "NAO_CUTE": (f"Nao ({NAO_FACE}, wearing a cozy oversized cream crew-neck knit sweater that covers both shoulders "
+                 "and her collarbone, and long loose gray lounge pants)"),
+    "NAO_PARTY": (f"Nao ({NAO_FACE}, wearing a red knee-length cocktail dress with long sleeves and a high round "
+                  "neckline that covers her chest and collarbone, no bare shoulders)"),
     "NAO_YUKATA": f"Nao ({NAO_FACE}, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi)",
     "KAREN": (f"Karen ({KAREN_FACE}, wearing a white knee-length turtleneck sweater dress that covers her neck "
               "and a long camel coat over her shoulders)"),
-    "KAREN_ROBE": (f"Karen ({KAREN_FACE}, her hair loose, wearing a long black silk robe tied at the waist that reaches "
-                   "her ankles)"),
-    "KAREN_YOGA": f"Karen ({KAREN_FACE}, wearing a fitted black sleeveless sports top and black yoga leggings)",
-    "KAREN_PARTY": (f"Karen ({KAREN_FACE}, wearing a long black off-the-shoulder evening dress with a high slit up "
-                    "one side showing her leg, a modest neckline showing her shoulders and collarbone)"),
+    "KAREN_ROBE": (f"Karen ({KAREN_FACE}, her hair loose, wearing a long black silk robe closed up to her neck over "
+                   "black pajamas, tied at the waist, reaching her ankles)"),
+    "KAREN_YOGA": (f"Karen ({KAREN_FACE}, wearing a black long-sleeved yoga jacket zipped all the way up to her chin "
+                   "and black yoga leggings)"),
+    "KAREN_PARTY": (f"Karen ({KAREN_FACE}, wearing a long black evening gown with long sleeves and a high closed "
+                    "collar up to her neck, covered chest and shoulders, a long flowing skirt to her ankles, no slit)"),
     "KAREN_YUKATA": (f"Karen ({KAREN_FACE}, her hair up with a silver hairpin, wearing a black yukata with a purple "
                      "iris pattern and a purple obi)"),
     "KAREN_BRIDE": (f"Karen ({KAREN_FACE}, her hair up, wearing a white satin wedding dress with long opaque satin "
@@ -231,7 +232,8 @@ scenes = [
       L("sosuke", "...Karen.", "barely a whisper")),
     S("only one person: {KAREN} with wide eyes, the cake box slipping in her hands, {HALLWAY}",
       L("karen", "Sosuke?", "shocked, quiet")),
-    S("only one person: {NAO} looking from side to side with a big smile that slowly freezes, {HALLWAY}",
+    S("only one person: waist-up shot of {NAO} standing in the hallway, her eyes darting to the left and to the "
+      "right, her big smile slowly freezing, a sweat drop, {HALLWAY}",
       L("nao", "You two... know each other?", "sweet, suspicious")),
     S("only one person: {KAREN} recovering with a slow smile, tucking her hair behind her ear, {HALLWAY}",
       L("karen", "Oh, very well. I almost married him.", "silky, cruel")),
@@ -244,8 +246,8 @@ scenes = [
     S("{KAREN} stepping close to {SOSUKE_HOME} in the doorway and straightening his collar with one finger, "
       "smiling up at him through her lashes, {HALLWAY}",
       L("karen", "You still look so cute when you're nervous.", "low, purring")),
-    S("only one person: close-up of {SOSUKE_HOME} with a bright red face, his glasses fogging up, steam puffing "
-      "from his head, comic anime style, {HALLWAY}",
+    S("only one person: close-up of {SOSUKE_HOME} flustered, pink blush across his cheeks, his glasses fogged "
+      "white, small comic steam puffs above his hair, sweat drops, comic anime style, {HALLWAY}",
       L("sosuke", "I-I'm not nervous. It's warm. The hallway is warm.", "flustered, stammering")),
     S("{NAO} stepping between {KAREN} and the door, the two women standing chest to chest and nose to nose, "
       "glaring, sparks flying between their eyes, comic anime style, {HALLWAY}",
@@ -287,10 +289,12 @@ scenes = [
       L("karen", "Your husband still hums when he's nervous. Does he do that with you?", "casual, sharp")),
     S("only one person: {NAO} smiling with a twitching eyebrow, {ELEVATOR}",
       L("nao", "He hums when he's happy. You wouldn't know.", "sugary, vicious")),
-    S("{KAREN} leaning close to the ear of {SOSUKE} in the elevator and whispering, his face turning red, "
-      "{ELEVATOR}",
+    S("{KAREN} standing beside {SOSUKE} in the elevator and leaning toward his shoulder to whisper, a hand's width "
+      "between them, not touching, her hand cupped beside her mouth, he stares straight ahead stiffly with pink "
+      "cheeks, {ELEVATOR}",
       L("karen", "You still wear the cologne I picked for you.", "whispering, sultry")),
-    S("{NAO} squeezing in between {SOSUKE} and {KAREN} and hugging her husband's arm tightly, glaring, {ELEVATOR}",
+    S("exactly three people in the elevator, one of each: {SOSUKE} on the left, {NAO} in the middle hugging his arm "
+      "tightly and glaring to the right, and {KAREN} on the right with her arms crossed and a smirk, {ELEVATOR}",
       L("nao", "It's MY cologne now. I bought him a new bottle. Two bottles.", "fierce, possessive")),
     S("only one person: {SOSUKE} hurrying out of elevator doors into a marble lobby with a stiff smile, {LOBBY}",
       L("sosuke", "Have a nice day, everyone!", "too loud, escaping")),
@@ -322,7 +326,8 @@ scenes = [
     S("only one person: {KAREN_YOGA} stretching her arms over her head on her balcony with a sweet smile, "
       "{BALCONY}",
       L("karen", "Sosuke, my back is so stiff. Help me stretch? Like old times?", "sweet, sultry")),
-    S("only one person: {SOSUKE_HOME} choking on his coffee, his face bright red, comic anime style, {BALCONY}",
+    S("only one person: {SOSUKE_HOME} coughing on his coffee mug, pink blush on his cheeks, sweat drops, comic "
+      "anime style, {BALCONY}",
       L("sosuke", "Old times were a long time ago!", "coughing, flustered")),
     S("{NAO_YOGA} hugging {SOSUKE_HOME} tightly from behind and dragging him backward toward the door, glaring "
       "over his shoulder, {BALCONY}",
@@ -385,8 +390,8 @@ scenes = [
     S("only one person: {NAO_CUTE} standing in front of the sofa with her hands on her hips and a determined "
       "pout, {APT_NIGHT}",
       L("nao", "So that's how she plays. Fine. Two can play.", "determined, fired up")),
-    S("{NAO_CUTE} sitting sideways on the lap of {SOSUKE_HOME} on the sofa, her arms around his neck, looking "
-      "into his eyes, {APT_NIGHT}",
+    S("{NAO_CUTE} sitting close beside {SOSUKE_HOME} on the sofa and gently turning his face toward her with both "
+      "hands, looking into his eyes with a shy pout, {APT_NIGHT}",
       L("nao", "Husband. Look at me. Only me.", "soft, sultry, a little shy")),
     S("only one person: close-up of {SOSUKE_HOME} with a bright red face and spinning eyes, comic anime style, "
       "{APT_NIGHT}",
