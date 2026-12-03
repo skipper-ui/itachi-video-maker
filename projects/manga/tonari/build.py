@@ -43,7 +43,7 @@ C = {
     "SOSUKE": f"Sosuke ({SOSUKE_FACE}, wearing a navy suit, a white shirt and a light gray tie)",
     "SOSUKE_HOME": f"Sosuke ({SOSUKE_FACE}, wearing a soft gray sweater and dark trousers)",
     "SOSUKE_TUX": f"Sosuke ({SOSUKE_FACE}, wearing a white wedding tuxedo with a white rose on the lapel)",
-    "SOSUKE_YUKATA": f"Sosuke ({SOSUKE_FACE}, wearing a dark navy yukata)",
+    "SOSUKE_YUKATA": f"Sosuke ({SOSUKE_FACE}, wearing a dark navy cotton yukata robe with a black obi sash, no suit, no tie)",
     "NAO": f"Nao ({NAO_FACE}, wearing a fitted yellow knit sweater and fitted blue jeans)",
     "NAO_YOGA": f"Nao ({NAO_FACE}, wearing a fitted pink long-sleeved yoga top and black yoga leggings)",
     "NAO_CUTE": (f"Nao ({NAO_FACE}, wearing an oversized cream knit sweater slipping off one shoulder and short "
@@ -51,8 +51,8 @@ C = {
     "NAO_PARTY": (f"Nao ({NAO_FACE}, wearing a fitted red off-the-shoulder knee-length cocktail dress showing her "
                   "shoulders and collarbone, a modest neckline)"),
     "NAO_YUKATA": f"Nao ({NAO_FACE}, her hair up, wearing a red yukata with a goldfish pattern and a yellow obi)",
-    "KAREN": (f"Karen ({KAREN_FACE}, wearing a fitted white knee-length knit dress with a wide neckline showing her "
-              "collarbone, a modest neckline, and a long camel coat over her shoulders)"),
+    "KAREN": (f"Karen ({KAREN_FACE}, wearing a fitted white knee-length knit dress with a high round crew neckline "
+              "and a long camel coat over her shoulders)"),
     "KAREN_ROBE": (f"Karen ({KAREN_FACE}, her hair loose, wearing a long black silk robe tied at the waist that reaches "
                    "her ankles)"),
     "KAREN_YOGA": f"Karen ({KAREN_FACE}, wearing a fitted black sleeveless sports top and black yoga leggings)",
@@ -60,8 +60,8 @@ C = {
                     "one side showing her leg, a modest neckline showing her shoulders and collarbone)"),
     "KAREN_YUKATA": (f"Karen ({KAREN_FACE}, her hair up with a silver hairpin, wearing a black yukata with a purple "
                      "iris pattern and a purple obi)"),
-    "KAREN_BRIDE": (f"Karen ({KAREN_FACE}, her hair up, wearing a white wedding dress with long lace sleeves and a high "
-                    "neckline lined with solid white fabric, a veil)"),
+    "KAREN_BRIDE": (f"Karen ({KAREN_FACE}, her hair up, wearing a white satin wedding dress with long opaque satin "
+                    "sleeves and a high closed collar, no lace, a veil)"),
     "JUNPEI": ("Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big easy "
                "grin and friendly narrow eyes, wearing a beige jacket over a black T-shirt)"),
     "JUNPEI_SUIT": ("Junpei (a 29-year-old Japanese man with messy light brown hair, a small silver earring, a big "
@@ -141,7 +141,12 @@ def L(who, text, tone=None):
 def S(image, *lines, pos=None):
     """One panel. pos="nao:l,karen:r" keeps those speakers' bubbles on that side (default: the emptiest corner)."""
     lines = [l if isinstance(l, list) else L(*l) for l in lines]
-    sc = {"image": image.format(**C, **P, GUESTS=GUESTS) + ", " + STYLE,
+    places = P
+    if image.startswith("only one person"):  # one balcony only, or FLUX mirrors the person across the partition
+        places = {k: re.sub(r"on two side-by-side apartment balconies on the 30th floor( at night)?, separated only "
+                            r"by a thin white partition panel", r"on an apartment balcony on the 30th floor\1 with a "
+                            r"glass railing", v) for k, v in P.items()}
+    sc = {"image": image.format(**C, **places, GUESTS=GUESTS) + ", " + STYLE,
           "lines": [list(l) for l in lines],
           "refs": sorted({REFS[k] for k in re.findall(r"\{(\w+)\}", image) if k in REFS})}
     if pos:
@@ -494,7 +499,8 @@ scenes = [
       L("karen", "Why did you send it, Sosuke?", "low, shaking")),
     S("only one person: {SOSUKE} on the stairs looking confused, {STAIRS}",
       L("sosuke", "Send what?", "confused")),
-    S("close-up of an old smartphone screen held out in a woman's hand with red nails, a message bubble on it",
+    S("close-up of an old smartphone screen held out in a woman's hand with red nails, "
+      "one chat message bubble on it, the message blurred and unreadable, seen at a slight angle",
       L("karen", "'Don't come. I never loved you.' 9:02. On our wedding day. From your phone.", "cold, trembling")),
     S("only one person: close-up of {SOSUKE} staring at a phone screen, stunned, {STAIRS}",
       L("sosuke", "I never wrote that. Karen, I waited at that altar until they turned off the lights.",
