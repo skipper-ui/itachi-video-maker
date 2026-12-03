@@ -314,7 +314,9 @@ scenes = [
       L("karen", "Good morning, little tree.", "smug, breezy")),
     S("only one person: {NAO_YOGA} balancing on one leg in tree pose with a fierce look, {BALCONY}",
       L("nao", "Tree pose. Thirty minutes. Easy.", "strained, proud")),
-    S("only one person: {KAREN_YOGA} doing a perfect deep backbend with a smug face, {BALCONY}",
+    S("only one person: side view of {KAREN_YOGA} doing a perfect backbend bridge on her yoga mat with a smug face, "
+      "both arms straight with both hands flat on the mat behind her head, both feet flat on the mat, two arms and "
+      "two legs clearly visible, {BALCONY}",
       L("karen", "Cute. Mine bends.", "smug")),
     S("{NAO_YOGA} and {KAREN_YOGA} leaning over the balcony partition, faces inches apart, glaring, {BALCONY}",
       L("nao", "Show-off.", "hissing"),
@@ -392,8 +394,8 @@ scenes = [
     S("{NAO_CUTE} sitting sideways on the lap of {SOSUKE_HOME} on the sofa, her arms around his neck, looking "
       "into his eyes, {APT_NIGHT}",
       L("nao", "Husband. Look at me. Only me.", "soft, sultry, a little shy")),
-    S("only one person: close-up of {SOSUKE_HOME} with a bright red face and spinning eyes, comic anime style, "
-      "{APT_NIGHT}",
+    S("only one person: close-up of {SOSUKE_HOME} flustered, a light pink blush on his cheeks only, comic swirl "
+      "eyes behind his glasses, sweat drops, normal skin color, comic anime style, {APT_NIGHT}",
       L("sosuke", "I-I always look at you! You're my wife!", "flustered, squeaking")),
     S("only one person: close-up of {NAO_CUTE} with a pout and pink cheeks, {APT_NIGHT}",
       L("nao", "Then look MORE. She doesn't get one single glance.", "pouting, fierce")),
@@ -445,10 +447,13 @@ scenes = [
       L("karen", "You're lucky I like this building.", "hissing"),
       L("nao", "You're lucky I like this dress.", "hissing back"),
       pos="nao:l,karen:r"),
-    S("{NAO_PARTY} and {KAREN_PARTY} both pushing each other's shoulders at the same moment, both tipping backward "
-      "toward the pool, comic anime style, {POOL}",
+    S("{NAO_PARTY} and {KAREN_PARTY} grabbing each other's shoulders at the very edge of the pool and losing their "
+      "balance together, both leaning sideways over the water, one high heel slipping off the edge, arms flailing, "
+      "shocked faces with wide eyes, comic anime style, {POOL}",
       L("sosuke", "Wait, wait, the pool!", "panicking")),
-    S("a huge splash of blue water at a rooftop pool at night, guests leaping back, comic anime style, {POOL}",
+    S("{NAO_PARTY} and {KAREN_PARTY} falling backward into the pool together with a huge splash of blue water, "
+      "the two women are the only people in the water, party guests standing on the edge staring with shocked "
+      "faces and hands over their mouths, comic anime style, {POOL}",
       L("kinu", "BOTH OF THEM! Best party in twenty years!", "cackling with joy")),
     S("{NAO_PARTY} and {KAREN_PARTY} standing waist-deep in the pool, soaked, hair dripping, still glaring at each "
       "other, {POOL}",
@@ -637,7 +642,8 @@ scenes = [
       "anime style, {ROOF}",
       L("karen", "You stole three years of my life.", "cold, shaking with rage")),
     S("{NAO} with an angry face slapping {JUNPEI_SCARED} across the cheek with a big comic impact flash, his head "
-      "snapping to the side, eyes squeezed shut in pain, mouth open, a red handprint on his cheek, water dripping "
+      "snapping to the side, eyes squeezed shut in pain, mouth open, a small light pink comic handprint outline on "
+      "his cheek, normal skin color, no red on his face, no blood, water dripping "
       "from his hair, comic anime style, {ROOF}",
       L("nao", "And you used MY spare key!", "furious")),
     S("only one person: {SOSUKE_HOME} walking onto the rooftop, his face calm and cold, holding out his open hand, "
@@ -680,8 +686,9 @@ scenes = [
       pos="nao:l,karen:r"),
     S("only one person: {SOSUKE_HOME} with his face in his hand and a tired smile, {ROOF}",
       L("sosuke", "I'm standing right here...", "sighing")),
-    S("{NAO} and {KAREN} both turning their heads toward the viewer at the same moment, still chest to chest, "
-      "{ROOF}",
+    S("side view of {NAO} on the left and {KAREN} on the right facing each other, standing so close that their "
+      "chests press together, nose to nose, both shouting at the same time with fierce faces, sparks between their "
+      "eyes, comic anime style, {ROOF}",
       L("nao", "STAY OUT OF THIS!", "shouting"),
       L("karen", "Stay out of this, darling.", "at the same time, cool"),
       pos="nao:l,karen:r"),
