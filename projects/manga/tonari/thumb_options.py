@@ -16,8 +16,8 @@ OPTS = {
                  "from the waist up, the three faces large in the right two thirds of the picture",
                  [("MY EX-FIANCÉE", "w"), ("IS MY", "w"), ("NEIGHBOR", "y")], "lt", (0.6, 0.3)),
     "war": ("extreme close-up of {NAO_PARTY} on the left and {KAREN_PARTY} on the right, nose to nose, glaring at "
-            "each other with fierce jealous eyes, a crackling bolt of lightning between their eyes, and below them "
-            "between their chins the small sweating face of {SOSUKE} looking up in panic, {POOL}",
+            "each other with fierce jealous eyes, a crackling bolt of lightning between their eyes, only the two of "
+            "them, no man, {POOL}",
             [("MY WIFE", "w"), ("VS MY EX", "p")], "lb", (0.5, 0.35)),
     "text": ("only one person: {SOSUKE_TUX} sitting alone on the steps of an empty wedding chapel altar, staring "
              "at his phone in shock and heartbreak, scattered white rose petals, {CHAPEL}, dramatic light, his face "
