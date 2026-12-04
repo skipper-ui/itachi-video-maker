@@ -19,7 +19,8 @@ N = "narrator"
 
 ITSUKI_FACE = ("a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark "
                "eyes and a small silver stud earring in one ear")
-MIZUKI_FACE = ("a cool elegant 31-year-old Japanese woman with sleek glossy black hair pulled into a tight low ponytail, "
+MIZUKI_FACE = ("a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held "
+               "with a silver hairpin, a few loose strands framing her face, "
                "sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings")
 AKANE_FACE = ("a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright "
               "amber eyes, orange-red lipstick and gold hoop earrings")
@@ -29,7 +30,7 @@ C = {
                "of makeup brushes around his waist)"),
     "MIZUKI": (f"Mizuki ({MIZUKI_FACE}, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse "
                "buttoned high and a slim silver watch)"),
-    "MIZUKI_BARE": (f"Mizuki ({MIZUKI_FACE.replace('pulled into a tight low ponytail', 'loose and falling past her shoulders').replace(', plum lipstick', ', no makeup at all')}, "
+    "MIZUKI_BARE": (f"Mizuki ({MIZUKI_FACE.replace('in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face', 'let down, long and loose past her shoulders').replace(', plum lipstick', ', no makeup at all')}, "
                     "wearing her white suit jacket and white blouse)"),
     "AKANE": (f"Akane ({AKANE_FACE}, wearing a red blazer over a black high-neck top and black fitted trousers)"),
     "KENSUKE": (f"Kensuke ({KENSUKE_FACE}, wearing a navy three-piece suit, a lavender tie and a gold watch)"),
