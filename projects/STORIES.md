@@ -7,7 +7,8 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
-Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru, Kaito, Ayaka, Kimie, Sayuri, Sho, Kuroda, Tome, Sosuke, Nao, Karen, Junpei, Kinu,
+Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru, Kaito, Ayaka, Kimie, Sayuri, Sho, Kuroda, Tome, Sosuke, Nao, Karen, Junpei, Kinu, Yusei, Aoi, Setsuko, Shuji,
+Hattori, Tamaki, Sumire,
 and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 
 ---
@@ -15,9 +16,34 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 ## Up next
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
-- **Rule: keep narration to a minimum; tell the story in speech bubbles** (see projects/manga/STYLE.md).
-- Backups the channel owner picked for the next video: PITCHES.md #19-#21 (bride vs. his mother, two office queens, young stepmother vs. fiancée).
+- **New model from the channel owner (after YOME): the AoHaru rom-com dub in projects/manga/REFERENCE.md.** A story
+  with a soul (a moral choice in minute one, one theme, everyday details, cross-cutting, setups that pay off), scenes
+  held as a few compositions with reaction circles, and about 15% narration in the lead's own voice (STYLE.md).
+- Backups the channel owner picked earlier: PITCHES.md #20-#21 (two office queens, young stepmother vs. fiancée);
+  #19 became YOME.
 - Kept for later: YAKUSOKU spicy version (draft script in projects/manga/yakusoku/build.py) and SUPAI (PITCHES.md #15).
+
+## YOME, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~12 min, narration only on 3 time cards)
+`projects/manga/yome/`, art and voices in `output/manga/yome/` (refs/ holds the portraits). PITCHES.md #19. The last
+video in the old style (one picture per line); the next one follows REFERENCE.md.
+Title: "My Mother and My Fiancée Declared War... and Neither of Them Plays Fair"
+
+- **Story:** Cold open at the engagement party: Setsuko and Aoi nose to nose with wine. Three months earlier: Yusei
+  Takamine, heir to the Takamine Hotels, proposes to Aoi over her grandmother's beef stew in her tiny back-street
+  restaurant. His mother Setsuko, "the Ice Queen of Ginza", is a widowed CEO who calls him at seven every morning.
+  First dinner ("Eat mine first."), Setsuko comes to lunch and leaves an envelope "to disappear quietly". Cousin Shuji
+  tells Aoi that Setsuko worked Yusei's father to death and gives Setsuko a photo of Aoi hugging "another man"; the
+  building is bought with Setsuko's seal. Open war: champagne at the engagement party, the hat war into the villa
+  pool, the slap at the dress fitting; Aoi leaves the ring. Hattori tells Yusei the truth (his father was ill two
+  years; Shuji stamped the seal); Tamaki tells Setsuko the man is Aoi's brother Kenji. The two women meet at night:
+  "Shuji." / "Shuji." At the hotel's fiftieth gala Setsuko names Shuji heir as bait; Aoi records him in the wine
+  cellar and Hattori plays it on forty speakers. Police. Wedding day: the two women fight over salt in Aoi's kitchen.
+- **Episode 2 door:** Aoi's mother Sumire arrives: Setsuko's old high-school rival ("Thirty years, and you still wear
+  too much red.").
+- **Keyword:** YOME. Promo: `promo.py`; chapter times: `chapters.py`; description: `description.md`; readable
+  script: `SCRIPT.md`; character notes: `CHARACTERS.md`.
+- **Cast and voices (ElevenLabs v3):** Yusei and the narration cards: Liam; Aoi: Sarah; Setsuko: Alice; Shuji: Will;
+  Hattori: Bill; Tamaki: Laura; Sumire: Lily; guests: Daniel, Matilda; host: Hana (Aerisita).
 
 ## TONARI, episode 1 (manga dub, rom-com with a betrayal twist, male lead, ~13.4 min, narration only on 3 time cards)
 `projects/manga/tonari/`, art and voices in `output/manga/tonari/` (refs/ holds the portraits). PITCHES.md #18.
