@@ -416,9 +416,10 @@ scenes = [
       "Aoi's face clean and dry, her other hand on her hip, each woman has exactly two arms and two hands, comic "
       "anime style, {BALLROOM}",
       L("aoi", "Oops. My hand slipped.", "sweet, deadly")),
-    S("only one person: {SETSUKO_GALA} standing perfectly still, drenched in clear champagne: her black hair and braid "
-      "soaked and dripping clear water-like drops, wet strands stuck to her cheek, a dark wet patch on her gown, "
-      "clear transparent droplets only, no red on her face, her lips closed, deadly calm, {BALLROOM}",
+    S("only one person: {SETSUKO_GALA} standing perfectly still, her black hair wet and flattened with a few wet "
+      "strands across her forehead, a single drop falling from the tip of her braid, calmly dabbing her cheek with a "
+      "white cloth napkin, her face, neck and chest dry and clean, no drips on her skin, her lips closed, deadly "
+      "calm, {BALLROOM}",
       L("setsuko", "This gown was custom-made. In Milan.", "deadly calm")),
     S("only one person: {HATTORI} stepping forward holding out two white towels, deadpan, {BALLROOM}",
       L("hattori", "Towels, ladies. As predicted.", "deadpan")),
