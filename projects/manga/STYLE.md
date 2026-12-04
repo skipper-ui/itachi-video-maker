@@ -45,6 +45,12 @@ A comic page, not a single picture with a headline:
 - Put the people who are talking in the same picture; use "only one person" for close-ups.
 - Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for
   women).
+- **How panels hand off (the reference's craft; copy the craft, never its plot):** wide, then two-shot, then
+  close-up; look, then see (the next panel shows what she looks at); line, then reaction (the listener's face, often
+  silent); hold a picture while the talk flows and change it when the emotion changes; fixed sides (each rival always
+  on the same side of the frame); end each scene on a question the next scene's first panel answers; objects
+  introduced early (a jar, a lipstick) come back to pay off. Storyboard every scene panel by panel like this before
+  drawing (projects/manga/hisho/SCRIPT.md is the model).
 
 ## Writing the story (from TONARI on)
 - Tell the story in what the characters say to each other, not in commentary. No inner monologue that explains

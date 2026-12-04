@@ -1,253 +1,175 @@
-# HISHO ("assistant"), episode 1: draft script for review
+# HISHO, episode 1: story outline and panel-by-panel opening (version 2, for review)
 
-**Title:** The Two Most Dangerous Women in the Company Both Want Me as Their Assistant | Manga Dub
-**Comment keyword:** HISHO. About 14 minutes. PITCHES.md #20, rebuilt on the craft in REFERENCE.md.
+**Title:** The Two Most Dangerous Women in the Company Both Want Me... and Someone Wants Me to Ruin Them | Manga Dub
+**Keyword:** HISHO. About 14 minutes. Our own story (PITCHES.md #20); only the *craft* comes from the reference.
 
-**Theme: being seen.** Itsuki is the quiet planner whose ideas his boss presents as his own. He believes nobody
-notices him and that this is fine. The story proves that the right people noticed all along. The villain wants the
-same thing, to be seen, and takes the wrong road to it.
+## The story in one breath
+Itsuki Morikawa (27) is a makeup artist hired by Rouge Lune Cosmetics for one job: the spring campaign. Two
+directors fight for it, because the winner becomes Vice President: ice-cold Mizuki Shirasagi (white suit, sleek low
+ponytail) and fiery Akane Kagura (red blazer, big dark-red curls). Both want Itsuki for themselves. On his first day
+the CEO's nephew Kensuke offers him a million yen to slip a cream that burns the skin into Akane's kit before her
+press event. Itsuki throws it in the bin and walks away, and Kensuke smiles: "Your contract is three months. Think
+about who renews it."
 
-**How to read this.** Each scene is one place and one time. The capital letters (A, B, C) are the scene's few
-drawn compositions; a composition stays on screen for several lines, and only the faces change. ◯ marks a reaction
-circle in a corner (blue ring for men, pink for women). NARRATION is Itsuki's own voice in the box at the top
-(about 15% of the video). Everything else is dialogue.
+Itsuki does Mizuki's face at 8 a.m. and Akane's at 1 p.m. He mixes a lipstick for each, "Snow Plum" and "Ember". He
+becomes the only person who sees both of them without their armour: Mizuki's mother told her she was only worth her
+face; Akane is loud because nobody ever listened. Jealousy grows small and real (who got her lipstick first, who
+he lunches with), until both campaigns are leaked to a rival the night before launch. Each finds the other's mark
+on the leak, a smear of Snow Plum on Akane's stolen files, an Ember print on Mizuki's, and war breaks out.
 
-## Cast
-- **Itsuki Morikawa** (28, the lead): five years in the planning department of Hanamaru Snacks. He tastes every
-  sample before he writes a word and keeps his ideas on yellow sticky notes. When he's nervous he folds the sticky
-  notes into tiny paper cranes. Quiet, kind, stubborn about the truth. Loyal.
-- **Director Mizuki Shirasagi** (31): head of Product. Cold, precise, white fitted suit, stilettos, a sleek low
-  ponytail. Says little, notices everything. Has kept every paper crane he ever left behind after a meeting.
-- **Director Akane Kagura** (30): head of Marketing. Loud, quick, warm underneath; red blazer, big dark-red curls,
-  gold hoop earrings. Remembers everyone's name. Hates losing.
-- **Kensuke Ogata** (34): Itsuki's section chief and the CEO's nephew. Slick hair, expensive watch. Presents
-  Itsuki's ideas as his own. Not evil: insecure, crushed by his uncle's expectations, and running out of time.
-- **President Tatsuo Ogata** (66): the CEO. Gruff, fair, tired of carrying his nephew.
-- **Nene** (22): the intern Itsuki protects in scene 2. Round glasses, nervous, brave when it counts.
-- **Yamato** (26): planning junior, big appetite, says what everyone thinks.
-- **Ms. Kamiya** (50s): HR manager, deadpan, has seen everything.
-- **Hana**: the channel host (outro).
+Itsuki is the only one who knows those two shades exist in exactly one place: his kit. And only one other person
+ever opened his kit: Kensuke, on the first day. At the launch he does both women's makeup side by side for the first
+time, and in front of the press puts the burn cream on the table, still in its pharmacy bag with Kensuke's name on
+the receipt. Kensuke wanted the Vice President chair for himself. The two women launch a joint campaign, "Two
+Faces", and both ask Itsuki to dinner. Episode 2 door: the CEO's daughter arrives from Paris and wants a makeup
+artist too.
+
+- **Theme: the face you show and the one you hide.** Both women hide behind their makeup; Itsuki is the only one who
+  sees what's underneath, and the villain hides behind a smile until a lipstick smear gives him away.
+- **Spice (YouTube-safe):** close-up makeup scenes (his hand under her chin, her eyes closed), "That's HIS color,
+  isn't it?", two lunches, palms on the glass wall, both pulling him by the sleeve at the launch.
+- **Lead:** loyal, acts (refuses the bribe, keeps the evidence, solves the leak, sets the trap), no kisses.
 
 ---
 
-## 1. Cold open: HR, Monday 9 a.m. (0:00)
-A: Itsuki sitting across the desk from Ms. Kamiya, a cardboard box on his lap (a cactus, sticky notes, a mug).
-B: the door flung open, Mizuki in the doorway. C: Akane in the doorway behind her.
+## How the panels hand off (the craft we copy)
+1. **Wide, then two-shot, then close-up.** Every scene opens on a wide picture showing who is where. Then a two-shot
+   of the people talking, held for several lines. Close-ups only for the line that matters.
+2. **Look, then see.** When someone looks at something, the next panel shows what they see.
+3. **Line, then reaction.** After a strong line, the next panel is the listener's face (a close-up or a reaction
+   circle), often silent.
+4. **Hold.** A picture stays while the conversation flows; it changes when the emotion changes.
+5. **Fixed sides.** Mizuki is always on the left, Akane always on the right, Itsuki in the middle. The viewer always
+   knows who is who.
+6. **Questions carry across cuts.** A scene ends on a question or a small hook, and the next scene's first line or
+   picture answers it.
+7. **Objects travel.** The burn cream, the two lipsticks and Itsuki's kit appear early and pay off at the end.
 
-- [A] ITSUKI: I know the archive room isn't a real job. You must have wanted someone more talented for the transfer
-  list.
-- [A, ◯ Kamiya, deadpan] KAMIYA: About that.
-- [B] MIZUKI: He's not going to the archive room. I asked for him. By name.
-- [A, ◯ Itsuki, frozen] ITSUKI: ...Me?
-- [C] AKANE: Funny. So did I.
-- [A, ◯ Mizuki and ◯ Akane, glaring at each other] NARRATION: Two directors. One assistant. And a week ago, I was the
-  guy nobody remembered.
+Below, each numbered line is one panel. "Holds for" means the same picture stays while those lines play. ◯ is a
+reaction circle in a corner. NARRATION is Itsuki's voice in the box.
 
-## 2. One week earlier: the planning department (0:30)
-A: Itsuki at his cluttered desk, sticky notes everywhere, tasting a chip with his eyes closed. B: a meeting room, Ogata
-at the screen, the team at the table. C: Ogata and Itsuki alone by the window.
+## Scene 1. Cold open: his makeup room, 7:55 a.m. (0:00 to 0:35)
+1. **Wide:** a small bright makeup room, mirror lights, Mizuki in the chair in her white suit, eyes closed, Itsuki
+   behind her with a brush. *Shows where we are and how close they are.*
+   - MIZUKI: If you do her face tomorrow, you're fired.
+2. **Close-up, Itsuki's face in the mirror,** brush stopped in the air. *Reaction to the threat.*
+   - ITSUKI: Director Kagura said the exact same thing to me an hour ago.
+3. **Close-up, Mizuki's eyes opening,** cold. *The listener's reaction, silent beat.*
+   - MIZUKI: ...
+4. **Wide again, the door open, Akane leaning in the doorway on the right,** arms crossed. *Answers the line in 2:
+   "Kagura" walks in.* ◯ Itsuki, sweat drop.
+   - AKANE: Because I meant it.
+5. **Close-up, Itsuki in the middle of the mirror, both women reflected on either side of him.** *Holds the
+   triangle in one picture.*
+   - NARRATION: Two directors. One makeup artist. And one week ago, somebody offered me a million yen to ruin one of
+     them.
 
-- [A] NARRATION: My name is Itsuki Morikawa. Five years in planning at Hanamaru Snacks. I taste everything before I
-  write a word.
-- [A] ITSUKI: Too much salt in the first bite... the yuzu comes too late. Three percent, not five.
-- [A, ◯ Nene, impressed] NENE: You can taste the difference between three and five percent?
-- [A] ITSUKI: Customers can. That's what matters.
-- [B] OGATA: Yuzu Salt Chips. Three percent yuzu, so the citrus hits first. My idea. You're welcome, everyone.
-- [B, ◯ Yamato, eyes narrowed] YAMATO: (whisper) That's literally Itsuki's sticky note.
-- [B, ◯ Itsuki, calm smile] ITSUKI: (whisper) It's fine. As long as it sells.
-- [C] OGATA: Morikawa. Email me every draft you write from now on. Every version. For my... review.
-- [C] ITSUKI: Every version? ...Okay.
-- [C] OGATA: And one more thing. The customer survey for Director Shirasagi's rice crackers. Lower the scores. Make
-  her product look like it's dying. The board gives the spring budget to whoever looks strongest.
-- [C, ◯ Itsuki, shocked] ITSUKI: Those numbers are what customers told us. I won't change them.
-- [C] OGATA: Then someone else will. Nene! You'll do it.
-- [A, ◯ Nene, trembling] NENE: I... if it keeps Itsuki out of trouble, I'll...
-- [A] ITSUKI: No. Nene, go home. You never heard this. Mr. Ogata, if you want the numbers changed, you'll have to
-  do it with your own name on it.
-- [C] OGATA: Fine. Then you can count boxes in the archive room. Starting Monday.
-- [A, ◯ Yamato and ◯ Nene, upset] YAMATO: The archive room? For telling the truth?
-- [A] ITSUKI: Somebody has to keep the numbers honest. Don't worry about me.
-- [A] NARRATION: That night I folded every sticky note on my desk into a paper crane. I always do that when I'm
-  nervous.
+*Hook: the question "who offered him a million yen?" carries into scene 2.*
 
-## 3. HR again (2:30)
-Same A, B, C as scene 1. Mizuki and Akane now both inside, one on each side of the desk.
+## Scene 2. One week earlier: the CEO's office (0:35 to 1:25)
+6. **Wide:** a tall office, the CEO behind his desk, Mizuki standing on the left, Akane on the right, Itsuki by the
+   door with his makeup case. *The fixed sides are set here.*
+   - NARRATION: My name is Itsuki Morikawa. I do faces. Rouge Lune Cosmetics hired me for one campaign.
+   - PRESIDENT: Spring launch. Two campaigns, one winner. Whoever wins becomes Vice President.
+   *(holds for both lines)*
+7. **Two-shot, Mizuki and Akane turning to face each other.** *Line, then reaction: the prize makes them rivals.*
+   - MIZUKI: Then it's mine.
+   - AKANE: Cute. In your dreams.
+   *(holds for both lines)*
+8. **Close-up, Kensuke by the window, smiling,** a glass in his hand. *First sight of the villain: just a smile,
+   no line yet. The viewer notices him before the characters do.*
+   - KENSUKE: Good luck, ladies. May the best face win.
+9. **Same as 6, both women walking out on their own sides.** ◯ Itsuki, glancing at Kensuke. *Itsuki noticed the
+   smile too: the next scene follows that glance.*
+   - ITSUKI: (under his breath) ...Why is he smiling like that?
 
-- [A] MIZUKI: The survey you signed last spring. You wrote down what customers actually said. "Too hard for my
-  grandmother's teeth." Nobody else writes that down.
-- [A] AKANE: And every slogan that sold in the last three years was in your handwriting on the draft. Ogata can't
-  spell "crispy".
-- [A, ◯ Itsuki, blushing] ITSUKI: You... read the drafts?
-- [A, ◯ Kamiya, sighing] KAMIYA: Mornings with Product. Afternoons with Marketing. Try not to kill each other.
-- [B] MIZUKI: Eight a.m. Don't be late.
-- [C] AKANE: One p.m. Don't be tired.
-- [A] NARRATION: I went from nobody's assistant to two people's.
+## Scene 3. The corridor (1:25 to 2:30)
+10. **Wide:** the empty corridor, Kensuke catching up with Itsuki, an arm around his shoulder. *Answers the question
+    in 9.*
+    - KENSUKE: Morikawa! A word.
+11. **Two-shot, Kensuke opening Itsuki's makeup case on a side table, looking through it,** Itsuki watching. *Setup:
+    Kensuke touches the kit. The viewer sees it and forgets it.*
+    - KENSUKE: Nice kit. Very... thorough.
+    - KENSUKE: Akane has a press event on Friday. You'll do her makeup.
+    *(holds for both lines)*
+12. **Insert, close-up of Kensuke's hand putting a small white jar and a thick envelope into the case.** *Look, then
+    see: the next panel shows what he put there.*
+    - KENSUKE: Use this cream on her. It's just a little... irritating. And this is a million yen.
+13. **Close-up, Itsuki's face, shocked.** *Line, then reaction.*
+    - ITSUKI: That would burn her skin. In front of the cameras.
+14. **Two-shot again, Itsuki pushing the envelope back to Kensuke, holding up the jar.** *His moral choice, in
+    minute two.*
+    - ITSUKI: Take your money. I'm keeping this.
+    - KENSUKE: Keeping it?
+    - ITSUKI: So it doesn't end up in someone else's kit.
+    *(holds for three lines)*
+15. **Close-up, Kensuke's smile going cold.**
+    - KENSUKE: Your contract is three months, Morikawa. Think about who renews it.
+16. **Insert, Itsuki's hand dropping the jar, still in its pharmacy bag, into the bottom drawer of his kit.** *The
+    object is put away. It comes back in the climax.*
+    - NARRATION: I keep everything. It's a makeup artist's habit.
 
-## 4. Morning: Mizuki's office (3:20)
-A: Mizuki's white office, glass desk, Itsuki in front of it. B: close-up of Mizuki. C: the product team table with
-rice crackers.
+*Hook: the threat carries into scene 4: "Will he lose the job?"*
 
-- [A] MIZUKI: Coffee.
-- [A, ◯ Itsuki, surprised] ITSUKI: Black, one sugar... How did you know how I take it?
-- [B] MIZUKI: ...Lucky guess.
-- [C] MIZUKI: Our rice crackers lose to the competition every month. Tell me why.
-- [C] ITSUKI: (tasting) They're good. But the people who buy rice crackers are grandparents, and these are hard as a
-  roof tile. Bake them twice as thin. Same rice, softer bite.
-- [C, ◯ Mizuki, eyes wide] MIZUKI: ...Do it. By Friday.
-- [B] MIZUKI: Morikawa. You hid in Ogata's shadow for five years. Why?
-- [A] ITSUKI: I thought it didn't matter who got the credit, as long as the snacks sold.
-- [B] MIZUKI: It matters to me.
+## Scene 4. 8 a.m., the makeup room: Mizuki (2:30 to 3:40)
+17. **Wide:** the same makeup room as scene 1 (the viewer recognises it), Mizuki arriving exactly on time, Itsuki
+    setting out brushes.
+    - MIZUKI: You're two minutes early. Good.
+18. **Close-up, Itsuki's hand tilting her chin up, her eyes closed.** *The spice is in the closeness, not in skin.*
+    - ITSUKI: Your skin's fine. But you're grinding your teeth. You don't sleep, do you?
+19. **Close-up, Mizuki's eyes opening, surprised.** *Line, then reaction.*
+    - MIZUKI: ...No one has ever noticed that.
+20. **Two-shot in the mirror, Itsuki holding a new lipstick between them.** *An object is introduced: the first
+    lipstick.*
+    - ITSUKI: I mixed this for you last night. I call it Snow Plum. Cold outside, warm underneath.
+    - MIZUKI: (quietly) ...Warm underneath.
+    *(holds for both lines)*
+21. **Close-up, Mizuki looking at herself in the mirror, a very small smile.** ◯ Itsuki, smiling.
+    - MIZUKI: Same time tomorrow. Don't you dare be late.
 
-## 5. Afternoon: the marketing floor (4:40)
-A: a noisy open floor, posters, Akane pulling Itsuki along by his sleeve. B: Akane and Itsuki at a whiteboard covered
-in slogans. C: Akane's close-up.
+*Handoff: the mirror close-up of Mizuki cuts to the mirror close-up of Akane in scene 5 (same framing, other woman,
+other color): the viewer feels the comparison.*
 
-- [A] AKANE: Energy drink. Drink it. Mizuki gave you coffee? Then you drink both.
-- [A, ◯ Itsuki, sweat drop] ITSUKI: That's a lot of caffeine.
-- [B] AKANE: Our spring ads are loud, pretty and forgettable. Nobody remembers the product name. Fix it.
-- [B] ITSUKI: Then stop saying what we think. Say what customers say. A boy in the survey wrote, "It sounds like
-  stepping on snow."
-- [C] AKANE: "Crunch like fresh snow." ...Oh, that's GOOD. Where have you been for three years?
-- [B] ITSUKI: In Ogata's shadow.
-- [C] AKANE: Then step out of it. And stand next to me.
+## Scene 5. 1 p.m., the same room: Akane (3:40 to 4:50)
+22. **Close-up in the mirror, Akane in the same chair, eyes sharp, already looking at the lipstick tray.**
+    - AKANE: Plum. That's new. Who's it for?
+23. **Two-shot, Itsuki frozen with a brush, Akane leaning toward the tray.** ◯ Mizuki (smiling in her office,
+    another place: the viewer knows who it's for).
+    - ITSUKI: A... client.
+    - AKANE: A client in a white suit, I bet.
+    *(holds for both lines)*
+24. **Insert, Itsuki's hand opening a second lipstick, deep orange-red.** *Look, then see.*
+    - ITSUKI: And this one's for you. Ember. It burns, but it keeps you warm.
+25. **Close-up, Akane's face softening, for once quiet.** *Line, then reaction, held silent.*
+    - AKANE: ...
+    - AKANE: Nobody's ever made me anything.
 
-## 6. Meanwhile, over at planning (5:50)
-A: the planning meeting room, Ogata at the screen with an empty slide, the team at the table. B: the president's
-office, the president at his desk, Ogata standing.
+*Handoff to the rest of the story: two lipsticks, one kit, one smiling man. Everything that follows uses these.*
 
-- [A] NARRATION: Meanwhile, back in planning...
-- [A] OGATA: The new idea is... it's... crunchy. And it tastes good.
-- [A, ◯ Yamato, flat] YAMATO: Itsuki tasted every sample before he wrote a word.
-- [A, ◯ Nene, quiet] NENE: Itsuki always explained why. He never just said "do it".
-- [A] OGATA: Itsuki, Itsuki! He's GONE. Find me an idea by Friday!
-- [B] PRESIDENT: Kensuke. The board votes on the new managing director in a month. Bring me a hit, or I can't
-  protect you anymore.
-- [B] OGATA: I'll bring you a hit, Uncle. You'll see.
+---
 
-## 7. The elevator (6:40)
-A: Itsuki in the middle of a crowded elevator, Mizuki on his left, Akane on his right.
-
-- [A] MIZUKI: Your tie is crooked. (straightening it)
-- [A, ◯ Akane, twitching] AKANE: His tie was fine.
-- [A] MIZUKI: It was two degrees off.
-- [A] AKANE: Then I'll fix the other two degrees.
-- [A, ◯ Itsuki, sweating] NARRATION: Thirty floors. It was the longest ride of my life.
-
-## 8. Lunch at his desk (7:10)
-A: Itsuki at his desk, two bento boxes landing on it at the same time from both sides. B: Itsuki alone with two open
-bentos, comic.
-
-- [A] MIZUKI: Lunch.
-- [A] AKANE: Lunch.
-- [A] MIZUKI: I made mine.
-- [A] AKANE: ...So did I. Mostly. The egg is from the convenience store.
-- [B] ITSUKI: I'll eat both. Thank you. Really.
-
-## 9. Night: the vending machine (7:40)
-A: a dim corridor, Akane leaning on a glowing vending machine, Itsuki beside her. B: close-up of Akane, looking down.
-
-- [A] AKANE: Hey. Do you like working for her better?
-- [A, ◯ Itsuki, surprised] ITSUKI: What? No. I like working.
-- [B] AKANE: Everyone always picks the cool, quiet one. I'm used to it. I'm just... loud.
-- [A] ITSUKI: You remembered my name on the first day. Nobody in five years did that. That's not loud. That's kind.
-- [B, blushing] AKANE: ...Shut up. Drink your energy drink.
-
-## 10. Late: Mizuki's office (8:20)
-A: Mizuki alone at her desk at night, opening a drawer. B: close-up of the drawer: dozens of tiny yellow paper
-cranes.
-
-- [A] NARRATION: That same night, after everyone had gone home...
-- [B] MIZUKI: (to herself) Three years... and he still doesn't remember.
-
-## 11. The leak (8:40)
-A: Ogata at Itsuki's old desk at night, scrolling the emailed drafts on his phone. B: Ogata on the marketing floor,
-holding up a stapler, a shared computer behind him. C: Mizuki's office in the morning, a rival's snack bag on her
-desk.
-
-- [A] OGATA: Every version, Morikawa. Thank you.
-- [B, ◯ Akane's team member, confused] OGATA: Just borrowing a stapler!
-- [C] NARRATION: A week later, our rival, Daifuku Seika, launched a thin, soft rice cracker. With three percent yuzu.
-- [C] MIZUKI: This is my recipe. IT says the file was sent from the marketing floor. From Akane's team computer.
-
-## 12. The glass wall (9:30)
-A: Mizuki and Akane on either side of a glass meeting-room wall, both palms slammed on it at the same moment, Itsuki
-behind them. B: Itsuki between them, both turning to him.
-
-- [A] MIZUKI: You leaked my recipe to win the spring slot.
-- [A] AKANE: Are you SERIOUS? I would never steal. I'd beat you fair and loud!
-- [B] MIZUKI: Morikawa. Whose side are you on?
-- [B] AKANE: Yeah. Whose?
-- [B, ◯ both, waiting] ITSUKI: The customers'. And the truth's. Give me two days.
-- [A] MIZUKI and AKANE: Don't come to my floor until you've chosen.
-
-## 13. The archive room, night (10:30)
-A: a dusty basement archive, Itsuki at a table with printouts, the rival's snack bag and a flashlight. B: the door
-opening, Nene and Yamato with convenience-store bags. C: close-up of a page footer.
-
-- [A] NARRATION: So I went to the archive room after all. On my own.
-- [A] ITSUKI: The rival's cracker has three percent yuzu. Mizuki's final recipe has two and a half. I changed it
-  myself, last Friday.
-- [C] ITSUKI: Which means they copied an old version. Version seven. And I always hide a little crane in the footer
-  of my drafts... There. Version seven went to exactly one person.
-- [B] YAMATO: We heard. What do you need?
-- [B] NENE: I checked the visitor log for the marketing floor that night. One name. "Borrowed a stapler."
-- [A, ◯ Itsuki, moved] ITSUKI: You two... thank you.
-- [B] NENE: You protected me first.
-
-## 14. The rooftop (11:30)
-A: the company rooftop at night, Mizuki and Akane standing far apart, Itsuki between them with the printouts. B: the
-two women side by side, reading.
-
-- [A] ITSUKI: Version seven, with my mark. The only person I emailed it to was Mr. Ogata. And the only visitor to
-  your floor that night was Mr. Ogata.
-- [B] MIZUKI: So Ogata...
-- [B] AKANE: ...played us both.
-- [B] AKANE: I still don't like your white suits.
-- [B] MIZUKI: I still don't like your volume. Now. The board meets on Friday.
-
-## 15. The board meeting (12:10)
-A: a long boardroom, Ogata at the screen, the president at the head, Mizuki, Akane and Itsuki along the side. B:
-close-up of Ogata. C: the president's close-up.
-
-- [A] OGATA: My new concept: Plum and Sea Salt. Sweet first, then the sea.
-- [A, ◯ Itsuki, calm] ITSUKI: Mr. Ogata, a quick question. When you tasted it, did the plum fight the salt, or
-  follow it?
-- [B, ◯ President, watching] OGATA: It... followed? Fought? It's a great idea!
-- [A] ITSUKI: You've never tasted it. It's my sticky note from two years ago. It's still on the archive wall.
-- [A] MIZUKI: And this is the recipe Daifuku Seika used. Version seven, with Mr. Morikawa's mark. He sent it to one
-  person.
-- [A] AKANE: And this is the visitor log for my floor that night. One name.
-- [C] PRESIDENT: Kensuke. Is this true?
-- [B] OGATA: ...I just wanted you to look at me the way you look at people like him, Uncle.
-- [A] ITSUKI: Then you should have done your own work. People notice.
-- [C] PRESIDENT: Kensuke, from Monday you work in the archive room. Count the boxes. Taste the samples. Start over.
-
-## 16. Epilogue (13:10)
-A: the planning department, Itsuki at a bigger desk, the team around him. B: a supermarket shelf with the new thin
-rice crackers and a "Crunch like fresh snow" poster.
-
-- [B] NARRATION: Daifuku Seika pulled their cracker. Ours launched in spring and sold out in two weeks.
-- [A] NARRATION: I became head of planning. Nene became a real employee. And I hear Ogata has started tasting the
-  old samples in the archive room.
-
-## 17. Ending: the office at night (13:30)
-A: Itsuki at his desk at night, folding a crane. B: Mizuki beside him, holding open her drawer of cranes. C: Akane at
-the door with two energy drinks.
-
-- [A] ITSUKI: (folding) ...
-- [B] MIZUKI: Three years ago you left a crane on my desk after a meeting. You fixed my numbers and never said a
-  word. I've kept every one since.
-- [A, ◯ Itsuki, stunned] ITSUKI: You... saw me? All this time?
-- [B] MIZUKI: I've been seeing you for three years, Itsuki. Dinner. Tonight.
-- [C] AKANE: Nope! He's having dinner with ME. I booked the place with the snow-crunch tempura.
-- [B, ◯ Akane, ◯ Mizuki] NARRATION: For five years, nobody saw me. Now I think I might be seen a little too much.
-
-## 18. Episode 2 door (13:50)
-A: the president in the office doorway, a photo in his hand.
-
-- [A] PRESIDENT: Morikawa. My daughter is back from New York. From Monday, she's your new boss.
-- [A, ◯ Mizuki and ◯ Akane, horrified] MIZUKI and AKANE: HIS WHAT?
-
-## 19. Host outro (14:00)
-- HANA: Two directors and now the president's daughter?! Who should Itsuki have dinner with? For episode two,
-  comment HISHO!
+## The rest, scene by scene (to be storyboarded the same way after your OK)
+6. **The elevator (4:50):** Mizuki on the left, Akane on the right, Itsuki between; Mizuki notices Ember on Akane:
+   "That's HIS color, isn't it?" Akane: "Jealous?" The longest thirty floors.
+7. **Meanwhile, Kensuke's office (5:30):** Kensuke, smiling, with a copy of Itsuki's kit inventory; on the phone to a
+   rival company: "Two campaigns, the night before launch. Have your cheque ready."
+8. **Two lunches (5:50):** two bentos land on Itsuki's table from left and right.
+9. **The rooftop at night: Mizuki without makeup (6:20):** her mother said her face was all she was worth; Itsuki:
+   "You're more than a face. I'd know. I do faces."
+10. **The vending machine: Akane (7:10):** she's loud because nobody listened; "You did."
+11. **The leak (7:50):** the night before launch, both campaigns appear on a rival's website. Mizuki finds Akane's
+    stolen files with a smear of Snow Plum; Akane finds Mizuki's with an Ember print.
+12. **The glass wall (8:40):** palms slammed on the glass at the same moment. "Whose side are you on?" Itsuki:
+    "Give me one night."
+13. **His kit at midnight (9:30):** Itsuki lays out the two lipsticks: there is only one of each, and both testers
+    are gone. Look, then see: the empty slots. He remembers panel 11: Kensuke going through the kit. And the bottom
+    drawer: the jar is still there, in the pharmacy bag with the receipt.
+14. **Both women, one room (10:30):** Itsuki shows them the empty slots; Mizuki: "Snow Plum on her files..." Akane:
+    "...Ember on mine. He used your colors to make us hate each other." They agree on a plan.
+15. **The launch (11:10):** for the first time Itsuki does both faces side by side, left and right; on stage Kensuke
+    announces "a scandal"; Itsuki puts the jar and the receipt on the table; the women play the call log. Kensuke:
+    "I only wanted the chair my uncle never offered me." The president: "Then you should have earned it."
+16. **Epilogue (12:40):** narration: the joint campaign "Two Faces" sells out; Kensuke leaves the company.
+17. **Ending (13:10):** both women at his door with dinner invitations; episode 2 door: the president's daughter
+    from Paris: "I hear you're the best. I want you. Exclusively."
+18. **Host outro (13:50).**
