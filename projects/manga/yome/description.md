@@ -21,7 +21,28 @@ Want Episode 2? Comment "YOME"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-CHAPTERS_HERE
+0:00 Not good enough for my son
+0:23 Three months earlier
+1:45 Meeting the Ice Queen
+2:27 Eat mine first
+3:26 Seven a.m.
+4:00 One of everything
+4:38 The cousin
+5:05 The photo
+5:30 Prettier than me?
+5:59 The building
+6:19 The engagement party
+7:37 The hat war
+8:19 The dress fitting
+9:16 What Hattori knows
+10:12 What Tamaki knows
+10:42 Shuji.
+11:33 The plan
+12:01 The gala
+13:34 Welcome to the family
+14:00 The wedding dinner
+14:25 The bride's mother
+14:50 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
