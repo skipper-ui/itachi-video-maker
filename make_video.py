@@ -603,10 +603,68 @@ def anim_clip(scene_idx, video, seconds, width, height, out_dir, force):
     return path
 
 
-def ken_burns_clip(scene_idx, image, seconds, width, height, out_dir, force, fx=None):
+REACT_RING = {"male": (30, 107, 255), "female": (255, 79, 160)}
+
+
+def react_circles(scene, out_dir, width, height, genders):
+    """Reaction circles for a panel (the listener's face in a ringed circle at the side, as in manga dubs).
+
+    A scene lists them as "react": [{"who": "itsuki", "face": "sweat", "side": "r"}, ...]; the face picture is
+    out_dir/faces/<who>_<face>.png (tools/draw_faces.py draws them). The ring is blue for male speakers and pink for
+    female ones (`genders`: who -> "male"/"female"). Circles stack down the right and left edges, alternating sides
+    unless "side" is given. Returns [(circle_png, x, y)], top-left corners in video pixels; missing faces are skipped."""
+    out = []
+    r = round(height * 0.105)
+    ring = max(6, round(height * 0.009))
+    used = {"l": 0, "r": 0}
+    for n, item in enumerate(scene.get("react") or []):
+        face = out_dir / "faces" / f"{item['who']}_{item.get('face', 'neutral')}.png"
+        if not face.exists():
+            print(f"  (no face {face.name} for a reaction circle; skipped)")
+            continue
+        side = item.get("side") or ("r" if n % 2 == 0 else "l")
+        slot = used[side]
+        used[side] += 1
+        png = out_dir / "faces" / "circles" / f"{face.stem}_{r}.png"
+        if not png.exists() or png.stat().st_mtime < face.stat().st_mtime:
+            from PIL import Image, ImageDraw, ImageOps
+            png.parent.mkdir(parents=True, exist_ok=True)
+            d = 2 * r
+            img = ImageOps.fit(Image.open(face).convert("RGB"), (d, d), Image.LANCZOS, centering=(0.5, 0.35))
+            mask = Image.new("L", (d * 4, d * 4), 0)
+            ImageDraw.Draw(mask).ellipse((0, 0, d * 4 - 1, d * 4 - 1), fill=255)
+            mask = mask.resize((d, d), Image.LANCZOS)
+            full = d + 2 * ring
+            out_img = Image.new("RGBA", (full * 4, full * 4), (0, 0, 0, 0))
+            dr = ImageDraw.Draw(out_img)
+            dr.ellipse((0, 0, full * 4 - 1, full * 4 - 1), fill=(20, 20, 20, 255))
+            dr.ellipse((8, 8, full * 4 - 9, full * 4 - 9), fill=REACT_RING.get(genders.get(item["who"]), (255, 255, 255)) + (255,))
+            out_img = out_img.resize((full, full), Image.LANCZOS)
+            out_img.paste(img, (ring, ring), mask)
+            out_img.save(png)
+        full = 2 * r + 2 * ring
+        x = width - full - round(width * 0.018) if side == "r" else round(width * 0.018)
+        y = round(height * 0.17) + slot * (full + round(height * 0.025))
+        out.append((png, x, y))
+    return out
+
+
+def react_preview(image, circles, width, height, out_path):
+    """The panel as the viewer sees it (scaled to the frame, circles on top), for placing speech bubbles."""
+    from PIL import Image, ImageOps
+    base = ImageOps.fit(Image.open(image).convert("RGB"), (width, height), Image.LANCZOS).convert("RGBA")
+    for png, x, y in circles:
+        c = Image.open(png).convert("RGBA")
+        base.alpha_composite(c, (x, y))
+    base.convert("RGB").save(out_path)
+    return out_path
+
+
+def ken_burns_clip(scene_idx, image, seconds, width, height, out_dir, force, fx=None, circles=()):
     fx = FX_DEFAULT if fx is None else fx
     path = out_dir / f"scene{scene_idx:02d}.mp4"
-    key = fingerprint(hashlib.sha256(image.read_bytes()).hexdigest(), seconds, width, height, FPS, fx, "fx-v1")
+    key = fingerprint(hashlib.sha256(image.read_bytes()).hexdigest(), seconds, width, height, FPS, fx, "fx-v1",
+                      [(hashlib.sha256(p.read_bytes()).hexdigest(), x, y) for p, x, y in circles])
     if not force and is_fresh(path, key):
         return path
     frames = round(seconds * FPS)
@@ -666,8 +724,21 @@ def ken_burns_clip(scene_idx, image, seconds, width, height, out_dir, force, fx=
         post.append(f"crop=w=iw-{m * 2}:h=ih-{m * 2}:x='{m}+{amp}*sin(t*37)':y='{m}+{amp}*sin(t*29+1)',"
                     f"scale={width}:{height}")
     post.append("vignette=angle=PI/6")
-    graph.append(f"{prev}{','.join(post)}[out]")
-    run(["ffmpeg", "-y", "-i", str(image), "-filter_complex", ";".join(graph), "-map", "[out]",
+    inputs = ["-i", str(image)]
+    if circles:
+        graph.append(f"{prev}{','.join(post)}[pre]")
+        prev = "[pre]"
+        for k, (png, x, y) in enumerate(circles):
+            # each circle pops in a moment after the panel appears, one after another
+            inputs += ["-loop", "1", "-t", f"{seconds:.3f}", "-i", str(png)]
+            t0 = 0.35 + 0.25 * k
+            graph.append(f"[{k + 1}:v]format=rgba,fade=in:st={t0:.2f}:d=0.25:alpha=1[c{k}]")
+            graph.append(f"{prev}[c{k}]overlay={x}:{y}:format=auto[o{k}]")
+            prev = f"[o{k}]"
+        graph.append(f"{prev}format=yuv420p[out]")
+    else:
+        graph.append(f"{prev}{','.join(post)}[out]")
+    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(graph), "-map", "[out]",
          "-frames:v", str(frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "18",
          "-pix_fmt", "yuv420p", str(path)])
     mark(path, key)
@@ -1248,6 +1319,13 @@ def main():
 
     print("Rendering clips...")
     lengths = [durations[i] + (XFADE if i < len(scenes) - 1 else 0) for i in range(len(scenes))]
+    bub = (spec.get("caption") or {}).get("bubbles") or {}
+    genders = {**{w: "male" for w in bub.get("male", [])}, **{w: "female" for w in bub.get("female", [])}}
+    circles = [[] if motion else react_circles(s, out_dir, width, height, genders) for s in scenes]
+    # speech bubbles are placed on the panel as seen, so they keep clear of the reaction circles
+    bubble_images = [react_preview(out_dir / f"scene{i:02d}.png", circles[i], width, height,
+                                   out_dir / f"scene{i:02d}.react.png") if circles[i] else out_dir / f"scene{i:02d}.png"
+                     for i in range(len(scenes))]
     if motion:
         page = args.script.parent / spec.get("motion_page", "motion.html")
         with ThreadPoolExecutor(max_workers=3) as pool:
@@ -1263,7 +1341,7 @@ def main():
             if shot and shot.exists():
                 return anim_clip(i, shot, lengths[i], width, height, out_dir, args.force)
             return ken_burns_clip(i, out_dir / f"scene{i:02d}.png", lengths[i], width, height, out_dir, args.force,
-                                  scenes[i].get("fx"))
+                                  scenes[i].get("fx"), circles[i])
         with ThreadPoolExecutor(max_workers=2) as pool:
             clips = list(pool.map(clip, range(len(scenes))))
 
@@ -1280,7 +1358,7 @@ def main():
         write_boxes(scenes, [json.loads((out_dir / f"scene{i:02d}.lines.json").read_text()) for i in range(len(scenes))],
                     starts, durations, width, height, captions, style=cap_style,
                     narrators=spec.get("caption_speakers", ["narrator"]),
-                    images=[out_dir / f"scene{i:02d}.png" for i in range(len(scenes))])
+                    images=bubble_images)
     else:
         write_captions(caption_words, starts, width, height, captions,
                        keywords=spec.get("keywords", []),

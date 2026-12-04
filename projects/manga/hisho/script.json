@@ -86,6 +86,2083 @@
  "scenes": [
   {
    "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) sitting in the makeup chair on the left with her eyes closed, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) standing behind her holding a makeup brush near her cheek, their reflections in the big mirror, wide shot, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "If you do her face tomorrow, you're fired.",
+     {
+      "tone": "cold, calm, eyes closed"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist)'s face reflected in a lit makeup mirror, his brush frozen in the air, nervous, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Director Kagura said the exact same thing to me an hour ago.",
+     {
+      "tone": "nervous, careful"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) in the makeup chair slowly opening her eyes, cold and sharp, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "...",
+     {
+      "tone": "silent, icy"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) leaning in the open doorway on the right with her arms crossed and a confident smirk, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) in the makeup chair on the left turning her head, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) standing between them holding a brush, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Because I meant it.",
+     {
+      "tone": "confident, teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "akane": "r"
+   },
+   "react": [
+    {
+     "who": "itsuki",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in the middle of a lit makeup mirror looking nervous, the reflections of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right on either side of him in the mirror, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two directors. One makeup artist. And one week ago, somebody offered me a million yen to ruin one of them.",
+     {
+      "tone": "calm, wry"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a tall CEO office: the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit) behind his big desk, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) standing on the left, Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) standing on the right, a young man with a black makeup case standing by the door seen from behind, in a tall modern CEO office at the top of a tower, a big desk, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Itsuki Morikawa. I do faces. Rouge Lune Cosmetics hired me for one campaign.",
+     {
+      "tone": "calm, warm"
+     }
+    ],
+    [
+     "president",
+     "Spring launch. Two campaigns, one winner. Whoever wins becomes Vice President.",
+     {
+      "tone": "gruff, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki",
+    "president"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right turning to face each other and glaring, sparks between their eyes, waist up, in a tall modern CEO office at the top of a tower, a big desk, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Then it's mine.",
+     {
+      "tone": "cool, certain"
+     }
+    ],
+    [
+     "akane",
+     "Cute. In your dreams.",
+     {
+      "tone": "sharp, grinning"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) leaning by the window holding a glass of water, a thin charming smile, in a tall modern CEO office at the top of a tower, a big desk, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Good luck, ladies. May the best face win.",
+     {
+      "tone": "smooth, amused"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) walking out on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) walking out on the right, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) by the door glancing uneasily toward the window, in a tall modern CEO office at the top of a tower, a big desk, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "...Why is he smiling like that?",
+     {
+      "tone": "under his breath, uneasy"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "react": [
+    {
+     "who": "kensuke",
+     "face": "smirk",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) catching up with Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in an empty corridor and throwing a friendly arm around his shoulders, wide shot, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Morikawa! A word.",
+     {
+      "tone": "friendly, too friendly"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) opening a black makeup case on a small side table and looking through the brushes and palettes, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) watching him uneasily, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Nice kit. Very... thorough.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "kensuke",
+     "Akane has a press event on Friday. You'll be doing her makeup.",
+     {
+      "tone": "casual"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a man's hand in a navy suit sleeve with a gold watch putting a small white cosmetic jar and a thick white envelope into an open black makeup case, no faces, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Use this cream on her. It's just a little... irritating. And this is a million yen.",
+     {
+      "tone": "low, smiling"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), shocked, eyes wide, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "That would burn her skin. In front of the cameras.",
+     {
+      "tone": "shocked, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) pushing a thick envelope back into the hands of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) while holding up a small white jar in a paper pharmacy bag in his other hand, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Take your money. I'm keeping this.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "kensuke",
+     "Keeping it?",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "itsuki",
+     "So it doesn't end up in someone else's kit.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) with his smile turning cold, narrow eyes, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Your contract is three months, Morikawa. Think about who renews it.",
+     {
+      "tone": "cold, quiet threat"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a hand dropping a small white jar inside a paper pharmacy bag with a receipt into the bottom drawer of an open black makeup case, no faces, warm light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I keep everything. It's a makeup artist's habit.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the makeup room in the morning, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) walking in, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) laying out brushes on the table, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "You're two minutes early. Good.",
+     {
+      "tone": "cool, approving"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist)'s hand gently tilting up the chin of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), her eyes closed, him studying her face carefully, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Your skin's fine. But you're grinding your teeth. You don't sleep, do you?",
+     {
+      "tone": "gentle, observant"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) in the makeup chair opening her eyes in surprise, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "...No one has ever noticed that.",
+     {
+      "tone": "quiet, surprised"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) in the makeup chair and Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) behind her reflected in the mirror, Itsuki holding up an open plum-colored lipstick between them, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "I mixed this for you last night. I call it Snow Plum. Cold outside, warm underneath.",
+     {
+      "tone": "gentle, proud"
+     }
+    ],
+    [
+     "mizuki",
+     "...Warm underneath.",
+     {
+      "tone": "softly, to herself"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) looking at her reflection in the lit mirror, plum lipstick, a very small smile, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Same time tomorrow. Don't you dare be late.",
+     {
+      "tone": "cool, a hint of warmth"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ],
+   "react": [
+    {
+     "who": "itsuki",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) in the makeup chair reflected in the lit mirror, her eyes sharp, looking down at a lipstick tray, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Plum. That's new. Who's it for?",
+     {
+      "tone": "suspicious, sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) in the makeup chair leaning toward the lipstick tray, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) frozen behind her holding a brush, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "A... client.",
+     {
+      "tone": "nervous"
+     }
+    ],
+    [
+     "akane",
+     "A client in a white suit, I bet.",
+     {
+      "tone": "dry, teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki"
+   ],
+   "react": [
+    {
+     "who": "mizuki",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a man's hand opening a lipstick of a deep orange-red color above a table of brushes, no faces, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "And this one's for you. Ember. It burns, but it keeps you warm.",
+     {
+      "tone": "gentle, smiling"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) softening, quiet for once, looking at an orange-red lipstick, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "...",
+     {
+      "tone": "silent, touched"
+     }
+    ],
+    [
+     "akane",
+     "Nobody's ever made me anything.",
+     {
+      "tone": "quiet, surprised"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot inside a crowded mirrored elevator: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left, Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) squeezed in the middle holding a black makeup case, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Thirty.",
+     {
+      "tone": "cool"
+     }
+    ],
+    [
+     "akane",
+     "Thirty-one.",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) glancing sideways with cold eyes, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "...",
+     {
+      "tone": "silent"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: extreme close-up of the lips of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) with orange-red lipstick, a gold hoop earring and red curls, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "That color's new.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right facing each other across Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in the middle of the elevator, both glaring, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Custom-made. Somebody mixed it just for me.",
+     {
+      "tone": "smug"
+     }
+    ],
+    [
+     "mizuki",
+     "...Somebody.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "akane",
+     "Jealous?",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "mizuki",
+     "Of a lipstick? Please.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   },
+   "react": [
+    {
+     "who": "itsuki",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) leaning in and staring with wide outraged eyes, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Wait. Plum. That's HIS color too, isn't it?",
+     {
+      "tone": "outraged, realizing"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in the middle sweating, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right both slowly turning their heads toward him, comic anime style, inside a mirrored office elevator, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Thirty floors. It was the longest ride of my life.",
+     {
+      "tone": "wry"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) sitting alone at a table with a sandwich, wide shot, in a bright staff cafeteria with a glass wall looking onto the corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Lunch is the only hour of the day that's mine.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "two bento boxes landing on a cafeteria table at the same moment, one from a hand in a white suit sleeve on the left and one from a hand in a red blazer sleeve on the right, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) startled behind the table, in a bright staff cafeteria with a glass wall looking onto the corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Lunch.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "akane",
+     "Lunch.",
+     {
+      "tone": "bright"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) sitting on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) sitting on the right at the cafeteria table, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) between them with two open bento boxes in front of him, in a bright staff cafeteria with a glass wall looking onto the corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "I made mine. Balanced. Six hundred calories.",
+     {
+      "tone": "precise"
+     }
+    ],
+    [
+     "akane",
+     "I made mine too! ...Mostly. The fried chicken's from the convenience store.",
+     {
+      "tone": "proud, then sheepish"
+     }
+    ],
+    [
+     "mizuki",
+     "Of course it is.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "akane",
+     "At least mine tastes like something.",
+     {
+      "tone": "snapping"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) holding two pairs of chopsticks, sweating, comic anime style, in a bright staff cafeteria with a glass wall looking onto the corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "I'll... eat both. Thank you. Really.",
+     {
+      "tone": "nervous, polite"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot from behind the cafeteria table where Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) sit, and through the glass wall far down the corridor a small figure of a man in a navy suit stepping out of a door and slipping something into his pocket, in a bright staff cafeteria with a glass wall looking onto the corridor, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "So. Which one tasted better?",
+     {
+      "tone": "sweetly dangerous"
+     }
+    ],
+    [
+     "mizuki",
+     "Yes. Which one?",
+     {
+      "tone": "cool"
+     }
+    ],
+    [
+     "itsuki",
+     "They were both perfect.",
+     {
+      "tone": "cheeks full, muffled"
+     }
+    ],
+    [
+     "mizuki",
+     "Liar.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "akane",
+     "Liar.",
+     {
+      "tone": "at the same time"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small clear plastic bag on a dark desk holding two lipstick testers, one plum and one orange-red, no people, dim light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "What I didn't know was that someone had just visited my makeup room.",
+     {
+      "tone": "low, ominous"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) standing at the window on the phone, smiling, a small plastic bag on the desk, in a dim stylish office at night, a desk, a city view through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Mr. Daimon. Both campaigns, the night before launch. Photos, formulas, everything.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "kensuke",
+     "And I've got a little something that will make them blame each other. They already hate each other. I'm just... helping.",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a framed photo on a dark desk: a stern bald older man in a suit standing beside a young boy who looks up at him, the man not looking at the boy, no other people, dim light, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Vice President. Then you'll finally look at me, Uncle.",
+     {
+      "tone": "quiet, bitter"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the rooftop at night: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair let down, long and loose past her shoulders, sharp dark eyes, thin elegant eyebrows, no makeup at all and small diamond stud earrings, wearing her white suit jacket and white blouse) alone at the railing with her long black hair down, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) coming through the rooftop door with a black makeup case, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Director? You missed your evening touch-up, so I...",
+     {
+      "tone": "hesitant"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair let down, long and loose past her shoulders, sharp dark eyes, thin elegant eyebrows, no makeup at all and small diamond stud earrings, wearing her white suit jacket and white blouse) turning, startled, raising a hand to hide her face, her long hair blowing in the wind, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Don't look at me.",
+     {
+      "tone": "startled, vulnerable"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) setting his makeup case down and staying a few steps away from Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair let down, long and loose past her shoulders, sharp dark eyes, thin elegant eyebrows, no makeup at all and small diamond stud earrings, wearing her white suit jacket and white blouse) at the railing, the city lights behind them, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "I've seen a thousand faces. Yours is a good one.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "mizuki",
+     "My mother used to say my face was the only thing I had. So I made it perfect. Every day. For twenty years.",
+     {
+      "tone": "quiet, bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) with a gentle sincere face, night, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "You're more than a face. I'd know. I do faces.",
+     {
+      "tone": "gentle, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair let down, long and loose past her shoulders, sharp dark eyes, thin elegant eyebrows, no makeup at all and small diamond stud earrings, wearing her white suit jacket and white blouse) with a small surprised laugh and one tear on her cheek, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "...That's the stupidest, kindest thing anyone has ever said to me.",
+     {
+      "tone": "laughing softly, teary"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair let down, long and loose past her shoulders, sharp dark eyes, thin elegant eyebrows, no makeup at all and small diamond stud earrings, wearing her white suit jacket and white blouse) lowering her hand and looking at Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), a soft moment, on the company rooftop at night, a railing, the Tokyo city lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Don't tell Kagura you saw me like this.",
+     {
+      "tone": "soft, wry"
+     }
+    ],
+    [
+     "itsuki",
+     "I'm a makeup artist. Keeping secrets is half the job.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) leaning on a glowing drinks vending machine holding two cans, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) walking in from the left, in a dim office corridor at night beside a glowing drinks vending machine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "There you are. I bought you a coffee an hour ago. It's warm now. Not hot. Warm.",
+     {
+      "tone": "annoyed, pouting"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) standing side by side at the glowing vending machine, in a dim office corridor at night beside a glowing drinks vending machine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "You were with her, weren't you?",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "itsuki",
+     "She needed a touch-up.",
+     {
+      "tone": "careful"
+     }
+    ],
+    [
+     "akane",
+     "At nine p.m.?",
+     {
+      "tone": "skeptical"
+     }
+    ],
+    [
+     "itsuki",
+     "...A long touch-up.",
+     {
+      "tone": "sheepish"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki"
+   ],
+   "pos": {
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) looking down at the can in her hands, quiet, in a dim office corridor at night beside a glowing drinks vending machine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Everyone always picks the cool, quiet one. I'm just... loud.",
+     {
+      "tone": "small, quiet"
+     }
+    ],
+    [
+     "akane",
+     "I grew up with four brothers. If I didn't shout, nobody heard me at dinner. I never learned to stop.",
+     {
+      "tone": "wry, a little sad"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) looking at her kindly, in a dim office corridor at night beside a glowing drinks vending machine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "I hear you. Even when you're quiet. Like now.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) blushing hard and glaring, comic anime style, in a dim office corridor at night beside a glowing drinks vending machine, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "...Shut up. Drink your warm coffee.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a smartphone lying on top of a glowing vending machine, its screen lit up with a notification, no people, night, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "...What?",
+     {
+      "tone": "alarmed"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) and three marketing staff crowded around a big monitor showing a website with glamorous cosmetics ads, shocked, in a modern marketing office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "That's our campaign. Our photos. Our formula. On Daimon's website.",
+     {
+      "tone": "furious, shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of printed documents on a desk with a smear of plum-colored lipstick on the corner, no people, in a modern marketing office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "...Plum.",
+     {
+      "tone": "low, stunned"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "akane",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) at her desk staring at a big monitor showing a website with cosmetics ads, cold fury, in a cool white minimalist office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "My campaign. All of it.",
+     {
+      "tone": "cold, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of printed documents on a white desk with a smear of orange-red lipstick on the corner, no people, in a cool white minimalist office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "...Ember.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "mizuki",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) leaning into an office doorway with a sad sympathetic face, Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) at her desk looking up, in a modern marketing office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "I'm so sorry, Akane. I saw Mizuki near your office last night. I'm just saying.",
+     {
+      "tone": "soft, sympathetic"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) leaning into an office doorway with a sad sympathetic face, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) at her desk looking up, in a cool white minimalist office at night, a big monitor on the desk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Mizuki, Akane was asking all about your files yesterday. I thought you should know.",
+     {
+      "tone": "soft, sympathetic"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) walking away down a dark corridor, his smile coming back, in a sleek empty office corridor with glass walls and a small side table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Fight, ladies. Fight.",
+     {
+      "tone": "whispering, gleeful"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right on opposite sides of a glass wall, both slamming their palms on the glass at the same moment, furious, in a bright office with a glass-walled meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "You sold my campaign.",
+     {
+      "tone": "cold, furious"
+     }
+    ],
+    [
+     "akane",
+     "YOU sold mine! Your lipstick is all over my files!",
+     {
+      "tone": "shouting"
+     }
+    ],
+    [
+     "mizuki",
+     "And yours is all over mine.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) running in between Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right by the glass wall, in a bright office with a glass-walled meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Stop! Both of you!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right turning on Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in the middle, in a bright office with a glass-walled meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Morikawa. Who did you give my color to?",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "akane",
+     "And mine?",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "itsuki",
+     "No one. There's one of each. I made them by hand.",
+     {
+      "tone": "earnest"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right, both cold and suspicious, in a bright office with a glass-walled meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Then one of us is lying.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "akane",
+     "Or he is.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), hurt but steady, in a bright office with a glass-walled meeting room, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Give me until the launch. Please.",
+     {
+      "tone": "steady"
+     }
+    ],
+    [
+     "mizuki",
+     "Until the launch.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "akane",
+     "Then you pick a side.",
+     {
+      "tone": "hard"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ],
+   "react": [
+    {
+     "who": "kensuke",
+     "face": "smirk",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) alone opening his black makeup case on the table under the mirror lights, wide shot, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two lipsticks. One of each. I made them myself.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open lipstick tray in a makeup case, a row of lipsticks with two empty slots, no people, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "The testers... are gone.",
+     {
+      "tone": "stunned, quiet"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) looking up at the door, thinking hard, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "This room has a card lock. Who's been in here?",
+     {
+      "tone": "focused"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small glowing digital card-lock screen beside a door, no people, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "The door log. Tuesday, twelve forty... K. Ogata. I was eating two lunches.",
+     {
+      "tone": "slowly, realizing"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of the bottom drawer of a black makeup case opening, a small white jar inside a paper pharmacy bag with a receipt sticking out, no people, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "And I kept everything. Even the receipt. With his name on it.",
+     {
+      "tone": "quiet, determined"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the makeup room: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) sitting in a chair on the left, Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) sitting in a chair on the right, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) standing between them with his black makeup case open, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "You have five minutes.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "akane",
+     "Three.",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open lipstick tray in a black makeup case with two empty slots, no people, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Both testers vanished on Tuesday at twelve forty. While you two were feeding me.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small glowing digital card-lock screen beside a door, no people, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "And the door remembers who came in. Kensuke Ogata.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "mizuki",
+     "...Kensuke.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "akane",
+     "That smiling snake.",
+     {
+      "tone": "furious"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "mizuki",
+     "face": "shock",
+     "side": "l"
+    },
+    {
+     "who": "akane",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) placing a small white jar on the table in front of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers), in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "On my first day he offered me a million yen to put this on your face before your press event, Director Kagura. It burns.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) looking up from a small white jar, moved, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "You said no to a million yen? For me?",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "itsuki",
+     "For your face. It's a good one.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "akane"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) narrowing her eyes, dry, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "He says that to everyone.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "mizuki"
+   ],
+   "react": [
+    {
+     "who": "itsuki",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right facing each other, not glaring for once, small reluctant smiles, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "I still don't like your white suits.",
+     {
+      "tone": "grudging"
+     }
+    ],
+    [
+     "mizuki",
+     "I still don't like your volume.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "akane",
+     "Truce?",
+     {
+      "tone": "holding out a hand"
+     }
+    ],
+    [
+     "mizuki",
+     "Until he's gone.",
+     {
+      "tone": "taking it"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), determined, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Then let's give him the stage he wants.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a launch hall: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) at the podium on stage speaking into a microphone, press with cameras in rows, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Before we begin, some sad news. Both of our directors' campaigns were leaked to a rival.",
+     {
+      "tone": "grave, performing"
+     }
+    ],
+    [
+     "kensuke",
+     "And each of them left her lipstick on the other's files.",
+     {
+      "tone": "sorrowful, performing"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) on stage holding up two printed documents with lipstick smears, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "Tragic. Clearly, neither of them can be trusted with this company.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ],
+   "react": [
+    {
+     "who": "president",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) walking down the aisle of the launch hall with Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on his left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on his right, all three determined, press cameras turning, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "For the first time, I did both of their faces in the same room.",
+     {
+      "tone": "proud, calm"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) at the podium, his smile cracking, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "...What are you doing here?",
+     {
+      "tone": "thrown"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) at the microphone on stage, Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch) stiff beside him, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Those two colors exist in exactly one kit. Mine. The testers were taken from my room on Tuesday at twelve forty.",
+     {
+      "tone": "calm, clear"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a big screen behind a stage showing a door security log, the press audience gasping, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "The door remembers who opened it. Kensuke Ogata.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "president",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small white jar and a pharmacy receipt set down on a podium beside a microphone, no faces, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "And on my first day, Mr. Ogata gave me this and a million yen to burn Director Kagura's face. The receipt is still in the bag. His name is on it.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right stepping up to the podium, Mizuki holding her phone, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Daimon Beauty just pulled our campaigns from their site.",
+     {
+      "tone": "cool"
+     }
+    ],
+    [
+     "akane",
+     "Turns out they don't like buying stolen goods in front of the press.",
+     {
+      "tone": "sharp, satisfied"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit) standing up in the front row, stern, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "president",
+     "Kensuke. Is this true?",
+     {
+      "tone": "grave"
+     }
+    ]
+   ],
+   "refs": [
+    "president"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch), his face falling apart, eyes wet, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kensuke",
+     "You never once looked at me the way you look at them, Uncle. I just wanted the chair.",
+     {
+      "tone": "breaking, bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "kensuke"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit), stern and sad, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "president",
+     "A chair isn't a face you can paint on, Kensuke. You have to earn it. Clear your desk.",
+     {
+      "tone": "stern, sad"
+     }
+    ]
+   ],
+   "refs": [
+    "president"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right at the front of the stage smiling, the big screen behind them showing a glamorous ad of the two women side by side, in a glittering product launch hall, a stage with a podium and a big screen, rows of press with cameras, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Rouge Lune's spring campaign...",
+     {
+      "tone": "proud"
+     }
+    ],
+    [
+     "akane",
+     "...is Two Faces.",
+     {
+      "tone": "proud, bright"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   },
+   "react": [
+    {
+     "who": "itsuki",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "a bright department-store cosmetics counter with a big poster of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) side by side, a queue of happy customers, at a bright department-store cosmetics counter, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two Faces sold out in four days. Daimon Beauty paid us a very large apology.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "Kensuke left the company. I hear he's selling lipstick at a counter in Osaka, and he's actually good at it.",
+     {
+      "tone": "wry"
+     }
+    ],
+    [
+     "narrator",
+     "The president gave the Vice President's chair to both of them. My contract was renewed for five years.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the makeup room at night, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) packing his black makeup case, Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) standing in the doorway on the left, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Dinner. Tonight. I booked somewhere quiet.",
+     {
+      "tone": "cool, a little shy"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) pushing into the doorway on the right beside Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left, Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) at the table, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "akane",
+     "Nope! He's eating with ME. I booked the loud place with karaoke.",
+     {
+      "tone": "loud, grinning"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) sweating, comic anime style, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "itsuki",
+     "Could I... eat both?",
+     {
+      "tone": "hopeful, sweating"
+     }
+    ],
+    [
+     "mizuki",
+     "No.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "akane",
+     "NO.",
+     {
+      "tone": "at the same time"
+     }
+    ]
+   ],
+   "refs": [
+    "itsuki"
+   ],
+   "react": [
+    {
+     "who": "mizuki",
+     "face": "glare",
+     "side": "l"
+    },
+    {
+     "who": "akane",
+     "face": "glare",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist) in the middle of a lit makeup mirror smiling helplessly, the reflections of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right on either side of him in the mirror, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I do faces for a living. I never thought I'd be the one everybody was looking at.",
+     {
+      "tone": "warm, wry"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "itsuki",
+    "mizuki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit) standing in the makeup-room doorway next to Seira (a confident 25-year-old Japanese woman with long straight light-brown hair, sunglasses pushed up on her head, wearing a cream trench coat), who smiles confidently, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "president",
+     "Morikawa. My daughter is back from Paris.",
+     {
+      "tone": "gruff"
+     }
+    ],
+    [
+     "seira",
+     "I hear you're the best. I want you. Exclusively.",
+     {
+      "tone": "playful, confident"
+     }
+    ]
+   ],
+   "refs": [
+    "president",
+    "seira"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch) on the left and Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers) on the right side by side, both horrified, comic anime style, in a small bright makeup room with a big mirror framed by round light bulbs, a makeup chair, a table covered with brushes, palettes and lipsticks, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mizuki",
+     "Exclusively?!",
+     {
+      "tone": "horrified"
+     }
+    ],
+    [
+     "akane",
+     "EXCLUSIVELY?!",
+     {
+      "tone": "horrified, louder"
+     }
+    ]
+   ],
+   "refs": [
+    "akane",
+    "mizuki"
+   ],
+   "pos": {
+    "mizuki": "l",
+    "akane": "r"
+   }
+  },
+  {
+   "fx": [],
    "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with a big cheerful smile, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
@@ -116,5 +2193,67 @@
     "host"
    ]
   }
- ]
+ ],
+ "faces": {
+  "akane_glare": {
+   "image": "only one person: close-up of the face and shoulders of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers), glaring with narrowed jealous eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "akane"
+   ]
+  },
+  "akane_shock": {
+   "image": "only one person: close-up of the face and shoulders of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "akane"
+   ]
+  },
+  "itsuki_smile": {
+   "image": "only one person: close-up of the face and shoulders of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "itsuki"
+   ]
+  },
+  "itsuki_sweat": {
+   "image": "only one person: close-up of the face and shoulders of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), nervous and sweating, a big comic sweat drop on his forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "itsuki"
+   ]
+  },
+  "kensuke_smirk": {
+   "image": "only one person: close-up of the face and shoulders of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch), a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "kensuke"
+   ]
+  },
+  "mizuki_glare": {
+   "image": "only one person: close-up of the face and shoulders of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), glaring with narrowed jealous eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mizuki"
+   ]
+  },
+  "mizuki_shock": {
+   "image": "only one person: close-up of the face and shoulders of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mizuki"
+   ]
+  },
+  "mizuki_smirk": {
+   "image": "only one person: close-up of the face and shoulders of Mizuki (a cool elegant 31-year-old Japanese woman with glossy black hair in a smooth elegant high chignon held with a silver hairpin, a few loose strands framing her face, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mizuki"
+   ]
+  },
+  "president_frown": {
+   "image": "only one person: close-up of the face and shoulders of the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit), frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "president"
+   ]
+  },
+  "president_shock": {
+   "image": "only one person: close-up of the face and shoulders of the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "president"
+   ]
+  }
+ }
 }
