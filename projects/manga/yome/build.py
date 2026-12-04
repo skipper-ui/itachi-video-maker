@@ -77,6 +77,11 @@ C = {
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
             "big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood)",
 }
+for _k in list(C):
+    if _k.startswith("AOI"):
+        C[_k + "_SAD"] = C[_k].replace("a cocky grin and ", "a hurt unsmiling face with wet eyes, and ")
+    elif _k.startswith("YUSEI"):
+        C[_k + "_SAD"] = C[_k].replace("a gentle smile and ", "a worried unsmiling face and ")
 REFS = {k: k.split("_")[0].lower() for k in C}
 # Places, used as {KITCHEN} etc. in the prompts
 P = {
@@ -213,6 +218,8 @@ scenes = [
       L("aoi", "THE Setsuko Takamine? The Ice Queen of Ginza? Takamine HOTELS?!", "shocked, shrieking")),
     S("only one person: {TAMAKI} fainting backward onto a sack of rice, comic anime style, {KITCHEN}",
       L("tamaki", "We're marrying into a HOTEL?!", "squeaking")),
+    S("only one person: {YUSEI} at the restaurant counter holding up his car key with a nervous smile, {COUNTER}",
+      L("yusei", "She wants to meet you. Tonight. Dinner at the hotel. The car's outside.", "nervous, brave")),
 
     # ---- Meeting the Ice Queen ----
     S("{YUSEI} and {AOI} sitting in the back seat of a car, Aoi nervously checking her reflection in a small hand "
@@ -245,8 +252,9 @@ scenes = [
       L("setsuko", "My head chef prepared tonight's dinner. Three Michelin stars.", "proud, cool")),
     S("only one person: {AOI} setting a plain clay pot on the elegant table with a defiant grin, {DINING}",
       L("aoi", "I brought my own. Beef stew. Three generations of grandmothers.", "defiant")),
-    S("{SETSUKO} and {AOI} each sliding a plate toward {YUSEI} at the same moment from opposite sides of the table, "
-      "{DINING}",
+    S("only two women, seen from Yusei's seat across the table: {SETSUKO} on the left and {AOI} on the right, each "
+      "pushing a plate of food toward the viewer at the same moment with a competitive smile, Aoi's hair a short "
+      "chin-length dark brown bob with red streaks and no braid, {DINING}",
       L("setsuko", "Eat mine first.", "sweet, firm"),
       L("aoi", "Eat mine first.", "at the same time"),
       pos="setsuko:l,aoi:r"),
@@ -264,7 +272,8 @@ scenes = [
     S("only one person: {SHUJI} walking into the dining room holding a bouquet of red roses with a charming smile, "
       "{DINING}",
       L("shuji", "Sorry I'm late! You must be Aoi. Welcome to the family!", "warm, charming")),
-    S("only one person: {SHUJI} handing the roses across the table with a wink, {DINING}",
+    S("only two people: {SHUJI} handing a bouquet of red roses across the table to {AOI}, who takes it with a "
+      "surprised look, Shuji winking, {DINING}",
       L("shuji", "Shuji. The cousin. I run the hotel restaurants. Don't let Auntie scare you. Her bark is worse "
         "than her bite.", "friendly, conspiratorial")),
     S("only one person: {SETSUKO} sipping red wine, her eyes narrowed, {DINING}",
@@ -274,7 +283,8 @@ scenes = [
         "cold, measured")),
     S("only one person: {AOI} leaning forward on her elbows with a fierce grin, {DINING}",
       L("aoi", "Then get ready to be surprised... Mother.", "fierce, playful")),
-    S("only one person: {HATTORI} pouring water at the side of the table with a deadpan face, {DINING}",
+    S("only one person, a single butler and nobody else: {HATTORI} standing alone beside the empty dinner table "
+      "pouring water from a silver pitcher into a glass, deadpan, no one seated at the table, {DINING}",
       L("hattori", "Round one: a draw. I'll fetch dessert. And a fire extinguisher.", "deadpan, quiet")),
 
     # ---- Seven a.m. ----
@@ -292,6 +302,8 @@ scenes = [
       L("yusei", "She's called me at seven every morning since I was born. It's... a thing.", "whispering, sheepish")),
     S("only one person: {AOI_HOME} sliding the omelette onto a plate with a stiff forced smile, {APT}",
       L("aoi", "Cute. Every morning. Forever. Great.", "forced cheer")),
+    S("only one person: {AOI_HOME} grabbing her bag and her red bandana at the apartment front door, {APT}",
+      L("aoi", "Right. I have a restaurant to open. The lunch rush waits for no mother.", "brisk, wry")),
 
     # ---- The Ice Queen comes to lunch ----
     S("only one person: {TAMAKI} rushing in from the door curtain at lunchtime, pointing behind her, {COUNTER_DAY}",
@@ -327,7 +339,8 @@ scenes = [
     S("only one person: {SHUJI} leaning in with a sad, careful face, {COUNTER}",
       L("shuji", "Control. She worked Yusei's father until his heart gave out. She'll do the same to you.",
         "low, grave")),
-    S("only one person: {AOI_CHEF} staring at the counter, hurt, {COUNTER}",
+    S("only one person: {AOI_CHEF_SAD} staring down at the counter, hurt and shaken, eyes downcast, not smiling, "
+      "{COUNTER}",
       L("aoi", "...Yusei never told me that.", "hurt, quiet")),
     S("only one person: {SHUJI} smiling into his wine glass while looking away, a cold glint in his eye, {COUNTER}",
       L("shuji", "Of course he didn't. He's her son.", "soft, sly")),
@@ -341,7 +354,8 @@ scenes = [
     S("only one person: {SHUJI} standing by the desk with a sad, careful face, {OFFICE}",
       L("shuji", "A friend says she still sees him. Auntie... I think she's after the Takamine money.",
         "reluctant, grave")),
-    S("only one person: close-up of {SETSUKO} gripping the edge of the photo, her eyes like ice, {OFFICE}",
+    S("only one person: close-up of {SETSUKO} gripping the edge of the photo with a cold hard stare, her dark brown "
+      "eyes narrowed, {OFFICE}",
       L("setsuko", "Thank you, Shuji. You've always looked after this family.", "quiet, cold")),
     S("only one person: {SHUJI} bowing his head, a smirk hidden behind his bow, {OFFICE}",
       L("shuji", "Always, Auntie.", "humble, sly")),
@@ -359,6 +373,9 @@ scenes = [
       L("yusei", "Nobody's prettier than a woman who threatens customers with a ladle.", "warm, teasing")),
     S("{AOI_HOME} laughing despite herself and poking {YUSEI_HOME} in the chest on the sofa, {APT_NIGHT}",
       L("aoi", "...Smooth. Too smooth. I'm still angry.", "laughing, pouting")),
+    S("only one person: a wide view of a tiny wooden restaurant with a red door curtain on a narrow old Tokyo back "
+      "street the next morning, {TAMAKI} running up the street toward the door waving an envelope",
+      L("tamaki", "Chef! CHEF! Open up! You need to see this!", "panicked, shouting")),
 
     # ---- The building ----
     S("only one person: {TAMAKI} running into the kitchen in the morning waving a letter, {KITCHEN}",
@@ -394,17 +411,24 @@ scenes = [
     S("{SETSUKO_GALA} flicking her glass of red wine onto the front of the dress of {AOI_DRESS}, guests gasping, "
       "{BALLROOM}",
       L("guest2", "She did NOT!", "gasping")),
-    S("{AOI_DRESS} throwing her glass of red wine straight into the face of {SETSUKO_GALA}, comic anime style, "
-      "{BALLROOM}",
+    S("{AOI_DRESS} flinging the wine from her glass with one outstretched arm, a big arc of red wine flying through "
+      "the air and splashing over the face and hair of {SETSUKO_GALA}, who flinches with her eyes shut, Aoi's "
+      "other hand resting on her hip, each woman has exactly two arms and two hands, comic anime style, {BALLROOM}",
       L("aoi", "Oops. My hand slipped.", "sweet, deadly")),
-    S("only one person: {SETSUKO_GALA} with red wine dripping from her chin, deadly calm, {BALLROOM}",
+    S("only one person: {SETSUKO_GALA} standing perfectly still, soaked by a splash of red wine: her hair and braid "
+      "wet and dripping wine, a big wet wine stain across the front of her gown, a few splash drops on her "
+      "forehead, her lips closed, wiping one eye with a fingertip, deadly calm, {BALLROOM}",
       L("setsuko", "This gown was custom-made. In Milan.", "deadly calm")),
     S("only one person: {HATTORI} stepping forward holding out two white towels, deadpan, {BALLROOM}",
       L("hattori", "Towels, ladies. As predicted.", "deadpan")),
-    S("only one person: {YUSEI_TUX} holding his head in both hands, {BALLROOM}",
+    S("only one person: {YUSEI_TUX_SAD} holding his head in both hands in panic and despair, not smiling, comic "
+      "anime style, {BALLROOM}",
       L("yusei", "Mom! Aoi! This is our ENGAGEMENT party!", "despairing")),
     S("only one person: {SHUJI} at the edge of the crowd hiding a smile behind his champagne glass, {BALLROOM}",
       L("shuji", "What a shame. They were getting along so well.", "soft, amused")),
+    S("{YUSEI_TUX} leading {AOI_DRESS} by the hand out of the ballroom through tall glass doors toward the stairs to "
+      "the roof, {GUESTS} staring behind them, {BALLROOM}",
+      L("yusei", "Aoi. Up to the roof. Now. Before Hattori runs out of towels.", "firm, gentle")),
     S("{YUSEI_TUX} and {AOI_DRESS} sitting on a bench in a rooftop garden at night, Aoi wrapped in his jacket, a wine "
       "stain on her dress, {ROOF}",
       L("aoi", "Your mother has a photo of me. From culinary school. Someone gave it to her.", "quiet, shaken")),
@@ -435,8 +459,9 @@ scenes = [
       L("setsuko", "You ruined my gown.", "low"),
       L("aoi", "You tried to buy my life.", "low"),
       pos="setsuko:l,aoi:r"),
-    S("{SETSUKO_POOL} and {AOI_POOL} each grabbing the other's hat brim on the dry pool deck, both tipping backward "
-      "toward the water, {YUSEI_POOL} running toward them, {VILLA}",
+    S("only two people: {SETSUKO_POOL} and {AOI_POOL} still gripping each other's hat brims, losing their balance "
+      "at the very edge of the pool and toppling sideways into the water, their feet slipping off the edge, one "
+      "foot already splashing into the pool, water spraying up around them, comic anime style, {VILLA}",
       L("yusei", "Wait, wait, the pool!", "shouting")),
     S("{SETSUKO_POOL} and {AOI_POOL} falling into the pool together with a huge splash, their hats flying into the "
       "air, nobody else in the water, {VILLA}",
@@ -463,32 +488,43 @@ scenes = [
     S("only one person: a nervous elegant Japanese seamstress with a measuring tape around her neck and pins in "
       "her mouth, kneeling by the hem of a frilly white gown, {BOUTIQUE}",
       L("guest2", "M-maybe a little less frill...?", "nervous, squeaky")),
-    S("{SETSUKO} standing at the fitting platform facing {AOI_GOWN}, both furious, {BOUTIQUE}",
+    S("{SETSUKO} standing at the fitting platform facing {AOI_GOWN}, both furious, Aoi's hair a short chin-length "
+      "dark brown bob with red streaks and no braid, {BOUTIQUE}",
       L("aoi", "Why do you hate me? Because I cook? Because I'm not rich?", "hurt, loud"),
       L("setsuko", "Because I know about the man in the photo.", "icy"),
       pos="aoi:r,setsuko:l"),
     S("only one person: {AOI_GOWN} shaking with anger, tears in her eyes, {BOUTIQUE}",
       L("aoi", "And I know what you did to Shuji's mother. And to Yusei's father. You worked him to death!",
         "shouting, crying")),
-    S("{SETSUKO} slapping {AOI_GOWN} across the cheek, Aoi's head turning, comic action lines, {BOUTIQUE}",
+    S("{SETSUKO} slapping {AOI_GOWN_SAD} hard across the cheek with her open palm, a big comic SLAP impact burst at "
+      "the cheek, Aoi's head snapped to the side by the blow, her short chin-length bob flying, no braid, her eyes "
+      "wide with shock and pain, mouth open in a gasp, not smiling, strong action lines, {BOUTIQUE}",
       L("setsuko", "Don't you DARE speak of my husband.", "trembling, fierce")),
     S("only one person: {AOI_GOWN} holding her cheek, a small light pink comic handprint outline on it, stunned, "
       "{BOUTIQUE}",
       L("aoi", "...", "stunned silence")),
-    S("only one person: {AOI_GOWN} pulling the engagement ring off her finger and setting it on a small glass table, "
-      "her eyes wet, {BOUTIQUE}",
+    S("only one person: {AOI_GOWN_SAD} pulling the engagement ring off her finger and setting it on a small glass "
+      "table, tears in her eyes, trembling lips, heartbroken, not smiling, {BOUTIQUE}",
       L("aoi", "Maybe I'm not good enough for this family.", "quiet, breaking")),
-    S("only one person: {YUSEI} rushing in through the boutique door, out of breath, {BOUTIQUE}",
+    S("only one person: {YUSEI_SAD} rushing in through the boutique door, out of breath, alarmed and worried, not "
+      "smiling, {BOUTIQUE}",
       L("yusei", "Aoi? Mom? What happened?!", "alarmed")),
-    S("only one person: {AOI_GOWN} gathering her huge skirt and running past the viewer toward the door, crying, "
+    S("only one person: {AOI_GOWN_SAD} gathering her huge skirt and running past the viewer toward the door, crying "
+      "with tears on her cheeks, not smiling, "
       "{BOUTIQUE}",
       L("aoi", "Ask your mother.", "crying")),
     S("only one person: {SETSUKO} standing alone, looking down at her own open palm, shaken, {BOUTIQUE}",
       L("setsuko", "...Hattori. Bring the car.", "hollow, quiet")),
+    S("close-up of a diamond engagement ring left alone on a small glass table in an empty bridal boutique, the "
+      "shop door swinging shut in the background, no people, {BOUTIQUE}",
+      L("guest2", "She... left her ring.", "whispering, off-screen")),
+    S("only one person: {YUSEI_SAD} standing in a rooftop garden at night holding his phone to his ear, the call "
+      "going to voicemail, not smiling, {ROOF}",
+      L("yusei", "Aoi, please pick up... It's me again.", "pleading, quiet")),
 
     # ---- What Hattori knows ----
-    S("only one person: {YUSEI} alone on the bench in a rooftop garden at night, turning the engagement ring in his "
-      "fingers, {ROOF}",
+    S("only one person: {YUSEI_SAD} alone on the bench in a rooftop garden at night, turning the engagement ring in "
+      "his fingers, sad and lonely, not smiling, {ROOF}",
       L("yusei", "She left the ring. She won't answer my calls.", "hollow")),
     S("{HATTORI} walking up to {YUSEI} on the bench holding a cup of tea on a saucer, {ROOF}",
       L("hattori", "Young master. May an old man tell you something Madam would never tell you herself?", "gentle")),
@@ -505,6 +541,9 @@ scenes = [
         "seal... by Mr. Shuji.", "grave")),
     S("only one person: extreme close-up of {YUSEI} with his eyes going sharp, {ROOF}",
       L("yusei", "Shuji.", "cold, quiet")),
+    S("only one person: {SETSUKO} in a dark CEO office at night holding her phone to her ear, rising from her chair "
+      "in shock, the city lights behind her, {OFFICE}",
+      L("setsuko", "Shuji used my seal? ...Hattori. The car. Not home. The little restaurant.", "shaken, then firm")),
 
     # ---- What Tamaki knows ----
     S("only one person: {SETSUKO} standing alone in front of the red door curtain of a tiny restaurant at night, "
@@ -630,6 +669,10 @@ scenes = [
       L("aoi", "No. Absolutely not.", "horrified")),
     S("{YUSEI_TUX} laughing with one arm around {AOI_DRESS}, {SETSUKO_GALA} beside them hiding a smile, {BALLROOM}",
       L("yusei", "Welcome to the family.", "laughing, warm")),
+    S("only one person: a wide view of a tiny wooden restaurant on a narrow old Tokyo back street on a sunny morning, "
+      "the door decorated with white flowers and white ribbons, {TAMAKI} taping a handwritten paper sign that says "
+      "CLOSED TODAY on the door",
+      L("tamaki", "Closed today! The chef is getting married!", "bursting with joy")),
 
     # ---- The wedding dinner ----
     S("only one person: {AOI_CHEF} tying her red bandana in the kitchen at dawn, a white wedding dress hanging on "

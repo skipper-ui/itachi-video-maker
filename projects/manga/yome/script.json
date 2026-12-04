@@ -431,6 +431,22 @@
   },
   {
    "fx": [],
+   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) at the restaurant counter holding up his car key with a nervous smile, at the wooden counter of a tiny cozy back-street restaurant at night, a few stools, warm paper lanterns, an open kitchen with steaming pots behind the counter, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yusei",
+     "She wants to meet you. Tonight. Dinner at the hotel. The car's outside.",
+     {
+      "tone": "nervous, brave"
+     }
+    ]
+   ],
+   "refs": [
+    "yusei"
+   ]
+  },
+  {
+   "fx": [],
    "image": "Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) and Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a cropped black leather jacket over a fitted white T-shirt and high-waisted black jeans) sitting in the back seat of a car, Aoi nervously checking her reflection in a small hand mirror, in the back seat of a black luxury car at night, city lights in the windows, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
@@ -622,7 +638,7 @@
   },
   {
    "fx": [],
-   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) and Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a cropped black leather jacket over a fitted white T-shirt and high-waisted black jeans) each sliding a plate toward Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) at the same moment from opposite sides of the table, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only two women, seen from Yusei's seat across the table: Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) on the left and Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a cropped black leather jacket over a fitted white T-shirt and high-waisted black jeans) on the right, each pushing a plate of food toward the viewer at the same moment with a competitive smile, Aoi's hair a short chin-length dark brown bob with red streaks and no braid, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "setsuko",
@@ -641,8 +657,7 @@
    ],
    "refs": [
     "aoi",
-    "setsuko",
-    "yusei"
+    "setsuko"
    ],
    "pos": {
     "setsuko": "l",
@@ -743,7 +758,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Shuji (a 30-year-old Japanese man with wavy chestnut hair parted in the middle, a charming dimpled smile and sly narrow eyes, wearing a light gray three-piece suit with a pink pocket square) handing the roses across the table with a wink, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only two people: Shuji (a 30-year-old Japanese man with wavy chestnut hair parted in the middle, a charming dimpled smile and sly narrow eyes, wearing a light gray three-piece suit with a pink pocket square) handing a bouquet of red roses across the table to Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a cropped black leather jacket over a fitted white T-shirt and high-waisted black jeans), who takes it with a surprised look, Shuji winking, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "shuji",
@@ -754,6 +769,7 @@
     ]
    ],
    "refs": [
+    "aoi",
     "shuji"
    ]
   },
@@ -807,7 +823,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Hattori (a tall thin 70-year-old Japanese butler with neat white hair, a neat white mustache and a calm deadpan face, wearing a black tailcoat and white gloves) pouring water at the side of the table with a deadpan face, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person, a single butler and nobody else: Hattori (a tall thin 70-year-old Japanese butler with neat white hair, a neat white mustache and a calm deadpan face, wearing a black tailcoat and white gloves) standing alone beside the empty dinner table pouring water from a silver pitcher into a glass, deadpan, no one seated at the table, in a formal penthouse dining room at night, a long table with a white tablecloth, candles, silver cutlery, a chandelier, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "hattori",
@@ -911,6 +927,22 @@
      "Cute. Every morning. Forever. Great.",
      {
       "tone": "forced cheer"
+     }
+    ]
+   ],
+   "refs": [
+    "aoi"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, her hair clipped up, wearing a loose white T-shirt and gray sweatpants) grabbing her bag and her red bandana at the apartment front door, in a small bright apartment kitchen in the morning, a counter with two stools, plants on the windowsill, sunlight, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "aoi",
+     "Right. I have a restaurant to open. The lunch rush waits for no mother.",
+     {
+      "tone": "brisk, wry"
      }
     ]
    ],
@@ -1129,7 +1161,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a white chef's jacket with rolled-up sleeves and a red bandana tied over her hair) staring at the counter, hurt, at the wooden counter of a tiny cozy back-street restaurant at night, a few stools, warm paper lanterns, an open kitchen with steaming pots behind the counter, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a hurt unsmiling face with wet eyes, and a toned curvy figure, wearing a white chef's jacket with rolled-up sleeves and a red bandana tied over her hair) staring down at the counter, hurt and shaken, eyes downcast, not smiling, at the wooden counter of a tiny cozy back-street restaurant at night, a few stools, warm paper lanterns, an open kitchen with steaming pots behind the counter, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "aoi",
@@ -1209,7 +1241,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) gripping the edge of the photo, her eyes like ice, in a sleek CEO office on the top floor of a luxury hotel, a black desk, floor-to-ceiling windows over the Ginza skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: close-up of Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) gripping the edge of the photo with a cold hard stare, her dark brown eyes narrowed, in a sleek CEO office on the top floor of a luxury hotel, a black desk, floor-to-ceiling windows over the Ginza skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "setsuko",
@@ -1319,6 +1351,22 @@
    "refs": [
     "aoi",
     "yusei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: a wide view of a tiny wooden restaurant with a red door curtain on a narrow old Tokyo back street the next morning, Tamaki (a cheerful 24-year-old Japanese woman with a short messy orange-dyed ponytail and freckles, wearing a black kitchen apron over a blue striped shirt) running up the street toward the door waving an envelope, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tamaki",
+     "Chef! CHEF! Open up! You need to see this!",
+     {
+      "tone": "panicked, shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "tamaki"
    ]
   },
   {
@@ -1546,7 +1594,7 @@
   },
   {
    "fx": [],
-   "image": "Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a fitted emerald green satin knee-length dress with thin straps and a modest neckline showing her shoulders and collarbone) throwing her glass of red wine straight into the face of Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a long fitted deep red satin off-the-shoulder evening gown with a modest neckline showing her shoulders and collarbone, a pearl necklace), comic anime style, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a fitted emerald green satin knee-length dress with thin straps and a modest neckline showing her shoulders and collarbone) flinging the wine from her glass with one outstretched arm, a big arc of red wine flying through the air and splashing over the face and hair of Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a long fitted deep red satin off-the-shoulder evening gown with a modest neckline showing her shoulders and collarbone, a pearl necklace), who flinches with her eyes shut, Aoi's other hand resting on her hip, each woman has exactly two arms and two hands, comic anime style, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "aoi",
@@ -1563,7 +1611,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a long fitted deep red satin off-the-shoulder evening gown with a modest neckline showing her shoulders and collarbone, a pearl necklace) with red wine dripping from her chin, deadly calm, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a long fitted deep red satin off-the-shoulder evening gown with a modest neckline showing her shoulders and collarbone, a pearl necklace) standing perfectly still, soaked by a splash of red wine: her hair and braid wet and dripping wine, a big wet wine stain across the front of her gown, a few splash drops on her forehead, her lips closed, wiping one eye with a fingertip, deadly calm, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "setsuko",
@@ -1595,7 +1643,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a black tuxedo with a black bow tie) holding his head in both hands, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a worried unsmiling face and a lean build, no glasses, wearing a black tuxedo with a black bow tie) holding his head in both hands in panic and despair, not smiling, comic anime style, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "yusei",
@@ -1623,6 +1671,23 @@
    ],
    "refs": [
     "shuji"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a black tuxedo with a black bow tie) leading Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a fitted emerald green satin knee-length dress with thin straps and a modest neckline showing her shoulders and collarbone) by the hand out of the ballroom through tall glass doors toward the stairs to the roof, guests in elegant evening wear staring behind them, in a luxury hotel ballroom at night with crystal chandeliers, round tables with white cloths, guests in evening wear, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yusei",
+     "Aoi. Up to the roof. Now. Before Hattori runs out of towels.",
+     {
+      "tone": "firm, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "aoi",
+    "yusei"
    ]
   },
   {
@@ -1814,7 +1879,7 @@
   },
   {
    "fx": [],
-   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a red one-piece swimsuit with a sheer red wrap skirt tied at her hip, a wide black sun hat and dark sunglasses) and Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a black one-piece swimsuit with a sheer black wrap skirt tied at her hip and a gigantic straw sun hat) each grabbing the other's hat brim on the dry pool deck, both tipping backward toward the water, Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a light blue short-sleeved linen shirt and beige shorts) running toward them, at the pool of a white seaside villa in Hayama on a sunny summer day, a bright blue pool, sun loungers, palm trees, the ocean behind, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only two people: Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a red one-piece swimsuit with a sheer red wrap skirt tied at her hip, a wide black sun hat and dark sunglasses) and Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a black one-piece swimsuit with a sheer black wrap skirt tied at her hip and a gigantic straw sun hat) still gripping each other's hat brims, losing their balance at the very edge of the pool and toppling sideways into the water, their feet slipping off the edge, one foot already splashing into the pool, water spraying up around them, comic anime style, at the pool of a white seaside villa in Hayama on a sunny summer day, a bright blue pool, sun loungers, palm trees, the ocean behind, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "yusei",
@@ -1826,8 +1891,7 @@
    ],
    "refs": [
     "aoi",
-    "setsuko",
-    "yusei"
+    "setsuko"
    ]
   },
   {
@@ -1971,7 +2035,7 @@
   },
   {
    "fx": [],
-   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) standing at the fitting platform facing Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar), both furious, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) standing at the fitting platform facing Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar), both furious, Aoi's hair a short chin-length dark brown bob with red streaks and no braid, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "aoi",
@@ -2015,7 +2079,7 @@
   },
   {
    "fx": [],
-   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) slapping Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) across the cheek, Aoi's head turning, comic action lines, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) slapping Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a hurt unsmiling face with wet eyes, and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) hard across the cheek with her open palm, a big comic SLAP impact burst at the cheek, Aoi's head snapped to the side by the blow, her short chin-length bob flying, no braid, her eyes wide with shock and pain, mouth open in a gasp, not smiling, strong action lines, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "setsuko",
@@ -2048,7 +2112,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) pulling the engagement ring off her finger and setting it on a small glass table, her eyes wet, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a hurt unsmiling face with wet eyes, and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) pulling the engagement ring off her finger and setting it on a small glass table, tears in her eyes, trembling lips, heartbroken, not smiling, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "aoi",
@@ -2064,7 +2128,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) rushing in through the boutique door, out of breath, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a worried unsmiling face and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) rushing in through the boutique door, out of breath, alarmed and worried, not smiling, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "yusei",
@@ -2080,7 +2144,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a cocky grin and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) gathering her huge skirt and running past the viewer toward the door, crying, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only one person: Aoi (a bold 26-year-old Japanese woman with a glossy dark brown chin-length bob with a few red streaks, sharp confident brown eyes, a hurt unsmiling face with wet eyes, and a toned curvy figure, wearing a huge frilly white wedding ballgown with puffy sleeves, layers of ruffles and a high collar) gathering her huge skirt and running past the viewer toward the door, crying with tears on her cheeks, not smiling, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "aoi",
@@ -2112,7 +2176,37 @@
   },
   {
    "fx": [],
-   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a gentle smile and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) alone on the bench in a rooftop garden at night, turning the engagement ring in his fingers, in a quiet hotel rooftop garden at night, paper lanterns, a wooden bench, potted maples, the Ginza lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "close-up of a diamond engagement ring left alone on a small glass table in an empty bridal boutique, the shop door swinging shut in the background, no people, in an elegant bridal boutique, white gowns on mannequins, a big round mirror, a small round fitting platform, velvet chairs, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest2",
+     "She... left her ring.",
+     {
+      "tone": "whispering, off-screen"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a worried unsmiling face and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) standing in a rooftop garden at night holding his phone to his ear, the call going to voicemail, not smiling, in a quiet hotel rooftop garden at night, paper lanterns, a wooden bench, potted maples, the Ginza lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "yusei",
+     "Aoi, please pick up... It's me again.",
+     {
+      "tone": "pleading, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yusei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yusei (a tall 26-year-old Japanese man with neat short black hair swept back a little, warm dark eyes, a worried unsmiling face and a lean build, no glasses, wearing a charcoal gray suit, a white shirt and a dark green tie) alone on the bench in a rooftop garden at night, turning the engagement ring in his fingers, sad and lonely, not smiling, in a quiet hotel rooftop garden at night, paper lanterns, a wooden bench, potted maples, the Ginza lights all around, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "yusei",
@@ -2221,6 +2315,22 @@
    ],
    "refs": [
     "yusei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Setsuko (a glamorous Japanese woman who looks about 35, with glossy black hair in one thick long single braid draped over her shoulder and hanging down her front, sharp almond-shaped eyes with winged eyeliner, deep red lipstick, pearl earrings and an elegant curvy figure, wearing a fitted black knee-length dress with long sleeves and a pearl necklace) in a dark CEO office at night holding her phone to her ear, rising from her chair in shock, the city lights behind her, in a sleek CEO office on the top floor of a luxury hotel, a black desk, floor-to-ceiling windows over the Ginza skyline, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "setsuko",
+     "Shuji used my seal? ...Hattori. The car. Not home. The little restaurant.",
+     {
+      "tone": "shaken, then firm"
+     }
+    ]
+   ],
+   "refs": [
+    "setsuko"
    ]
   },
   {
@@ -3021,6 +3131,22 @@
     "aoi",
     "setsuko",
     "yusei"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: a wide view of a tiny wooden restaurant on a narrow old Tokyo back street on a sunny morning, the door decorated with white flowers and white ribbons, Tamaki (a cheerful 24-year-old Japanese woman with a short messy orange-dyed ponytail and freckles, wearing a black kitchen apron over a blue striped shirt) taping a handwritten paper sign that says CLOSED TODAY on the door, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tamaki",
+     "Closed today! The chef is getting married!",
+     {
+      "tone": "bursting with joy"
+     }
+    ]
+   ],
+   "refs": [
+    "tamaki"
    ]
   },
   {
