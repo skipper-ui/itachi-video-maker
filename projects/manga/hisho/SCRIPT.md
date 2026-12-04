@@ -1,7 +1,7 @@
-# HISHO, episode 1: story outline and panel-by-panel opening (version 2, for review)
+# HISHO, episode 1: storyboard (version 2)
 
 **Title:** The Two Most Dangerous Women in the Company Both Want Me... and Someone Wants Me to Ruin Them | Manga Dub
-**Keyword:** HISHO. About 14 minutes. Our own story (PITCHES.md #20); only the *craft* comes from the reference.
+**Keyword:** HISHO. About 11 minutes. Our own story (PITCHES.md #20); only the *craft* comes from the reference.
 
 ## The story in one breath
 Itsuki Morikawa (27) is a makeup artist hired by Rouge Lune Cosmetics for one job: the spring campaign. Two
@@ -17,8 +17,8 @@ face; Akane is loud because nobody ever listened. Jealousy grows small and real 
 he lunches with), until both campaigns are leaked to a rival the night before launch. Each finds the other's mark
 on the leak, a smear of Snow Plum on Akane's stolen files, an Ember print on Mizuki's, and war breaks out.
 
-Itsuki is the only one who knows those two shades exist in exactly one place: his kit. And only one other person
-ever opened his kit: Kensuke, on the first day. At the launch he does both women's makeup side by side for the first
+Itsuki is the only one who knows those two shades exist in exactly one place: his kit. The testers are gone, and
+the card lock on his door remembers who came in at lunch: Kensuke. At the launch he does both women's makeup side by side for the first
 time, and in front of the press puts the burn cream on the table, still in its pharmacy bag with Kensuke's name on
 the receipt. Kensuke wanted the Vice President chair for himself. The two women launch a joint campaign, "Two
 Faces", and both ask Itsuki to dinner. Episode 2 door: the CEO's daughter arrives from Paris and wants a makeup
@@ -148,28 +148,264 @@ other color): the viewer feels the comparison.*
 
 ---
 
-## The rest, scene by scene (to be storyboarded the same way after your OK)
-6. **The elevator (4:50):** Mizuki on the left, Akane on the right, Itsuki between; Mizuki notices Ember on Akane:
-   "That's HIS color, isn't it?" Akane: "Jealous?" The longest thirty floors.
-7. **Meanwhile, Kensuke's office (5:30):** Kensuke, smiling, with a copy of Itsuki's kit inventory; on the phone to a
-   rival company: "Two campaigns, the night before launch. Have your cheque ready."
-8. **Two lunches (5:50):** two bentos land on Itsuki's table from left and right.
-9. **The rooftop at night: Mizuki without makeup (6:20):** her mother said her face was all she was worth; Itsuki:
-   "You're more than a face. I'd know. I do faces."
-10. **The vending machine: Akane (7:10):** she's loud because nobody listened; "You did."
-11. **The leak (7:50):** the night before launch, both campaigns appear on a rival's website. Mizuki finds Akane's
-    stolen files with a smear of Snow Plum; Akane finds Mizuki's with an Ember print.
-12. **The glass wall (8:40):** palms slammed on the glass at the same moment. "Whose side are you on?" Itsuki:
-    "Give me one night."
-13. **His kit at midnight (9:30):** Itsuki lays out the two lipsticks: there is only one of each, and both testers
-    are gone. Look, then see: the empty slots. He remembers panel 11: Kensuke going through the kit. And the bottom
-    drawer: the jar is still there, in the pharmacy bag with the receipt.
-14. **Both women, one room (10:30):** Itsuki shows them the empty slots; Mizuki: "Snow Plum on her files..." Akane:
-    "...Ember on mine. He used your colors to make us hate each other." They agree on a plan.
-15. **The launch (11:10):** for the first time Itsuki does both faces side by side, left and right; on stage Kensuke
-    announces "a scandal"; Itsuki puts the jar and the receipt on the table; the women play the call log. Kensuke:
-    "I only wanted the chair my uncle never offered me." The president: "Then you should have earned it."
-16. **Epilogue (12:40):** narration: the joint campaign "Two Faces" sells out; Kensuke leaves the company.
-17. **Ending (13:10):** both women at his door with dinner invitations; episode 2 door: the president's daughter
-    from Paris: "I hear you're the best. I want you. Exclusively."
-18. **Host outro (13:50).**
+## Scene 6. The elevator, next morning
+26. **Wide:** a crowded mirrored elevator, Mizuki on the left, Akane on the right, Itsuki squeezed in the middle
+    holding his kit. *Fixed sides.*
+    - MIZUKI: Thirty.
+    - AKANE: Thirty-one.
+    *(holds for both lines)*
+27. **Close-up, Mizuki glancing sideways.** *Look...*
+    - MIZUKI: ...
+28. **Insert, Akane's lips in Ember red.** *...then see.*
+    - MIZUKI: That color's new.
+29. **Two-shot, the two women facing each other across Itsuki.** ◯ Itsuki, sweat drop.
+    - AKANE: Custom-made. Somebody mixed it just for me.
+    - MIZUKI: ...Somebody.
+    - AKANE: Jealous?
+    - MIZUKI: Of a lipstick? Please.
+    *(holds for four lines)*
+30. **Close-up, Akane leaning in, staring at Mizuki's plum lips.** *Line, then reaction, turned around.*
+    - AKANE: Wait. Plum. That's HIS color too, isn't it?
+31. **Close-up, Itsuki in the middle, both women slowly turning their heads to him.**
+    - NARRATION: Thirty floors. It was the longest ride of my life.
+
+## Scene 7. Two lunches, the staff cafeteria
+32. **Wide:** a bright cafeteria with a glass wall onto the corridor, Itsuki alone at a table with a sandwich.
+    - NARRATION: Lunch is the only hour of the day that's mine.
+33. **Two-shot, two bento boxes landing on his table at the same moment, from the left and the right.**
+    - MIZUKI: Lunch.
+    - AKANE: Lunch.
+    *(holds for both lines)*
+34. **Wide, the three of them at the table, Mizuki on the left, Akane on the right.**
+    - MIZUKI: I made mine. Balanced. Six hundred calories.
+    - AKANE: I made mine too! ...Mostly. The fried chicken's from the convenience store.
+    - MIZUKI: Of course it is.
+    - AKANE: At least mine tastes like something.
+    *(holds for four lines)*
+35. **Close-up, Itsuki holding two pairs of chopsticks.**
+    - ITSUKI: I'll... eat both. Thank you. Really.
+36. **Wide through the glass wall behind them:** far down the corridor, Kensuke stepping out of the makeup-room door
+    and slipping something into his pocket. Nobody at the table sees it. *The viewer does: a setup.*
+    - AKANE: So. Which one tasted better?
+    - MIZUKI: Yes. Which one?
+    - ITSUKI: (cheeks full) They were both perfect.
+    - MIZUKI and AKANE: Liar.
+    *(holds for four lines)*
+
+*Hook: what did Kensuke take? The next panel shows it.*
+
+## Scene 8. Meanwhile, Kensuke's office
+37. **Insert, a small plastic bag on a desk with two lipstick testers in it, one plum, one orange-red.** *Answers
+    the hook straight away.*
+    - NARRATION: What I didn't know was that someone had just visited my makeup room.
+38. **Wide:** Kensuke's dim office, Kensuke at the window on the phone, the bag on the desk.
+    - KENSUKE: Mr. Daimon. Both campaigns, the night before launch. Photos, formulas, everything.
+    - KENSUKE: And I've got a little something that will make them blame each other. They already hate each other.
+      I'm just... helping.
+    *(holds for both lines)*
+39. **Insert, a framed photo on his desk: the president with a much younger Kensuke, not smiling at him.**
+    - KENSUKE: Vice President. Then you'll finally look at me, Uncle.
+
+## Scene 9. The rooftop at night: Mizuki without makeup
+40. **Wide:** the company rooftop at night, city lights, Mizuki alone at the railing with her hair down and no
+    makeup, Itsuki coming through the door with his kit.
+    - ITSUKI: Director? You missed your evening touch-up, so I...
+41. **Close-up, Mizuki turning, bare-faced, startled, a hand rising to hide her face.**
+    - MIZUKI: Don't look at me.
+42. **Two-shot, Itsuki setting his kit down and staying where he is, not coming closer.**
+    - ITSUKI: I've seen a thousand faces. Yours is a good one.
+    - MIZUKI: My mother used to say my face was the only thing I had. So I made it perfect. Every day. For twenty
+      years.
+    *(holds for both lines)*
+43. **Close-up, Itsuki.**
+    - ITSUKI: You're more than a face. I'd know. I do faces.
+44. **Close-up, Mizuki with a small surprised laugh and one tear.** *Line, then reaction.*
+    - MIZUKI: ...That's the stupidest, kindest thing anyone has ever said to me.
+45. **Two-shot again, Mizuki lowering her hand.**
+    - MIZUKI: Don't tell Kagura you saw me like this.
+    - ITSUKI: I'm a makeup artist. Keeping secrets is half the job.
+    *(holds for both lines)*
+
+## Scene 10. The vending machine, the same night
+46. **Wide:** a dim corridor, Akane leaning on a glowing vending machine with two cans, Itsuki walking in from the
+    left.
+    - AKANE: There you are. I bought you a coffee an hour ago. It's warm now. Not hot. Warm.
+47. **Two-shot, the two of them by the machine.**
+    - AKANE: You were with her, weren't you?
+    - ITSUKI: She needed a touch-up.
+    - AKANE: At nine p.m.?
+    - ITSUKI: ...A long touch-up.
+    *(holds for four lines)*
+48. **Close-up, Akane looking down at her can.**
+    - AKANE: Everyone always picks the cool, quiet one. I'm just... loud.
+    - AKANE: I grew up with four brothers. If I didn't shout, nobody heard me at dinner. I never learned to stop.
+    *(holds for both lines)*
+49. **Close-up, Itsuki.**
+    - ITSUKI: I hear you. Even when you're quiet. Like now.
+50. **Close-up, Akane blushing, glaring.** *Line, then reaction.*
+    - AKANE: ...Shut up. Drink your warm coffee.
+51. **Insert, Akane's phone lighting up on top of the vending machine:** "URGENT: our campaign is on Daimon
+    Beauty's website." *Look, then see, and the hook into the next scene.*
+    - AKANE: ...What?
+
+## Scene 11. The leak, the night before launch
+52. **Wide:** Akane's office, her team crowded around a monitor showing a rival website with her campaign photos.
+    - AKANE: That's our campaign. Our photos. Our formula. On Daimon's website.
+53. **Insert, a printout of her stolen files with a plum-colored lipstick smear on the corner.** ◯ Akane, eyes wide.
+    - AKANE: ...Plum.
+54. **Wide:** Mizuki's office, the same rival website on her screen with her campaign. *The same framing as 52,
+    mirrored: same night, the other woman.*
+    - MIZUKI: My campaign. All of it.
+55. **Insert, her stolen files with an orange-red smear.**
+    - MIZUKI: ...Ember.
+56. **Two-shot in Akane's doorway, Kensuke leaning in with a sad face.** *The villain's whisper to one side...*
+    - KENSUKE: I'm so sorry, Akane. I saw Mizuki near your office last night. I'm just saying.
+57. **Two-shot in Mizuki's doorway, Kensuke with the same sad face.** *...and the same whisper to the other.*
+    - KENSUKE: Mizuki, Akane was asking all about your files yesterday. I thought you should know.
+58. **Close-up, Kensuke walking away down the corridor, his smile coming back.**
+    - KENSUKE: (to himself) Fight, ladies. Fight.
+
+## Scene 12. The glass wall, launch day, 9 a.m.
+59. **Wide:** a glass-walled meeting room; Mizuki and Akane on either side of the glass, both palms slammed on it
+    at the same moment.
+    - MIZUKI: You sold my campaign.
+    - AKANE: YOU sold mine! Your lipstick is all over my files!
+    - MIZUKI: And yours is all over mine.
+    *(holds for three lines)*
+60. **Wide, the door: Itsuki running in between them.** ◯ Mizuki, ◯ Akane.
+    - ITSUKI: Stop! Both of you!
+61. **Two-shot, the women turning on him, Mizuki on the left, Akane on the right.**
+    - MIZUKI: Morikawa. Who did you give my color to?
+    - AKANE: And mine?
+    - ITSUKI: No one. There's one of each. I made them by hand.
+    *(holds for three lines)*
+62. **Close-up, both women, cold.**
+    - MIZUKI: Then one of us is lying.
+    - AKANE: Or he is.
+    *(holds for both lines)*
+63. **Close-up, Itsuki, hurt but steady.** ◯ Kensuke, smiling in the corridor behind the glass.
+    - ITSUKI: Give me until the launch. Please.
+    - MIZUKI: Until the launch.
+    - AKANE: Then you pick a side.
+    *(holds for three lines)*
+
+## Scene 13. The makeup room, noon
+64. **Wide:** the makeup room, empty, Itsuki opening his kit on the table under the mirror lights.
+    - NARRATION: Two lipsticks. One of each. I made them myself.
+65. **Insert, the lipstick tray: two empty slots where the testers should be.** *Look, then see.*
+    - ITSUKI: The testers... are gone.
+66. **Close-up, Itsuki looking up at the door.** *Look...*
+    - ITSUKI: This room has a card lock. Who's been in here?
+67. **Insert, the little screen on the door lock: "Tuesday 12:40 — K. OGATA".** *...then see. Pays off panel 36.*
+    - ITSUKI: Tuesday, twelve forty. I was eating two lunches.
+68. **Insert, the bottom drawer of his kit opening: the white jar in its pharmacy bag, the receipt sticking out
+    with "Ogata K." printed on it.** *Pays off panel 16.*
+    - ITSUKI: And I kept everything.
+
+## Scene 14. One room, two directors
+69. **Wide:** the makeup room, Mizuki in the chair on the left, Akane in the chair on the right, Itsuki standing
+    between them with his kit open.
+    - MIZUKI: You have five minutes.
+    - AKANE: Three.
+    *(holds for both lines)*
+70. **Insert, the empty slots in the tray.**
+    - ITSUKI: Both testers vanished on Tuesday at twelve forty. While you two were feeding me.
+71. **Insert, the door-lock screen: "K. OGATA".** ◯ Mizuki, ◯ Akane, both stunned.
+    - MIZUKI: ...Kensuke.
+    - AKANE: That smiling snake.
+    *(holds for both lines)*
+72. **Two-shot, Itsuki putting the white jar on the table in front of Akane.**
+    - ITSUKI: On my first day he offered me a million yen to put this on your face before your press event,
+      Director Kagura. It burns.
+73. **Close-up, Akane staring at the jar, then at him.** *Line, then reaction.*
+    - AKANE: You said no to a million yen? For me?
+    - ITSUKI: For your face. It's a good one.
+    *(holds for both lines)*
+74. **Close-up, Mizuki narrowing her eyes.** ◯ Itsuki, sweat drop.
+    - MIZUKI: He says that to everyone.
+75. **Two-shot, the two women facing each other, for once not glaring.**
+    - AKANE: I still don't like your white suits.
+    - MIZUKI: I still don't like your volume.
+    - AKANE: Truce?
+    - MIZUKI: Until he's gone.
+    *(holds for four lines)*
+76. **Close-up, Itsuki.**
+    - ITSUKI: Then let's give him the stage he wants.
+
+## Scene 15. The launch
+77. **Wide:** a glittering launch hall, press cameras, the president in the front row, Kensuke at the microphone
+    on stage.
+    - KENSUKE: Before we begin, some sad news. Both of our directors' campaigns were leaked to a rival.
+    - KENSUKE: And each of them left her lipstick on the other's files.
+    *(holds for both lines)*
+78. **Insert, Kensuke holding up the two smeared printouts.** ◯ the president, frowning.
+    - KENSUKE: Tragic. Clearly, neither of them can be trusted with the company.
+79. **Wide, the side door: Itsuki walking in with Mizuki on his left and Akane on his right, both made up side by
+    side for the first time.** *The fixed sides, now walking together.*
+    - NARRATION: For the first time, I did both of their faces in the same room.
+80. **Close-up, Kensuke's smile cracking.**
+    - KENSUKE: ...What are you doing here?
+81. **Two-shot on stage, Itsuki at the microphone, Kensuke beside him.**
+    - ITSUKI: Those two colors exist in exactly one kit. Mine. The testers were taken from my room on Tuesday at
+      twelve forty.
+82. **Insert, the big screen behind the stage: the door-lock log, "12:40 — K. OGATA".** ◯ the crowd, gasping.
+    - ITSUKI: The door remembers who opened it.
+83. **Insert, the white jar and its receipt set down on the podium.**
+    - ITSUKI: And on my first day, Mr. Ogata gave me this and a million yen to burn Director Kagura's face. The
+      receipt is still in the bag. His name is on it.
+84. **Two-shot, Mizuki and Akane stepping up to the podium, Mizuki holding her phone.**
+    - MIZUKI: Daimon Beauty just pulled our campaigns from their site.
+    - AKANE: Turns out they don't like buying stolen goods in front of the press.
+    *(holds for both lines)*
+85. **Close-up, the president standing up.**
+    - PRESIDENT: Kensuke. Is this true?
+86. **Close-up, Kensuke, his face falling apart.** *The villain, human.*
+    - KENSUKE: You never once looked at me the way you look at them, Uncle. I just wanted the chair.
+87. **Close-up, the president.**
+    - PRESIDENT: A chair isn't a face you can paint on, Kensuke. You have to earn it. Clear your desk.
+88. **Wide, the two women at the front of the stage, the big screen behind them now showing both of them side by
+    side.** ◯ Itsuki, smiling.
+    - MIZUKI: Rouge Lune's spring campaign...
+    - AKANE: ...is Two Faces.
+    *(holds for both lines)*
+
+## Scene 16. Epilogue
+89. **Wide:** a department-store cosmetics counter, a "Two Faces" poster of both women, a queue of customers.
+    - NARRATION: Two Faces sold out in four days. Daimon Beauty paid us a very large apology.
+    - NARRATION: Kensuke left the company. I hear he's selling lipstick at a counter in Osaka, and he's actually
+      good at it.
+    - NARRATION: The president gave the Vice President's chair to both of them. My contract was renewed for five
+      years.
+    *(holds for three lines)*
+
+## Scene 17. The makeup room, night
+90. **Wide:** the makeup room at night, Itsuki packing his kit; Mizuki in the doorway on the left.
+    - MIZUKI: Dinner. Tonight. I booked somewhere quiet.
+91. **Wide, Akane pushing into the doorway on the right.**
+    - AKANE: Nope! He's eating with ME. I booked the loud place with karaoke.
+92. **Close-up, Itsuki between them, sweating.** ◯ Mizuki, ◯ Akane.
+    - ITSUKI: Could I... eat both?
+    - MIZUKI and AKANE: NO.
+    *(holds for both lines)*
+93. **Close-up, Itsuki in the mirror, both women reflected on either side of him.** *The same framing as panel 5:
+    the story comes full circle.*
+    - NARRATION: I do faces for a living. I never thought I'd be the one everybody was looking at.
+
+## Scene 18. Episode 2 door
+94. **Wide, the doorway: the president, and beside him a young woman in a cream coat with sunglasses on her
+    head.**
+    - PRESIDENT: Morikawa. My daughter is back from Paris.
+    - SEIRA: I hear you're the best. I want you. Exclusively.
+    *(holds for both lines)*
+95. **Close-up, Mizuki and Akane, horrified, side by side.**
+    - MIZUKI and AKANE: EXCLUSIVELY?!
+
+## Scene 19. Host outro
+96. **Hana, waving.**
+    - HANA: Snow Plum or Ember? And now a third lipstick?! Who should Itsuki have dinner with?
+97. **Hana, pointing.**
+    - HANA: For episode two, comment HISHO!
+
+---
+**Size:** 97 drawn panels (YOME had 190), about 140 lines, about 11 minutes. New characters to draw: Itsuki,
+Mizuki, Akane, Kensuke, the president, Seira (episode 2 door only).

@@ -1,0 +1,120 @@
+{
+ "title": "The Two Most Dangerous Women in the Company Both Want Me... and Someone Wants Me to Ruin Them | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "itsuki": "am_michael",
+  "mizuki": "bf_emma",
+  "akane": "af_nicole",
+  "kensuke": "am_puck",
+  "president": "bm_george",
+  "seira": "af_bella",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "cjVigY5qzO86Huf0OWal",
+   "itsuki": "cjVigY5qzO86Huf0OWal",
+   "mizuki": "Xb7hH8MSUJpSbSDYk0k2",
+   "akane": "cgSgspJ2msm6clMCkdW9",
+   "kensuke": "iP95p4xoKVk53GoZ742B",
+   "president": "JBFqnCBsd6RMkjVDRZzb",
+   "seira": "pFZP5JQG7iQjIQuC4Bku",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "itsuki",
+   "mizuki",
+   "akane",
+   "kensuke",
+   "president",
+   "seira"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "itsuki",
+    "kensuke",
+    "president"
+   ],
+   "female": [
+    "mizuki",
+    "akane",
+    "seira",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "itsuki": "character reference portrait, waist-up front view of Itsuki (a slim 27-year-old Japanese man with soft messy dark brown hair falling over his forehead, gentle dark eyes and a small silver stud earring in one ear, wearing a black shirt with the sleeves rolled up and a black leather belt full of makeup brushes around his waist), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "mizuki": "character reference portrait, waist-up front view of Mizuki (a cool elegant 31-year-old Japanese woman with sleek glossy black hair pulled into a tight low ponytail, sharp dark eyes, thin elegant eyebrows, plum lipstick and small diamond stud earrings, wearing a fitted white suit jacket, a white pencil skirt, a white silk blouse buttoned high and a slim silver watch), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "akane": "character reference portrait, waist-up front view of Akane (a vivid 30-year-old Japanese woman with big voluminous wavy dark-red curls past her shoulders, bright amber eyes, orange-red lipstick and gold hoop earrings, wearing a red blazer over a black high-neck top and black fitted trousers), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kensuke": "character reference portrait, waist-up front view of Kensuke (a 34-year-old Japanese man with slicked-back black hair, narrow eyes and a thin charming smile, wearing a navy three-piece suit, a lavender tie and a gold watch), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "president": "character reference portrait, waist-up front view of the president (a stern 66-year-old Japanese man, mostly bald with short gray hair at the sides, thick gray eyebrows, wearing a charcoal suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "seira": "character reference portrait, waist-up front view of Seira (a confident 25-year-old Japanese woman with long straight light-brown hair, sunglasses pushed up on her head, wearing a cream trench coat), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with a big cheerful smile, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Snow Plum or Ember? And now a third lipstick?! Who should Itsuki have dinner with?",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "For episode two, comment HISHO!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ]
+}
