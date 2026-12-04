@@ -23,7 +23,7 @@ OPTS = {
     "war": ("extreme close-up of {KIMIE} on the left and {SAYURI} on the right, nose to nose, glaring at each "
             "other with fierce furious eyes, a crackling bolt of lightning between their eyes, only the two of "
             "them, no man, {GALA}",
-            [("OUR MOMS", "w"), ("ARE AT", "w"), ("WAR", "r")], "lb", (0.5, 0.35)),
+            [("OUR MOMS ARE", "w"), ("AT WAR", "r")], "cb", (0.5, 0.4)),  # faces fill both sides: words along the bottom
 }
 
 if __name__ == "__main__":
