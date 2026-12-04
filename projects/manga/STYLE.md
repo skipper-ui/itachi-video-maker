@@ -14,10 +14,11 @@ A comic page, not a single picture with a headline:
 - Dialogue: white oval bubbles, no tail, blue words for male speakers, pink for female ones
   (make_video.py caption style "bubbles": {"male": [...], "female": [...]}).
 - Narration: the white rectangle box at the top, black words.
-- **Keep narration to a minimum (channel owner's rule, from FUTAGO on).** Tell the story in speech bubbles: the
-  characters say the exposition to each other, and the lead's inner thoughts go in his own bubbles (tone "thinking,
-  under his breath"). Use the narration box only for short time cards such as "Three months earlier." (about 3 per
-  video).
+- **Narration about 15%, dialogue about 85% (channel owner's rule from YOME on, like the reference).** The box
+  carries short lines in the lead's own first-person voice to introduce himself and bridge ("My name is Keiichi
+  Sato. I used to work in app development.", "A few days later, my replacement had been decided."), "Meanwhile,
+  over at..." cross-cuts, time cards, and a quick epilogue of what became of the villains. Everything else is
+  dialogue: never use the box to explain what a panel already shows. (FUTAGO to YOME used only 3 time cards.)
 - **Every video has a male main lead** (channel owner's rule).
 - Every panel needs at least one line (make_video can't voice an empty panel); for a silent beat use "..." (a held
   pause with its bubble on screen) or give a short line.
@@ -49,9 +50,9 @@ A comic page, not a single picture with a headline:
 - Tell the story in what the characters say to each other, not in commentary. No inner monologue that explains
   what is happening ("Day three. The balcony yoga war.", "My best friend since we were nine..."): show it in the
   panel and let another character react. A short muttered reaction ("The ceiling is very interesting.") is fine.
-  Narration only for the three time cards.
+  The lead's narration bridges and introduces; it doesn't describe the picture.
 - When backstory has to come out, give it a listener: a confidant who asks (Mrs. Kinu on the balcony), a fight, a
-  phone call. Never a voice-over.
+  phone call. A line or two of the lead's narration can set it up, but the scene itself is dialogue.
 - Each scene stays in one place and one time. Start it with a panel that shows who is where, then follow the
   action shot by shot: if one panel hands over a box, the next shows it being taken. Keep outfits and time of day
   the same within a scene.
