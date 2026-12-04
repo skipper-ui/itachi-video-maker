@@ -411,13 +411,14 @@ scenes = [
     S("{SETSUKO_GALA} flicking her glass of red wine onto the front of the dress of {AOI_DRESS}, guests gasping, "
       "{BALLROOM}",
       L("guest2", "She did NOT!", "gasping")),
-    S("{AOI_DRESS} flinging the wine from her glass with one outstretched arm, a big arc of red wine flying through "
-      "the air and splashing over the face and hair of {SETSUKO_GALA}, who flinches with her eyes shut, Aoi's "
-      "other hand resting on her hip, each woman has exactly two arms and two hands, comic anime style, {BALLROOM}",
+    S("{AOI_DRESS} on the left flinging a tall champagne flute toward {SETSUKO_GALA} on the right, a splash of clear "
+      "sparkling champagne flying through the air and hitting Setsuko's hair, Setsuko flinching with her eyes shut, "
+      "Aoi's face clean and dry, her other hand on her hip, each woman has exactly two arms and two hands, comic "
+      "anime style, {BALLROOM}",
       L("aoi", "Oops. My hand slipped.", "sweet, deadly")),
-    S("only one person: {SETSUKO_GALA} standing perfectly still, soaked by a splash of red wine: her hair and braid "
-      "wet and dripping wine, a big wet wine stain across the front of her gown, a few splash drops on her "
-      "forehead, her lips closed, wiping one eye with a fingertip, deadly calm, {BALLROOM}",
+    S("only one person: {SETSUKO_GALA} standing perfectly still, drenched in clear champagne: her black hair and braid "
+      "soaked and dripping clear water-like drops, wet strands stuck to her cheek, a dark wet patch on her gown, "
+      "clear transparent droplets only, no red on her face, her lips closed, deadly calm, {BALLROOM}",
       L("setsuko", "This gown was custom-made. In Milan.", "deadly calm")),
     S("only one person: {HATTORI} stepping forward holding out two white towels, deadpan, {BALLROOM}",
       L("hattori", "Towels, ladies. As predicted.", "deadpan")),
@@ -670,8 +671,8 @@ scenes = [
     S("{YUSEI_TUX} laughing with one arm around {AOI_DRESS}, {SETSUKO_GALA} beside them hiding a smile, {BALLROOM}",
       L("yusei", "Welcome to the family.", "laughing, warm")),
     S("only one person: a wide view of a tiny wooden restaurant on a narrow old Tokyo back street on a sunny morning, "
-      "the door decorated with white flowers and white ribbons, {TAMAKI} taping a handwritten paper sign that says "
-      "CLOSED TODAY on the door",
+      "the door decorated with white flowers and white ribbons, {TAMAKI} taping a white paper sign with a big drawn "
+      "red heart on it to the door, no writing on the sign",
       L("tamaki", "Closed today! The chef is getting married!", "bursting with joy")),
 
     # ---- The wedding dinner ----
