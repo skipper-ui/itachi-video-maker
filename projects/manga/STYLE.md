@@ -22,6 +22,29 @@ A comic page, not a single picture with a headline:
 - Every panel needs at least one line (make_video can't voice an empty panel); for a silent beat use "..." (a held
   pause with its bubble on screen) or give a short line.
 
+## Story with a soul (channel owner's model from YOME on: see REFERENCE.md)
+- Open on a quiet twist line, not a fight ("This must be awkward for you." / "I know you did.").
+- In the first minute the lead makes a moral choice that costs him (takes the blame to protect his team). The viewer
+  must know who he is and be on his side before anything else happens.
+- One theme the whole story answers (what real talent is, what family means). The lead doubts himself on it; the
+  ending proves him wrong in one line someone says to him.
+- The lead acts: his choices and his work move the plot. Things don't just happen to him.
+- Grounded, everyday problems and small specific details (a missing line in a spec sheet, his comfort pancakes) over
+  spectacle (wine throws, slaps, pool fights).
+- Cross-cut the two sides with "Meanwhile, over at..." boxes: the lead's rise against the other side's fall, where
+  the people left behind praise him while he is gone.
+- Every setup pays off; the truth comes out through honest work, not eavesdropping or a lucky recording.
+- Villains are human and flawed, and get a fair, quick downfall in the epilogue.
+- Romance grows small and slow (a whispered "Yes!", a blush); the confession comes at the end.
+
+## Panels (from YOME on)
+- A scene is one conversation in one place. Draw it as two to four compositions (a two-shot of the people talking,
+  close-ups for the big lines) and hold each one for several lines; change the picture when the faces change, not
+  for every line. Keep the room the same for the whole scene.
+- Put the people who are talking in the same picture; use "only one person" for close-ups.
+- Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for
+  women).
+
 ## Writing the story (from TONARI on)
 - Tell the story in what the characters say to each other, not in commentary. No inner monologue that explains
   what is happening ("Day three. The balcony yoga war.", "My best friend since we were nine..."): show it in the
