@@ -62,17 +62,69 @@ def bubble(img, text, who, cx, cy, size=38, width=12):
                stroke_width=max(1, size // 30), stroke_fill=ink)
 
 
-def page(art, bubbles=(), out="thumbnail.png", focus=None):
+def oval(text, size, width):
+    f = ImageFont.truetype(str(FONT), size)
+    rows = wrap(text.upper(), width)
+    th = round(size * 1.05) * len(rows)
+    tw = max(f.getlength(r) for r in rows)
+    return tw / 2 * 1.22 + size * 0.6, th / 2 * 1.3 + size * 0.55
+
+
+def place(dmap, panel, a, b, want, taken):
+    """The centre for an oval in a panel that hides the least: faces and hands cost most (make_video's detail map of
+    the finished page), then other bubbles, then distance from where the line was meant to go."""
+    x, y, w, h = panel
+    gh, gw = len(dmap), len(dmap[0])
+    best = None
+    for j in range(13):
+        for i in range(13):
+            cx = x + a + 6 + (w - 2 * a - 12) * i / 12
+            cy = y + b + 6 + (h - 2 * b - 12) * j / 12
+            cost, n = 0.0, 0
+            for gy in range(max(0, int((cy - b) / H * gh)), min(gh, int((cy + b) / H * gh) + 1)):
+                for gx in range(max(0, int((cx - a) / W * gw)), min(gw, int((cx + a) / W * gw) + 1)):
+                    px, py = (gx + 0.5) / gw * W, (gy + 0.5) / gh * H
+                    if ((px - cx) / a) ** 2 + ((py - cy) / b) ** 2 <= 1:
+                        cost += dmap[gy][gx]
+                        n += 1
+            cost = cost / max(n, 1)
+            for tx, ty, ta, tb in taken:  # keep clear of the bubbles already placed
+                if abs(cx - tx) < a + ta + 8 and abs(cy - ty) < b + tb + 8:
+                    cost += 100000  # never on top of another bubble
+            cost += 0.05 * (abs(cx - want[0]) + abs(cy - want[1]))
+            if best is None or cost < best[0]:
+                best = (cost, cx, cy)
+    return best[1], best[2]
+
+
+def page(art, bubbles=(), out="thumbnail.png", focus=None, auto=True):
     """art: {"tl"|"bl"|"r": image path}; focus: {panel: (fx, fy)} keeps that point of the picture in view.
-    bubbles: (panel, words, "m"|"f"|"r"|"n", (fx, fy)[, size[, width]]), centre as a fraction of the panel."""
+    bubbles: (panel, words, "m"|"f"|"r"|"n", (fx, fy)[, size[, width]]), centre as a fraction of the panel: where the
+    line should go roughly. With auto, each bubble moves to the spot near it that covers no face, hand or bubble."""
     img = Image.new("RGB", (W, H), (255, 255, 255))
     focus = focus or {}
     for k, (x, y, w, h) in PANELS.items():
         pic = ImageOps.fit(Image.open(art[k]).convert("RGB"), (w, h), Image.LANCZOS, centering=focus.get(k, (0.5, 0.4)))
         img.paste(pic, (x, y))
+    dmap = None
+    if auto:
+        import sys
+        import tempfile
+        sys.path.insert(0, str(ROOT))
+        from make_video import detail_map
+        with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
+            img.save(tmp.name)
+            dmap = detail_map(Path(tmp.name), 128, 72)
+    taken = []
     for k, text, who, (fx, fy), *opt in bubbles:
         x, y, w, h = PANELS[k]
-        bubble(img, text, who, x + fx * w, y + fy * h, *opt)
+        size, width = (opt + [38, 12])[:2] if len(opt) < 2 else opt[:2]
+        cx, cy = x + fx * w, y + fy * h
+        if dmap:
+            a, b = oval(text, size, width)
+            cx, cy = place(dmap, PANELS[k], a, b, (cx, cy), taken)
+            taken.append((cx, cy, a, b))
+        bubble(img, text, who, cx, cy, size, width)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     img.save(out)
     return out
