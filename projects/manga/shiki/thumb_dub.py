@@ -31,18 +31,19 @@ PANELS = {  # panel: (prompt, size)
     "tl": (f"close-up of {C['ERIKA_GOWN']} looking down tenderly with teary eyes, and {C['HARUKI']} kneeling at her "
            f"hem with a safety pin, looking away, flustered and sweating, a bridal suite with the sea behind, " + LOOK,
            "1024x576"),
-    "bl": (f"close-up of {C['HINAKO']} bursting through a door, pointing straight at the viewer with an angry "
-           f"determined face, her camera swinging, a bridal suite, dramatic, " + LOOK, "1024x576"),
-    "r": (f"close-up of {C['HINAKO']} in front, hugging the arm of {C['HARUKI']} and sticking her tongue out with a "
-          f"smug blushing grin, {C['ERIKA_GOWN']} behind them glaring with jealous tears, Haruki in the middle "
+    "bl": (f"{C['HINAKO']} standing in a doorway on the right side of the picture, waist up, pointing to the left "
+           f"with one hand that has exactly five fingers, an angry determined face, her camera swinging, the whole "
+           f"left half of the picture an empty plain bridal-suite wall for speech bubbles, " + LOOK, "1024x576"),
+    "r": (f"close-up of {C['HINAKO']} in front, hugging the arm of {C['HARUKI']} with a "
+          f"playful teasing smile, just the small tip of her tongue peeking out between her lips, one eye winking, blushing, {C['ERIKA_GOWN']} behind them glaring with jealous tears, Haruki in the middle "
           f"panicking and sweating, exactly three people, each only once, a wedding hall with sunflowers, " + LOOK,
           "768x864"),
 }
 BUBBLES = [
     ("tl", "DO YOU STILL THINK ABOUT US?", "f", (0.24, 0.24), 34, 12),
     ("tl", "YOUR HEM IS TOO LONG...", "m", (0.78, 0.8), 32, 11),
-    ("bl", "YOUR FIANCÉ IS A LIAR!", "r", (0.72, 0.26), 38, 11),
-    ("bl", "WHAT!?", "m", (0.16, 0.8), 36, 8),
+    ("bl", "YOUR FIANCÉ IS A LIAR!", "r", (0.27, 0.3), 36, 11),
+    ("bl", "WHAT!?", "m", (0.2, 0.8), 34, 8),
     ("r", "HE'S MINE NOW, SIS!", "f", (0.3, 0.12), 38, 10),
     ("r", "HE WAS MY EX FIRST!", "r", (0.72, 0.36), 34, 10),
     ("r", "I'M JUST THE PLANNER!?", "m", (0.5, 0.88), 34, 12),
@@ -63,7 +64,7 @@ def draw():
         (work / "script.json").write_text(json.dumps({"characters": {r: r for r in who},
                                                       "scenes": [{"image": prompt, "refs": who}] * 2}, indent=1))
         subprocess.run([str(PY), str(ROOT / "tools" / "flux_local.py"), str(work / "script.json"), str(work),
-                        "--size", size, "--seed", "7700"], check=True, cwd=ROOT)
+                        "--size", size, "--seed", "7800"], check=True, cwd=ROOT)
         subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN)]
                        + [str(work / f"scene{i:02d}.png") for i in range(2)], check=True, cwd=ROOT)
         shutil.rmtree(work / "flux_embeds", ignore_errors=True)
