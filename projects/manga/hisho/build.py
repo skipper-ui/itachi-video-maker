@@ -147,8 +147,9 @@ scenes = [
       L("mizuki", "Then it's mine.", "cool, certain"), L("akane", "Cute. In your dreams.", "sharp, grinning"), pos=MA),
     S("only one person: {KENSUKE} leaning by the window holding a glass of water, a thin charming smile, {CEO}",
       L("kensuke", "Good luck, ladies. May the best face win.", "smooth, amused")),
-    S("wide shot: {MIZUKI} walking out on the left with her black hair up in a high chignon, {AKANE} walking out on the "
-      "right, {ITSUKI} by the door glancing uneasily toward the window, {CEO}",
+    S("exactly three people, each one only once: {MIZUKI} walking toward the door on the left with her black hair up in "
+      "a high chignon, {AKANE} walking out on the right, {ITSUKI} by the door glancing uneasily back toward the window, "
+      "wide shot, {CEO}",
       L("itsuki", "...Why is he smiling like that?", "under his breath, uneasy"), react="kensuke:smirk:r"),
 
     # ---- The corridor: the bribe ----
@@ -385,8 +386,9 @@ scenes = [
       "rows, {LAUNCH}",
       L("kensuke", "Before we begin, some sad news. Both of our directors' campaigns were leaked to a rival.", "grave, performing"),
       L("kensuke", "And each of them left her lipstick on the other's files.", "sorrowful, performing")),
-    S("only one person: {KENSUKE} on stage holding up two printed documents, each with one small waxy lipstick swipe in "
-      "the corner, one plum and one orange, no red drops or splatter, {LAUNCH}",
+    S("only one person: {KENSUKE} on stage holding up two printed documents, each with one small swipe of lipstick in "
+      "the corner, a purple lipstick mark on one and an orange lipstick mark on the other, no fruit, no red drops or "
+      "splatter, {LAUNCH}",
       L("kensuke", "Tragic. Clearly, neither of them can be trusted with this company.", "smooth"),
       react="president:frown:l"),
     S("{ITSUKI} walking down the aisle of the launch hall with {MIZUKI} on his left and {AKANE} on his right, all three "
