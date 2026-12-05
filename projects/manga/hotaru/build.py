@@ -21,8 +21,8 @@ N = "narrator"
 
 ASAHI_FACE = ("a tall 27-year-old Japanese man with neat short black hair swept back, gentle dark eyes and a small "
               "scar on his chin")
-AKEMI_FACE = ("a gentle 39-year-old Japanese woman with long wavy black hair tied loosely at the nape with a red "
-              "ribbon, warm tired brown eyes and a beauty mark by her mouth")
+AKEMI_FACE = ("a gentle 39-year-old Japanese woman with very long wavy black hair reaching her waist, tied loosely low "
+              "at her back with a red ribbon, warm tired brown eyes and a beauty mark by her mouth")
 REINA_FACE = ("a sharp 29-year-old Japanese woman with sleek dark brown hair in a neat French twist, cool hazel eyes "
               "and thin silver glasses")
 C = {
@@ -34,8 +34,8 @@ C = {
     "AKEMI": f"Akemi ({AKEMI_FACE}, wearing a worn beige raincoat over a simple gray sweater)",
     "AKEMI_HOME": f"Akemi ({AKEMI_FACE}, wearing a soft cream knit cardigan over a long blue skirt)",
     "AKEMI_COOK": f"Akemi ({AKEMI_FACE}, wearing a white cook's apron over a gray sweater, her sleeves pushed up)",
-    "AKEMI_YOUNG": ("19-year-old Akemi (a gentle young Japanese woman with long straight black hair tied with a red "
-                    "ribbon, bright brown eyes and a beauty mark by her mouth, wearing a black waitress vest and a "
+    "AKEMI_YOUNG": ("19-year-old Akemi (a gentle young Japanese woman with very long straight black hair down to her "
+                    "waist, tied with a red ribbon, bright brown eyes and a beauty mark by her mouth, wearing a black waitress vest and a "
                     "white blouse)"),
     "REINA": f"Reina ({REINA_FACE}, wearing a fitted white blazer, a black blouse and a slim pencil skirt)",
     "SAEKI": ("Saeki (a silver-haired 60-year-old Japanese man with a warm charming smile and a neat gray beard, "
@@ -46,8 +46,8 @@ C = {
                "wearing a cheap leopard-print coat)"),
     "YURIKO_YOUNG": ("27-year-old Yuriko (a pretty tired young Japanese woman with short brown hair, wearing a pink "
                      "coat and holding a red umbrella)"),
-    "FUJI": ("Mama Fuji (a stout 70-year-old Japanese woman with silver hair in a big bun, a kind face and a pipe, "
-             "wearing a dark green kimono)"),
+    "FUJI": ("Mama Fuji (a stout 70-year-old Japanese woman with silver hair in a big bun, a kind face, "
+             "wearing a dark green kimono and holding a long thin traditional kiseru pipe in one hand at her side)"),
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
             "big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood)",
 }
@@ -186,7 +186,7 @@ scenes = [
     S("only one person: close-up of {AKEMI_YOUNG} biting her lip, looking down the empty road, angry and sad, {BUSSTOP}",
       L("akemi", "...Okay. Do you like omurice?", "steadying her voice")),
     S("wide shot of a tiny warm bar at night, {AKEMI_YOUNG} leading {KID} in by the hand, {FUJI} behind the counter "
-      "with a pipe, raising her eyebrows, {BAR}, {SPACE}",
+      "raising her eyebrows, {BAR}, {SPACE}",
       L("fuji", "Akemi. That's a child. We sell whisky, not children's lunches.", "dry"),
       L("akemi", "Then tonight we sell one omurice, Mama Fuji. I'll pay for it.", "stubborn")),
     S("close-up of an omurice on a plate on a wooden bar counter, a red ketchup heart drawn on top, a small spoon, "
@@ -461,7 +461,7 @@ scenes = [
         "soft, reading")),
     S("only one person: close-up of {ASAHI} crying silently, {SPACE}",
       L("asahi", "Where is she?", "desperate")),
-    S("only one person: close-up of {FUJI} pointing her pipe toward the window, {SPACE}",
+    S("only one person: close-up of {FUJI} pointing toward the window with the long thin pipe in her hand, {SPACE}",
       L("fuji", "Where she always goes when her heart breaks. The fireflies.", "gentle")),
     S("only one person: wide shot of {ASAHI} running alone through heavy rain at night past an old empty bus stop, "
       "{BUSSTOP}",
