@@ -47,7 +47,7 @@ BUBBLES = [
     ("bl", "WHAT!?", "m", (0.2, 0.8), 34, 8),
     ("r", "HE'S MINE NOW, SIS!", "f", (0.3, 0.12), 38, 10),
     ("r", "HE WAS MY EX FIRST!", "r", (0.72, 0.36), 34, 10),
-    ("r", "I'M JUST THE PLANNER!?", "m", (0.5, 0.88), 34, 12),
+    ("r", "I'M JUST THE PLANNER!?", "m", (0.24, 0.9), 32, 12),
 ]
 
 
