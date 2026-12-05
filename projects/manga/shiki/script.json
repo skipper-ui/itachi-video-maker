@@ -1,0 +1,141 @@
+{
+ "title": "My Ex Hired Me to Plan Her Wedding... and Her Little Sister Says the Groom Is a Fraud | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "haruki": "am_michael",
+  "erika": "bf_emma",
+  "hinako": "af_nicole",
+  "takuma": "am_puck",
+  "mother": "bf_isabella",
+  "father": "bm_george",
+  "bunta": "am_eric",
+  "kanna": "af_sky",
+  "daigo": "bm_lewis",
+  "gondo": "af_bella",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "TX3LPaxmHKxFdv7VOQHJ",
+   "haruki": "TX3LPaxmHKxFdv7VOQHJ",
+   "erika": "pFZP5JQG7iQjIQuC4Bku",
+   "hinako": "cgSgspJ2msm6clMCkdW9",
+   "takuma": "N2lVS1w4EtoT3dr4eOWO",
+   "mother": "XrExE9yKIg1WjnnlVkGX",
+   "father": "pqHfZKP75CvOlQylNhV4",
+   "bunta": "IKne3meq5aSn9XLyUdCD",
+   "kanna": "FGY2WhTYpPnrIDTdsKH5",
+   "daigo": "onwK4e9ZLuTAKqWW03F9",
+   "gondo": "vFLqXa8bgbofGarf6fZh",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "haruki",
+   "erika",
+   "hinako",
+   "takuma",
+   "father",
+   "mother",
+   "bunta",
+   "kanna",
+   "daigo",
+   "gondo"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "haruki",
+    "takuma",
+    "father",
+    "bunta",
+    "daigo"
+   ],
+   "female": [
+    "erika",
+    "hinako",
+    "mother",
+    "kanna",
+    "gondo",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "haruki": "character reference portrait, waist-up front view of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a pencil behind his ear, a small blue notebook in his chest pocket and two safety pins on his vest), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "erika": "character reference portrait, waist-up front view of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "hinako": "character reference portrait, waist-up front view of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "takuma": "character reference portrait, waist-up front view of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "mother": "character reference portrait, waist-up front view of Mrs. Shiba (a 55-year-old Japanese woman with graying hair in a neat bun and a warm overdone smile, wearing an elegant lilac kimono), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "father": "character reference portrait, waist-up front view of Mr. Tachibana (a stern tired 63-year-old Japanese man with gray swept-back hair, wearing a dark suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "bunta": "character reference portrait, waist-up front view of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kanna": "character reference portrait, waist-up front view of Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "daigo": "character reference portrait, waist-up front view of Daigo (a tanned 27-year-old Japanese carpenter with a white headband, wearing gray work clothes and a tool belt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "gondo": "character reference portrait, waist-up front view of Mrs. Gondo (a rich 60-year-old Japanese woman with big curled gray hair, wearing a purple dress, a fur stole and big rings), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with a big cheerful smile, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "The ex who wants him back or the little sister with the camera?! Who keeps the promise?",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "For episode two, comment SHIKI!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ]
+  }
+ ],
+ "faces": {}
+}
