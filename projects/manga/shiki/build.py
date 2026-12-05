@@ -398,8 +398,10 @@ scenes = [
       L("haruki", "...Your hem is wet.", "flustered, dry"), react="erika:smile:l"),
 
     # ---- Epilogue ----
-    S("wide shot of a small white chapel by the sea on a sunny day: {KANNA} as a bride in a simple white wedding dress "
-      "and veil, not in uniform, and {DAIGO} in a black suit, not in work clothes, at the altar, an old grandmother in the front row looking out at the sea, guests smiling, {CHAPEL}",
+    S("wide shot of a small white chapel by the sea on a sunny day: Kanna (a sweet 25-year-old Japanese woman with short "
+      "brown hair) as a bride in a long white wedding dress with long lace sleeves and a veil, and Daigo (a tanned "
+      "27-year-old Japanese man with short black hair, no headband) in a black wedding suit, at the altar, the only "
+      "bride and groom, an old grandmother in the front row looking out at the sea, guests smiling, {CHAPEL}",
       L(N, "On June first, Kanna and Daigo got married in the little chapel. Her grandmother saw the sea from her seat.",
         "warm"),
       L(N, "Mrs. Gondo came to the reception. The next week, she booked me for her daughter. Full price.", "wry, warm"),

@@ -1798,7 +1798,7 @@
   },
   {
    "fx": [],
-   "image": "wide shot of a small white chapel by the sea on a sunny day: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) as a bride in a simple white wedding dress and veil, not in uniform, and Daigo (a tanned 27-year-old Japanese carpenter with a white headband, wearing gray work clothes and a tool belt) in a black suit, not in work clothes, at the altar, an old grandmother in the front row looking out at the sea, guests smiling, in a small white chapel by the sea with big windows facing the water, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "wide shot of a small white chapel by the sea on a sunny day: Kanna (a sweet 25-year-old Japanese woman with short brown hair) as a bride in a long white wedding dress with long lace sleeves and a veil, and Daigo (a tanned 27-year-old Japanese man with short black hair, no headband) in a black wedding suit, at the altar, the only bride and groom, an old grandmother in the front row looking out at the sea, guests smiling, in a small white chapel by the sea with big windows facing the water, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -1822,10 +1822,7 @@
      }
     ]
    ],
-   "refs": [
-    "daigo",
-    "kanna"
-   ]
+   "refs": []
   },
   {
    "fx": [],
