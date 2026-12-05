@@ -147,8 +147,8 @@ scenes = [
       L("mizuki", "Then it's mine.", "cool, certain"), L("akane", "Cute. In your dreams.", "sharp, grinning"), pos=MA),
     S("only one person: {KENSUKE} leaning by the window holding a glass of water, a thin charming smile, {CEO}",
       L("kensuke", "Good luck, ladies. May the best face win.", "smooth, amused")),
-    S("wide shot: {MIZUKI} walking out on the left and {AKANE} walking out on the right, {ITSUKI} by the door glancing "
-      "uneasily toward the window, {CEO}",
+    S("wide shot: {MIZUKI} walking out on the left with her black hair up in a high chignon, {AKANE} walking out on the "
+      "right, {ITSUKI} by the door glancing uneasily toward the window, {CEO}",
       L("itsuki", "...Why is he smiling like that?", "under his breath, uneasy"), react="kensuke:smirk:r"),
 
     # ---- The corridor: the bribe ----
@@ -206,8 +206,9 @@ scenes = [
       L("akane", "...", "silent, touched"), L("akane", "Nobody's ever made me anything.", "quiet, surprised")),
 
     # ---- The elevator ----
-    S("wide shot inside a crowded mirrored elevator: {MIZUKI} on the left, {AKANE} on the right, {ITSUKI} squeezed in "
-      "the middle holding a black makeup case, {ELEVATOR}",
+    S("exactly three people alone in a mirrored elevator, no one else: {MIZUKI} on the left with glossy black hair in a "
+      "high chignon and no red in her hair, {AKANE} on the right with her red curls, {ITSUKI} squeezed in the middle "
+      "holding a black makeup case, wide shot, {ELEVATOR}",
       L("mizuki", "Thirty.", "cool"), L("akane", "Thirty-one.", "sharp"), pos=MA),
     S("only one person: close-up of {MIZUKI} glancing sideways with cold eyes, {ELEVATOR}",
       L("mizuki", "...", "silent")),
@@ -297,8 +298,9 @@ scenes = [
       L("akane", "...What?", "alarmed")),
 
     # ---- The leak ----
-    S("{AKANE} and three marketing staff crowded around a big monitor showing a website with glamorous cosmetics ads, "
-      "shocked, {OFFICE_A}",
+    S("{AKANE} with her red curls at the center, crowded around a big monitor with three marketing staff (two young men "
+      "in white shirts and a young woman with short black hair), the monitor showing a website with glamorous cosmetics "
+      "ads, all shocked, only one red-haired woman, {OFFICE_A}",
       L("akane", "That's our campaign. Our photos. Our formula. On Daimon's website.", "furious, shaking")),
     S("close-up of printed documents on a desk with a smear of plum-colored lipstick on the corner, no people, "
       "{OFFICE_A}",
@@ -306,8 +308,8 @@ scenes = [
     S("only one person: {MIZUKI} at her desk staring at a big monitor showing a website with cosmetics ads, cold fury, "
       "{OFFICE_M}",
       L("mizuki", "My campaign. All of it.", "cold, quiet")),
-    S("close-up of printed documents on a white desk with a smear of orange-red lipstick on the corner, no people, "
-      "{OFFICE_M}",
+    S("close-up of printed documents on a white desk with a short waxy swipe of orange lipstick on the corner, clearly a "
+      "lipstick mark, a dry crayon-like streak, not a liquid stain, no people, {OFFICE_M}",
       L("mizuki", "...Ember.", "icy"), react="mizuki:shock:l"),
     S("only two people: {KENSUKE} leaning into an office doorway with a sad sympathetic face, {AKANE} at her desk "
       "looking up, {OFFICE_A}",
@@ -325,7 +327,9 @@ scenes = [
       L("mizuki", "You sold my campaign.", "cold, furious"),
       L("akane", "YOU sold mine! Your lipstick is all over my files!", "shouting"),
       L("mizuki", "And yours is all over mine.", "icy"), pos=MA),
-    S("{ITSUKI} running in between {MIZUKI} on the left and {AKANE} on the right by the glass wall, {GLASS}",
+    S("{ITSUKI} in his black shirt with the brush belt running in between {MIZUKI} in her white suit on the left and "
+      "{AKANE} in her red blazer on the right, by the glass wall, the man wears black, the woman on the left wears white, "
+      "{GLASS}",
       L("itsuki", "Stop! Both of you!", "shouting")),
     S("{MIZUKI} on the left and {AKANE} on the right turning on {ITSUKI} in the middle, {GLASS}",
       L("mizuki", "Morikawa. Who did you give my color to?", "cold"), L("akane", "And mine?", "sharp"),
@@ -340,7 +344,8 @@ scenes = [
     S("only one person: {ITSUKI} alone opening his black makeup case on the table under the mirror lights, wide shot, "
       "{MAKEUP}",
       L(N, "Two lipsticks. One of each. I made them myself.", "quiet")),
-    S("close-up of an open lipstick tray in a makeup case, a row of lipsticks with two empty slots, no people, {MAKEUP}",
+    S("close-up of an open lipstick tray in a makeup case: a neat row of eight lipsticks with two clearly empty slots in "
+      "the middle of the row, the two dark gaps very visible, no people, {MAKEUP}",
       L("itsuki", "The testers... are gone.", "stunned, quiet")),
     S("only one person: close-up of {ITSUKI} looking up at the door, thinking hard, {MAKEUP}",
       L("itsuki", "This room has a card lock. Who's been in here?", "focused")),
@@ -380,7 +385,8 @@ scenes = [
       "rows, {LAUNCH}",
       L("kensuke", "Before we begin, some sad news. Both of our directors' campaigns were leaked to a rival.", "grave, performing"),
       L("kensuke", "And each of them left her lipstick on the other's files.", "sorrowful, performing")),
-    S("only one person: {KENSUKE} on stage holding up two printed documents with lipstick smears, {LAUNCH}",
+    S("only one person: {KENSUKE} on stage holding up two printed documents, each with one small waxy lipstick swipe in "
+      "the corner, one plum and one orange, no red drops or splatter, {LAUNCH}",
       L("kensuke", "Tragic. Clearly, neither of them can be trusted with this company.", "smooth"),
       react="president:frown:l"),
     S("{ITSUKI} walking down the aisle of the launch hall with {MIZUKI} on his left and {AKANE} on his right, all three "
@@ -425,7 +431,8 @@ scenes = [
     S("only two people: wide shot of the makeup room at night, {ITSUKI} packing his black makeup case, {MIZUKI} "
       "standing in the doorway on the left, {MAKEUP}",
       L("mizuki", "Dinner. Tonight. I booked somewhere quiet.", "cool, a little shy"), pos="mizuki:l"),
-    S("{AKANE} pushing into the doorway on the right beside {MIZUKI} on the left, {ITSUKI} at the table, {MAKEUP}",
+    S("{AKANE} in her red blazer pushing into the doorway on the right beside {MIZUKI} in her white suit on the left, "
+      "the woman on the left wears white and has black hair in a chignon, {ITSUKI} at the table, {MAKEUP}",
       L("akane", "Nope! He's eating with ME. I booked the loud place with karaoke.", "loud, grinning"), pos=MA),
     S("only one person: close-up of {ITSUKI} sweating, comic anime style, {MAKEUP}",
       L("itsuki", "Could I... eat both?", "hopeful, sweating"), L("mizuki", "No.", "flat"),
