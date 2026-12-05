@@ -47,7 +47,7 @@ C = {
     "YURIKO_YOUNG": ("27-year-old Yuriko (a pretty tired young Japanese woman with short brown hair, wearing a pink "
                      "coat and holding a red umbrella)"),
     "FUJI": ("Mama Fuji (a stout 70-year-old Japanese woman with silver hair in a big bun, a kind face, "
-             "wearing a dark green kimono and holding a long thin traditional kiseru pipe in one hand at her side)"),
+             "wearing a dark green kimono, her hands folded in front of her)"),
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
             "big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood)",
 }
@@ -461,7 +461,7 @@ scenes = [
         "soft, reading")),
     S("only one person: close-up of {ASAHI} crying silently, {SPACE}",
       L("asahi", "Where is she?", "desperate")),
-    S("only one person: close-up of {FUJI} pointing toward the window with the long thin pipe in her hand, {SPACE}",
+    S("only one person: close-up of {FUJI} pointing toward the window, {SPACE}",
       L("fuji", "Where she always goes when her heart breaks. The fireflies.", "gentle")),
     S("only one person: wide shot of {ASAHI} running alone through heavy rain at night past an old empty bus stop, "
       "{BUSSTOP}",

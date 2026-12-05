@@ -14,7 +14,7 @@ the two adults in the present. YouTube-safe; no kisses.
 | **Reina** (29) | Asahi's COO, "the Iron Lady"; in love with him for five years; jealous rival who becomes an ally | Sleek dark brown French twist, cool hazel eyes, thin silver glasses, a fitted white blazer | Alice (pink) |
 | **Saeki** (60; 40 in the flashback) | **The betrayer.** Made Asahi's mother leave him at the bus stop, then robbed Akemi, made the call that took the boy, and is now "investing" in Asahi's company | Silver hair, neat gray beard, warm charming smile, camel coat, a gold signet ring. At 40: slicked-back black hair, tan trench coat, the same ring | George (blue) |
 | **Yuriko** (47; 27 in the flashback) | Asahi's mother | Short permed brown hair, too much makeup, leopard-print coat. At 27: pink coat and a red umbrella | Matilda (pink) |
-| **Mama Fuji** (70) | Owner of the bar Hotaru; kept the 240 returned letters | Stout, silver hair in a big bun, a long thin kiseru pipe held in her hand, a dark green kimono | Grandma (pink) |
+| **Mama Fuji** (70) | Owner of the bar Hotaru; kept the 240 returned letters | Stout, silver hair in a big bun, a kind face, a dark green kimono | Grandma (pink) |
 | **Hana** | The channel host (outro) | Pastel pink twin tails, cat-ear hoodie | Aerisita |
 
 ## Objects that pay off
