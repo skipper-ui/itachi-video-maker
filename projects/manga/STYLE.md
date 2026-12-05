@@ -38,6 +38,13 @@ A comic page, not a single picture with a headline:
 - Villains are human and flawed, and get a fair, quick downfall in the epilogue.
 - Romance grows small and slow (a whispered "Yes!", a blush); the confession comes at the end.
 
+## Length (channel owner's rule, from SHIKI on)
+- **Every video is about 15 minutes.** Our videos run about 120 spoken words a minute with the pauses, so a script
+  needs about **1,800 words in about 220 lines**, drawn as about 150 panels (held pictures carry 1.4 lines each).
+  HISHO (1,159 words, 9.5 min) and SHIKI (1,099 words, 8.6 min) were too short. Get the length from more story, not
+  slower lines: more scenes and beats (a second complication, a scene from the villain's side, a longer climax with
+  everyone reacting, a fuller ending), never padding. Run build.py and check the word count before drawing.
+
 ## Panels (from YOME on)
 - A scene is one conversation in one place. Draw it as two to four compositions (a two-shot of the people talking,
   close-ups for the big lines) and hold each one for several lines; change the picture when the faces change, not

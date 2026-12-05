@@ -16,6 +16,7 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 ## Up next
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
+- **Rule: every video is about 15 minutes** (about 1,800 words, 220 lines, 150 panels; see STYLE.md "Length").
 - **New model from the channel owner (after YOME): the AoHaru rom-com dub in projects/manga/REFERENCE.md.** A story
   with a soul (a moral choice in minute one, one theme, everyday details, cross-cutting, setups that pay off), scenes
   held as a few compositions with reaction circles, and about 15% narration in the lead's own voice (STYLE.md).
