@@ -1,12 +1,11 @@
-"""Vertical promo (1080x1920, under a minute) for SHIKI, cut from the finished video.
+"""Vertical promo (1080x1920, under a minute) for SHIKI: the first minute of the story, played straight through.
 
   python3 projects/manga/shiki/promo.py
 
-Needs the rendered video (output/manga/shiki/shiki.mp4) and its per-scene audio (scene timings come from it). Hana's
-closing line (promo/end_voice.wav) is voiced with ElevenLabs if missing.
-"Do you still think about us?", the hem, "Your fiance is a liar", the ex hiring him, "Cuter than she said",
-"You're fired", "I keep my promises", then an end card on the two sisters.
-Subtitle colours follow the channel style: pink for female speakers, blue for male ones, yellow italics for narration.
+The promo is the start of the video (channel owner's rule, STYLE.md "Promo"): the cold open and the first scene, in
+order and uncut, ending on the cliffhanger, then an end card that sends viewers to the full video. Needs the rendered
+video (output/manga/shiki/shiki.mp4) and its per-scene audio. Hana's closing line (promo/end_voice.wav) is voiced with
+ElevenLabs if missing.
 Output: output/manga/shiki/promo/shiki_promo.mp4
 """
 import json
@@ -23,18 +22,16 @@ W, H = 1080, 1920
 OFFSET = 0.0  # scene audio starts at the scene start
 FG_Y = 656  # where the 16:9 picture sits (1080x608)
 
-# scenes from the video, in order: the ex in her gown, the hem, the sister bursts in, the hiring, "cuter than she said",
-# fired, "I keep my promises"
-SCENES = [0, 1, 3, 16, 21, 66, 75]
-TOP = [("MY EX HIRED ME", "#FFFFFF", 96), ("TO PLAN HER WEDDING", "#FF5CC8", 76), ("AND HER SISTER SAYS THE GROOM IS A FRAUD", "#FFD43B", 40)]
-END_LINE = ("His ex hired him to plan her wedding, and her little sister says the groom is a fraud. Watch the full "
-            "story on the channel!")
+# the opening, straight through: the cold open, "three weeks earlier", and the bribe as the cliffhanger
+SCENES = list(range(0, 9))
+TOP = [("MY EX HIRED ME", "#FFFFFF", 100), ("TO PLAN HER WEDDING", "#FF5CC8", 80)]
+END_LINE = ("Will he take the money? And is her fiancé really a liar? Watch the full story on the channel!")
 HOST_VOICE = "vGQNBgLaiM3EdZtxIiuY"  # Aerisita, Hana's voice
 MALE = {"haruki", "takuma", "father", "bunta", "daigo"}
 FEMALE = {"erika", "hinako", "mother", "kanna", "gondo", "host"}
-END_TOP = [("WHO IS THE", "#FFFFFF", 110), ("REAL GROOM?!", "#FF5CC8", 110)]
+END_TOP = [("WILL HE TAKE", "#FFFFFF", 104), ("THE MONEY?!", "#FF5CC8", 116)]
 END_BOTTOM = [("WATCH THE FULL VIDEO", "#FFFFFF", 80), ("ON THE CHANNEL!", "#FFD43B", 104)]
-END_ART = OUT / "scene04.png"  # Haruki in the mirror between the two sisters
+END_ART = OUT / "scene08.png"  # the bribe across the desk
 
 
 def run(*cmd):
@@ -133,7 +130,9 @@ def main():
     overlay(END_TOP, END_BOTTOM, PROMO / "words_end.png", button=True)
     parts = []
     for n, i in enumerate(SCENES):
-        a, b = starts[i] + 0.3, starts[i] + durs[i] - 0.35  # stay clear of the crossfades into the next scene
+        # one continuous piece: trim only the very start and the end, so no line or pause is cut between panels
+        a = starts[i] + (0.3 if n == 0 else 0.0)
+        b = starts[i] + durs[i] - (0.35 if n == len(SCENES) - 1 else 0.0)
         part = PROMO / f"part{n:02d}.mp4"
         subs = PROMO / f"part{n:02d}.ass"
         subtitles(i, a - starts[i], b - a, subs)

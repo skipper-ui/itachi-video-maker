@@ -14,6 +14,12 @@ Bear) all use one layout:
 - Bright saturated colours and glossy anime shading (the thumbnail art drops the video's "soft muted colors").
 Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
 
+## Promo (channel owner's rule, from SHIKI on)
+- The promo is the START of the story, played straight through: the cold open and the first scene in order, with no
+  jumping between highlights (a montage of best lines from all over the video confused viewers). Cut it at a
+  cliffhanger close to a minute in, then an end card whose question is that cliffhanger ("WILL HE TAKE THE MONEY?!")
+  and "WATCH THE FULL VIDEO ON THE CHANNEL". The viewer should feel they are already watching the story.
+
 ## Video captions
 - Dialogue: white oval bubbles, no tail, blue words for male speakers, pink for female ones
   (make_video.py caption style "bubbles": {"male": [...], "female": [...]}).
