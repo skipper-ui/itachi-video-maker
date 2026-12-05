@@ -35,8 +35,9 @@ PANELS = {  # panel: (prompt, size)
            f"with one hand that has exactly five fingers, an angry determined face, her camera swinging, the whole "
            f"left half of the picture an empty plain bridal-suite wall for speech bubbles, " + LOOK, "1024x576"),
     "r": (f"close-up of {C['HINAKO']} in front, hugging the arm of {C['HARUKI']} with a "
-          f"playful teasing smile, just the small tip of her tongue peeking out between her lips, one eye winking, blushing, {C['ERIKA_GOWN']} behind them glaring with jealous tears, Haruki in the middle "
-          f"panicking and sweating, exactly three people, each only once, a wedding hall with sunflowers, " + LOOK,
+          f"playful teasing smile, just the small tip of her tongue peeking out between her lips, one eye winking, blushing, and just ONE bride standing behind them: {C['ERIKA_GOWN']} glaring with jealous tears, "
+          f"Haruki panicking and sweating, exactly three people: one man and two women, no other women, only one bride, "
+          f"only one woman with light-brown hair, a wedding hall with sunflowers, " + LOOK,
           "768x864"),
 }
 BUBBLES = [
@@ -64,7 +65,7 @@ def draw():
         (work / "script.json").write_text(json.dumps({"characters": {r: r for r in who},
                                                       "scenes": [{"image": prompt, "refs": who}] * 2}, indent=1))
         subprocess.run([str(PY), str(ROOT / "tools" / "flux_local.py"), str(work / "script.json"), str(work),
-                        "--size", size, "--seed", "7800"], check=True, cwd=ROOT)
+                        "--size", size, "--seed", "7900"], check=True, cwd=ROOT)
         subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN)]
                        + [str(work / f"scene{i:02d}.png") for i in range(2)], check=True, cwd=ROOT)
         shutil.rmtree(work / "flux_embeds", ignore_errors=True)

@@ -94,7 +94,7 @@ def place(dmap, panel, a, b, want, taken):
             cost += 0.05 * (abs(cx - want[0]) + abs(cy - want[1]))
             if best is None or cost < best[0]:
                 best = (cost, cx, cy)
-    return best[1], best[2]
+    return best[1], best[2], best[0] < 100000
 
 
 def page(art, bubbles=(), out="thumbnail.png", focus=None, auto=True):
@@ -121,8 +121,13 @@ def page(art, bubbles=(), out="thumbnail.png", focus=None, auto=True):
         size, width = (opt + [38, 12])[:2] if len(opt) < 2 else opt[:2]
         cx, cy = x + fx * w, y + fy * h
         if dmap:
-            a, b = oval(text, size, width)
-            cx, cy = place(dmap, PANELS[k], a, b, (cx, cy), taken)
+            for _ in range(4):  # no free spot next to the other bubbles: try a smaller bubble
+                a, b = oval(text, size, width)
+                px, py, free = place(dmap, PANELS[k], a, b, (cx, cy), taken)
+                if free:
+                    break
+                size = round(size * 0.86)
+            cx, cy = px, py
             taken.append((cx, cy, a, b))
         bubble(img, text, who, cx, cy, size, width)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
