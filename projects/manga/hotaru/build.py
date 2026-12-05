@@ -74,7 +74,10 @@ STYLE = ("modern Japanese anime illustration, manga dub video style, clean thin 
          "soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, "
          "no text, no letters, no numbers, no speech bubbles, no watermark")
 PORTRAIT = "character reference portrait, waist-up front view of {who}, neutral expression, plain white background, " + STYLE
-SPACE = "open empty space above their heads"
+SPACE = "plenty of plain empty background above their heads for speech bubbles"
+# Every panel with people leaves room for the speech bubbles, so a bubble never has to cover a face (STYLE.md).
+ROOM = ("framed with plenty of plain empty background on one side of the frame and above the heads for speech "
+        "bubbles, no face at the very top edge or in a corner")
 
 # ElevenLabs v3 voices (premade, plus the host from the voice library)
 CAST = {
@@ -118,7 +121,8 @@ def S(image, *lines, pos=None, react=None):
     pos="reina:l,akemi:r" keeps those speakers' bubbles on that side (default: the emptiest corner).
     react="asahi:shock,saeki:smirk" adds reaction circles (the listener's face at the side of the frame)."""
     lines = [l if isinstance(l, list) else L(*l) for l in lines]
-    sc = {"image": image.format(**C, **P, SPACE=SPACE) + ", " + STYLE,
+    room = ", " + ROOM if "{SPACE}" not in image and any(k in image for k in ("{" + c + "}" for c in C)) else ""
+    sc = {"image": image.format(**C, **P, SPACE=SPACE) + room + ", " + STYLE,
           "lines": [list(l) for l in lines],
           "refs": sorted({REFS[k] for k in re.findall(r"\{(\w+)\}", image) if k in REFS})}
     if pos:
