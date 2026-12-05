@@ -53,7 +53,13 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
 - A scene is one conversation in one place. Draw it as two to four compositions (a two-shot of the people talking,
   close-ups for the big lines) and hold each one for several lines; change the picture when the faces change, not
   for every line. Keep the room the same for the whole scene.
-- Put the people who are talking in the same picture; use "only one person" for close-ups.
+- **A conversation is one picture with everyone in it (channel owner's rule, from SHIKI on).** Never give each
+  speaker their own panel just to hold their line: draw the people talking together in one frame (a two-shot or
+  three-shot) and let their bubbles alternate on it. A single-person close-up is the exception, kept for a reveal,
+  a confession or a reaction that has to land. Leave empty space in the frame (sky, wall, ceiling, the far side of
+  the room) where the bubbles can go, and say so in the prompt.
+- **Bubbles never cover a face or the key object.** make_video.py places each bubble on the emptiest part of the
+  frame, scoring faces and hands highest; when a frame has no empty part, redraw it with more space instead.
 - Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for
   women).
 - **How panels hand off (the reference's craft; copy the craft, never its plot):** wide, then two-shot, then

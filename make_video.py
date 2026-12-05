@@ -983,7 +983,7 @@ def detail_map(image, gw=96, gh=54):
             e = sum(cell_e[jj][ii] for jj, ii in near) / len(near)
             sk = max(cell_s[jj][ii] for jj, ii in near)  # a little margin around faces and hands
             u, v = (i + 0.5) / gw, (j + 0.5) / gh
-            row.append(e * (0.5 + math.exp(-((u - 0.5) / 0.3) ** 2 - ((v - 0.45) / 0.4) ** 2)) + 90 * sk)
+            row.append(e * (0.5 + math.exp(-((u - 0.5) / 0.3) ** 2 - ((v - 0.45) / 0.4) ** 2)) + 160 * sk)  # faces and hands cost most: a bubble must never cover them
         out.append(row)
     return out
 
@@ -1011,11 +1011,13 @@ def pick_oval_side(dmap, text, wanted, taken, size, font_file, width, height, ed
     if wanted and len(wanted) == 2:
         return wanted
     _, a, b = oval_size(text, size, font_file)
-    cols = [wanted] if wanted in ("l", "c", "r") else ["l", "r"]  # the middle is where the main characters stand
+    # a speaker's own side first; the middle (often the empty gap between two people in a shared shot) costs a
+    # little more, since a lone character usually stands there
+    cols = [wanted, "c"] if wanted in ("l", "r") else [wanted] if wanted == "c" else ["l", "r", "c"]
     spots = [r + c for c in cols for r in "bt"]
     free = [s for s in spots if s not in taken] or spots
     return min(free, key=lambda s: oval_cost(dmap, *oval_center(s, a, b, width, height, edge), a, b, width, height,
-                                             s[0] == "t"))
+                                             s[0] == "t") * (1.15 if s[1] == "c" else 1.0))
 
 
 def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
