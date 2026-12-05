@@ -1,14 +1,18 @@
 # Manga Fever house style (asked for by the channel owner)
 
-## Thumbnails (from FUTARI on)
-A comic page, not a single picture with a headline:
-- Three panels with thin black gutters on a dark frame: two stacked panels on the left, one tall panel on the right
-  (about 50/50 width), each a key moment of the story.
-- Speech bubbles: white ovals with a black outline and NO tail/arrow, short lines in bold italic capitals.
-  Male speakers' words in blue, female speakers' words in pink/magenta.
-- A small white rectangle caption box with red capital text for a label (e.g. "ACTRESS").
-- Hana (the host) as a small square portrait in the bottom-left corner of the bottom-left panel.
-- Optional: a small chibi face inset with a sweat drop for a comic reaction.
+## Thumbnails (researched December 2026, from SHIKI on: tools/dub_thumb.py)
+The channel owner's click rate fell with both our old comic page (dark frame, wide crowd shots, red caption boxes,
+host portrait) and our poster (one picture and a huge headline, the style of manga RECAP channels). The biggest manga
+DUB channels (Kanon's RomCom Mangas 642K subscribers and 1-3M views a video, Manga Sarubedo, RomCom Manga Lab, Manga
+Bear) all use one layout:
+- Three panels on a white page with thin white gutters: two stacked on the left (setup), one tall on the right
+  (twist or payoff). No dark frame, no headline, no caption boxes, no host portrait.
+- Every panel a close-up: one or two characters whose faces fill it, with a strong emotion (blush, sweat drops,
+  tears, shock, a smug grin). Never a wide shot with a crowd.
+- Four to seven short spoken lines in white ovals with a thin black outline, red/pink words for women and blue for
+  men. Read in order they tell the hook in three seconds; end on the twist ("I'M JUST THE PLANNER!?").
+- Bright saturated colours and glossy anime shading (the thumbnail art drops the video's "soft muted colors").
+Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
 
 ## Video captions
 - Dialogue: white oval bubbles, no tail, blue words for male speakers, pink for female ones
