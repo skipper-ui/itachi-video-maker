@@ -99,7 +99,7 @@ in a corner. NARRATION is Haruki's own voice in the box (about 15% of the video)
     - NARRATION: That same afternoon, the bell rang again.
 15. **Wide, the doorway: Erika in a cream blouse and pearls, Takuma in a light gray suit holding her hand.**
     - ERIKA: Hello, Haruki.
-16. **Close-up, Haruki, the pencil slipping from his ear.** *Line, then reaction, silent.*
+16. **Close-up, Haruki, his pen dropping from his fingers.** *Line, then reaction, silent.*
     - HARUKI: ...
 17. **Two-shot across the desk, Erika on the left, Takuma beside her, Haruki facing them.**
     - ERIKA: I'm getting married. In one month, at my family's hotel. I want you to plan it.

@@ -21,8 +21,8 @@ ERIKA_FACE = ("an elegant 28-year-old Japanese woman with long wavy light-brown 
 HINAKO_FACE = ("a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and "
                "big bright eyes")
 C = {
-    "HARUKI": (f"Haruki ({HARUKI_FACE}, wearing a navy vest over a white shirt with the sleeves rolled up, a pencil "
-               "behind his ear, a small blue notebook in his chest pocket and two safety pins on his vest)"),
+    "HARUKI": (f"Haruki ({HARUKI_FACE}, wearing a navy vest over a white shirt with the sleeves rolled up, a small "
+               "blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head)"),
     "ERIKA": f"Erika ({ERIKA_FACE}, wearing a cream silk blouse and a beige skirt)",
     "ERIKA_GOWN": f"Erika ({ERIKA_FACE}, wearing a white wedding gown with long lace sleeves and a high lace neckline)",
     "HINAKO": (f"Hinako ({HINAKO_FACE}, wearing a light denim jacket over a yellow sundress, a camera on a strap around "
@@ -96,6 +96,7 @@ EXPR = {
     "shock": "shocked, eyes wide, mouth open",
     "glare": "glaring with narrowed jealous eyes",
     "frown": "frowning sternly",
+    "sad": "sad, tears in her eyes",
 }
 FACE_KEY = {k.lower(): k for k in C if "_" not in k}
 USED_FACES = set()
@@ -121,8 +122,297 @@ def S(image, *lines, pos=None, react=None):
     return sc
 
 
-# The panels come from the storyboard in SCRIPT.md (filled in after the portraits are approved).
+EH = "erika:l,hinako:r"
 scenes = [
+    # ---- Cold open: the bridal suite ----
+    S("only two people: wide shot, {ERIKA_GOWN} standing on a fitting platform on the left, {HARUKI} kneeling at the hem "
+      "of her gown with safety pins, the sea through the window, {SUITE}",
+      L("erika", "Do you still think about us?", "soft, testing"), pos="erika:l"),
+    S("only one person: close-up of {HARUKI} kneeling with a safety pin between his lips, looking down at a lace hem, "
+      "calm, {SUITE}",
+      L("haruki", "I think about your hem. It's two centimeters too long.", "calm, dry")),
+    S("only one person: close-up of {ERIKA_GOWN} looking down, hurt and a little amused, {SUITE}",
+      L("erika", "...You always did that. Answered a question with a measurement.", "wry, hurt")),
+    S("wide shot: {HINAKO} flinging open the door on the right with her camera raised and a bright flash going off, "
+      "{ERIKA_GOWN} on the fitting platform on the left turning around, {SUITE}",
+      L("hinako", "Sis. Your fiancé is a liar. And I can prove it.", "bold, serious"), pos="hinako:r",
+      react="haruki:shock:r"),
+    S("close-up of {HARUKI} in the middle of a tall mirror, the reflection of {ERIKA_GOWN} on the left and {HINAKO} on "
+      "the right on either side of him, {SUITE}",
+      L(N, "Three weeks ago, my ex walked into my shop and asked me to plan her wedding.", "calm, wry")),
+
+    # ---- Three weeks earlier: Hikari Weddings ----
+    S("only two people: wide shot, {HARUKI} at his desk writing in a small blue notebook, {BUNTA} eating a slice of "
+      "cake sample by the counter, {SHOP}",
+      L(N, "My name is Haruki Aoyama. I plan weddings. Small ones, mostly.", "calm, warm"),
+      L(N, "I write down every promise my couples make me. Even the little ones.", "calm")),
+    S("close-up of a small open blue notebook on a desk: neat handwriting and tiny drawings of flowers and a chapel by "
+      "the sea, a pencil beside it, no people",
+      L("haruki", "Kanna and Daigo, June first. The little chapel by the sea. Her grandmother wants to see the water from "
+        "her seat.", "gentle, reading")),
+    S("only one person: {GONDO} sweeping in through the shop door, chin up, wide shot, {SHOP}",
+      L("gondo", "You're the planner who has the seaside chapel on June first?", "imperious")),
+    S("only two people: {GONDO} leaning over the desk toward {HARUKI}, who looks up from his notebook, {SHOP}",
+      L("gondo", "My daughter wants that date. Tell your little couple the chapel flooded. I'll pay you three times your "
+        "fee.", "smooth, commanding")),
+    S("only one person: close-up of {BUNTA} frozen with a fork in his mouth, wide-eyed, comic anime style, {SHOP}",
+      L("bunta", "Boss. Three times. That's half our year.", "whispering, panicking"), react="haruki:frown:r"),
+    S("only one person: close-up of {HARUKI} gently closing the blue notebook, calm and firm, {SHOP}",
+      L("haruki", "I'm sorry. I promised them June first.", "polite, firm")),
+    S("only two people: {GONDO} straightening up, cold, {HARUKI} at the desk, {SHOP}",
+      L("gondo", "Then you'll never plan a wedding for anyone I know. And I know everyone.", "icy")),
+    S("only two people: wide shot of the shop, the door swinging shut, {HARUKI} at the desk and {BUNTA} at the counter in "
+      "the sudden quiet, {SHOP}",
+      L("bunta", "We have three months of rent left.", "deflated"),
+      L("haruki", "Then we'd better be good for three months.", "quietly determined")),
+
+    # ---- The same afternoon: the ex ----
+    S("close-up of a small brass bell over a shop door, ringing, no people, {SHOP}",
+      L(N, "That same afternoon, the bell rang again.", "calm, ominous")),
+    S("only two people: wide shot of the shop doorway, {ERIKA} on the left holding hands with {TAKUMA}, {SHOP}",
+      L("erika", "Hello, Haruki.", "cool, careful"), pos="erika:l"),
+    S("only one person: close-up of {HARUKI} at his desk, his pen dropping from his fingers onto the desk, stunned, {SHOP}",
+      L("haruki", "...", "stunned silence")),
+    S("only three people: {ERIKA} on the left and {TAKUMA} beside her sitting across the desk from {HARUKI}, {SHOP}",
+      L("erika", "I'm getting married. In one month, at my family's hotel. I want you to plan it.", "cool, businesslike"),
+      L("takuma", "Takuma Shiba. She says you're the best. Oh, and I'm allergic to peanuts. Deathly. Please write that "
+        "down.", "charming, breezy"), pos="erika:l,takuma:l"),
+    S("close-up of a hand writing with a pencil in a small blue notebook, a tiny drawing of a peanut crossed out, no "
+      "faces",
+      L("haruki", "Peanuts. Noted.", "calm")),
+    S("only one person: close-up of {BUNTA} behind the counter holding up a rent bill and mouthing urgently, comic anime "
+      "style, {SHOP}",
+      L("bunta", "Boss. Rent.", "whispering"), react="haruki:sweat:r"),
+    S("only one person: close-up of {HARUKI} looking at her calmly, {SHOP}",
+      L("haruki", "All right. I'll make it the best day of your life. That's a promise.", "calm, sincere")),
+    S("only one person: close-up of {ERIKA}, her polite smile faltering for a second, {SHOP}",
+      L("erika", "...You still say that like you mean it.", "quiet, unsettled")),
+    S("wide shot: {HINAKO} bursting in through the door on the right, a camera flash going off in the face of {HARUKI}, "
+      "{ERIKA} on the left, {SHOP}",
+      L("hinako", "Sorry I'm late! So you're the famous ex. Huh. Cuter than she said.", "teasing, bright"), pos=EH),
+    S("only two people: {ERIKA} on the left glaring at {HINAKO} on the right, who grins with her camera, {SHOP}",
+      L("erika", "Hinako. Behave.", "sharp"), L("hinako", "I'm the photographer. Photographers don't behave.", "cheeky"),
+      pos=EH, react="haruki:sweat:r"),
+
+    # ---- The Tachibana hotel ----
+    S("only two people: wide shot of a grand but faded seaside hotel with peeling paint, {HARUKI} and {BUNTA} arriving "
+      "with folders, the sea behind",
+      L(N, "The Tachibana hotel. Sixty years by the sea. It looked tired.", "calm")),
+    S("only two people: {FATHER} looking down at {HARUKI} in the lobby, {LOBBY}",
+      L("father", "The planner. The one my daughter almost threw her life away for.", "cold"),
+      L("haruki", "Good afternoon, Mr. Tachibana. I'll need your guest list by Friday.", "polite, unbothered")),
+    S("only one person: {KANNA} stopping short with a tray of glasses, surprised and delighted, {LOBBY}",
+      L("kanna", "Mr. Aoyama?! You're planning a wedding HERE?", "surprised")),
+    S("only two people: {KANNA} whispering to {HARUKI} behind her tray, {LOBBY}",
+      L("kanna", "Daigo told me what you did. Turning down that rich lady for us. If you ever need anything here, "
+        "anything, you ask me.", "grateful, whispering"),
+      L("haruki", "Just get married on June first. That's all I need.", "warm")),
+    S("only two people: {ERIKA} on the left looking at the sea, {HARUKI} beside her with his blue notebook, {TERRACE}",
+      L("erika", "Sunflowers. I want sunflowers everywhere.", "wistful"), pos="erika:l"),
+    S("close-up of an open blue notebook: an old page with a small drawing of sunflowers, a newer page beside it with "
+      "the same sunflowers, no people",
+      L("haruki", "You wanted sunflowers three years ago too.", "quiet")),
+    S("only one person: close-up of {ERIKA}, caught off guard, {TERRACE}",
+      L("erika", "...You kept that?", "soft, shaken")),
+    S("wide shot: {HINAKO} in the terrace doorway on the right lowering her camera, watching {ERIKA} and {HARUKI} by the "
+      "railing on the left, {TERRACE}",
+      L("hinako", "...Huh.", "to herself, curious"), pos="hinako:r"),
+
+    # ---- The cake tasting ----
+    S("wide shot: {ERIKA} on the left and {TAKUMA} beside her at a long table of wedding cakes, {HINAKO} with her camera "
+      "on the right, a planner at the head of the table, {TASTING}",
+      L("haruki", "Five cakes. Bunta has already tested three of them.", "dry"),
+      L("bunta", "For quality.", "mouth full"), pos=EH),
+    S("only one person: {MOTHER} gliding in through the door with a big warm smile, {TASTING}",
+      L("mother", "Takuma, darling! Mother's here!", "gushing")),
+    S("only two people: {MOTHER} pointing at a cake with a nutty praline topping, {TAKUMA} beside her, {TASTING}",
+      L("mother", "Oh, the peanut praline! Takuma's favorite since he was a little boy!", "gushing")),
+    S("only one person: close-up of {HARUKI} looking down at the blue notebook in his hand, {TASTING}",
+      L("haruki", "...", "silent, thinking")),
+    S("close-up of an open blue notebook with a tiny drawing of a peanut crossed out, held in a hand, no faces",
+      L(N, "Peanuts. Deathly.", "quiet")),
+    S("only one person: close-up of {TAKUMA}, his smile frozen for half a second, sweat on his temple, {TASTING}",
+      L("takuma", "Mother, you're thinking of my cousin. Ha ha. She's always mixing us up.", "laughing it off, tense")),
+    S("only one person: close-up of {HINAKO} behind her camera, the shutter clicking, eyes narrowed, {TASTING}",
+      L("hinako", "Click.", "quiet, under her breath"), react="haruki:frown:l"),
+
+    # ---- Meanwhile: the car park ----
+    S("only one person: wide shot of {TAKUMA} beside an expensive car on the phone, his smile gone, cold, {CARPARK}",
+      L(N, "What I didn't know yet was what happened after the tasting.", "low"),
+      L("takuma", "The old man signs the hotel over as a wedding gift. At the reception. Then we sell it and we're gone.",
+        "cold, low")),
+    S("close-up of a thick envelope handed through a car window to a hand in a lilac kimono sleeve, dusk, no faces",
+      L("takuma", "And tell your uncles to stop overacting. Peanuts. Really.", "irritated")),
+
+    # ---- The beach at sunset: Hinako ----
+    S("only two people: wide shot of {HINAKO} sitting on a low sea wall with her camera, {HARUKI} walking up with two "
+      "cans of juice, {BEACH}",
+      L("haruki", "You took a picture of the cake. Why?", "curious")),
+    S("only two people: {HINAKO} and {HARUKI} sitting side by side on the sea wall, Hinako showing him photos on her "
+      "camera screen, {BEACH}",
+      L("hinako", "I take pictures of things that don't fit. That mother doesn't fit. Neither does his family. Forty "
+        "relatives and nobody has a baby photo of him.", "serious"), pos="hinako:r"),
+    S("only one person: close-up of {HINAKO} with a teasing smile, the sunset behind her, {BEACH}",
+      L("hinako", "Do you still love my sister?", "teasing")),
+    S("only one person: close-up of {HARUKI} looking at the sea, calm, {BEACH}",
+      L("haruki", "I love weddings. Hers is a job.", "calm")),
+    S("only one person: close-up of {HINAKO} quieter, the camera lowered in her lap, {BEACH}",
+      L("hinako", "Everyone always looks at Erika. I'm the spare. So I stand behind the camera. Nobody looks at the one "
+        "holding it.", "quiet, honest")),
+    S("only one person: close-up of {HARUKI} turning to her with a gentle look, {BEACH}",
+      L("haruki", "I'm looking.", "gentle")),
+    S("only one person: close-up of {HINAKO} blushing hard and lifting her camera in front of her face, comic anime "
+      "style, {BEACH}",
+      L("hinako", "...Don't say stuff like that to a girl with a camera. I'll print it.", "flustered")),
+    S("only one person: wide shot from a hotel balcony at sunset, {ERIKA} at the railing looking down at two small "
+      "figures sitting on the sea wall below",
+      L("erika", "...", "silent, watching")),
+
+    # ---- The seating chart ----
+    S("wide shot: {ERIKA} on the left and {HINAKO} on the right at a table with a big seating chart, {HARUKI} in the "
+      "middle holding name cards, {MEETING}",
+      L("haruki", "The family table. Bride, groom, parents...", "businesslike"), pos=EH),
+    S("close-up of a woman's hand in a cream silk sleeve slapping a small name card down on a seating chart, no faces, "
+      "{MEETING}",
+      L("erika", "I'll sit here for the rehearsal dinner. I need my planner close.", "cool, possessive")),
+    S("close-up of a woman's hand in a denim sleeve slapping a second name card down on the other side, no faces, "
+      "{MEETING}",
+      L("hinako", "And I'll sit here. I need my subject close.", "cheeky")),
+    S("{ERIKA} on the left and {HINAKO} on the right glaring at each other across {HARUKI} in the middle, sparks "
+      "between their eyes, {MEETING}",
+      L("erika", "You're spending a lot of time with my planner.", "cold"), L("hinako", "Your EX planner.", "sweet"),
+      L("erika", "Hinako.", "warning"), L("hinako", "Sis.", "unbothered"), pos=EH, react="bunta:smile:r"),
+    S("only one person: close-up of {HARUKI} holding a single empty name card, comic anime style, {MEETING}",
+      L(N, "The groom's card was the only one nobody fought over.", "dry")),
+
+    # ---- Night: the hotel corridor ----
+    S("only two people: wide shot of a dim hotel corridor at night, {ERIKA} at a window in a cardigan over her blouse, "
+      "{HARUKI} passing with a box of sunflowers, {CORRIDOR}",
+      L("erika", "Haruki. Wait.", "quiet")),
+    S("only two people: {ERIKA} and {HARUKI} by the window, the moon over the sea, {CORRIDOR}",
+      L("erika", "I left because Dad said a planner couldn't keep a hotel alive. The bank was calling every day. I was "
+        "scared.", "quiet, honest"),
+      L("haruki", "And Takuma can?", "gentle"), L("erika", "He's buying the debts. He's saving us.", "defensive"),
+      pos="erika:l"),
+    S("only one person: close-up of {HARUKI}, {CORRIDOR}",
+      L("haruki", "Do you love him?", "quiet")),
+    S("only one person: close-up of {ERIKA} looking away, a long silence, {CORRIDOR}",
+      L("erika", "...He's saving the hotel.", "small")),
+    S("only one person: close-up of {HARUKI}, gentle, {CORRIDOR}",
+      L("haruki", "That's not what I asked.", "gentle")),
+
+    # ---- The shop at midnight: the rented family ----
+    S("only two people: wide shot of the shop at night, {HARUKI} and {BUNTA} at the desk with a guest list, two phones "
+      "and photos spread out, {SHOP}",
+      L(N, "So I did what planners do. I called the guest list.", "calm")),
+    S("only one person: close-up of {BUNTA} on the phone, confused, {SHOP}",
+      L("bunta", "Uncle Shiba? ...The same man answered as Cousin Shiba. And Grandpa Shiba.", "confused")),
+    S("close-up of a printed photo on a desk: a woman in a lilac kimono laughing with a group of people outside a small "
+      "office with a smiling-family logo sign, no text",
+      L("haruki", "Smile Family Staffing. Relatives for rent.", "grim")),
+    S("only two people: {KANNA} in her waitress uniform bursting in through the shop door out of breath, {DAIGO} behind "
+      "her, {SHOP}",
+      L("kanna", "Mr. Aoyama! I heard him. In the hotel bar, on the phone. After the old man signs, we're gone.",
+        "breathless, urgent")),
+    S("only one person: close-up of {HARUKI} standing up with the blue notebook in his hand, grim, {SHOP}",
+      L("haruki", "Then the wedding gift isn't a gift. It's the hotel.", "grim"), react="kanna:shock:l,bunta:shock:r"),
+
+    # ---- Fired ----
+    S("wide shot: {ERIKA_GOWN} on the left, {HARUKI} in the middle holding photos, {HINAKO} on the right, {SUITE}",
+      L("haruki", "His mother is an actress. His relatives are rented. He wants the deed, Erika.", "steady"), pos=EH),
+    S("only one person: close-up of {ERIKA_GOWN}, cold fury, {SUITE}",
+      L("erika", "You're jealous. You want me back, so you'll ruin my wedding.", "cold, furious")),
+    S("only two people: {HINAKO} on the right stepping in front of {HARUKI}, {SUITE}",
+      L("hinako", "He's not jealous! I took those photos!", "angry"),
+      L("erika", "Of course you'd take his side. You've been chasing him since day one.", "bitter, off-screen"),
+      pos="hinako:r,erika:l"),
+    S("only one person: close-up of {ERIKA_GOWN} pointing at the door, {SUITE}",
+      L("erika", "Haruki. You're fired. Get off my wedding.", "icy")),
+    S("only one person: wide shot of {HARUKI} at the open door, looking back once, safety pins on his vest, {SUITE}",
+      L("haruki", "...Your hem is still two centimeters too long.", "quiet, sad")),
+    S("only one person: close-up of {ERIKA_GOWN} alone, her hand clutching the lace hem, shaking, {SUITE}",
+      L("erika", "...", "silent, shaking")),
+
+    # ---- The plan ----
+    S("wide shot: {HARUKI}, {HINAKO} and {KANNA} around the desk in the shop at night, determined, {SHOP}",
+      L("hinako", "I'm still the photographer. I run the slideshow at the reception.", "determined"),
+      L("kanna", "I'm serving the head table.", "determined"),
+      L("daigo", "I'm building the arch. Nobody looks at the carpenter.", "gruff, grinning, off-screen")),
+    S("only one person: close-up of {HARUKI} opening the blue notebook to a fresh page, determined, {SHOP}",
+      L("haruki", "Then we keep one promise. The best day of her life. Even if she hates me for it.", "determined")),
+
+    # ---- The wedding day ----
+    S("wide shot: {ERIKA_GOWN} and {TAKUMA} at the head table on the left, {FATHER} standing with a document and a pen, "
+      "guests at round tables, {HALL}",
+      L("father", "As our family tradition, a wedding gift. The deed to the Tachibana hotel.", "formal, proud")),
+    S("close-up of a fountain pen hovering above the signature line of a formal document, no faces, {HALL}",
+      L("takuma", "Go ahead, Father.", "smiling, eager")),
+    S("only one person: wide shot of {HARUKI} in his navy vest walking in through the tall hall doors, {HALL}",
+      L("haruki", "Excuse me. I'm the planner.", "calm, clear"), react="erika:shock:l"),
+    S("only one person: close-up of {ERIKA_GOWN} standing up at the head table, {HALL}",
+      L("erika", "I fired you!", "shocked, angry")),
+    S("only one person: close-up of {HARUKI}, calm and steady, {HALL}",
+      L("haruki", "I promised you the best day of your life. I keep my promises.", "steady")),
+    S("wide shot: the big screen behind the head table lighting up, {HINAKO} at a projector on the right with a remote, "
+      "{HALL}",
+      L("hinako", "Slideshow time! Let's meet the groom's family!", "bright, dangerous"), pos="hinako:r"),
+    S("close-up of a big screen showing a photo of a woman in a lilac kimono and several men counting envelopes of money "
+      "outside a small office, guests watching in the foreground, {HALL}",
+      L("hinako", "Here's Mother on Tuesday. Getting paid.", "sweet, deadly"), react="father:shock:l"),
+    S("close-up of a big screen showing a photo of a wedding cake with a nutty praline topping, {HALL}",
+      L("haruki", "And here's the cake his mother ordered. His favorite. He's deathly allergic to peanuts. He told me "
+        "himself.", "calm")),
+    S("only two people: {KANNA} setting down a tray beside {FATHER} at the head table, speaking quietly but clearly, "
+      "{HALL}",
+      L("kanna", "And I heard him in the bar, sir. After you sign, they sell the hotel and disappear.", "brave")),
+    S("only one person: close-up of {MOTHER} in her lilac kimono, embarrassed and cracking, {HALL}",
+      L("mother", "I'm so sorry, dear. They paid us ten thousand yen each. I don't even like peanuts.", "embarrassed")),
+    S("only one person: close-up of {TAKUMA}, his smile finally gone, bitter, {HALL}",
+      L("takuma", "Do you know what it's like to be nobody? Every promise I made got me further than the truth ever "
+        "did.", "bitter")),
+    S("only one person: close-up of {HARUKI}, {HALL}",
+      L("haruki", "Promises only work if you keep them. That's the whole trick.", "quiet, firm")),
+    S("close-up of an old man's hands tearing a formal document in half, no faces, {HALL}",
+      L("father", "The police are already in the lobby. Kanna called them twenty minutes ago.", "hard"),
+      react="erika:sad:l"),
+    S("only one person: wide shot of {TAKUMA} being led out between two police officers, guests standing, {HALL}",
+      L(N, "The groom left before the cake. He wouldn't have eaten it anyway.", "dry")),
+
+    # ---- The beach: Erika ----
+    S("only two people: wide shot of {ERIKA_GOWN} barefoot at the water's edge at sunset, {HARUKI} a few steps behind "
+      "her, {BEACH}",
+      L("erika", "You were right. About him. And about me, three years ago.", "quiet")),
+    S("only two people: {ERIKA_GOWN} turning to {HARUKI} with a sad smile, {BEACH}",
+      L("erika", "I was scared, so I chose the safe promise. And it was the fake one.", "sad, honest"),
+      L("haruki", "Next time, choose someone you're not scared to choose.", "gentle"),
+      L("erika", "...Like Hinako chose you?", "knowing"), pos="erika:l"),
+    S("only one person: close-up of {HARUKI}, caught off guard, blushing slightly, {BEACH}",
+      L("haruki", "...Your hem is wet.", "flustered, dry"), react="erika:smile:l"),
+
+    # ---- Epilogue ----
+    S("wide shot of a small white chapel by the sea on a sunny day: {KANNA} in a simple wedding dress and {DAIGO} in a "
+      "suit at the altar, an old grandmother in the front row looking out at the sea, guests smiling, {CHAPEL}",
+      L(N, "On June first, Kanna and Daigo got married in the little chapel. Her grandmother saw the sea from her seat.",
+        "warm"),
+      L(N, "Mrs. Gondo came to the reception. The next week, she booked me for her daughter. Full price.", "wry, warm"),
+      L(N, "The Tachibana hotel found a new investor. One who reads the guest list.", "warm")),
+
+    # ---- Ending: the shop ----
+    S("only two people: wide shot of the shop on a sunny day, {HARUKI} at his desk, {HINAKO} on the right leaning over "
+      "the desk with her camera, {SHOP}",
+      L("hinako", "So. Planner. Ever going to plan one for yourself?", "teasing"), pos="hinako:r"),
+    S("only one person: close-up of {HARUKI} looking up from his desk, {SHOP}",
+      L("haruki", "I'd need a promise first.", "quiet, smiling")),
+    S("close-up of a woman's hand in a denim sleeve writing in a small blue notebook with a pencil, no faces, {SHOP}",
+      L("hinako", "There. Now it's in the book. You have to keep it.", "soft, playful")),
+    S("wide shot: {ERIKA} in the shop doorway on the left with sunglasses on her head and a confident smile, {HARUKI} at "
+      "the desk, {HINAKO} on the right, {SHOP}",
+      L("erika", "Haruki. I want to hire you again.", "confident"), L("haruki", "For what?", "wary"),
+      L("erika", "To help me win you back.", "playful, bold"), pos=EH),
+    S("only one person: close-up of {HINAKO} horrified, comic anime style, {SHOP}",
+      L("hinako", "OVER MY DEAD BODY, SIS!", "shouting, outraged"), react="haruki:sweat:l"),
+
+    # ---- Host outro ----
     S("{HOST} waving at the viewer with a big cheerful smile, soft pink sparkly background",
       L("host", "The ex who wants him back or the little sister with the camera?! Who keeps the promise?", "excited")),
     S("{HOST} pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background",

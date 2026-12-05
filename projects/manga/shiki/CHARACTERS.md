@@ -11,7 +11,7 @@ in her wedding gown, two sisters fighting over his seat, teasing; no kisses, Har
 
 | Character | Role | Personality | Look | Voice |
 |---|---|---|---|---|
-| **Haruki Aoyama** (28) | **The lead.** Owner of the tiny shop "Hikari Weddings" | Calm, kind, a little tired, quietly funny (answers feelings with measurements); keeps every promise | Neat short black hair, gentle dark eyes, a navy vest over a white shirt with the sleeves rolled up, a pencil behind his ear, a small blue notebook in his chest pocket, two safety pins on his vest | Liam (blue bubbles), also his narration |
+| **Haruki Aoyama** (28) | **The lead.** Owner of the tiny shop "Hikari Weddings" | Calm, kind, a little tired, quietly funny (answers feelings with measurements); keeps every promise | Neat short black hair, gentle dark eyes, a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket, two safety pins on his vest | Liam (blue bubbles), also his narration |
 | **Erika Tachibana** (28) | His ex, heiress of the failing Tachibana hotel. The bride | Proud, elegant, guarded; scared under it all; left him three years ago because her father said a planner couldn't save the hotel | Long wavy light-brown hair, cool gray-brown eyes, pearl earrings, a cream silk blouse and a beige skirt; a white wedding gown at the fittings and the wedding | Lily (pink) |
 | **Hinako Tachibana** (24) | Erika's little sister, the wedding photographer | Bold, playful, teasing, sharp-eyed; always "the spare" next to her perfect sister, so she hides behind her camera | Black hair in a high ponytail with a yellow scrunchie, big bright eyes, a light denim jacket over a yellow sundress, a camera on a strap around her neck | Jessica (pink) |
 

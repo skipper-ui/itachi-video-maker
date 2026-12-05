@@ -84,7 +84,7 @@
   "upscale": true
  },
  "characters": {
-  "haruki": "character reference portrait, waist-up front view of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a pencil behind his ear, a small blue notebook in his chest pocket and two safety pins on his vest), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "haruki": "character reference portrait, waist-up front view of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
   "erika": "character reference portrait, waist-up front view of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
   "hinako": "character reference portrait, waist-up front view of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
   "takuma": "character reference portrait, waist-up front view of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
@@ -104,6 +104,1838 @@
   "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
  ],
  "scenes": [
+  {
+   "fx": [],
+   "image": "only two people: wide shot, Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) standing on a fitting platform on the left, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) kneeling at the hem of her gown with safety pins, the sea through the window, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Do you still think about us?",
+     {
+      "tone": "soft, testing"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ],
+   "pos": {
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) kneeling with a safety pin between his lips, looking down at a lace hem, calm, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I think about your hem. It's two centimeters too long.",
+     {
+      "tone": "calm, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) looking down, hurt and a little amused, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...You always did that. Answered a question with a measurement.",
+     {
+      "tone": "wry, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) flinging open the door on the right with her camera raised and a bright flash going off, Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) on the fitting platform on the left turning around, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Sis. Your fiancé is a liar. And I can prove it.",
+     {
+      "tone": "bold, serious"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r"
+   },
+   "react": [
+    {
+     "who": "haruki",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in the middle of a tall mirror, the reflection of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) on the left and Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right on either side of him, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three weeks ago, my ex walked into my shop and asked me to plan her wedding.",
+     {
+      "tone": "calm, wry"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at his desk writing in a small blue notebook, Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) eating a slice of cake sample by the counter, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Haruki Aoyama. I plan weddings. Small ones, mostly.",
+     {
+      "tone": "calm, warm"
+     }
+    ],
+    [
+     "narrator",
+     "I write down every promise my couples make me. Even the little ones.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small open blue notebook on a desk: neat handwriting and tiny drawings of flowers and a chapel by the sea, a pencil beside it, no people, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Kanna and Daigo, June first. The little chapel by the sea. Her grandmother wants to see the water from her seat.",
+     {
+      "tone": "gentle, reading"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mrs. Gondo (a rich 60-year-old Japanese woman with big curled gray hair, wearing a purple dress, a fur stole and big rings) sweeping in through the shop door, chin up, wide shot, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "You're the planner who has the seaside chapel on June first?",
+     {
+      "tone": "imperious"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Gondo (a rich 60-year-old Japanese woman with big curled gray hair, wearing a purple dress, a fur stole and big rings) leaning over the desk toward Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), who looks up from his notebook, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "My daughter wants that date. Tell your little couple the chapel flooded. I'll pay you three times your fee.",
+     {
+      "tone": "smooth, commanding"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) frozen with a fork in his mouth, wide-eyed, comic anime style, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "bunta",
+     "Boss. Three times. That's half our year.",
+     {
+      "tone": "whispering, panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta"
+   ],
+   "react": [
+    {
+     "who": "haruki",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) gently closing the blue notebook, calm and firm, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I'm sorry. I promised them June first.",
+     {
+      "tone": "polite, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Gondo (a rich 60-year-old Japanese woman with big curled gray hair, wearing a purple dress, a fur stole and big rings) straightening up, cold, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at the desk, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "Then you'll never plan a wedding for anyone I know. And I know everyone.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the shop, the door swinging shut, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at the desk and Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) at the counter in the sudden quiet, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "bunta",
+     "We have three months of rent left.",
+     {
+      "tone": "deflated"
+     }
+    ],
+    [
+     "haruki",
+     "Then we'd better be good for three months.",
+     {
+      "tone": "quietly determined"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small brass bell over a shop door, ringing, no people, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That same afternoon, the bell rang again.",
+     {
+      "tone": "calm, ominous"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the shop doorway, Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left holding hands with Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch), in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Hello, Haruki.",
+     {
+      "tone": "cool, careful"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "takuma"
+   ],
+   "pos": {
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at his desk, his pen dropping from his fingers onto the desk, stunned, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "...",
+     {
+      "tone": "stunned silence"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only three people: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left and Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) beside her sitting across the desk from Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "I'm getting married. In one month, at my family's hotel. I want you to plan it.",
+     {
+      "tone": "cool, businesslike"
+     }
+    ],
+    [
+     "takuma",
+     "Takuma Shiba. She says you're the best. Oh, and I'm allergic to peanuts. Deathly. Please write that down.",
+     {
+      "tone": "charming, breezy"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "takuma"
+   ],
+   "pos": {
+    "erika": "l",
+    "takuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a hand writing with a pencil in a small blue notebook, a tiny drawing of a peanut crossed out, no faces, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Peanuts. Noted.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) behind the counter holding up a rent bill and mouthing urgently, comic anime style, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "bunta",
+     "Boss. Rent.",
+     {
+      "tone": "whispering"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta"
+   ],
+   "react": [
+    {
+     "who": "haruki",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) looking at her calmly, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "All right. I'll make it the best day of your life. That's a promise.",
+     {
+      "tone": "calm, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), her polite smile faltering for a second, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...You still say that like you mean it.",
+     {
+      "tone": "quiet, unsettled"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) bursting in through the door on the right, a camera flash going off in the face of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Sorry I'm late! So you're the famous ex. Huh. Cuter than she said.",
+     {
+      "tone": "teasing, bright"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left glaring at Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right, who grins with her camera, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Hinako. Behave.",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "hinako",
+     "I'm the photographer. Photographers don't behave.",
+     {
+      "tone": "cheeky"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   },
+   "react": [
+    {
+     "who": "haruki",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of a grand but faded seaside hotel with peeling paint, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) and Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) arriving with folders, the sea behind, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The Tachibana hotel. Sixty years by the sea. It looked tired.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Tachibana (a stern tired 63-year-old Japanese man with gray swept-back hair, wearing a dark suit) looking down at Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in the lobby, in the lobby of a grand but faded old seaside hotel, worn red carpet, peeling paint, big windows on the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "father",
+     "The planner. The one my daughter almost threw her life away for.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "haruki",
+     "Good afternoon, Mr. Tachibana. I'll need your guest list by Friday.",
+     {
+      "tone": "polite, unbothered"
+     }
+    ]
+   ],
+   "refs": [
+    "father",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) stopping short with a tray of glasses, surprised and delighted, in the lobby of a grand but faded old seaside hotel, worn red carpet, peeling paint, big windows on the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kanna",
+     "Mr. Aoyama?! You're planning a wedding HERE?",
+     {
+      "tone": "surprised"
+     }
+    ]
+   ],
+   "refs": [
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) whispering to Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) behind her tray, in the lobby of a grand but faded old seaside hotel, worn red carpet, peeling paint, big windows on the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kanna",
+     "Daigo told me what you did. Turning down that rich lady for us. If you ever need anything here, anything, you ask me.",
+     {
+      "tone": "grateful, whispering"
+     }
+    ],
+    [
+     "haruki",
+     "Just get married on June first. That's all I need.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left looking at the sea, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) beside her with his blue notebook, on a hotel terrace above the sea on a sunny day, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Sunflowers. I want sunflowers everywhere.",
+     {
+      "tone": "wistful"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ],
+   "pos": {
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open blue notebook: an old page with a small drawing of sunflowers, a newer page beside it with the same sunflowers, no people, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "You wanted sunflowers three years ago too.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), caught off guard, on a hotel terrace above the sea on a sunny day, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...You kept that?",
+     {
+      "tone": "soft, shaken"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) in the terrace doorway on the right lowering her camera, watching Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) and Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) by the railing on the left, on a hotel terrace above the sea on a sunny day, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "...Huh.",
+     {
+      "tone": "to herself, curious"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left and Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) beside her at a long table of wedding cakes, Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) with her camera on the right, a planner at the head of the table, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Five cakes. Bunta has already tested three of them.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "bunta",
+     "For quality.",
+     {
+      "tone": "mouth full"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "hinako",
+    "takuma"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mrs. Shiba (a 55-year-old Japanese woman with graying hair in a neat bun and a warm overdone smile, wearing an elegant lilac kimono) gliding in through the door with a big warm smile, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mother",
+     "Takuma, darling! Mother's here!",
+     {
+      "tone": "gushing"
+     }
+    ]
+   ],
+   "refs": [
+    "mother"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Shiba (a 55-year-old Japanese woman with graying hair in a neat bun and a warm overdone smile, wearing an elegant lilac kimono) pointing at a cake with a nutty praline topping, Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) beside her, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mother",
+     "Oh, the peanut praline! Takuma's favorite since he was a little boy!",
+     {
+      "tone": "gushing"
+     }
+    ]
+   ],
+   "refs": [
+    "mother",
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) looking down at the blue notebook in his hand, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "...",
+     {
+      "tone": "silent, thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an open blue notebook with a tiny drawing of a peanut crossed out, held in a hand, no faces, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Peanuts. Deathly.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch), his smile frozen for half a second, sweat on his temple, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "takuma",
+     "Mother, you're thinking of my cousin. Ha ha. She's always mixing us up.",
+     {
+      "tone": "laughing it off, tense"
+     }
+    ]
+   ],
+   "refs": [
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) behind her camera, the shutter clicking, eyes narrowed, in a bright tasting room with a long table covered with wedding cakes, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Click.",
+     {
+      "tone": "quiet, under her breath"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ],
+   "react": [
+    {
+     "who": "haruki",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: wide shot of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) beside an expensive car on the phone, his smile gone, cold, in a hotel car park at dusk, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "What I didn't know yet was what happened after the tasting.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "takuma",
+     "The old man signs the hotel over as a wedding gift. At the reception. Then we sell it and we're gone.",
+     {
+      "tone": "cold, low"
+     }
+    ]
+   ],
+   "refs": [
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a thick envelope handed through a car window to a hand in a lilac kimono sleeve, dusk, no faces, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "takuma",
+     "And tell your uncles to stop overacting. Peanuts. Really.",
+     {
+      "tone": "irritated"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) sitting on a low sea wall with her camera, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) walking up with two cans of juice, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "You took a picture of the cake. Why?",
+     {
+      "tone": "curious"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "hinako"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) and Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) sitting side by side on the sea wall, Hinako showing him photos on her camera screen, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "I take pictures of things that don't fit. That mother doesn't fit. Neither does his family. Forty relatives and nobody has a baby photo of him.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) with a teasing smile, the sunset behind her, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Do you still love my sister?",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) looking at the sea, calm, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I love weddings. Hers is a job.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) quieter, the camera lowered in her lap, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Everyone always looks at Erika. I'm the spare. So I stand behind the camera. Nobody looks at the one holding it.",
+     {
+      "tone": "quiet, honest"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) turning to her with a gentle look, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I'm looking.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) blushing hard and lifting her camera in front of her face, comic anime style, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "...Don't say stuff like that to a girl with a camera. I'll print it.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: wide shot from a hotel balcony at sunset, Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) at the railing looking down at two small figures sitting on the sea wall below, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...",
+     {
+      "tone": "silent, watching"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left and Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right at a table with a big seating chart, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in the middle holding name cards, in a hotel meeting room with a big seating chart spread on the table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "The family table. Bride, groom, parents...",
+     {
+      "tone": "businesslike"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a woman's hand in a cream silk sleeve slapping a small name card down on a seating chart, no faces, in a hotel meeting room with a big seating chart spread on the table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "I'll sit here for the rehearsal dinner. I need my planner close.",
+     {
+      "tone": "cool, possessive"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "close-up of a woman's hand in a denim sleeve slapping a second name card down on the other side, no faces, in a hotel meeting room with a big seating chart spread on the table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "And I'll sit here. I need my subject close.",
+     {
+      "tone": "cheeky"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) on the left and Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right glaring at each other across Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in the middle, sparks between their eyes, in a hotel meeting room with a big seating chart spread on the table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "You're spending a lot of time with my planner.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "hinako",
+     "Your EX planner.",
+     {
+      "tone": "sweet"
+     }
+    ],
+    [
+     "erika",
+     "Hinako.",
+     {
+      "tone": "warning"
+     }
+    ],
+    [
+     "hinako",
+     "Sis.",
+     {
+      "tone": "unbothered"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   },
+   "react": [
+    {
+     "who": "bunta",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) holding a single empty name card, comic anime style, in a hotel meeting room with a big seating chart spread on the table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The groom's card was the only one nobody fought over.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of a dim hotel corridor at night, Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) at a window in a cardigan over her blouse, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) passing with a box of sunflowers, in a dim hotel corridor at night, a window with the moon over the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Haruki. Wait.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) and Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) by the window, the moon over the sea, in a dim hotel corridor at night, a window with the moon over the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "I left because Dad said a planner couldn't keep a hotel alive. The bank was calling every day. I was scared.",
+     {
+      "tone": "quiet, honest"
+     }
+    ],
+    [
+     "haruki",
+     "And Takuma can?",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "erika",
+     "He's buying the debts. He's saving us.",
+     {
+      "tone": "defensive"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ],
+   "pos": {
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), in a dim hotel corridor at night, a window with the moon over the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Do you love him?",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) looking away, a long silence, in a dim hotel corridor at night, a window with the moon over the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...He's saving the hotel.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), gentle, in a dim hotel corridor at night, a window with the moon over the sea, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "That's not what I asked.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the shop at night, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) and Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) at the desk with a guest list, two phones and photos spread out, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I did what planners do. I called the guest list.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie) on the phone, confused, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "bunta",
+     "Uncle Shiba? ...The same man answered as Cousin Shiba. And Grandpa Shiba.",
+     {
+      "tone": "confused"
+     }
+    ]
+   ],
+   "refs": [
+    "bunta"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a printed photo on a desk: a woman in a lilac kimono laughing with a group of people outside a small office with a smiling-family logo sign, no text, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Smile Family Staffing. Relatives for rent.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) in her waitress uniform bursting in through the shop door out of breath, Daigo (a tanned 27-year-old Japanese carpenter with a white headband, wearing gray work clothes and a tool belt) behind her, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kanna",
+     "Mr. Aoyama! I heard him. In the hotel bar, on the phone. After the old man signs, we're gone.",
+     {
+      "tone": "breathless, urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "daigo",
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) standing up with the blue notebook in his hand, grim, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Then the wedding gift isn't a gift. It's the hotel.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ],
+   "react": [
+    {
+     "who": "kanna",
+     "face": "shock",
+     "side": "l"
+    },
+    {
+     "who": "bunta",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) on the left, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in the middle holding photos, Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "His mother is an actress. His relatives are rented. He wants the deed, Erika.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline), cold fury, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "You're jealous. You want me back, so you'll ruin my wedding.",
+     {
+      "tone": "cold, furious"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right stepping in front of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "He's not jealous! I took those photos!",
+     {
+      "tone": "angry"
+     }
+    ],
+    [
+     "erika",
+     "Of course you'd take his side. You've been chasing him since day one.",
+     {
+      "tone": "bitter, off-screen"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r",
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) pointing at the door, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Haruki. You're fired. Get off my wedding.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: wide shot of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at the open door, looking back once, safety pins on his vest, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "...Your hem is still two centimeters too long.",
+     {
+      "tone": "quiet, sad"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) alone, her hand clutching the lace hem, shaking, in a bright bridal suite at a seaside hotel, a fitting platform, a tall mirror, the sea through the window, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "...",
+     {
+      "tone": "silent, shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) and Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) around the desk in the shop at night, determined, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "I'm still the photographer. I run the slideshow at the reception.",
+     {
+      "tone": "determined"
+     }
+    ],
+    [
+     "kanna",
+     "I'm serving the head table.",
+     {
+      "tone": "determined"
+     }
+    ],
+    [
+     "daigo",
+     "I'm building the arch. Nobody looks at the carpenter.",
+     {
+      "tone": "gruff, grinning, off-screen"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "hinako",
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) opening the blue notebook to a fresh page, determined, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Then we keep one promise. The best day of her life. Even if she hates me for it.",
+     {
+      "tone": "determined"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) and Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) at the head table on the left, Mr. Tachibana (a stern tired 63-year-old Japanese man with gray swept-back hair, wearing a dark suit) standing with a document and a pen, guests at round tables, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "father",
+     "As our family tradition, a wedding gift. The deed to the Tachibana hotel.",
+     {
+      "tone": "formal, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "father",
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a fountain pen hovering above the signature line of a formal document, no faces, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "takuma",
+     "Go ahead, Father.",
+     {
+      "tone": "smiling, eager"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only one person: wide shot of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) in his navy vest walking in through the tall hall doors, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Excuse me. I'm the planner.",
+     {
+      "tone": "calm, clear"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ],
+   "react": [
+    {
+     "who": "erika",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) standing up at the head table, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "I fired you!",
+     {
+      "tone": "shocked, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "erika"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), calm and steady, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I promised you the best day of your life. I keep my promises.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot: the big screen behind the head table lighting up, Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) at a projector on the right with a remote, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Slideshow time! Let's meet the groom's family!",
+     {
+      "tone": "bright, dangerous"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a big screen showing a photo of a woman in a lilac kimono and several men counting envelopes of money outside a small office, guests watching in the foreground, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "Here's Mother on Tuesday. Getting paid.",
+     {
+      "tone": "sweet, deadly"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "father",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a big screen showing a photo of a wedding cake with a nutty praline topping, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "And here's the cake his mother ordered. His favorite. He's deathly allergic to peanuts. He told me himself.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) setting down a tray beside Mr. Tachibana (a stern tired 63-year-old Japanese man with gray swept-back hair, wearing a dark suit) at the head table, speaking quietly but clearly, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kanna",
+     "And I heard him in the bar, sir. After you sign, they sell the hotel and disappear.",
+     {
+      "tone": "brave"
+     }
+    ]
+   ],
+   "refs": [
+    "father",
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mrs. Shiba (a 55-year-old Japanese woman with graying hair in a neat bun and a warm overdone smile, wearing an elegant lilac kimono) in her lilac kimono, embarrassed and cracking, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mother",
+     "I'm so sorry, dear. They paid us ten thousand yen each. I don't even like peanuts.",
+     {
+      "tone": "embarrassed"
+     }
+    ]
+   ],
+   "refs": [
+    "mother"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch), his smile finally gone, bitter, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "takuma",
+     "Do you know what it's like to be nobody? Every promise I made got me further than the truth ever did.",
+     {
+      "tone": "bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "Promises only work if you keep them. That's the whole trick.",
+     {
+      "tone": "quiet, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old man's hands tearing a formal document in half, no faces, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "father",
+     "The police are already in the lobby. Kanna called them twenty minutes ago.",
+     {
+      "tone": "hard"
+     }
+    ]
+   ],
+   "refs": [],
+   "react": [
+    {
+     "who": "erika",
+     "face": "sad",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: wide shot of Takuma (a handsome 32-year-old Japanese man with wavy dark hair and a dazzling smile, wearing a light gray suit and an expensive watch) being led out between two police officers, guests standing, in a seaside wedding reception hall full of sunflowers, round tables, a big screen behind the head table, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The groom left before the cake. He wouldn't have eaten it anyway.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "takuma"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) barefoot at the water's edge at sunset, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) a few steps behind her, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "You were right. About him. And about me, three years ago.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a white wedding gown with long lace sleeves and a high lace neckline) turning to Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) with a sad smile, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "I was scared, so I chose the safe promise. And it was the fake one.",
+     {
+      "tone": "sad, honest"
+     }
+    ],
+    [
+     "haruki",
+     "Next time, choose someone you're not scared to choose.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "erika",
+     "...Like Hinako chose you?",
+     {
+      "tone": "knowing"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki"
+   ],
+   "pos": {
+    "erika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), caught off guard, blushing slightly, on a beach by a low sea wall at sunset, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "...Your hem is wet.",
+     {
+      "tone": "flustered, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ],
+   "react": [
+    {
+     "who": "erika",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a small white chapel by the sea on a sunny day: Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform) in a simple wedding dress and Daigo (a tanned 27-year-old Japanese carpenter with a white headband, wearing gray work clothes and a tool belt) in a suit at the altar, an old grandmother in the front row looking out at the sea, guests smiling, in a small white chapel by the sea with big windows facing the water, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "On June first, Kanna and Daigo got married in the little chapel. Her grandmother saw the sea from her seat.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "Mrs. Gondo came to the reception. The next week, she booked me for her daughter. Full price.",
+     {
+      "tone": "wry, warm"
+     }
+    ],
+    [
+     "narrator",
+     "The Tachibana hotel found a new investor. One who reads the guest list.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "daigo",
+    "kanna"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: wide shot of the shop on a sunny day, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at his desk, Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right leaning over the desk with her camera, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "So. Planner. Ever going to plan one for yourself?",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) looking up from his desk, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruki",
+     "I'd need a promise first.",
+     {
+      "tone": "quiet, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "haruki"
+   ]
+  },
+  {
+   "fx": [],
+   "image": "close-up of a woman's hand in a denim sleeve writing in a small blue notebook with a pencil, no faces, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "There. Now it's in the book. You have to keep it.",
+     {
+      "tone": "soft, playful"
+     }
+    ]
+   ],
+   "refs": []
+  },
+  {
+   "fx": [],
+   "image": "wide shot: Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt) in the shop doorway on the left with sunglasses on her head and a confident smile, Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head) at the desk, Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) on the right, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "erika",
+     "Haruki. I want to hire you again.",
+     {
+      "tone": "confident"
+     }
+    ],
+    [
+     "haruki",
+     "For what?",
+     {
+      "tone": "wary"
+     }
+    ],
+    [
+     "erika",
+     "To help me win you back.",
+     {
+      "tone": "playful, bold"
+     }
+    ]
+   ],
+   "refs": [
+    "erika",
+    "haruki",
+    "hinako"
+   ],
+   "pos": {
+    "erika": "l",
+    "hinako": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hinako (a lively 24-year-old Japanese woman with black hair in a high ponytail tied with a yellow scrunchie and big bright eyes, wearing a light denim jacket over a yellow sundress, a camera on a strap around her neck) horrified, comic anime style, in a tiny cozy wedding-planning shop on a shopping street, ribbons and lace, a wedding dress on a mannequin, a small desk covered with folders, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "hinako",
+     "OVER MY DEAD BODY, SIS!",
+     {
+      "tone": "shouting, outraged"
+     }
+    ]
+   ],
+   "refs": [
+    "hinako"
+   ],
+   "react": [
+    {
+     "who": "haruki",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
   {
    "fx": [],
    "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with a big cheerful smile, soft pink sparkly background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
@@ -137,5 +1969,66 @@
    ]
   }
  ],
- "faces": {}
+ "faces": {
+  "bunta_shock": {
+   "image": "only one person: close-up of the face and shoulders of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "bunta"
+   ]
+  },
+  "bunta_smile": {
+   "image": "only one person: close-up of the face and shoulders of Bunta (a big round cheerful 22-year-old Japanese man with buzz-cut hair, wearing an orange hoodie), smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "bunta"
+   ]
+  },
+  "erika_sad": {
+   "image": "only one person: close-up of the face and shoulders of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), sad, tears in her eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "erika_shock": {
+   "image": "only one person: close-up of the face and shoulders of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "erika_smile": {
+   "image": "only one person: close-up of the face and shoulders of Erika (an elegant 28-year-old Japanese woman with long wavy light-brown hair, cool gray-brown eyes and pearl earrings, wearing a cream silk blouse and a beige skirt), smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "father_shock": {
+   "image": "only one person: close-up of the face and shoulders of Mr. Tachibana (a stern tired 63-year-old Japanese man with gray swept-back hair, wearing a dark suit), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "father"
+   ]
+  },
+  "haruki_frown": {
+   "image": "only one person: close-up of the face and shoulders of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruki"
+   ]
+  },
+  "haruki_shock": {
+   "image": "only one person: close-up of the face and shoulders of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruki"
+   ]
+  },
+  "haruki_sweat": {
+   "image": "only one person: close-up of the face and shoulders of Haruki (a 28-year-old Japanese man with neat short black hair and gentle dark eyes, wearing a navy vest over a white shirt with the sleeves rolled up, a small blue notebook in his chest pocket and two safety pins on his vest, nothing behind his ears, no pencil on his head), nervous and sweating, a big comic sweat drop on his forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruki"
+   ]
+  },
+  "kanna_shock": {
+   "image": "only one person: close-up of the face and shoulders of Kanna (a sweet 25-year-old Japanese woman with short brown hair, wearing a white-and-black waitress uniform), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "kanna"
+   ]
+  }
+ }
 }
