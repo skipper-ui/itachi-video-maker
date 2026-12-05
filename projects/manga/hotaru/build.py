@@ -34,8 +34,8 @@ C = {
     "AKEMI": f"Akemi ({AKEMI_FACE}, wearing a worn beige raincoat over a simple gray sweater)",
     "AKEMI_HOME": f"Akemi ({AKEMI_FACE}, wearing a soft cream knit cardigan over a long blue skirt)",
     "AKEMI_COOK": f"Akemi ({AKEMI_FACE}, wearing a white cook's apron over a gray sweater, her sleeves pushed up)",
-    "AKEMI_YOUNG": ("19-year-old Akemi (a gentle young Japanese woman with very long straight black hair down to her "
-                    "waist, tied with a red ribbon, bright brown eyes and a beauty mark by her mouth, wearing a black waitress vest and a "
+    "AKEMI_YOUNG": ("19-year-old Akemi (a gentle young Japanese woman with very long straight bleached blonde hair down "
+                    "to her waist, tied with a red ribbon, bright brown eyes and a beauty mark by her mouth, wearing a black waitress vest and a "
                     "white blouse)"),
     "REINA": f"Reina ({REINA_FACE}, wearing a fitted white blazer, a black blouse and a slim pencil skirt)",
     "SAEKI": ("Saeki (a silver-haired 60-year-old Japanese man with a warm charming smile and a neat gray beard, "
