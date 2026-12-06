@@ -281,7 +281,7 @@ scenes = [
     S("close-up of an empty dented tin cookie can on a bar counter, its lid off, a gold signet ring's scratch on the "
       "lid, no faces, cold light",
       L("akemi", "It was empty. And so was Mama Fuji's safe. He'd bought nothing. He just left with everything.",
-        "flat, bitter")),
+        "flat, bitter"), pos="akemi:bl"),
     S("only two people: {ASAHI} turning to her under the umbrella, {AKEMI} with a tired sad smile, {STALL}, {SPACE}",
       L("asahi", "The anonymous call?", "low"),
       L("akemi", "I think it was him. With you gone, there was nothing to keep me from chasing him.", "quiet"),
@@ -513,7 +513,7 @@ scenes = [
     S("close-up of a dented empty old tin cookie can being set down on a white tablecloth next to a contract, its writing drawn only as neat rows of short gray dashes and lines, no "
       "faces, {SIGNING}",
       L("asahi", "Twenty years ago, a nineteen-year-old waitress saved every coin she earned in this tin. For my school.",
-        "steady")),
+        "steady"), pos="asahi:tc"),
     S("only one person: close-up of {SAEKI}, his smile freezing at the sight of the tin, {SIGNING}",
       L("saeki", "...", "frozen")),
     S("wide shot of the big screen behind the stage showing an old phone record and a yellowed report, its writing drawn only as neat rows of short gray dashes and lines, reporters "

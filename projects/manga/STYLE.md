@@ -77,8 +77,14 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
   sign shows its writing only as neat rows of short gray dashes and lines, never Japanese or any other language;
   say so in the prompt ("its writing drawn only as neat rows of short gray dashes and lines") and don't name the
   shop on a sign.
-- **Bubbles never cover a face or the key object.** make_video.py places each bubble on the emptiest part of the
-  frame, scoring faces and hands highest; when a frame has no empty part, redraw it with more space instead.
+- **Bubbles never cover a face or the key object (channel owner's rule; HOTARU's first cut broke it about 30 times).**
+  make_video.py finds every face and hand with two anime face detectors (tools/face_boxes.py, sceneNN.faces.json) and
+  never puts a bubble on a face, the hair above it or a reaction circle, through the whole Ken Burns move; hands and
+  the middle of an object close-up cost a lot. A line that fits nowhere is listed in bubble_warnings.txt: redraw that
+  panel with more empty space. **Before every final assembly, audit every bubble:** run make_video.py with
+  `--captions-only`, then `python3 tools/bubble_audit.py output/manga/<p>` and look at every sheet (each bubble on the
+  frame it is shown over). Fix a stray one with the speaker's "pos" ("tl", "bc", ...) and audit again. Never send a
+  video whose bubbles weren't all checked.
 - Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for
   women).
 - **How panels hand off (the reference's craft; copy the craft, never its plot):** wide, then two-shot, then

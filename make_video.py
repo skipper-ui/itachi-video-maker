@@ -1029,19 +1029,135 @@ def oval_events(text, ink, t0, t1, side, width, height, size, edge, font_file):
     """One spoken line as a white oval speech bubble (black outline, no tail) with the words in `ink`, at `side`:
     "l"/"c"/"r" near the bottom of the panel, or a two-letter spot such as "tl" (top left) or "br" (bottom right)."""
     rows, a, b = oval_size(text, size, font_file)
-    x, y = oval_center(side, a, b, width, height, edge)
+    x, y = side if isinstance(side, tuple) else oval_center(side, a, b, width, height, edge)
     fx = "\\fad(120,100)"
     out = []
     for layer, (rad_a, rad_b, colour) in enumerate(((a + edge, b + edge, "&H00141414&"), (a, b, "&H00FFFFFF&"))):
         out.append(f"Dialogue: {layer},{ass_time(t0)},{ass_time(t1)},Oval,,0,0,0,,{{\\pos({x - rad_a:.0f},{y - rad_b:.0f})"
                    f"\\1c{colour}{fx}\\p1}}{oval_path(rad_a, rad_b)}{{\\p0}}")
-    out.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},Say,,0,0,0,,{{\\pos({x:.0f},{y:.0f})\\1c{ass_color(ink)}\\3c{ass_color(ink)}\\bord{max(1, size // 40)}{fx}}}"
+    out.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},Say,,0,0,0,,{{\\pos({x:.0f},{y:.0f})\\fs{size}\\1c{ass_color(ink)}\\3c{ass_color(ink)}\\bord{max(1, size // 40)}{fx}}}"
                + "\\N".join(rows))
     return out
 
 
+BUBBLE_WARNINGS = []  # lines whose bubble found no spot clear of every face (filled by write_boxes)
+FACE_TOOL = Path(__file__).parent / "tools" / "face_boxes.py"
+IMAGEGEN_PY = Path.home() / ".venvs" / "imagegen" / "bin" / "python"
+
+
+def detect_faces(out_dir, n_scenes):
+    """sceneNN.faces.json for every panel (tools/face_boxes.py, run in the image venv); False if it can't run."""
+    missing = [i for i in range(n_scenes) if not (out_dir / f"scene{i:02d}.faces.json").exists()
+               or (out_dir / f"scene{i:02d}.faces.json").stat().st_mtime < (out_dir / f"scene{i:02d}.png").stat().st_mtime]
+    if not missing:
+        return True
+    if not IMAGEGEN_PY.exists():
+        print("  WARNING: no image venv for the face detector; bubbles are placed without it")
+        return False
+    print(f"Finding faces in {len(missing)} panels (speech bubbles must never cover one)...")
+    subprocess.run([str(IMAGEGEN_PY), str(FACE_TOOL), str(out_dir)] + [str(i) for i in missing], check=True)
+    return True
+
+
+def kb_box(box, scene_idx, width, height):
+    """A rectangle of the panel (fractions) as it moves during the scene's Ken Burns zoom (ken_burns_clip): the
+    smallest frame-pixel box that holds it at every moment."""
+    iw, ih = 2 * width, 2 * height
+    dx, dy = [(0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)][scene_idx % 5]
+    xs, ys = [], []
+    for t in (0, 0.25, 0.5, 0.75, 1):
+        z = 1 + 0.10 * t if scene_idx % 2 == 0 else 1.10 - 0.10 * t
+        x0 = (iw - iw / z) / 2 + dx * (iw - iw / z) / 2 * (t - 0.5)
+        y0 = (ih - ih / z) / 2 + dy * (ih - ih / z) / 2 * (t - 0.5)
+        for u in (box[0], box[2]):
+            xs.append((iw * u - x0) * z / 2)
+        for v in (box[1], box[3]):
+            ys.append((ih * v - y0) * z / 2)
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def bubble_blocks(faces_json, scene_idx, circles, width, height):
+    """Where a speech bubble may never go in this panel, and where it shouldn't: (hard, soft) lists of frame-pixel
+    rectangles. Hard: every face big enough to matter (over 4% of the frame height), grown to take in the hair above
+    it and the chin below, through the whole Ken Burns move, plus the reaction circles. Soft: small background faces
+    and hands."""
+    hard, soft = [], []
+    try:
+        found = json.loads(Path(faces_json).read_text())
+    except (OSError, ValueError):
+        found = {}
+    for x0, y0, x1, y1, _ in found.get("faces", []):
+        w, h = x1 - x0, y1 - y0
+        grown = (max(0, x0 - 0.22 * w), max(0, y0 - 0.5 * h), min(1, x1 + 0.22 * w), min(1, y1 + 0.2 * h))
+        bx = kb_box(grown, scene_idx, width, height)
+        (hard if h >= 0.04 else soft).append(bx)
+    for x0, y0, x1, y1, _ in found.get("hands", []):  # hands usually hold the key object (a ring box, a letter)
+        w, h = x1 - x0, y1 - y0
+        soft.append(kb_box((max(0, x0 - 0.3 * w), max(0, y0 - 0.3 * h), min(1, x1 + 0.3 * w), min(1, y1 + 0.3 * h)),
+                           scene_idx, width, height))
+    if not hard:  # a close-up of an object (the tin, the omurice): keep the middle of the picture, where it sits, clear
+        soft.append(kb_box((0.25, 0.25, 0.75, 0.85), scene_idx, width, height))
+    for png, x, y in circles or ():
+        try:
+            from PIL import Image
+            s = Image.open(png).size[0]
+        except (ImportError, OSError):
+            s = round(height * 0.23)
+        hard.append((x - 10, y - 10, x + s + 10, y + s + 10))
+    return hard, soft
+
+
+def oval_overlap(x, y, a, b, rects):
+    """The share of an oval (centre x, y, radii a, b) lying inside any of the rectangles."""
+    if not rects:
+        return 0.0
+    inside = total = 0
+    for j in range(-6, 7):
+        for i in range(-10, 11):
+            u, v = i / 10, j / 6
+            if u * u + v * v > 1:
+                continue
+            px, py = x + u * a, y + v * b
+            total += 1
+            inside += any(r[0] <= px <= r[2] and r[1] <= py <= r[3] for r in rects)
+    return inside / total
+
+
+def pick_oval_spot(dmap, text, wanted, prefer, size, font_file, width, height, edge, hard, soft):
+    """The best place for one line's oval: never on a face (hard), as little as possible on hands, small faces and
+    busy detail, near the top or bottom edge, on the speaker's side when `wanted` gives one ("l"/"r"), and close to
+    where this speaker's last bubble in the panel was (`prefer`). A line that doesn't fit anywhere at full size is
+    set smaller (down to 78%). Returns (x, y, size, overlap): overlap > 0 means no clean spot exists (redraw the
+    panel with more empty space)."""
+    best = None
+    for scale in (1.0, 0.88, 0.78):
+        sz = round(size * scale)
+        _, a, b = oval_size(text, sz, font_file)
+        mx, top, bot = a + edge + 12, height * 0.045 + b + edge, height * 0.955 - b
+        cands = [(mx + (width - 2 * mx) * i / 10, top + (bot - top) * j / 6) for i in range(11) for j in range(7)]
+        if wanted and len(wanted) == 2:  # "tl", "br", ...: only that part of the frame (a fix by hand after an audit)
+            cands = [(x, y) for x, y in cands if (y < height / 2) == (wanted[0] == "t")
+                     and {"l": x < width * 0.4, "c": width * 0.3 < x < width * 0.7, "r": x > width * 0.6}[wanted[1]]]
+        for x, y in cands:
+            over = oval_overlap(x, y, a, b, hard)
+            cost = oval_cost(dmap, x, y, a, b, width, height, False) if dmap else 0.0
+            cost += 2500 * oval_overlap(x, y, a, b, soft)
+            edge_dist = min(y - top, bot - y) / max(1.0, (bot - top) / 2)  # 0 at the top/bottom edge, 1 in the middle
+            cost *= 1 + 0.5 * edge_dist
+            if wanted in ("l", "r") and (x < width / 2) != (wanted == "l"):
+                cost *= 1.35
+            if prefer:
+                cost *= 1 + 0.25 * min(1.0, abs(x - prefer[0]) / width + abs(y - prefer[1]) / height)
+            key = (over > 0, over, cost)
+            if best is None or key < best[0]:
+                best = (key, (x, y, sz, over))
+        if best[0][0] is False:
+            break
+    return best[1]
+
+
 def write_boxes(scenes, scene_lines, scene_starts, durations, width, height, path, style=None, narrators=("narrator",),
-                images=None):
+                images=None, blocks=None):
     """Manga-dub captions: each line in a white box with a black border, shown while it is spoken.
 
     Narration sits in a box at the top of the panel; dialogue in a box near the bottom, on the speaker's side if the
@@ -1098,12 +1214,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             ink = None if narr else bubble_ink.get(who)
             if ink:
                 side = scene.get("pos", {}).get(who, "c")
-                if dmap:
+                say = round(size * 1.5)
+                if blocks is not None:
+                    hard, soft = blocks[k]
+                    x, y, say, over = pick_oval_spot(dmap, text, side if side != "c" else None, spots.get(who),
+                                                     say, font_file, width, height, edge, hard, soft)
+                    spots[who] = (x, y)
+                    side = (x, y)
+                    if over > 0:
+                        BUBBLE_WARNINGS.append(f"panel {k}: \"{text[:40]}\" touches a face ({over:.0%} of the bubble)")
+                elif dmap:
                     if who not in spots:
                         spots[who] = pick_oval_side(dmap, text, scene.get("pos", {}).get(who), set(spots.values()),
-                                                    round(size * 1.5), font_file, width, height, edge)
+                                                    say, font_file, width, height, edge)
                     side = spots[who]
-                events += oval_events(text, ink, t0, t1, side, width, height, round(size * 1.5), edge, font_file)
+                events += oval_events(text, ink, t0, t1, side, width, height, say, edge, font_file)
                 continue
             rows = wrap_text(text.upper(), 46 if narr else 34)
             h_box = len(rows) * size * 1.18 + 2 * pad
@@ -1284,6 +1409,8 @@ def main():
                         default=os.environ.get("IMAGE_PROVIDER", "fal"),
                         help="image generator (default: $IMAGE_PROVIDER or fal)")
     parser.add_argument("--force", action="store_true", help="regenerate all assets")
+    parser.add_argument("--captions-only", action="store_true",
+                        help="stop after writing captions.ass (check the bubbles with tools/bubble_audit.py first)")
     args = parser.parse_args()
 
     spec = json.loads(args.script.read_text())
@@ -1365,15 +1492,26 @@ def main():
     captions = out_dir / "captions.ass"
     cap_style = spec.get("caption") or {}
     if cap_style.get("mode") == "boxes":
+        blocks = None
+        if cap_style.get("bubbles") and not motion and detect_faces(out_dir, len(scenes)):
+            blocks = [bubble_blocks(out_dir / f"scene{i:02d}.faces.json", i, circles[i], width, height)
+                      for i in range(len(scenes))]
+        BUBBLE_WARNINGS.clear()
         write_boxes(scenes, [json.loads((out_dir / f"scene{i:02d}.lines.json").read_text()) for i in range(len(scenes))],
                     starts, durations, width, height, captions, style=cap_style,
                     narrators=spec.get("caption_speakers", ["narrator"]),
-                    images=bubble_images)
+                    images=bubble_images, blocks=blocks)
+        (out_dir / "bubble_warnings.txt").write_text("".join(w + "\n" for w in BUBBLE_WARNINGS))
+        for w in BUBBLE_WARNINGS:
+            print(f"  WARNING: {w}: redraw this panel with more empty space")
     else:
         write_captions(caption_words, starts, width, height, captions,
                        keywords=spec.get("keywords", []),
                        title=spec.get("title") if spec.get("title_card", True) else None,
                        style=spec.get("caption"))
+    if args.captions_only:
+        print(f"Captions written: {captions}")
+        return
     final = out_dir / f"{name}.mp4"
     print("Assembling final video...")
     if spec.get("cast"):
