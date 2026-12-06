@@ -233,8 +233,9 @@ scenes = [
       L("akemi", "I promise. I'll never leave you anywhere.", "gentle")),
 
     # ---- The man in the trench coat ----
-    S("only three people: wide shot of the bar at night, {SAEKI_YOUNG} at the counter with a glass of whisky and a charming smile, "
-      "{AKEMI_YOUNG} behind the counter, {KID} doing homework at the end, {BAR}, {SPACE}",
+    S("only three people: wide shot of the bar at night, {SAEKI_YOUNG} sitting on a stool on the left with a charming "
+      "smile, {AKEMI_YOUNG} as the only waitress, standing right in front of him and pouring whisky into his glass, "
+      "{KID} alone doing homework at the far right end of the counter, {BAR}, {SPACE}",
       L(N, "Then a new regular started coming in. Mr. Saeki. Always kind. Always generous.", "uneasy")),
     S("only two people: {SAEKI_YOUNG} leaning over the counter toward {AKEMI_YOUNG}, warm smile, {BAR}, {SPACE}",
       L("saeki", "You're raising that boy alone, on tips? You need a man with a plan, Akemi.", "charming"),
@@ -298,8 +299,8 @@ scenes = [
       L("asahi", "...Saeki?", "frozen")),
 
     # ---- Hotaru Kitchen ----
-    S("wide shot of a big bright restaurant with glowing firefly lanterns, families eating, {ASAHI} walking in with {AKEMI} "
-      "behind him in her wet raincoat, staring around, {RESTAURANT}",
+    S("wide shot of a big bright restaurant with glowing firefly lanterns, families eating, plain wooden walls, {ASAHI} walking "
+      "in with {AKEMI} behind him in her wet raincoat, staring around, {RESTAURANT}",
       L(N, "I never told her. I started my first restaurant at twenty-one. I named it after her bar.", "quiet")),
     S("close-up of a menu card on a restaurant table showing a picture of a Japanese omurice, a golden yellow omelet over rice with a red ketchup heart on top, no text, no "
       "faces, {RESTAURANT}",
@@ -344,8 +345,8 @@ scenes = [
       L("akemi", "They call you the Iron Lady. I think both are compliments.", "gentle, teasing"), pos=RA),
     S("only one person: close-up of {REINA} with a reluctant tiny smile she quickly hides, {KITCHEN}",
       L("reina", "...It's not.", "flat, flustered")),
-    S("only three people: wide shot of a rainy street at night outside the restaurant, {ASAHI} putting his suit jacket around the "
-      "shoulders of {AKEMI_COOK} under the awning, {REINA} alone on the far left holding an umbrella, stopping short, {STREET}",
+    S("only two people: a rainy street at night outside the restaurant, {ASAHI} putting his suit jacket around the "
+      "shoulders of {AKEMI_COOK} under the awning, {STREET}",
       L("asahi", "You'll catch cold. You always gave me your jacket. My turn.", "gentle"),
       L("akemi", "Asahi, I'm thirty-nine. I can survive some rain.", "laughing"), pos=RA),
     S("only one person: close-up of {REINA} under her umbrella, watching, her grip tightening, {STREET}",
