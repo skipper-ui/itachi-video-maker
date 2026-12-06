@@ -28,15 +28,20 @@ C = {
     "KAITO": (f"Kaito ({KAITO_FACE}, wearing a white shirt, a navy tie and a gray bank teller vest, a small black "
               "notebook in his breast pocket)"),
     "KAITO_HOME": f"Kaito ({KAITO_FACE}, wearing a plain gray hoodie and jeans)",
-    "KAITO_SUIT": f"Kaito ({KAITO_FACE}, wearing a dark charcoal suit, a white shirt and a navy tie)",
+    "KAITO_SUIT": f"Kaito ({KAITO_FACE}, wearing a buttoned dark charcoal suit jacket, a white shirt and a navy tie)",
+    "KAITO_SUN": f"Kaito ({KAITO_FACE}, wearing a casual navy cardigan over a white shirt and beige trousers)",
     "SHION": f"Shion ({SHION_FACE}, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket)",
     "SHION_COAT": f"Shion ({SHION_FACE}, wearing a long black wool coat over a black pantsuit)",
     "RENA": (f"Rena ({RENA_FACE}, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a "
              "diamond engagement ring on her finger)"),
     "RENA_DATE": f"Rena ({RENA_FACE}, wearing an elegant red dress and a shiny gold bracelet)",
     "RENA_COAT": f"Rena ({RENA_FACE}, wearing a beige trench coat and a shiny gold bracelet)",
+    "RENA_SUN": f"Rena ({RENA_FACE}, wearing a light pink cardigan over a white dress, a diamond engagement ring)",
+    "RENA_PLAIN": f"Rena ({RENA_FACE}, tired and sad, wearing a plain gray wool coat, bare wrists)",
     "GODA": ("Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at "
              "the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks)"),
+    "GODA_PRISON": ("Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at "
+             "the temples, smile lines and a sly smug smile, wearing a plain gray prison uniform)"),
     "TACHI": ("Mrs. Tachibana (a small cheerful 62-year-old Japanese woman with a short gray bob and round glasses, "
               "wearing a beige cardigan over a navy bank uniform)"),
     "MOTHER": ("Kaito's mother (a 56-year-old Japanese woman with a smooth face, dark brown hair with a few gray strands "
@@ -259,8 +264,8 @@ scenes = [
       L("tachi", "Kaito-kun, your drawer is over by five hundred yen. Just put it in the lost-and-found jar.", "kind"),
       L("kaito", "No. It's Mr. Sato's. He paid his water bill with a big coin and a small one. He's always in a hurry.",
         "gentle")),
-    S("only two people: {KAITO} on the steps outside the bank handing a 500-yen coin to a bent old man in a flat cap "
-      "with a cane, the old man surprised, a sunset street behind them, {SPACE}",
+    S("only two people: {KAITO} on the steps outside the bank handing a 500-yen coin to a bent old man in a flat cap, "
+      "a brown knitted cardigan and gray trousers, with a cane, the old man surprised, a sunset street behind them, {SPACE}",
       L("oldman", "You ran after me for five hundred yen? Young man, nobody does that anymore.", "surprised, touched"),
       L("kaito", "Then somebody should. Have a good evening, Mr. Sato.", "smiling")),
     S("only one person: close-up of a small black notebook open on a teller counter under a desk lamp, a hand "
@@ -286,7 +291,7 @@ scenes = [
     S("only one person: close-up of {KAITO} at his window looking at Rena across the branch with a soft smile, "
       "{BRANCH}",
       L(N, "Nobody had ever asked to learn my boring thing. I think I fell in love right there.", "soft")),
-    S("only two people: {KAITO} and {RENA} standing in a bright wedding hall showroom, Rena on the right looking at "
+    S("only two people: {KAITO_SUN} and {RENA_SUN} standing in a bright wedding hall showroom, Rena on the right looking at "
       "expensive white flower arrangements, Kaito holding a brochure and sweating, {WEDDING}, {SPACE}",
       L("rena", "The white orchid package is only eight hundred thousand more. Mr. Goda says you only marry once.",
         "dreamy"),
@@ -358,7 +363,8 @@ scenes = [
       L("rena", "I'm so sorry! He said we needed money for the wedding! I told him not to do anything stupid!",
         "sobbing"),
       L("goda", "Shh. You did the right thing, Rena.", "comforting"), react="kaito:shock:l"),
-    S("only one person: close-up of {KAITO} staring at Rena in disbelief, {BACKOFFICE}",
+    S("only one person: close-up of {KAITO} alone, staring straight ahead in disbelief, the plain back office wall "
+      "behind him, {BACKOFFICE}",
       L("kaito", "Rena... what are you saying?", "broken, quiet")),
     S("wide shot of the back office, two detectives in trench coats leading {KAITO} toward the door, the staff "
       "watching, {TACHI} at the front with her hands over her mouth, {BACKOFFICE}",
@@ -464,10 +470,11 @@ scenes = [
         "smooth"),
       L("goda", "That's ten times what you'd save in a year. Be smart for once.", "smooth")),
     S("only one person: close-up of {KAITO_HOME} looking at the envelope, then up at Goda, his eyes going cold behind "
-      "his glasses, night street",
+      "his glasses, outside a small apartment building at night, a quiet empty street",
       L("kaito", "If I'd taken thirty million, why would I need your three?", "quiet"),
       L("kaito", "And how does a branch manager have three million in cash on a Tuesday night?", "quiet, sharp")),
-    S("only one person: close-up of {GODA} pulling the envelope back, smile gone, night street",
+    S("only one person: close-up of {GODA} pulling the envelope back, smile gone, outside a "
+      "small apartment building at night, a quiet empty street",
       L("goda", "Boring to the end. Fine. Count your coins in prison.", "cold")),
     S("only one person: close-up of {KAITO_HOME} alone on the stairs, pulling out his notebook and writing in it, "
       "night",
@@ -607,7 +614,7 @@ scenes = [
                  "bank.", "focused"),
       L("kaito", "I write down the first and last serial number of every fresh bundle. Every one. For six years.",
         "quiet")),
-    S("only one person: close-up of {SHION_COAT} staring at him, completely stunned, {STATION}",
+    S("only one person: close-up of {SHION_COAT} alone on the bench, eyes wide, completely stunned, {STATION}",
       L("shion", "...Why would anyone do that?", "stunned"),
       L("kaito", "In case one day someone asked where the money went.", "simple")),
     S("only two people: {SHION_COAT} on the left laughing for the first time, a small surprised laugh behind her "
@@ -671,15 +678,16 @@ scenes = [
       L("shion", "One. Mr. Mizushima's hand count on the fourteenth. Nine ten p.m. Thirty million yen in the vault.",
         "precise"),
       L("shion", "Three years of counts. In pencil. Not one erasure.", "precise"), pos="shion:l"),
-    S("wide shot of the hall, the big screen now showing a long train ticket receipt, {W}, {KAITO_SUIT} standing "
-      "beside Shion, {HALL}",
+    S("wide shot of the hall, the big screen now showing a long train ticket receipt, {W}, {SHION} on the left pointing at "
+      "it and {KAITO_SUIT} standing beside her, {HALL}",
       L("shion", "Two. His train card. In at Kichijoji at nine thirty-one, out at Mitaka at nine thirty-five. Station cameras confirm it.",
         "precise"),
       L("shion", "The vault opened at nine forty-two. He was already in another town.", "firm")),
     S("only one person: close-up of {GODA} at the podium recovering with a smug smile, {HALL}",
       L("goda", "A train card proves a CARD went through a gate. He could have handed it to a friend!", "smug")),
-    S("wide shot of the hall, the big screen showing a grainy station camera still of a man in glasses at a ticket "
-      "gate, {KAITO_SUIT} beside Shion, {HALL}",
+    S("wide shot of the hall, the big screen showing a grainy black and white station camera still "
+      "of one young man in glasses and a gray vest walking alone through a ticket gate holding a white brochure, "
+      "{SHION} and {KAITO_SUIT} below the stage, {HALL}",
       L("kaito", "Then my friend wears my glasses, my coat, and carries a wedding brochure for white orchids I couldn't "
                  "afford.", "calm, dry"),
       L("okuma", "...The face is clear enough for me. Go on, Kurosawa.", "dry")),
@@ -735,11 +743,12 @@ scenes = [
         "crying")),
 
     # ---- Epilogue ----
-    S("only one person: {GODA} in a gray prison uniform sitting on a bench in a plain cell, head down",
+    S("only one person: {GODA_PRISON} in a gray prison uniform sitting on a bench in a small bare cell with bars, "
+      "head down",
       L(N, "Goda got six years. The thirty million was traced, every note. He'd also backdated eleven loans to his "
            "own shell company.", "neutral")),
-    S("only one person: {RENA_COAT} alone at a bus stop in the cold morning, without her bracelet, holding a job "
-      "ad",
+    S("only one person: {RENA_PLAIN} alone at a bus stop in the cold morning, looking down at a folded paper, "
+      "a gray winter street",
       L(N, "Rena was dismissed and ordered to repay her share. She's working at a call center in Saitama. Paying it "
            "back. In coins.", "quiet")),
     S("only one person: {TACHI} at her teller window with a big smile, a new plaque on the counter, {BRANCH}",
@@ -779,8 +788,8 @@ scenes = [
       L("okuma", "Kurosawa. One more thing. The branch camera backups from the fourteenth were deleted.", "grave"),
       L("okuma", "Not from the branch. From head office. Goda had help.", "grave"), pos="shion:l",
       react="kaito:shock:r"),
-    S("only one person: close-up of {KAITO_HOME} at the ramen counter pulling out his notebook and opening it, "
-      "serious, warm light",
+    S("only one person: close-up of {KAITO_HOME} alone at the ramen counter pulling out his notebook and opening "
+      "it, serious, warm light",
       L("kaito", "Then I'll need a new notebook.", "quiet, determined")),
 
     # ---- Host outro ----
