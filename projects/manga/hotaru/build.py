@@ -62,7 +62,7 @@ P = {
     "ALLEY": "in a narrow old alley of bars at night, glowing signs, a small bar with a firefly lantern over the door",
     "RIVER": "on a grassy riverbank at night, dozens of glowing fireflies over the dark water",
     "OFFICE": "in a modern CEO office at the top of a Tokyo tower, a wooden desk, the night city skyline behind",
-    "RESTAURANT": ("in a bright warm family restaurant called Hotaru Kitchen, wooden tables, firefly lanterns, an open "
+    "RESTAURANT": ("in a bright warm family restaurant, wooden tables, firefly lanterns, an open "
                    "kitchen"),
     "KITCHEN": "in a busy professional restaurant kitchen, steel counters, pans on the stove",
     "APARTMENT": "in a quiet modern apartment at night, a big window over the city, a small kitchen counter",
@@ -201,7 +201,8 @@ scenes = [
       L("kid", "It's warm.", "crying, eating"),
       L("akemi", "That's the point of omurice. Eat slowly. Nobody's taking it.", "gentle"), pos="akemi:r",
       react="fuji:sad:l"),
-    S("only two people: {FUJI} and {AKEMI_YOUNG} whispering at the end of the bar, the boy asleep on a stool in the "
+    S("only two people: {FUJI} behind the counter on the left and {AKEMI_YOUNG} on the right, an arm's length apart, "
+      "talking quietly across the counter, the boy asleep on a stool in the "
       "background, {BAR}, {SPACE}",
       L("fuji", "No name tag, no bag, no mother. If you call the police, they'll put him in a home.", "low"),
       L("akemi", "Then I won't call. Just for tonight.", "quiet, determined"), pos="akemi:r"),
@@ -398,7 +399,7 @@ scenes = [
     # ---- The lie ----
     S("wide shot of the CEO office, {SAEKI} sitting across the desk from {ASAHI}, warm and fatherly, {OFFICE}, {SPACE}",
       L("saeki", "Before we sign, son, I owe you a hard truth. About the woman in your kitchen.", "grave, kind")),
-    S("close-up of a yellowed old receipt on a desk with a stamp and a signature, an envelope of cash beside it, no "
+    S("close-up of a yellowed old receipt on a desk with a round red stamp, its writing drawn only as neat rows of short gray dashes and lines, a plain brown envelope of cash beside it, no "
       "faces, {OFFICE}",
       L("saeki", "Twenty years ago, she sold you. Five hundred thousand yen, to an adoption broker. I was there.",
         "sorrowful")),
@@ -444,7 +445,7 @@ scenes = [
         "fast, focused"),
       L("reina", "And the orphanage clerk who stamped her letters 'no such child' got a new car that spring.", "grim"),
       pos="reina:l"),
-    S("close-up of an old adoption-broker receipt next to a recent one under a desk lamp, the same stamp on both, no "
+    S("close-up of an old adoption-broker receipt next to a recent one under a desk lamp, the same round red stamp on both, its writing drawn only as neat rows of short gray dashes and lines, no "
       "faces, {OFFICE}",
       L("reina", "His receipt is a fake. The broker's stamp is from a company he opened eight years later.", "cold")),
     S("only one person: close-up of {REINA} taking off her glasses, sincere for once, {OFFICE}",
@@ -457,7 +458,7 @@ scenes = [
       "front of her, {ASAHI} kneeling across from her, {SPACE}, warm lamp light",
       L("fuji", "Little Asahi. You got tall. You still eat omurice with both hands?", "fond, gruff")),
     S("close-up of a cardboard box opened on a low table, full of hundreds of old envelopes tied in bundles, each "
-      "stamped in red, no faces",
+      "with a plain red rectangle stamp mark and lines of gray dashes for the address, no faces",
       L("fuji", "Every letter that came back, she gave to me. She couldn't bear to throw them out. Two hundred and "
         "forty.", "quiet")),
     S("only one person: close-up of {ASAHI} opening a yellowed letter with trembling hands",
@@ -467,7 +468,7 @@ scenes = [
         "soft, reading")),
     S("only one person: close-up of {ASAHI} crying silently, {SPACE}",
       L("asahi", "Where is she?", "desperate")),
-    S("only one person: close-up of {FUJI} pointing toward the window, {SPACE}",
+    S("only one person: close-up of {FUJI} alone in her small quiet tatami room, pointing toward the window, {SPACE}",
       L("fuji", "Where she always goes when her heart breaks. The fireflies.", "gentle")),
     S("only one person: wide shot of {ASAHI} running alone through heavy rain at night past an old empty bus stop, "
       "{BUSSTOP}",
@@ -508,13 +509,13 @@ scenes = [
     S("{ASAHI} walking down the aisle between the reporters toward the table, calm, the big screen behind dark and "
       "blank, {SIGNING}",
       L("asahi", "Before I sign, I'd like to tell everyone how my company got its name.", "calm, clear")),
-    S("close-up of a dented empty old tin cookie can being set down on a white tablecloth next to a contract, no "
+    S("close-up of a dented empty old tin cookie can being set down on a white tablecloth next to a contract, its writing drawn only as neat rows of short gray dashes and lines, no "
       "faces, {SIGNING}",
       L("asahi", "Twenty years ago, a nineteen-year-old waitress saved every coin she earned in this tin. For my school.",
         "steady")),
     S("only one person: close-up of {SAEKI}, his smile freezing at the sight of the tin, {SIGNING}",
       L("saeki", "...", "frozen")),
-    S("wide shot of the big screen behind the stage showing an old phone record and a yellowed report, reporters "
+    S("wide shot of the big screen behind the stage showing an old phone record and a yellowed report, its writing drawn only as neat rows of short gray dashes and lines, reporters "
       "turning their cameras, {SIGNING}",
       L("reina", "The anonymous call that took the boy from her came from your phone, Mr. Saeki. We have the records.",
         "cold, clear")),
@@ -566,7 +567,7 @@ scenes = [
     S("only one person: close-up of {ASAHI_CHEF} smiling, {APARTMENT}",
       L("asahi", "Then you'll have twelve more years of fixing my collar. Come home, Akemi. For real this time.",
         "warm")),
-    S("close-up of two hands meeting on a kitchen counter beside a Japanese omurice (a golden yellow omelet over rice) with a red ketchup heart, a firefly lantern "
+    S("close-up of a woman's hand resting gently on top of a man's hand on a kitchen counter, both hands relaxed, beside a Japanese omurice (a golden yellow omelet over rice) with a red ketchup heart, a firefly lantern "
       "glowing nearby, no faces",
       L("akemi", "...I promised I'd never leave you anywhere.", "soft, smiling, crying")),
 

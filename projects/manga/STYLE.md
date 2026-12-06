@@ -73,6 +73,10 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
   with a strip of little manga panels full of text (HOTARU round 2). Ask for "one single continuous illustration" and
   "the same place continuing across the whole frame", and say "only two people" whenever two are meant, or FLUX
   doubles one of them.
+- **Writing is never real text (channel owner's rule, from HOTARU on).** A letter, receipt, contract, screen or
+  sign shows its writing only as neat rows of short gray dashes and lines, never Japanese or any other language;
+  say so in the prompt ("its writing drawn only as neat rows of short gray dashes and lines") and don't name the
+  shop on a sign.
 - **Bubbles never cover a face or the key object.** make_video.py places each bubble on the emptiest part of the
   frame, scoring faces and hands highest; when a frame has no empty part, redraw it with more space instead.
 - Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for
