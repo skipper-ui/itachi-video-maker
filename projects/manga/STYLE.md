@@ -68,7 +68,8 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
   empty wall, sky or ceiling on one side and above the heads; build.py adds it to every panel that has no {SPACE}.
   **Never write "speech bubble" or "bubble" in a panel prompt:** FLUX then draws empty bubbles and blank white
   blocks into the picture (HOTARU's first 113 panels had to be redrawn). Describe the empty space as plain wall, sky
-  or ceiling instead.
+  or ceiling instead. Never use negatives either ("no face in a corner"): FLUX reads the words and draws a stray face
+  in the corner. Say only what should be there.
 - **Bubbles never cover a face or the key object.** make_video.py places each bubble on the emptiest part of the
   frame, scoring faces and hands highest; when a frame has no empty part, redraw it with more space instead.
 - Show listeners and people being talked about as reaction circles in the corners (blue ring for men, pink for

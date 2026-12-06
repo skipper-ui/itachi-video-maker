@@ -77,7 +77,7 @@ PORTRAIT = "character reference portrait, waist-up front view of {who}, neutral 
 SPACE = "the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads"
 # Every panel with people leaves room for the speech bubbles, so a bubble never has to cover a face (STYLE.md).
 ROOM = ("the people placed in the lower two thirds of the frame and toward one side, with plain empty wall, sky or "
-        "ceiling above their heads and on the other side, no face at the very top edge or in a corner")
+        "ceiling above their heads and on the other side")
 
 # ElevenLabs v3 voices (premade, plus the host from the voice library)
 CAST = {
