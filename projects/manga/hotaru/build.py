@@ -70,14 +70,14 @@ P = {
     "SIGNING": ("in an elegant hotel ballroom set up for a signing ceremony, a long table with a white cloth, "
                 "microphones, reporters with cameras, a big screen"),
 }
-STYLE = ("modern Japanese anime illustration, manga dub video style, clean thin black line art, flat cel shading, "
+STYLE = ("modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, "
          "soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, "
          "no text, no letters, no numbers, no speech bubbles, no watermark")
 PORTRAIT = "character reference portrait, waist-up front view of {who}, neutral expression, plain white background, " + STYLE
 SPACE = "the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads"
 # Every panel with people leaves room for the speech bubbles, so a bubble never has to cover a face (STYLE.md).
-ROOM = ("the people placed in the lower two thirds of the frame and toward one side, with plain empty wall, sky or "
-        "ceiling above their heads and on the other side")
+ROOM = ("the people placed in the lower two thirds of the frame, slightly off center, the same place continuing "
+        "across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads")
 
 # ElevenLabs v3 voices (premade, plus the host from the voice library)
 CAST = {
@@ -205,7 +205,8 @@ scenes = [
       "background, {BAR}, {SPACE}",
       L("fuji", "No name tag, no bag, no mother. If you call the police, they'll put him in a home.", "low"),
       L("akemi", "Then I won't call. Just for tonight.", "quiet, determined"), pos="akemi:r"),
-    S("only one person: close-up of {AKEMI_YOUNG} wrapping her own jacket around the sleeping boy, {BAR}",
+    S("only two people: {AKEMI_YOUNG} gently wrapping her own black jacket around {KID} asleep with his head on the "
+      "counter, the bar empty after closing, {BAR}",
       L(N, "Just for tonight became a week. Then a month. Then a year.", "warm")),
 
     # ---- The tin can ----
@@ -231,7 +232,7 @@ scenes = [
       L("akemi", "I promise. I'll never leave you anywhere.", "gentle")),
 
     # ---- The man in the trench coat ----
-    S("wide shot of the bar at night, {SAEKI_YOUNG} at the counter with a glass of whisky and a charming smile, "
+    S("only three people: wide shot of the bar at night, {SAEKI_YOUNG} at the counter with a glass of whisky and a charming smile, "
       "{AKEMI_YOUNG} behind the counter, {KID} doing homework at the end, {BAR}, {SPACE}",
       L(N, "Then a new regular started coming in. Mr. Saeki. Always kind. Always generous.", "uneasy")),
     S("only two people: {SAEKI_YOUNG} leaning over the counter toward {AKEMI_YOUNG}, warm smile, {BAR}, {SPACE}",
@@ -246,7 +247,7 @@ scenes = [
       L("akemi", "...A real family. Asahi, did you hear that?", "overjoyed")),
 
     # ---- The day they took him ----
-    S("wide shot of a cramped tatami room above the bar in the morning, two officials in suits at the door, {KID} "
+    S("wide shot of a cramped tatami room above the bar in the morning, two tall adult men in gray suits standing in the doorway, {KID} "
       "hiding behind the legs of {AKEMI_YOUNG}, {BAR_ROOM}",
       L("guest", "We had an anonymous report. An unregistered child living above a bar. We have to take him.",
         "formal, cold")),
@@ -296,7 +297,7 @@ scenes = [
       L("asahi", "...Saeki?", "frozen")),
 
     # ---- Hotaru Kitchen ----
-    S("wide shot of a big bright restaurant with a firefly sign, families eating, {ASAHI} walking in with {AKEMI} "
+    S("wide shot of a big bright restaurant with glowing firefly lanterns, families eating, {ASAHI} walking in with {AKEMI} "
       "behind him in her wet raincoat, staring around, {RESTAURANT}",
       L(N, "I never told her. I started my first restaurant at twenty-one. I named it after her bar.", "quiet")),
     S("close-up of a menu card on a restaurant table showing a picture of a Japanese omurice, a golden yellow omelet over rice with a red ketchup heart on top, no text, no "
@@ -332,7 +333,8 @@ scenes = [
     S("wide shot of a busy restaurant kitchen, {AKEMI_COOK} at the stove flipping omurice with practiced ease, young "
       "cooks crowding around to watch, {KITCHEN}",
       L(N, "In three days, she taught my whole kitchen how to make an omurice that tastes like a promise.", "warm")),
-    S("close-up of a frying pan with a perfect golden omelet sliding onto rice, a hand drawing a ketchup heart, no "
+    S("close-up of a white plate of Japanese omurice on a steel counter, a smooth golden yellow omelet over rice, a hand "
+      "squeezing a red ketchup bottle to draw a heart on the egg, no "
       "faces, {KITCHEN}",
       L("akemi", "Don't press the heart. Draw it like you mean it.", "teaching, warm")),
     S("only two people: {REINA} standing at the kitchen pass on the left with folded arms, watching {AKEMI_COOK} on "
@@ -341,8 +343,8 @@ scenes = [
       L("akemi", "They call you the Iron Lady. I think both are compliments.", "gentle, teasing"), pos=RA),
     S("only one person: close-up of {REINA} with a reluctant tiny smile she quickly hides, {KITCHEN}",
       L("reina", "...It's not.", "flat, flustered")),
-    S("wide shot of a rainy street at night outside the restaurant, {ASAHI} putting his suit jacket around the "
-      "shoulders of {AKEMI_COOK} under the awning, {REINA} on the left holding an umbrella, stopping short, {STREET}",
+    S("only three people: wide shot of a rainy street at night outside the restaurant, {ASAHI} putting his suit jacket around the "
+      "shoulders of {AKEMI_COOK} under the awning, {REINA} alone on the far left holding an umbrella, stopping short, {STREET}",
       L("asahi", "You'll catch cold. You always gave me your jacket. My turn.", "gentle"),
       L("akemi", "Asahi, I'm thirty-nine. I can survive some rain.", "laughing"), pos=RA),
     S("only one person: close-up of {REINA} under her umbrella, watching, her grip tightening, {STREET}",
@@ -353,7 +355,7 @@ scenes = [
       "{APARTMENT}, {SPACE}",
       L("akemi", "Your collar's crooked. You always ran out of the house with your collar crooked.", "fond"),
       L("asahi", "I was eight.", "smiling"), L("akemi", "You still are.", "teasing"), pos="akemi:r"),
-    S("wide shot of a glass office, {REINA} at the left looking through the glass wall at {ASAHI} arriving with a "
+    S("only two people: wide shot of a glass office with bare walls, {REINA} at the left looking through the glass wall at {ASAHI} arriving with a "
       "neatly fixed collar and a lunch box wrapped in cloth, {OFFICE}",
       L("reina", "(to herself) ...She packs him lunch now.", "under her breath, jealous")),
     S("only two people: {REINA} on the left handing {ASAHI} a folder, standing too close, {OFFICE}, {SPACE}",
@@ -410,7 +412,7 @@ scenes = [
     S("only two people: {ASAHI} standing in the apartment doorway holding the receipt, {AKEMI_HOME} at the counter "
       "turning, {APARTMENT}, {SPACE}",
       L("asahi", "Did you take money for me? Twenty years ago?", "shaking, low"), pos="akemi:r"),
-    S("only one person: close-up of {AKEMI_HOME} looking at the receipt, then at him, her face going quiet, {APARTMENT}",
+    S("only one person: close-up of {AKEMI_HOME} alone, looking down at a paper receipt in her hands, her face going quiet, {APARTMENT}",
       L("akemi", "...If you have to ask me that, then it doesn't matter what I say.", "quiet, breaking")),
     S("only one person: {AKEMI_HOME} folding her old beige raincoat over her arm at the door, not looking back, "
       "{APARTMENT}",
@@ -420,7 +422,7 @@ scenes = [
       L(N, "I let her walk out. Just like a bus stop.", "hollow")),
 
     # ---- The mother ----
-    S("wide shot of the CEO office in the morning, {YURIKO} standing nervously at the door on the right, {REINA} on "
+    S("only two people: wide shot of the CEO office in the morning, {YURIKO} standing nervously at the door on the right, {REINA} on "
       "the left blocking her way, {OFFICE}",
       L("yuriko", "I'm his mother. I saw him on television. I think he'd want to see me.", "nervous, greedy")),
     S("only two people: {ASAHI} at his desk looking up at {YURIKO}, who smiles too widely, {OFFICE}, {SPACE}",
@@ -503,7 +505,8 @@ scenes = [
       "fountain pen, {REINA} standing at the left end, {SIGNING}",
       L("saeki", "Today, Hotaru Kitchen goes to the world. And I'm proud to be the man who helps it fly.",
         "warm, grand")),
-    S("only one person: {ASAHI} walking down the aisle between the reporters toward the table, calm, {SIGNING}",
+    S("{ASAHI} walking down the aisle between the reporters toward the table, calm, the big screen behind dark and "
+      "blank, {SIGNING}",
       L("asahi", "Before I sign, I'd like to tell everyone how my company got its name.", "calm, clear")),
     S("close-up of a dented empty old tin cookie can being set down on a white tablecloth next to a contract, no "
       "faces, {SIGNING}",
@@ -520,7 +523,7 @@ scenes = [
       L("yuriko", "You told me to leave my son at a bus stop! You said someone would find him! Someone did, and you "
         "robbed her too!", "shouting, crying")),
     S("only two people: {AKEMI} stepping out from behind the reporters on the right, in her old beige raincoat, "
-      "facing {SAEKI} across the table, {SIGNING}, {SPACE}",
+      "facing {SAEKI} seated alone at the table on the left, {SIGNING}, {SPACE}",
       L("akemi", "Hello, Kazuo. You still owe Mama Fuji her bar. And me a tin full of coins.", "calm, hard"),
       pos="akemi:r", react="saeki:shock:l"),
     S("only one person: close-up of {SAEKI} standing up, his charm gone, bitter, {SIGNING}",
@@ -536,7 +539,8 @@ scenes = [
 
     # ---- Epilogue ----
     S("wide shot of a reopened tiny bar with a firefly lantern over the door on a sunny afternoon, {FUJI} cutting a "
-      "red ribbon, people cheering, {ALLEY}",
+      "red ribbon, neighbors clapping, in a narrow old alley of small wooden bars, paper lanterns, plain wooden walls, "
+      "blue sky above",
       L(N, "Saeki's assets paid back eleven people he'd robbed. Mama Fuji got her bar back. She named it Hotaru "
         "again.", "warm"),
       L(N, "My mother came to the opening. She stood at the back. That was enough, for now.", "quiet")),
