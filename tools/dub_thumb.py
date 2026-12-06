@@ -70,7 +70,31 @@ def oval(text, size, width):
     return tw / 2 * 1.22 + size * 0.6, th / 2 * 1.3 + size * 0.55
 
 
-def place(dmap, panel, a, b, want, taken):
+def page_faces(img):
+    """Every face on the laid-out page, as pixel boxes grown to take in the hair above and the chin below
+    (tools/face_boxes.py in the image venv). Empty if the detector can't run."""
+    import json
+    import subprocess
+    import tempfile
+    py = Path.home() / ".venvs" / "imagegen" / "bin" / "python"
+    if not py.exists():
+        return []
+    with tempfile.TemporaryDirectory() as tmp:
+        img.save(Path(tmp) / "scene00.png")
+        r = subprocess.run([str(py), str(ROOT / "tools" / "face_boxes.py"), tmp], capture_output=True, text=True)
+        try:
+            found = json.loads((Path(tmp) / "scene00.faces.json").read_text())["faces"]
+        except (OSError, ValueError, KeyError):
+            print("  (face detector failed; bubbles placed without it)", r.stderr[-300:])
+            return []
+    out = []
+    for x0, y0, x1, y1, _ in found:
+        w, h = x1 - x0, y1 - y0
+        out.append(((x0 - 0.15 * w) * W, (y0 - 0.45 * h) * H, (x1 + 0.15 * w) * W, (y1 + 0.15 * h) * H))
+    return out
+
+
+def place(dmap, panel, a, b, want, taken, faces=()):
     """The centre for an oval in a panel that hides the least: faces and hands cost most (make_video's detail map of
     the finished page), then other bubbles, then distance from where the line was meant to go."""
     x, y, w, h = panel
@@ -91,6 +115,11 @@ def place(dmap, panel, a, b, want, taken):
             for tx, ty, ta, tb in taken:  # keep clear of the bubbles already placed
                 if abs(cx - tx) < a + ta + 8 and abs(cy - ty) < b + tb + 8:
                     cost += 100000  # never on top of another bubble
+            for fx0, fy0, fx1, fy1 in faces:  # a bubble never touches a face (channel owner's rule)
+                if fx0 - a < cx < fx1 + a and fy0 - b < cy < fy1 + b:
+                    nx, ny = min(max(cx, fx0), fx1), min(max(cy, fy0), fy1)  # nearest point of the face box
+                    if ((nx - cx) / a) ** 2 + ((ny - cy) / b) ** 2 <= 1:
+                        cost += 100000
             cost += 0.05 * (abs(cx - want[0]) + abs(cy - want[1]))
             if best is None or cost < best[0]:
                 best = (cost, cx, cy)
@@ -115,6 +144,7 @@ def page(art, bubbles=(), out="thumbnail.png", focus=None, auto=True):
         with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
             img.save(tmp.name)
             dmap = detail_map(Path(tmp.name), 128, 72)
+        faces = page_faces(img)
     taken = []
     for k, text, who, (fx, fy), *opt in bubbles:
         x, y, w, h = PANELS[k]
@@ -123,7 +153,7 @@ def page(art, bubbles=(), out="thumbnail.png", focus=None, auto=True):
         if dmap:
             for _ in range(4):  # no free spot next to the other bubbles: try a smaller bubble
                 a, b = oval(text, size, width)
-                px, py, free = place(dmap, PANELS[k], a, b, (cx, cy), taken)
+                px, py, free = place(dmap, PANELS[k], a, b, (cx, cy), taken, faces)
                 if free:
                     break
                 size = round(size * 0.86)
