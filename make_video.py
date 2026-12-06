@@ -74,8 +74,11 @@ def mark(path, key):
 
 # --- narration -------------------------------------------------------------
 
-ELEVEN_KEY_VARS = ("ELEVENLABS_API_KEY", "ELEVENLABS_API_KEY_2", "ELEVENLABS_API_KEY_3", "ELEVENLABS_API_KEY_4",
-                   "ELEVENLABS_API_KEY_5", "ELEVENLABS_API_KEY_6")
+# Channel owner's rule: spend the free keys first; a premium key is used only for what the free ones can't do (a
+# voice-library voice such as Hana's host voice) or once they run out of credit.
+ELEVEN_FREE_KEY_VARS = ("ELEVENLABS_API_KEY_5", "ELEVENLABS_API_KEY_6")
+ELEVEN_PREMIUM_KEY_VARS = ("ELEVENLABS_API_KEY", "ELEVENLABS_API_KEY_2", "ELEVENLABS_API_KEY_3", "ELEVENLABS_API_KEY_4")
+ELEVEN_KEY_VARS = ELEVEN_FREE_KEY_VARS + ELEVEN_PREMIUM_KEY_VARS
 _spent_keys = set()          # key variables that have run out of credit this run
 _spent_lock = threading.Lock()
 
@@ -91,7 +94,8 @@ def _out_of_credit(r):
 
 
 def eleven_post(url, body, timeout):
-    """POST to ElevenLabs with the first key that still has credit, falling back to the next on quota errors."""
+    """POST to ElevenLabs with the first key that can do it: the free keys first, then the premium ones (on quota errors
+    or when a free key may not use a voice-library voice)."""
     keys = [v for v in ELEVEN_KEY_VARS if os.environ.get(v)]
     last = None
     for var in keys:

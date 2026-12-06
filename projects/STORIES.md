@@ -296,3 +296,7 @@ Title: "Try Not to Cry 😭 My Brother Gave Up Everything to Raise Me... Not One
 ## The Royal Rivalry (Clash of Clans fan comic, 4 of 12 episodes done)
 Full plan, secrets and episode outlines: `projects/coc/royal-rivalry-plan.md`. Episodes 1-4 and their promos are done;
 next is episode 5, "Two Paths". Fan Kit art may only be scaled, moved or cropped; Supercell Fan Content credit required.
+
+**Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
+uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
+free keys run out. The keys live only in the gitignored .env.
