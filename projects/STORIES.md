@@ -297,6 +297,19 @@ Title: "Try Not to Cry 😭 My Brother Gave Up Everything to Raise Me... Not One
 Full plan, secrets and episode outlines: `projects/coc/royal-rivalry-plan.md`. Episodes 1-4 and their promos are done;
 next is episode 5, "Two Paths". Fan Kit art may only be scaled, moved or cropped; Supercell Fan Content credit required.
 
+## KAGAMI (manga dub, ~19 min; the owner asked for longer when the story earns it)
+`projects/manga/kagami/`. Title: "My Fiancée Framed Me for Stealing 30 Million Yen to Cover Her Affair... the Ice-Cold
+Auditor Was the Only One Who Believed Me". Trend: "cheated on and falsely accused" (Jinsei Gyakuten 1.34M, its dub 70x).
+- **Story:** bank teller Kaito Mizushima counts the vault in pencil every night. His fiancée Rena borrows his badge;
+  she and branch manager Goda (secret lovers) take 30 million yen under his login. Auditor Shion Kurosawa ("the
+  Guillotine", her father took the blame for his boss) clears him with his notebook, his train card history,
+  Mrs. Tachibana's testimony and the serial numbers he logs for every fresh bundle (traced to Goda's car and the
+  matching star bracelet/cufflinks). Goda is arrested at his own promotion ceremony.
+- **Ended on:** first date at a ramen shop; Director Okuma: the camera backups were deleted from head office, "Goda had
+  help." Kaito: "Then I'll need a new notebook." Keyword **KAGAMI**.
+- **Cast:** Kaito/narrator (Liam), Shion (Lily), Rena (Jessica), Goda (Roger), Mrs. Tachibana (Grandma), mother
+  (Matilda), Director Okuma (George), Mr. Sato (Bill), detectives/clerks (Daniel), Hana (Aerisita).
+
 **Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
 free keys run out. The keys live only in the gitignored .env.
