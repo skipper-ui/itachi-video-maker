@@ -104,6 +104,13 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
 - Each scene stays in one place and one time. Start it with a panel that shows who is where, then follow the
   action shot by shot: if one panel hands over a box, the next shows it being taken. Keep outfits and time of day
   the same within a scene.
+- **Every change of place is bridged, and a tool checks it (channel owner's rule, repeated after HOTARU, whose cuts
+  still jumped from the office to the apartment with nothing between).** Each panel carries a "place" (build.py takes
+  it from the {PLACE} in the prompt, or a TRANSITIONS entry names it), and every panel where the place changes is
+  listed in build.py's TRANSITIONS table with how it bridges: a narration line that says where and when ("That night,
+  at eleven, Rena knocked on my door."), a departure or arrival, a phone call, a "Meanwhile" box, a time card.
+  `python3 tools/transitions.py projects/manga/<p>/script.json` must report 0 changes without a bridge before any
+  drawing starts (projects/manga/kagami/build.py is the model).
 - Never cut straight from one place or time to another. Every change of place gets a bridge panel the viewer can
   follow: someone leaving with a reason ("She stole my morning. Fine. I'm going shopping."), arriving ("Table for two,
   under Arima."), a phone lighting up, a doorbell, a poster for the party. The line should say where we are going

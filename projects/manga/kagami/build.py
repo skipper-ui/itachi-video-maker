@@ -20,8 +20,8 @@ N = "narrator"
 
 KAITO_FACE = ("a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed "
               "glasses")
-SHION_FACE = ("a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes "
-              "and a small silver earring in each ear")
+SHION_FACE = ("a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands "
+              "framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear")
 RENA_FACE = ("a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink "
              "lipstick")
 C = {
@@ -116,15 +116,31 @@ FACE_KEY = {k.lower(): k for k in C if "_" not in k}
 USED_FACES = set()
 
 
-def S(image, *lines, pos=None, react=None):
+LAST_PLACE = [None]
+
+
+def S(image, *lines, pos=None, react=None, place=None, bridge=None):
     """One panel. Its lines all play over the same picture (a held shot).
     pos="shion:l,rena:r" keeps those speakers' bubbles on that side (default: the emptiest place).
     react="kaito:shock,goda:smirk" adds reaction circles (the listener's face at the side of the frame)."""
     lines = [l if isinstance(l, list) else L(*l) for l in lines]
+    tr = [x for x in TRANSITIONS if x[0] in image]
+    assert len(tr) <= 1, [x[0] for x in tr]
+    if tr:
+        USED_TRANSITIONS.append(tr[0][0])
+        _, place, bridge, opener = tr[0]
+        place, bridge = place or None, bridge or None
+        if opener:
+            lines.insert(0, opener)
     room = ", " + ROOM if "{SPACE}" not in image and any(k in image for k in ("{" + c + "}" for c in C)) else ""
     sc = {"image": image.format(**C, **P, SPACE=SPACE, W=W) + room + ", " + STYLE,
           "lines": [list(l) for l in lines],
           "refs": sorted({REFS[k] for k in re.findall(r"\{(\w+)\}", image) if k in REFS})}
+    keys = [k for k in re.findall(r"\{(\w+)\}", image) if k in P]
+    sc["place"] = place or (keys[0] if keys else LAST_PLACE[0])  # tools/transitions.py checks every change of place
+    LAST_PLACE[0] = sc["place"]
+    if bridge:
+        sc["bridge"] = bridge  # how this panel tells the viewer where we went and why (tools/transitions.py)
     if pos:
         sc["pos"] = dict(p.split(":") for p in pos.split(","))
     if react:
@@ -136,6 +152,90 @@ def S(image, *lines, pos=None, react=None):
             sc["react"].append({"who": who, "face": face, **({"side": side} if side else {})})
     return sc
 
+
+# Every change of place gets a bridge the viewer can follow (channel owner's rule; tools/transitions.py checks it):
+# (words unique to the panel's prompt, place when the prompt names it only in words, how the panel bridges, a
+# narration line that opens the panel).
+TRANSITIONS = [
+    ("a small bank branch at closing time", None, "time card: three weeks earlier, at his branch", None),
+    ("on the steps outside the bank handing a 500-yen coin", "BANK_STEPS",
+     "he runs out after Mr. Sato, who is always in a hurry", None),
+    ("a small black notebook open on a teller counter under a desk lamp", None, "that night, after closing",
+     L(N, "That night, like every night, I stayed after closing.", "quiet")),
+    ("a memory in soft warm light", "MEMORY", "time card: two years ago, her first day", None),
+    ("at his window looking at Rena across the branch", "MEMORY", None, None),
+    ("standing in a bright wedding hall showroom", None, "that Sunday she takes him to the wedding hall",
+     L(N, "That Sunday, Rena took me to the wedding hall to look at flowers.", "warm")),
+    ("wide shot of the back office, {GODA} sitting on the edge", None, "on Monday Goda calls him to the back office",
+     None),
+    ("wide shot of the branch at lunch", None, "at lunch the next day, back at the counters",
+     L(N, "At lunch the next day, Rena came back from her break with something new on her wrist.", "neutral")),
+    ("at the door of his small apartment holding two bowls of curry", None, "that night she comes to his apartment",
+     L(N, "That night she came over for dinner. For about ten minutes.", "dry")),
+    ("wide shot of the branch after closing, {KAITO} at the vault corridor door", None,
+     "time card: the night of the fourteenth", None),
+    ("wide shot of the back office in the morning", None, "the next morning he comes in at eight",
+     L(N, "The next morning, I came in at eight, like always. Everyone was already there.", "tense")),
+    ("walking alone out of a police station at night", "POLICE", "eleven hours of questions at the police station",
+     None),
+    ("a diamond engagement ring lying in a torn white envelope", None, "at home: the envelope under his door", None),
+    ("sitting on the floor of his dark apartment, dialing his phone", None, None, None),
+    ("{MOTHER} in her small kitchen holding the wall phone", None, "the phone call: his mother answers", None),
+    ("holding his phone to his ear in a dark room, the call ended", None, "the same call, back on his side", None),
+    ("sitting alone on a wooden bench at night under a street lamp", None, "he can't stay in the room and walks to the "
+     "station", L(N, "I couldn't stay in that room. I walked to the station and sat on the bench outside.", "quiet")),
+    ("wide shot of an expensive French restaurant", None, "Meanwhile box: a restaurant he could never afford", None),
+    ("in a glass meeting room, {SHION} on the left placing a single sheet", None, "the next morning at head office",
+     L(N, "The next morning, at Sakura Trust's head office, my case landed on one desk.", "neutral")),
+    ("across a gray table from {KAITO_HOME}, the thick file", None, "she calls him in: back to the opening room",
+     L(N, "That afternoon, she called me in. Which is where you came in.", "dry")),
+    ("outside Kaito's apartment building at night, {GODA}", "APT_STREET", "that night Goda waits outside his building",
+     L(N, "That night, someone was waiting outside my building.", "uneasy")),
+    ("a thick brown envelope of cash", "APT_STREET", None, None),
+    ("looking at the envelope, then up at Goda", "APT_STREET", None, None),
+    ("close-up of {GODA} pulling the envelope back", "APT_STREET", None, None),
+    ("alone on the stairs, pulling out his notebook", "APT_STREET", None, None),
+    ("walking past the station ticket gates at night, stopping suddenly", None, "the next evening at the station gates",
+     L(N, "The next evening, I walked through the same station gates I use every night.", "quiet")),
+    ("a staff badge lying in an empty teller drawer", "MEMORY", "flashback: his drawer the morning after", None),
+    ("standing up, {KAITO_HOME} still on the bench staring at his hands", None, "back on the bench", None),
+    ("at Kaito's apartment door holding a bag of mandarin oranges", None, "the next day his doorbell rings",
+     L(N, "The next day, my doorbell rang.", "warm")),
+    ("staff clapping as {GODA} holds up a letter", None, "Meanwhile box: at his old branch", None),
+    ("pulling {RENA} aside by the back office door", None, "he pulls her aside into the back office", None),
+    ("outside a glass jewelry store at night, staring in", "GINZA", "that evening in Ginza", None),
+    ("touching her own bracelet, her eyes wet and angry", "GINZA", None, None),
+    ("opening his apartment door, {RENA_COAT} on the right on the doorstep", None, "that night she knocks on his door",
+     L(N, "That night, at eleven, Rena knocked on my door. For the first time in two weeks.", "quiet")),
+    ("on the street below in the rain, {RENA_COAT}", "APT_STREET", "she walks out: the street below his window", None),
+    ("wide shot of a quiet audit office in the morning, {OKUMA}", None, "the next morning Okuma calls Shion upstairs",
+     L(N, "The next morning, Director Okuma called Shion upstairs.", "tense")),
+    ("on the station bench, {KAITO_HOME} sitting beside her with a gap", None, "that night she comes to his bench",
+     L(N, "That night, she came to my bench. I'd never seen her look tired before.", "quiet")),
+    ("wide shot of a night audit office, {SHION} on the left and {KAITO_HOME}", None,
+     "they go straight to her office", None),
+    ("wide shot of a car showroom", None, "the next morning they go to the dealer in Setagaya",
+     L(N, "At ten the next morning, we were at the car dealer in Setagaya.", "tense")),
+    ("walking out of the showroom at noon", "DEALER_OUT", "they walk out of the showroom", None),
+    ("wide shot of a bank head office hall for an awards ceremony", None, "time card: Friday, the ceremony", None),
+    ("in an empty corridor after the ceremony", None, "after the ceremony, the corridor outside the hall", None),
+    ("standing by the station bench at night holding a cloth-wrapped lunch box", None,
+     "that night he goes back to his bench", L(N, "That night I went back to my bench, out of habit. Someone was "
+                                                  "already waiting.", "warm")),
+    ("in a gray prison uniform", "PRISON", "time card: three months later (epilogue)",
+     L(N, "Three months later.", "neutral")),
+    ("alone at a bus stop in the cold morning", "BUSSTOP", "epilogue montage", None),
+    ("at her teller window with a big smile, a new plaque", None, "epilogue montage", None),
+    ("wide shot of the audit office in the afternoon", None, "Shion asks him to come to head office",
+     L(N, "And me? Shion asked me to come to head office. With a box of my things.", "warm")),
+    ("wide shot of a small cheap ramen shop at night", "RAMEN", "time card: their first dinner, a ramen shop", None),
+    ("close-up of a small paper ramen shop receipt", "RAMEN", None, None),
+    ("at the door of the small ramen shop holding a thin folder", "RAMEN", None, None),
+    ("at the ramen counter pulling out his notebook", "RAMEN", None, None),
+    ("{HOST} waving at the viewer", "HOST", "the host outro", None),
+    ("{HOST} pointing at the viewer", "HOST", None, None),
+]
+USED_TRANSITIONS = []
 
 SR = "shion:l,rena:r"
 scenes = [
@@ -171,11 +271,11 @@ scenes = [
 
     # ---- Rena ----
     S("only two people: {RENA} on the right leaning over the counter toward {KAITO}, smiling sweetly, the empty "
-      "branch at closing time, {BRANCH}, {SPACE}",
+      "branch after closing, {BRANCH_NIGHT}, {SPACE}",
       L("rena", "Are you counting the coins twice again? You're so cute when you're boring.", "teasing, sweet"),
       L("kaito", "Someone has to be boring. Otherwise the bank gives away money.", "dry, smiling"), pos="rena:r"),
     S("only one person: close-up of {RENA} holding up her hand to show her engagement ring, her eyes sparkling, "
-      "{BRANCH}",
+      "{BRANCH_NIGHT}",
       L(N, "Rena Hoshino. Loan officer. The brightest smile in the branch. We were getting married in April.", "warm"),
       L("rena", "Fourteen weeks until the wedding! Did you call the hall about the flowers?", "excited")),
     S("only two people: a memory in soft warm light, a younger {RENA} on the right laughing and pointing at a small "
@@ -196,7 +296,7 @@ scenes = [
     # ---- Goda's favor ----
     S("wide shot of the back office, {GODA} sitting on the edge of a desk with a charming smile, {KAITO} standing "
       "in front of him, a wall clock behind, {BACKOFFICE}, {SPACE}",
-      L(N, "Branch Manager Goda. Generous, handsome, and loved by everyone. He bought the whole staff cake on Fridays.",
+      L(N, "On Monday, Branch Manager Goda called me into the back office. Generous, handsome, loved by everyone.",
         "neutral"),
       L("goda", "Kaito, my favorite employee! I need a tiny favor. This loan form. Just change the date to last month.",
         "charming")),
@@ -269,13 +369,16 @@ scenes = [
     # ---- Fired ----
     S("only one person: {KAITO_HOME} walking alone out of a police station at night carrying a cardboard box of his "
       "things, a cold empty street",
-      L(N, "No charges yet. Not enough proof. But the bank suspended me without pay, pending a head office audit.",
-        "flat"),
-      L(N, "Rena sent the ring back in an envelope. No letter.", "quiet")),
+      L(N, "Eleven hours of questions. No charges yet. But the bank suspended me without pay, pending a head office "
+           "audit.", "flat"),
+      L(N, "At home, an envelope from Rena was waiting under my door.", "quiet")),
     S("close-up of a diamond engagement ring lying in a torn white envelope on a low table, no faces, {APARTMENT}",
       L("kaito", "...Not even a letter.", "soft, hurt")),
 
     # ---- Mother ----
+    S("only one person: close-up of {KAITO_HOME} sitting on the floor of his dark apartment, dialing his phone, "
+      "{APARTMENT}",
+      L(N, "I called my mother. I needed one person to hear it from me first.", "quiet")),
     S("only one person: {MOTHER} in her small kitchen holding the wall phone, her face hard and tired, "
       "{MOTHER_HOME}",
       L("mother", "The neighbors saw it on the news. 'Bank clerk under investigation.' Your father's name, Kaito.",
@@ -446,7 +549,7 @@ scenes = [
     # ---- Meanwhile: Rena's doubt ----
     S("only two people: {RENA_COAT} on the right outside a glass jewelry store at night, staring in, {GODA} "
       "inside on the left buying something with a young woman in a fur coat, {SPACE}",
-      L(N, "Meanwhile, Rena learned what a man like Goda does with little stars.", "dry"),
+      L(N, "That evening in Ginza, Rena learned what a man like Goda does with little stars.", "dry"),
       L("rena", "Another bracelet. Little stars. ...So I'm not the only one.", "hurt, thinking"),
       pos="rena:r"),
     S("only one person: close-up of {RENA_COAT} touching her own bracelet, her eyes wet and angry, night street",
@@ -478,7 +581,7 @@ scenes = [
       L("shion", "(to herself) A brand-new car. On a branch manager's salary.", "cold, thinking"), pos="shion:l"),
 
     # ---- Shion taken off the case ----
-    S("wide shot of a quiet audit office at night, {OKUMA} standing at a desk, {SHION} on the left facing him, "
+    S("wide shot of a quiet audit office in the morning, {OKUMA} standing at a desk, {SHION} on the left facing him, "
       "{OFFICE}, {SPACE}",
       L("okuma", "Goda filed a complaint. You've met the suspect privately. At night. At a train station.", "stern"),
       L("okuma", "You're off the case, Kurosawa. Friday, Goda gets his promotion and this file closes.", "stern"),
@@ -518,8 +621,8 @@ scenes = [
     # ---- The car dealer ----
     S("wide shot of a night audit office, {SHION} on the left and {KAITO_HOME} at a desk with two monitors glowing, "
       "piles of files, coffee cups, {OFFICE}, {SPACE}",
-      L(N, "We searched all night. Shion wasn't allowed on the case. So officially, she was helping a friend with "
-           "homework.", "dry, warm"), pos="shion:l"),
+      L(N, "We went straight to her office and searched all night. She wasn't allowed on the case. So officially, she "
+           "was helping a friend with homework.", "dry, warm"), pos="shion:l"),
     S("only two people: at 3 a.m. in the audit office, {SHION} on the left setting a can of hot coffee next to "
       "{KAITO_HOME}, who is asleep on his notebook, {OFFICE}, {SPACE}",
       L("shion", "(to herself) Three years of handwriting. And it's still neater than mine.", "soft, thinking"),
@@ -538,7 +641,7 @@ scenes = [
     S("close-up of a car sales contract on a glass desk, {W}, a signature line at the bottom, and a gold cufflink on "
       "the sleeve in an old photo clipped to it, no faces, {DEALER}",
       L("guest", "Shigeru Goda.", "quiet")),
-    S("only two people: {SHION_COAT} on the left and {KAITO_HOME} walking out of the showroom at sunrise, both "
+    S("only two people: {SHION_COAT} on the left and {KAITO_HOME} walking out of the showroom at noon, both "
       "exhausted, Shion holding a folder to her chest, a quiet street, {SPACE}",
       L("shion", "The jewelry store says a man bought a matching set. Cufflinks and a bracelet. Little stars.", "tired"),
       L("kaito", "So her mother does shop where Mr. Goda shops.", "sad, dry"), pos="shion:l"),
@@ -687,6 +790,9 @@ scenes = [
     S("{HOST} pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background",
       L("host", "Who deleted those camera files? Comment KAGAMI for episode two!", "energetic, playful")),
 ]
+
+assert sorted(USED_TRANSITIONS) == sorted(x[0] for x in TRANSITIONS), \
+    set(x[0] for x in TRANSITIONS) - set(USED_TRANSITIONS)
 
 # Faces for the reaction circles (tools/draw_faces.py draws them from each character's portrait).
 FACES = {f"{who}_{face}": {"image": f"only one person: close-up of the face and shoulders of {C[FACE_KEY[who]]}, "

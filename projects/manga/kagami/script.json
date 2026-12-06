@@ -81,7 +81,7 @@
  },
  "characters": {
   "kaito": "character reference portrait, waist-up front view of Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
-  "shion": "character reference portrait, waist-up front view of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "shion": "character reference portrait, waist-up front view of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
   "rena": "character reference portrait, waist-up front view of Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
   "goda": "character reference portrait, waist-up front view of Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
   "tachi": "character reference portrait, waist-up front view of Mrs. Tachibana (a small cheerful 62-year-old Japanese woman with a short gray bob and round glasses, wearing a beige cardigan over a navy bank uniform), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
@@ -99,7 +99,7 @@
  "scenes": [
   {
    "fx": [],
-   "image": "wide shot of a small plain meeting room, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) sitting very straight on the left side of a gray table with a thick file, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting across from her on the right, tired, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a small plain meeting room, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) sitting very straight on the left side of a gray table with a thick file, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting across from her on the right, tired, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -120,6 +120,7 @@
     "kaito",
     "shion"
    ],
+   "place": "INTERVIEW",
    "pos": {
     "shion": "l"
    }
@@ -138,7 +139,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
@@ -159,7 +161,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
@@ -190,7 +193,9 @@
    "refs": [
     "kaito",
     "tachi"
-   ]
+   ],
+   "place": "BRANCH",
+   "bridge": "time card: three weeks earlier, at his branch"
   },
   {
    "fx": [],
@@ -213,12 +218,21 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "BANK_STEPS",
+   "bridge": "he runs out after Mr. Sato, who is always in a hurry"
   },
   {
    "fx": [],
    "image": "only one person: close-up of a small black notebook open on a teller counter under a desk lamp, a hand writing in pencil, its writing drawn only as neat rows of short gray dashes and lines, no faces, inside a small bank branch after closing, the shutters down, desk lamps glowing over empty teller counters, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night, like every night, I stayed after closing.",
+     {
+      "tone": "quiet"
+     }
+    ],
     [
      "narrator",
      "Every night, I counted the vault by hand and wrote it in pencil. The system says one thing.",
@@ -234,11 +248,13 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "BRANCH_NIGHT",
+   "bridge": "that night, after closing"
   },
   {
    "fx": [],
-   "image": "only two people: Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) on the right leaning over the counter toward Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket), smiling sweetly, the empty branch at closing time, inside a small Japanese bank branch, teller counters behind glass partitions, a waiting area with sofas, bright clean light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) on the right leaning over the counter toward Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket), smiling sweetly, the empty branch after closing, inside a small bank branch after closing, the shutters down, desk lamps glowing over empty teller counters, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "rena",
@@ -259,13 +275,14 @@
     "kaito",
     "rena"
    ],
+   "place": "BRANCH_NIGHT",
    "pos": {
     "rena": "r"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) holding up her hand to show her engagement ring, her eyes sparkling, inside a small Japanese bank branch, teller counters behind glass partitions, a waiting area with sofas, bright clean light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) holding up her hand to show her engagement ring, her eyes sparkling, inside a small bank branch after closing, the shutters down, desk lamps glowing over empty teller counters, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -284,7 +301,8 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "BRANCH_NIGHT"
   },
   {
    "fx": [],
@@ -316,6 +334,8 @@
     "kaito",
     "rena"
    ],
+   "place": "MEMORY",
+   "bridge": "time card: two years ago, her first day",
    "pos": {
     "rena": "r"
    }
@@ -334,12 +354,20 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "MEMORY"
   },
   {
    "fx": [],
    "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket) and Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) standing in a bright wedding hall showroom, Rena on the right looking at expensive white flower arrangements, Kaito holding a brochure and sweating, in a bright wedding hall showroom, white flowers, a small sample chapel with stained glass, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That Sunday, Rena took me to the wedding hall to look at flowers.",
+     {
+      "tone": "warm"
+     }
+    ],
     [
      "rena",
      "The white orchid package is only eight hundred thousand more. Mr. Goda says you only marry once.",
@@ -366,6 +394,8 @@
     "kaito",
     "rena"
    ],
+   "place": "WEDDING",
+   "bridge": "that Sunday she takes him to the wedding hall",
    "pos": {
     "rena": "r"
    }
@@ -376,7 +406,7 @@
    "lines": [
     [
      "narrator",
-     "Branch Manager Goda. Generous, handsome, and loved by everyone. He bought the whole staff cake on Fridays.",
+     "On Monday, Branch Manager Goda called me into the back office. Generous, handsome, loved by everyone.",
      {
       "tone": "neutral"
      }
@@ -392,7 +422,9 @@
    "refs": [
     "goda",
     "kaito"
-   ]
+   ],
+   "place": "BACKOFFICE",
+   "bridge": "on Monday Goda calls him to the back office"
   },
   {
    "fx": [],
@@ -406,7 +438,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "BACKOFFICE"
   },
   {
    "fx": [],
@@ -431,6 +464,7 @@
     "goda",
     "kaito"
    ],
+   "place": "BACKOFFICE",
    "react": [
     {
      "who": "tachi",
@@ -453,12 +487,20 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "BACKOFFICE"
   },
   {
    "fx": [],
    "image": "wide shot of the branch at lunch, Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a navy bank uniform vest and skirt, a white blouse and a pink neck scarf, a diamond engagement ring on her finger) on the right showing a shiny new gold bracelet to Mrs. Tachibana (a small cheerful 62-year-old Japanese woman with a short gray bob and round glasses, wearing a beige cardigan over a navy bank uniform), Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket) at his desk in the background, inside a small Japanese bank branch, teller counters behind glass partitions, a waiting area with sofas, bright clean light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "At lunch the next day, Rena came back from her break with something new on her wrist.",
+     {
+      "tone": "neutral"
+     }
+    ],
     [
      "tachi",
      "Oh my, Rena-chan! That bracelet must have cost a fortune!",
@@ -479,6 +521,8 @@
     "rena",
     "tachi"
    ],
+   "place": "BRANCH",
+   "bridge": "at lunch the next day, back at the counters",
    "pos": {
     "rena": "r"
    }
@@ -497,12 +541,20 @@
    ],
    "refs": [
     "tachi"
-   ]
+   ],
+   "place": "BRANCH"
   },
   {
    "fx": [],
    "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) on the left at the door of his small apartment holding two bowls of curry, Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a beige trench coat and a shiny gold bracelet) on the right putting on her shoes to leave, in a small tidy one-room apartment at night, a low table, a tiny kitchenette, one window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night she came over for dinner. For about ten minutes.",
+     {
+      "tone": "dry"
+     }
+    ],
     [
      "kaito",
      "You're leaving? I made the curry you like.",
@@ -522,6 +574,8 @@
     "kaito",
     "rena"
    ],
+   "place": "APARTMENT",
+   "bridge": "that night she comes to his apartment",
    "pos": {
     "rena": "r"
    }
@@ -540,7 +594,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
@@ -565,6 +620,8 @@
     "kaito",
     "rena"
    ],
+   "place": "BRANCH_NIGHT",
+   "bridge": "time card: the night of the fourteenth",
    "pos": {
     "rena": "r"
    }
@@ -588,7 +645,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "BRANCH_NIGHT"
   },
   {
    "fx": [],
@@ -604,12 +662,20 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "BRANCH_NIGHT"
   },
   {
    "fx": [],
    "image": "wide shot of the back office in the morning, staff gathered in shock around an open vault door, Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks) in the middle holding a printout, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a white shirt, a navy tie and a gray bank teller vest, a small black notebook in his breast pocket) arriving at the door on the left, in the back office of a small bank branch, gray desks, cabinets, a wall clock, fluorescent light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "The next morning, I came in at eight, like always. Everyone was already there.",
+     {
+      "tone": "tense"
+     }
+    ],
     [
      "goda",
      "Thirty million yen. Gone. The vault log shows one entry after closing. Nine forty-two p.m.",
@@ -628,7 +694,9 @@
    "refs": [
     "goda",
     "kaito"
-   ]
+   ],
+   "place": "BACKOFFICE",
+   "bridge": "the next morning he comes in at eight"
   },
   {
    "fx": [],
@@ -644,7 +712,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "BACKOFFICE"
   },
   {
    "fx": [],
@@ -669,6 +738,7 @@
     "goda",
     "rena"
    ],
+   "place": "BACKOFFICE",
    "react": [
     {
      "who": "kaito",
@@ -691,7 +761,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "BACKOFFICE"
   },
   {
    "fx": [],
@@ -715,7 +786,8 @@
    "refs": [
     "kaito",
     "tachi"
-   ]
+   ],
+   "place": "BACKOFFICE"
   },
   {
    "fx": [],
@@ -723,14 +795,14 @@
    "lines": [
     [
      "narrator",
-     "No charges yet. Not enough proof. But the bank suspended me without pay, pending a head office audit.",
+     "Eleven hours of questions. No charges yet. But the bank suspended me without pay, pending a head office audit.",
      {
       "tone": "flat"
      }
     ],
     [
      "narrator",
-     "Rena sent the ring back in an envelope. No letter.",
+     "At home, an envelope from Rena was waiting under my door.",
      {
       "tone": "quiet"
      }
@@ -738,7 +810,9 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "POLICE",
+   "bridge": "eleven hours of questions at the police station"
   },
   {
    "fx": [],
@@ -752,7 +826,26 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "APARTMENT",
+   "bridge": "at home: the envelope under his door"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting on the floor of his dark apartment, dialing his phone, in a small tidy one-room apartment at night, a low table, a tiny kitchenette, one window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I called my mother. I needed one person to hear it from me first.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
@@ -775,7 +868,9 @@
    ],
    "refs": [
     "mother"
-   ]
+   ],
+   "place": "MOTHER_HOME",
+   "bridge": "the phone call: his mother answers"
   },
   {
    "fx": [],
@@ -791,12 +886,21 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "APARTMENT",
+   "bridge": "the same call, back on his side"
   },
   {
    "fx": [],
    "image": "only one person: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting alone on a wooden bench at night under a street lamp, the station glowing behind him, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "I couldn't stay in that room. I walked to the station and sat on the bench outside.",
+     {
+      "tone": "quiet"
+     }
+    ],
     [
      "narrator",
      "Six years of honest work. One night, and everyone believed the worst.",
@@ -814,7 +918,9 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "STATION",
+   "bridge": "he can't stay in the room and walks to the station"
   },
   {
    "fx": [],
@@ -839,6 +945,8 @@
     "goda",
     "rena"
    ],
+   "place": "RESTAURANT",
+   "bridge": "Meanwhile box: a restaurant he could never afford",
    "pos": {
     "rena": "r"
    }
@@ -873,14 +981,22 @@
     "goda",
     "rena"
    ],
+   "place": "RESTAURANT",
    "pos": {
     "rena": "r"
    }
   },
   {
    "fx": [],
-   "image": "only two people: in a glass meeting room, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left placing a single sheet in front of a sweating middle-aged branch manager in a gray suit, in the lobby of a bank head office, marble floor, glass walls, a long reception desk, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: in a glass meeting room, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left placing a single sheet in front of a sweating middle-aged branch manager in a gray suit, in the lobby of a bank head office, marble floor, glass walls, a long reception desk, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "The next morning, at Sakura Trust's head office, my case landed on one desk.",
+     {
+      "tone": "neutral"
+     }
+    ],
     [
      "guest",
      "It was a rounding error! Eight hundred thousand yen of rounding! Anyone could make it!",
@@ -906,13 +1022,15 @@
    "refs": [
     "shion"
    ],
+   "place": "HQ",
+   "bridge": "the next morning at head office",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "wide shot of a bank head office lobby, office workers whispering as Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) walks through on the left with a file under her arm, in the lobby of a bank head office, marble floor, glass walls, a long reception desk, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a bank head office lobby, office workers whispering as Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) walks through on the left with a file under her arm, in the lobby of a bank head office, marble floor, glass walls, a long reception desk, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -932,14 +1050,22 @@
    "refs": [
     "shion"
    ],
+   "place": "HQ",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left across a gray table from Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans), the thick file open between them, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left across a gray table from Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans), the thick file open between them, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That afternoon, she called me in. Which is where you came in.",
+     {
+      "tone": "dry"
+     }
+    ],
     [
      "shion",
      "Most people start with excuses. You have five minutes. I'd skip them.",
@@ -959,13 +1085,15 @@
     "kaito",
     "shion"
    ],
+   "place": "INTERVIEW",
+   "bridge": "she calls him in: back to the opening room",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) turning the pages of the small black notebook, one eyebrow slightly raised, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) turning the pages of the small black notebook, one eyebrow slightly raised, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -984,7 +1112,8 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
@@ -1005,11 +1134,12 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left leaning back with her arms crossed, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) across the table, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left leaning back with her arms crossed, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) across the table, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1030,13 +1160,14 @@
     "kaito",
     "shion"
    ],
+   "place": "INTERVIEW",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) sliding a single sheet of paper across the table, her face unreadable, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) sliding a single sheet of paper across the table, her face unreadable, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1055,7 +1186,8 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
@@ -1078,11 +1210,12 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
-   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) standing up to leave, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left watching him from her chair, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) standing up to leave, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left watching him from her chair, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -1096,13 +1229,14 @@
     "kaito",
     "shion"
    ],
+   "place": "INTERVIEW",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) alone in the room, looking at the confession sheet, a very small frown, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) alone in the room, looking at the confession sheet, a very small frown, in a small plain meeting room, a gray table and two chairs, a window with half-closed blinds, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1114,12 +1248,20 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "INTERVIEW"
   },
   {
    "fx": [],
    "image": "only two people: outside Kaito's apartment building at night, Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks) leaning on a white sports car with a charming smile, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) stopping on the stairs, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night, someone was waiting outside my building.",
+     {
+      "tone": "uneasy"
+     }
+    ],
     [
      "goda",
      "Kaito! No hard feelings, eh? I came as a friend. Your mother must be worried sick.",
@@ -1138,7 +1280,9 @@
    "refs": [
     "goda",
     "kaito"
-   ]
+   ],
+   "place": "APT_STREET",
+   "bridge": "that night Goda waits outside his building"
   },
   {
    "fx": [],
@@ -1159,7 +1303,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "APT_STREET"
   },
   {
    "fx": [],
@@ -1182,7 +1327,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "APT_STREET"
   },
   {
    "fx": [],
@@ -1198,7 +1344,8 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "APT_STREET"
   },
   {
    "fx": [],
@@ -1214,12 +1361,20 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "APT_STREET"
   },
   {
    "fx": [],
    "image": "only one person: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) walking past the station ticket gates at night, stopping suddenly, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "The next evening, I walked through the same station gates I use every night.",
+     {
+      "tone": "quiet"
+     }
+    ],
     [
      "kaito",
      "Where was I at nine forty-two? On the train. And every time I tap my card, the station remembers.",
@@ -1230,7 +1385,9 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "STATION",
+   "bridge": "the next evening at the station gates"
   },
   {
    "fx": [],
@@ -1246,7 +1403,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
@@ -1260,11 +1418,12 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "STATION"
   },
   {
    "fx": [],
-   "image": "wide shot of the bench outside the station at night, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left sitting at one end, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) at the other end, a gap between them, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of the bench outside the station at night, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left sitting at one end, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) at the other end, a gap between them, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1285,13 +1444,14 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left reading the long ticket receipt under the street lamp, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) watching her, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left reading the long ticket receipt under the street lamp, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) watching her, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1312,13 +1472,14 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) looking at the dark street, her guard down for the first time, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) looking at the dark street, her guard down for the first time, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1337,11 +1498,12 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
-   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) holding out the notebook and the receipt to Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left, under the street lamp, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) holding out the notebook and the receipt to Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left, under the street lamp, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -1362,6 +1524,7 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
    "pos": {
     "shion": "l"
    },
@@ -1387,7 +1550,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
@@ -1401,11 +1565,13 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "MEMORY",
+   "bridge": "flashback: his drawer the morning after"
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left standing up, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) still on the bench staring at his hands, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left standing up, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) still on the bench staring at his hands, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -1426,6 +1592,8 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
+   "bridge": "back on the bench",
    "pos": {
     "shion": "l"
    }
@@ -1434,6 +1602,13 @@
    "fx": [],
    "image": "only two people: Mrs. Tachibana (a small cheerful 62-year-old Japanese woman with a short gray bob and round glasses, wearing a beige cardigan over a navy bank uniform) at Kaito's apartment door holding a bag of mandarin oranges, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) opening the door in surprise, in a small tidy one-room apartment at night, a low table, a tiny kitchenette, one window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "The next day, my doorbell rang.",
+     {
+      "tone": "warm"
+     }
+    ],
     [
      "tachi",
      "I brought mandarins. You look like a man who stopped eating.",
@@ -1452,7 +1627,9 @@
    "refs": [
     "kaito",
     "tachi"
-   ]
+   ],
+   "place": "APARTMENT",
+   "bridge": "the next day his doorbell rings"
   },
   {
    "fx": [],
@@ -1476,7 +1653,8 @@
    "refs": [
     "kaito",
     "tachi"
-   ]
+   ],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
@@ -1499,7 +1677,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
@@ -1524,6 +1703,8 @@
     "goda",
     "rena"
    ],
+   "place": "BRANCH",
+   "bridge": "Meanwhile box: at his old branch",
    "pos": {
     "rena": "r"
    }
@@ -1558,6 +1739,8 @@
     "goda",
     "rena"
    ],
+   "place": "BACKOFFICE",
+   "bridge": "he pulls her aside into the back office",
    "pos": {
     "rena": "r"
    }
@@ -1568,7 +1751,7 @@
    "lines": [
     [
      "narrator",
-     "Meanwhile, Rena learned what a man like Goda does with little stars.",
+     "That evening in Ginza, Rena learned what a man like Goda does with little stars.",
      {
       "tone": "dry"
      }
@@ -1585,6 +1768,8 @@
     "goda",
     "rena"
    ],
+   "place": "GINZA",
+   "bridge": "that evening in Ginza",
    "pos": {
     "rena": "r"
    }
@@ -1603,12 +1788,20 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "GINZA"
   },
   {
    "fx": [],
    "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) opening his apartment door, Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a beige trench coat and a shiny gold bracelet) on the right on the doorstep in tears, rain on her coat, in a small tidy one-room apartment at night, a low table, a tiny kitchenette, one window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night, at eleven, Rena knocked on my door. For the first time in two weeks.",
+     {
+      "tone": "quiet"
+     }
+    ],
     [
      "rena",
      "Kaito... I'm so sorry. Mr. Goda forced me to say those things. I've been so scared.",
@@ -1628,6 +1821,8 @@
     "kaito",
     "rena"
    ],
+   "place": "APARTMENT",
+   "bridge": "that night she knocks on his door",
    "pos": {
     "rena": "r"
    }
@@ -1655,6 +1850,7 @@
     "kaito",
     "rena"
    ],
+   "place": "APARTMENT",
    "pos": {
     "rena": "r"
    }
@@ -1671,7 +1867,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
@@ -1696,6 +1893,7 @@
     "kaito",
     "rena"
    ],
+   "place": "APARTMENT",
    "pos": {
     "rena": "r"
    }
@@ -1714,11 +1912,12 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "APARTMENT"
   },
   {
    "fx": [],
-   "image": "only two people: on the street below in the rain, Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a beige trench coat and a shiny gold bracelet) on the right getting into a white sports car, and across the street Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left under a black umbrella watching, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: on the street below in the rain, Rena (a sweet 27-year-old Japanese woman with soft wavy honey-brown shoulder-length hair, big brown eyes and pink lipstick, wearing a beige trench coat and a shiny gold bracelet) on the right getting into a white sports car, and across the street Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left under a black umbrella watching, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1732,14 +1931,23 @@
     "rena",
     "shion"
    ],
+   "place": "APT_STREET",
+   "bridge": "she walks out: the street below his window",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "wide shot of a quiet audit office at night, Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) standing at a desk, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left facing him, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a quiet audit office in the morning, Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) standing at a desk, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left facing him, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "The next morning, Director Okuma called Shion upstairs.",
+     {
+      "tone": "tense"
+     }
+    ],
     [
      "okuma",
      "Goda filed a complaint. You've met the suspect privately. At night. At a train station.",
@@ -1759,13 +1967,15 @@
     "okuma",
     "shion"
    ],
+   "place": "OFFICE",
+   "bridge": "the next morning Okuma calls Shion upstairs",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) with her jaw tight, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) with her jaw tight, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1784,11 +1994,12 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "OFFICE"
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) alone in the dark office, looking at an old photo of a smiling bank teller in a frame on her desk, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) alone in the dark office, looking at an old photo of a smiling bank teller in a frame on her desk, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1800,12 +2011,20 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "OFFICE"
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left on the station bench, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting beside her with a gap between them, night, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left on the station bench, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) sitting beside her with a gap between them, night, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night, she came to my bench. I'd never seen her look tired before.",
+     {
+      "tone": "quiet"
+     }
+    ],
     [
      "shion",
      "I'm suspended from the case. Three days. Thirty million yen in cash, and no way to follow it.",
@@ -1825,6 +2044,8 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
+   "bridge": "that night she comes to his bench",
    "pos": {
     "shion": "l"
    }
@@ -1850,11 +2071,12 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) staring at him, completely stunned, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) staring at him, completely stunned, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1873,11 +2095,12 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left laughing for the first time, a small surprised laugh behind her hand, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) blushing, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left laughing for the first time, a small surprised laugh behind her hand, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) blushing, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1898,13 +2121,14 @@
     "kaito",
     "shion"
    ],
+   "place": "STATION",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) with a sharp determined look, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) with a sharp determined look, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1916,15 +2140,16 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
-   "image": "wide shot of a night audit office, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left and Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) at a desk with two monitors glowing, piles of files, coffee cups, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a night audit office, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left and Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) at a desk with two monitors glowing, piles of files, coffee cups, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
-     "We searched all night. Shion wasn't allowed on the case. So officially, she was helping a friend with homework.",
+     "We went straight to her office and searched all night. She wasn't allowed on the case. So officially, she was helping a friend with homework.",
      {
       "tone": "dry, warm"
      }
@@ -1934,13 +2159,15 @@
     "kaito",
     "shion"
    ],
+   "place": "OFFICE",
+   "bridge": "they go straight to her office",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only two people: at 3 a.m. in the audit office, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left setting a can of hot coffee next to Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans), who is asleep on his notebook, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: at 3 a.m. in the audit office, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left setting a can of hot coffee next to Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans), who is asleep on his notebook, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1961,13 +2188,14 @@
     "kaito",
     "shion"
    ],
+   "place": "OFFICE",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) hiding a small smile behind her hand, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) hiding a small smile behind her hand, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -1979,7 +2207,8 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "OFFICE"
   },
   {
    "fx": [],
@@ -2000,12 +2229,20 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "OFFICE"
   },
   {
    "fx": [],
-   "image": "wide shot of a car showroom, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left showing a document to a nervous dealer in a blazer, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) beside her, in a shiny car showroom, a new white sports car on display, glass walls, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a car showroom, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left showing a document to a nervous dealer in a blazer, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) beside her, in a shiny car showroom, a new white sports car on display, glass walls, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "At ten the next morning, we were at the car dealer in Setagaya.",
+     {
+      "tone": "tense"
+     }
+    ],
     [
      "guest",
      "The white sports car? Paid in cash, brand-new notes. The buyer said it was a gift for his... niece.",
@@ -2024,7 +2261,9 @@
    "refs": [
     "kaito",
     "shion"
-   ]
+   ],
+   "place": "DEALER",
+   "bridge": "the next morning they go to the dealer in Setagaya"
   },
   {
    "fx": [],
@@ -2038,11 +2277,12 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "DEALER"
   },
   {
    "fx": [],
-   "image": "only two people: Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left and Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) walking out of the showroom at sunrise, both exhausted, Shion holding a folder to her chest, a quiet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left and Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) walking out of the showroom at noon, both exhausted, Shion holding a folder to her chest, a quiet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2063,6 +2303,8 @@
     "kaito",
     "shion"
    ],
+   "place": "DEALER_OUT",
+   "bridge": "they walk out of the showroom",
    "pos": {
     "shion": "l"
    }
@@ -2089,7 +2331,9 @@
    "refs": [
     "goda",
     "okuma"
-   ]
+   ],
+   "place": "HALL",
+   "bridge": "time card: Friday, the ceremony"
   },
   {
    "fx": [],
@@ -2105,11 +2349,12 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
-   "image": "wide shot of the hall doors opening at the back, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left walking in with a folder, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) beside her, heads turning, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of the hall doors opening at the back, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left walking in with a folder, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) beside her, heads turning, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2123,6 +2368,7 @@
     "kaito",
     "shion"
    ],
+   "place": "HALL",
    "pos": {
     "shion": "l"
    },
@@ -2155,11 +2401,12 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
-   "image": "only two people: Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) raising a hand to stop security, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left below the stage, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) raising a hand to stop security, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left below the stage, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "okuma",
@@ -2173,13 +2420,14 @@
     "okuma",
     "shion"
    ],
+   "place": "HALL",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "wide shot of the hall, the big screen behind the stage showing a notebook page and a system log side by side, its writing drawn only as neat rows of short gray dashes and lines, the audience murmuring, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left pointing at it, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of the hall, the big screen behind the stage showing a notebook page and a system log side by side, its writing drawn only as neat rows of short gray dashes and lines, the audience murmuring, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left pointing at it, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2199,6 +2447,7 @@
    "refs": [
     "shion"
    ],
+   "place": "HALL",
    "pos": {
     "shion": "l"
    }
@@ -2224,7 +2473,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2240,7 +2490,8 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2263,7 +2514,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2279,7 +2531,8 @@
    ],
    "refs": [
     "tachi"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2295,11 +2548,12 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
-   "image": "wide shot of the hall, the big screen showing a car contract and a jewelry receipt, its writing drawn only as neat rows of short gray dashes and lines, the audience in shock, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of the hall, the big screen showing a car contract and a jewelry receipt, its writing drawn only as neat rows of short gray dashes and lines, the audience in shock, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left, in a bank head office hall set up for an awards ceremony, a stage with a podium and a big screen, rows of staff in suits, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2319,6 +2573,7 @@
    "refs": [
     "shion"
    ],
+   "place": "HALL",
    "pos": {
     "shion": "l"
    }
@@ -2337,7 +2592,8 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2361,7 +2617,8 @@
    "refs": [
     "goda",
     "kaito"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2377,7 +2634,8 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2402,6 +2660,7 @@
     "goda",
     "rena"
    ],
+   "place": "HALL",
    "pos": {
     "rena": "r"
    }
@@ -2428,7 +2687,8 @@
    "refs": [
     "goda",
     "okuma"
-   ]
+   ],
+   "place": "HALL"
   },
   {
    "fx": [],
@@ -2453,6 +2713,8 @@
     "kaito",
     "rena"
    ],
+   "place": "HQ",
+   "bridge": "after the ceremony, the corridor outside the hall",
    "pos": {
     "rena": "r"
    }
@@ -2476,7 +2738,8 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "HQ"
   },
   {
    "fx": [],
@@ -2492,12 +2755,20 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "HQ"
   },
   {
    "fx": [],
    "image": "only two people: Kaito's mother (a 56-year-old Japanese woman with a smooth face, dark brown hair with a few gray strands in a low bun and tired gentle eyes, wearing a simple apron over a brown sweater) standing by the station bench at night holding a cloth-wrapped lunch box, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) stopping in surprise, outside a small Tokyo train station at night, a wooden bench under a street lamp, the ticket gates glowing behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "That night I went back to my bench, out of habit. Someone was already waiting.",
+     {
+      "tone": "warm"
+     }
+    ],
     [
      "mother",
      "Your favorite. Salmon onigiri. I made too many.",
@@ -2516,7 +2787,9 @@
    "refs": [
     "kaito",
     "mother"
-   ]
+   ],
+   "place": "STATION",
+   "bridge": "that night he goes back to his bench"
   },
   {
    "fx": [],
@@ -2532,12 +2805,20 @@
    ],
    "refs": [
     "mother"
-   ]
+   ],
+   "place": "STATION"
   },
   {
    "fx": [],
    "image": "only one person: Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks) in a gray prison uniform sitting on a bench in a plain cell, head down, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "Three months later.",
+     {
+      "tone": "neutral"
+     }
+    ],
     [
      "narrator",
      "Goda got six years. The thirty million was traced, every note. He'd also backdated eleven loans to his own shell company.",
@@ -2548,7 +2829,9 @@
    ],
    "refs": [
     "goda"
-   ]
+   ],
+   "place": "PRISON",
+   "bridge": "time card: three months later (epilogue)"
   },
   {
    "fx": [],
@@ -2564,7 +2847,9 @@
    ],
    "refs": [
     "rena"
-   ]
+   ],
+   "place": "BUSSTOP",
+   "bridge": "epilogue montage"
   },
   {
    "fx": [],
@@ -2580,12 +2865,21 @@
    ],
    "refs": [
     "tachi"
-   ]
+   ],
+   "place": "BRANCH",
+   "bridge": "epilogue montage"
   },
   {
    "fx": [],
-   "image": "wide shot of the audit office in the afternoon, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left standing at a desk, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) in front of her holding a box of his things, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of the audit office in the afternoon, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left standing at a desk, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) in front of her holding a box of his things, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
+    [
+     "narrator",
+     "And me? Shion asked me to come to head office. With a box of my things.",
+     {
+      "tone": "warm"
+     }
+    ],
     [
      "shion",
      "Head office audit has a desk open. It's boring. Lots of counting. Terrible hours.",
@@ -2605,13 +2899,15 @@
     "kaito",
     "shion"
    ],
+   "place": "OFFICE",
+   "bridge": "Shion asks him to come to head office",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) almost smiling, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) almost smiling, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2623,7 +2919,8 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "OFFICE"
   },
   {
    "fx": [],
@@ -2644,11 +2941,12 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "OFFICE"
   },
   {
    "fx": [],
-   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) and Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left standing by the office window at sunset, both a little shy, a gap between them, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a dark charcoal suit, a white shirt and a navy tie) and Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) on the left standing by the office window at sunset, both a little shy, a gap between them, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -2669,13 +2967,14 @@
     "kaito",
     "shion"
    ],
+   "place": "OFFICE",
    "pos": {
     "shion": "l"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) blushing and looking away, a tiny smile, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket) blushing and looking away, a tiny smile, in a quiet audit office at night, desks with stacked files, one desk lamp, the city behind the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "shion",
@@ -2687,11 +2986,12 @@
    ],
    "refs": [
     "shion"
-   ]
+   ],
+   "place": "OFFICE"
   },
   {
    "fx": [],
-   "image": "wide shot of a small cheap ramen shop at night, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) and Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left side by side at the counter with bowls of ramen, steam rising, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "wide shot of a small cheap ramen shop at night, Kaito (a 28-year-old Japanese man with neat short dark brown hair, kind tired brown eyes and thin black-framed glasses, wearing a plain gray hoodie and jeans) and Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left side by side at the counter with bowls of ramen, steam rising, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -2712,6 +3012,8 @@
     "kaito",
     "shion"
    ],
+   "place": "RAMEN",
+   "bridge": "time card: their first dinner, a ramen shop",
    "pos": {
     "shion": "l"
    }
@@ -2735,11 +3037,12 @@
      }
     ]
    ],
-   "refs": []
+   "refs": [],
+   "place": "RAMEN"
   },
   {
    "fx": [],
-   "image": "only two people: Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) at the door of the small ramen shop holding a thin folder, Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left turning on her stool toward him, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing a dark gray suit) at the door of the small ramen shop holding a thin folder, Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a long black wool coat over a black pantsuit) on the left turning on her stool toward him, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "okuma",
@@ -2760,6 +3063,7 @@
     "okuma",
     "shion"
    ],
+   "place": "RAMEN",
    "pos": {
     "shion": "l"
    },
@@ -2785,7 +3089,8 @@
    ],
    "refs": [
     "kaito"
-   ]
+   ],
+   "place": "RAMEN"
   },
   {
    "fx": [],
@@ -2801,7 +3106,9 @@
    ],
    "refs": [
     "host"
-   ]
+   ],
+   "place": "HOST",
+   "bridge": "the host outro"
   },
   {
    "fx": [],
@@ -2817,7 +3124,8 @@
    ],
    "refs": [
     "host"
-   ]
+   ],
+   "place": "HOST"
   }
  ],
  "faces": {
@@ -2834,7 +3142,7 @@
    ]
   },
   "shion_frown": {
-   "image": "only one person: close-up of the face and shoulders of Shion (a cool 30-year-old Japanese woman with long straight black hair in a low tight ponytail, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket), frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of the face and shoulders of Shion (a cool 30-year-old Japanese woman with black hair in a neat elegant low bun with a few loose strands framing her face and side-swept bangs, sharp gray eyes and a small silver earring in each ear, wearing a sharp black pantsuit, a white blouse and a silver pen clipped to her jacket), frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "refs": [
     "shion"
    ]
