@@ -400,7 +400,7 @@ scenes = [
     # ---- The lie ----
     S("wide shot of the CEO office, {SAEKI} sitting across the desk from {ASAHI}, warm and fatherly, {OFFICE}, {SPACE}",
       L("saeki", "Before we sign, son, I owe you a hard truth. About the woman in your kitchen.", "grave, kind")),
-    S("close-up of a yellowed old receipt on a desk with a round red stamp, its writing drawn only as neat rows of short gray dashes and lines, a plain brown envelope of cash beside it, no "
+    S("close-up of a yellowed old receipt on a desk, the paper covered only in plain gray horizontal lines like a blank form, a plain solid red circle stamp mark, a plain brown envelope of cash beside it, no "
       "faces, {OFFICE}",
       L("saeki", "Twenty years ago, she sold you. Five hundred thousand yen, to an adoption broker. I was there.",
         "sorrowful")),
@@ -446,7 +446,7 @@ scenes = [
         "fast, focused"),
       L("reina", "And the orphanage clerk who stamped her letters 'no such child' got a new car that spring.", "grim"),
       pos="reina:l"),
-    S("close-up of an old adoption-broker receipt next to a recent one under a desk lamp, the same round red stamp on both, its writing drawn only as neat rows of short gray dashes and lines, no "
+    S("close-up of an old adoption-broker receipt next to a recent one under a desk lamp, the paper covered only in plain gray horizontal lines like a blank form, a plain solid red circle stamp mark on each, no "
       "faces, {OFFICE}",
       L("reina", "His receipt is a fake. The broker's stamp is from a company he opened eight years later.", "cold")),
     S("only one person: close-up of {REINA} taking off her glasses, sincere for once, {OFFICE}",
@@ -568,8 +568,8 @@ scenes = [
     S("only one person: close-up of {ASAHI_CHEF} smiling, {APARTMENT}",
       L("asahi", "Then you'll have twelve more years of fixing my collar. Come home, Akemi. For real this time.",
         "warm")),
-    S("close-up of a woman's hand resting gently on top of a man's hand on a kitchen counter, both hands relaxed, beside a Japanese omurice (a golden yellow omelet over rice) with a red ketchup heart, a firefly lantern "
-      "glowing nearby, no faces",
+    S("close-up of a white plate of Japanese omurice (a golden yellow omelet over rice) with a red ketchup heart on a "
+      "kitchen counter, two cups of tea beside it, a firefly lantern glowing nearby, warm night light, no faces",
       L("akemi", "...I promised I'd never leave you anywhere.", "soft, smiling, crying")),
 
     # ---- Episode 2 door ----
