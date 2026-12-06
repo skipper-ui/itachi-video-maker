@@ -74,10 +74,10 @@ STYLE = ("modern Japanese anime illustration, manga dub video style, clean thin 
          "soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, "
          "no text, no letters, no numbers, no speech bubbles, no watermark")
 PORTRAIT = "character reference portrait, waist-up front view of {who}, neutral expression, plain white background, " + STYLE
-SPACE = "plenty of plain empty background above their heads for speech bubbles"
+SPACE = "the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads"
 # Every panel with people leaves room for the speech bubbles, so a bubble never has to cover a face (STYLE.md).
-ROOM = ("framed with plenty of plain empty background on one side of the frame and above the heads for speech "
-        "bubbles, no face at the very top edge or in a corner")
+ROOM = ("the people placed in the lower two thirds of the frame and toward one side, with plain empty wall, sky or "
+        "ceiling above their heads and on the other side, no face at the very top edge or in a corner")
 
 # ElevenLabs v3 voices (premade, plus the host from the voice library)
 CAST = {
@@ -193,7 +193,7 @@ scenes = [
       "raising her eyebrows, {BAR}, {SPACE}",
       L("fuji", "Akemi. That's a child. We sell whisky, not children's lunches.", "dry"),
       L("akemi", "Then tonight we sell one omurice, Mama Fuji. I'll pay for it.", "stubborn")),
-    S("close-up of an omurice on a plate on a wooden bar counter, a red ketchup heart drawn on top, a small spoon, "
+    S("close-up of a Japanese omurice on a plate on a wooden bar counter: a smooth golden yellow omelet wrapped over rice, a red ketchup heart drawn on the yellow omelet, a small spoon, "
       "warm light, no faces",
       L("akemi", "Special of the house. The heart means it's free.", "warm, playful")),
     S("only two people: {KID} on a bar stool eating omurice with both hands, tears falling, {AKEMI_YOUNG} beside him "
@@ -261,7 +261,7 @@ scenes = [
     S("only one person: a thin 15-year-old Japanese boy with messy black hair and a small scar on his chin washing a "
       "mountain of dishes in a cramped diner kitchen at night, steam rising",
       L(N, "At fifteen I left the children's home and washed dishes in a diner. Every night I made omurice.", "quiet")),
-    S("close-up of a lopsided omurice on a chipped plate with a wobbly ketchup heart, a cheap diner counter, no faces",
+    S("close-up of a lopsided Japanese omurice (a golden yellow omelet over rice) on a chipped plate with a wobbly red ketchup heart on the egg, a cheap diner counter, no faces",
       L(N, "It never tasted like hers. I made it ten thousand times trying.", "quiet, wry")),
     S("only one person: a 21-year-old Japanese man with short black hair and a small scar on his chin hanging a small "
       "wooden sign with a firefly on it over a tiny restaurant door, proud and nervous, morning light",
@@ -299,7 +299,7 @@ scenes = [
     S("wide shot of a big bright restaurant with a firefly sign, families eating, {ASAHI} walking in with {AKEMI} "
       "behind him in her wet raincoat, staring around, {RESTAURANT}",
       L(N, "I never told her. I started my first restaurant at twenty-one. I named it after her bar.", "quiet")),
-    S("close-up of a menu card on a restaurant table showing a picture of omurice with a ketchup heart, no text, no "
+    S("close-up of a menu card on a restaurant table showing a picture of a Japanese omurice, a golden yellow omelet over rice with a red ketchup heart on top, no text, no "
       "faces, {RESTAURANT}",
       L("akemi", "Heart omurice...", "whispering, stunned")),
     S("only two people: {AKEMI} turning to {ASAHI} with tears in her eyes among the restaurant tables, {RESTAURANT}, "
@@ -550,7 +550,7 @@ scenes = [
       "the counter on the right watching him, {APARTMENT}, {SPACE}",
       L("akemi", "You're cooking for me? I'm the head of omurice.", "teasing"),
       L("asahi", "Tonight, you're the customer.", "soft"), pos="akemi:r"),
-    S("close-up of a man's hand drawing a big ketchup heart on an omurice, a little shaky, no faces, {APARTMENT}",
+    S("close-up of a man's hand drawing a big red ketchup heart on a Japanese omurice (a golden yellow omelet over rice), a little shaky, no faces, {APARTMENT}",
       L("asahi", "The heart means it's free.", "soft")),
     S("only two people: {AKEMI_HOME} looking at the plate and then up at {ASAHI_CHEF} across the counter, tears in "
       "her eyes, {APARTMENT}, {SPACE}",
@@ -562,7 +562,7 @@ scenes = [
     S("only one person: close-up of {ASAHI_CHEF} smiling, {APARTMENT}",
       L("asahi", "Then you'll have twelve more years of fixing my collar. Come home, Akemi. For real this time.",
         "warm")),
-    S("close-up of two hands meeting on a kitchen counter beside an omurice with a ketchup heart, a firefly lantern "
+    S("close-up of two hands meeting on a kitchen counter beside a Japanese omurice (a golden yellow omelet over rice) with a red ketchup heart, a firefly lantern "
       "glowing nearby, no faces",
       L("akemi", "...I promised I'd never leave you anywhere.", "soft, smiling, crying")),
 
