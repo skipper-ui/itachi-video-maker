@@ -469,8 +469,9 @@ scenes = [
       L("goda", "Three million. Cash. Go home to your mother's town. Start over. The audit closes and everyone forgets.",
         "smooth"),
       L("goda", "That's ten times what you'd save in a year. Be smart for once.", "smooth")),
-    S("only one person: close-up of {KAITO_HOME} looking at the envelope, then up at Goda, his eyes going cold behind "
-      "his glasses, outside a small apartment building at night, a quiet empty street",
+    S("only one person: close-up of {KAITO_HOME} standing alone on the outdoor stairs, looking at the envelope, then up at Goda, "
+      "his eyes going cold behind his glasses, a brown envelope held out toward him from the edge of the picture, "
+      "outside a small apartment building at night, a quiet empty street",
       L("kaito", "If I'd taken thirty million, why would I need your three?", "quiet"),
       L("kaito", "And how does a branch manager have three million in cash on a Tuesday night?", "quiet, sharp")),
     S("only one person: close-up of {GODA} pulling the envelope back, smile gone, outside a "
