@@ -35,12 +35,12 @@ C = {
              "diamond engagement ring on her finger)"),
     "RENA_DATE": f"Rena ({RENA_FACE}, wearing an elegant red dress and a shiny gold bracelet)",
     "RENA_COAT": f"Rena ({RENA_FACE}, wearing a beige trench coat and a shiny gold bracelet)",
-    "GODA": ("Mr. Goda (a handsome tanned 45-year-old Japanese man with slicked-back black hair and a charming white "
-             "smile, wearing a dark blue three-piece suit and gold cufflinks)"),
+    "GODA": ("Mr. Goda (a handsome tanned middle-aged 45-year-old Japanese man with slicked-back black hair graying at "
+             "the temples, smile lines and a sly smug smile, wearing a dark blue three-piece suit and gold cufflinks)"),
     "TACHI": ("Mrs. Tachibana (a small cheerful 62-year-old Japanese woman with a short gray bob and round glasses, "
               "wearing a beige cardigan over a navy bank uniform)"),
-    "MOTHER": ("Kaito's mother (a tired 56-year-old Japanese woman with graying hair in a low bun, wearing a simple "
-               "apron over a brown sweater)"),
+    "MOTHER": ("Kaito's mother (a 56-year-old Japanese woman with a smooth face, dark brown hair with a few gray strands "
+               "in a low bun and tired gentle eyes, wearing a simple apron over a brown sweater)"),
     "OKUMA": ("Director Okuma (a stern 62-year-old Japanese man with short white hair and thick white eyebrows, wearing "
               "a dark gray suit)"),
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
