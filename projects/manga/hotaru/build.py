@@ -233,9 +233,9 @@ scenes = [
       L("akemi", "I promise. I'll never leave you anywhere.", "gentle")),
 
     # ---- The man in the trench coat ----
-    S("only three people: wide shot of the bar at night, {SAEKI_YOUNG} sitting on a stool on the left with a charming "
-      "smile, {AKEMI_YOUNG} as the only waitress, standing right in front of him and pouring whisky into his glass, "
-      "{KID} alone doing homework at the far right end of the counter, {BAR}, {SPACE}",
+    S("only two people: wide shot of the bar at night, {SAEKI_YOUNG} sitting on a stool on the left with a glass of "
+      "whisky and a charming smile, {KID} alone doing homework at the far right end of the counter, glancing at him, "
+      "{BAR}, {SPACE}",
       L(N, "Then a new regular started coming in. Mr. Saeki. Always kind. Always generous.", "uneasy")),
     S("only two people: {SAEKI_YOUNG} leaning over the counter toward {AKEMI_YOUNG}, warm smile, {BAR}, {SPACE}",
       L("saeki", "You're raising that boy alone, on tips? You need a man with a plan, Akemi.", "charming"),

@@ -616,7 +616,7 @@
   },
   {
    "fx": [],
-   "image": "only three people: wide shot of the bar at night, 40-year-old Saeki (a handsome Japanese man with slicked-back black hair, a charming smile and a gold signet ring, wearing a tan trench coat) sitting on a stool on the left with a charming smile, 19-year-old Akemi (a gentle young Japanese woman with very long straight bleached blonde hair down to her waist, tied with a red ribbon, bright brown eyes and a beauty mark by her mouth, wearing a black waitress vest and a white blouse) as the only waitress, standing right in front of him and pouring whisky into his glass, 7-year-old Asahi (a thin small Japanese boy with messy black hair, big sad dark eyes and a small scar on his chin, wearing a too-big yellow raincoat and muddy sneakers) alone doing homework at the far right end of the counter, inside a tiny old bar at night, a short wooden counter with six stools, warm paper lamps, bottles on the shelves, a small firefly painting on the wall, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "image": "only two people: wide shot of the bar at night, 40-year-old Saeki (a handsome Japanese man with slicked-back black hair, a charming smile and a gold signet ring, wearing a tan trench coat) sitting on a stool on the left with a glass of whisky and a charming smile, 7-year-old Asahi (a thin small Japanese boy with messy black hair, big sad dark eyes and a small scar on his chin, wearing a too-big yellow raincoat and muddy sneakers) alone doing homework at the far right end of the counter, glancing at him, inside a tiny old bar at night, a short wooden counter with six stools, warm paper lamps, bottles on the shelves, a small firefly painting on the wall, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
@@ -627,7 +627,6 @@
     ]
    ],
    "refs": [
-    "akemi",
     "kid",
     "saeki"
    ]
