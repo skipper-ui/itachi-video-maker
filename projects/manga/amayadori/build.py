@@ -176,7 +176,7 @@ scenes = [
       "{OLD_APT}",
       L("ren", "At least tell me her name. If it's a girl.", "broken"),
       L("mayu", "...Hina. Goodbye, Ren.", "flat")),
-    S("close-up of a white rice ball on a wooden counter at dawn, wrapped in a small paper band, {W}, a hand setting "
+    S("close-up of a white rice ball on a wooden counter at dawn, wrapped in a small completely blank plain white paper band, a short pencil lying beside it, a hand setting "
       "it apart from the others, no faces, {SHOP_DAY}",
       L(N, "She changed her number. I quit the company and opened a tiny bento shop in an old shopping street.",
         "quiet"),
@@ -184,7 +184,7 @@ scenes = [
       bridge="time-lapse: the shop he opened afterward"),
 
     # ---- That night: the rice ball ----
-    S("wide shot of the tiny bento shop at midnight, {HINA_WET} wrapped in a big towel sitting at the counter, {REN} "
+    S("only two people in the closed empty shop: wide shot of the tiny bento shop at midnight, {HINA_WET} wrapped in a big towel sitting at the counter, {REN} "
       "behind the counter putting a plate in front of her, {SHOP}, {SPACE}",
       L(N, "Back to that night. I didn't know what to say. So I did the only thing I know how to do.", "warm"),
       L("ren", "Eat first. Then you can tell me anything you want.", "gentle"),
@@ -195,7 +195,8 @@ scenes = [
       L("ren", "Grandpa's Fridays?", "confused, soft"),
       L("hina", "He brought me one every Friday. From a shop he wouldn't tell me the name of. Until he died.",
         "quiet")),
-    S("close-up of an old cream envelope sealed with red wax tucked in a drawer under a rice cooker, {W}, no faces, "
+    S("close-up of an old completely blank plain cream envelope closed with a smooth plain round red wax seal tucked in a "
+      "drawer under a rice cooker, nothing written anywhere, no faces, "
       "{SHOP}",
       L(N, "I knew one old man who bought two rice balls every Friday for three years. He never said who the second "
            "one was for.", "slow"),
@@ -215,7 +216,8 @@ scenes = [
         "cold, formal"),
       L("ren", "She was soaked and scared at midnight. She'll have breakfast first. Then your clients can come and "
                "talk to me.", "calm, firm")),
-    S("only one person: close-up of {HINA_HOME} at the sink, listening, gripping a plate, {SHOP_DAY}",
+    S("only one person in the whole picture, nobody else in the room: close-up of {HINA_HOME} alone at the sink, listening, "
+      "looking over her shoulder, gripping a plate, {SHOP_DAY}",
       L("hina", "...You're not sending me back?", "whisper")),
     S("only two people: {REN} kneeling down to her eye level, {HINA_HOME} looking at him, {SHOP_DAY}, {SPACE}",
       L("ren", "Not until I know why you ran away in the rain at midnight.", "gentle, serious"),
@@ -420,7 +422,7 @@ scenes = [
       L(N, "I remembered the old man. Mr. Hayami. Mayu's father. He'd disowned her the day she left me.", "soft"),
       L("hayami", "Two, please. The second one is for someone who doesn't know she has a dad yet.", "gentle, old"),
       place="MEMORY", bridge="flashback: Mr. Hayami at the counter, years before"),
-    S("only one person: a memory in soft warm light, close-up of {HAYAMI} sliding a cream envelope sealed with red wax "
+    S("only one person: a memory in soft warm light, close-up of {HAYAMI} sliding a blank plain cream envelope with a smooth plain red wax seal "
       "across the counter, {SHOP_DAY}",
       L("hayami", "Ren-kun. If anyone ever fights over my granddaughter, give this to the judge. Don't open it. "
                   "Promise me.", "serious"),
@@ -506,7 +508,7 @@ scenes = [
       L("kuro", "A child's fantasy! Children write all kinds of nonsense!", "angry")),
 
     # ---- The envelope ----
-    S("close-up of a cream envelope sealed with red wax being placed on the judge's bench, the seal unbroken, no "
+    S("close-up of a blank plain cream envelope with a smooth plain red wax seal being placed on the judge's bench, the seal unbroken, no "
       "faces, {COURT}",
       L("ren", "Three years ago, Hina's grandfather, Mr. Hayami, gave me this. Sealed. He told me to give it to a judge "
                "if anyone ever fought over her.", "calm"),
