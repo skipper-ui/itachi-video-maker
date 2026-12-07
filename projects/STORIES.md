@@ -8,7 +8,7 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
 Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru, Kaito, Ayaka, Kimie, Sayuri, Sho, Kuroda, Tome, Sosuke, Nao, Karen, Junpei, Kinu, Yusei, Aoi, Setsuko, Shuji,
-Hattori, Tamaki, Sumire,
+Hattori, Tamaki, Sumire, Takumi, Ruri, Seira, Kuga, Kyosuke, Shige, Fumi,
 and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 
 ---
@@ -321,6 +321,22 @@ Knocked on My Shop Door Calling Me Dad". Trend: "years later, she came back" (46
   mother comes back." Keyword **AMAYADORI**.
 - **Cast:** Ren/narrator (Chris), Hina (Laura), Ms. Shirakawa (Sarah), Mayu (Matilda), Kurosaki (Callum), Grandma Tome
   (Grandma), Mr. Hayami (George), lawyer/social worker/judge (Daniel), Hana (Aerisita).
+
+## OSHI (manga dub, ~17 min; storyboard written, not drawn yet)
+`projects/manga/oshi/`. Title: "I Tried to Quit as Manager of Japan's Brattiest Idol... She Tore Up My Resignation,
+Then Someone Leaked a Fake Scandal Photo of Us". Trend: the bratty idol who won't let her manager quit (the fastest
+riser, December 2026). OPTIONS.md holds the two options not chosen (SHITSUJI the butler, HIMITSU the secret marriage).
+- **Story:** manager Takumi Nonaka (a former dancer with a bad knee) follows bratty idol Ruri Amane one Sunday and finds
+  her at her grandmother Fumi's hospital bed; he takes the blame for her. He tries to quit to fight President Kuga's
+  sale of her contract to Crown Star Asia (clause nine: a scandal lets the agency transfer her). Leader Seira takes a
+  photo of Takumi carrying the fainted Ruri into the hospital at midnight; Kuga posts it, fires Takumi and suspends
+  Ruri. Grandpa Shige (211 shows, row one) has the uncropped photos: the red cross over the door, and Seira with her
+  phone in the corner. At the Budokan Ruri walks out and tells the truth, the photos go up on the big screen, and Seira
+  plays Kuga's voice message. Three months later Ruri signs with Takumi's one-person office.
+- **Ended on:** a woman scout at the back of the arena with a photo of Takumi dancing at 21: "Let's see if he can
+  still jump." Keyword **OSHI**.
+- **Cast:** Takumi/narrator (Will), Ruri (Jessica), Seira (Sarah), Kuga (Brian), Kyosuke (Charlie), Grandpa Shige
+  (Bill), Grandma Fumi (Grandma), director/crew (Daniel), anchor/crowd/scout (Laura), Hana (Aerisita).
 
 **Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
