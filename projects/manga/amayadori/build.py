@@ -40,7 +40,7 @@ C = {
     "SHIRA": f"Ms. Shirakawa ({SHIRA_FACE}, wearing a soft blush-pink knit top and a long white skirt)",
     "MAYU": f"Mayu ({MAYU_FACE}, wearing a cream designer coat and pearl earrings)",
     "MAYU_YOUNG": ("25-year-old Mayu (a pretty young Japanese woman with long straight chestnut hair and sharp eyes, "
-                   "wearing a beige knit dress, her hand resting on her pregnant belly)"),
+                   "wearing a beige knit dress, visibly pregnant)"),
     "KURO": ("Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin "
              "rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch)"),
     "TOME": ("Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, "
@@ -162,12 +162,13 @@ scenes = [
       L(N, "She said if it was a girl, she'd call her Hina.", "quiet, heavy")),
 
     # ---- Ten years earlier ----
-    S("only one person: {MAYU_YOUNG} standing by a dining table, a small ring lying on the table, a suitcase beside "
-      "her, cold face, {OLD_APT}",
+    S("only one person: {MAYU_YOUNG} standing by a dining table, both of her hands resting on her pregnant belly, "
+      "a small ring lying on the table, a suitcase standing on its own beside her, nobody touching it, cold face, {OLD_APT}",
       L(N, "Ten years earlier.", "neutral"),
       L("mayu", "Mr. Kurosaki can give the baby a real life. A house. Good schools.", "cold"),
       bridge="time card: ten years earlier"),
-    S("only two people: {REN_YOUNG} on the left reaching out, {MAYU_YOUNG} on the right picking up her suitcase, "
+    S("only two people: {REN_YOUNG} on the left reaching out, {MAYU_YOUNG} on the right turning away, one hand on her "
+      "pregnant belly and her other hand gripping the suitcase handle, each person with exactly two arms and two hands, "
       "{OLD_APT}, {SPACE}",
       L("ren", "Mr. Kurosaki? My boss? Mayu, I'll work harder. I'll get the promotion.", "desperate"),
       L("mayu", "You make the bento for the office party, Ren. That's all you'll ever be.", "cruel, tired"),
@@ -384,7 +385,7 @@ scenes = [
       L("shira", "Mrs. Kurosaki. Pickups are arranged through the office. Hina's guardian has asked that she go home "
                  "with him.", "polite, steel"),
       L("mayu", "Her guardian? The rice man? Who do you think you are?", "sharp"), pos=SM),
-    S("only one person: close-up of {SHIRA} perfectly calm, tucking a strand of hair behind her ear, {GATE}",
+    S("only one person: close-up of {SHIRA} perfectly calm, her hands folded neatly in front of her, {GATE}",
       L("shira", "Her homeroom teacher. For two years. I recognize every parent who comes to this gate, Mrs. Kurosaki.",
         "calm"),
       L("shira", "This is the first time I've seen you.", "quiet, cutting")),
@@ -636,10 +637,11 @@ scenes = [
       L("ren", "...What else did you know, Mr. Hayami?", "quiet")),
 
     # ---- Host outro ----
-    S("{HOST} waving at the viewer with a big cheerful smile, soft pink sparkly background",
+    S("{HOST} waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four "
+      "fingers, five fingers in total, a big cheerful smile, soft pink sparkly background",
       L("host", "Zero percent by blood, one hundred percent dad! I cried at the bench. Did you?", "teary, excited"),
       place="HOST", bridge="the host outro"),
-    S("{HOST} pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background",
+    S("{HOST} pointing at the viewer with a small neat hand and a short natural index finger, a cheerful wink, one eye fully closed, soft pink sparkly background",
       L("host", "What's in the second envelope? Comment AMAYADORI for episode two!", "energetic, playful")),
 ]
 
