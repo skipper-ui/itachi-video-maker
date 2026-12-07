@@ -1304,7 +1304,10 @@
     ]
    ],
    "refs": [],
-   "place": "APT_STREET"
+   "place": "APT_STREET",
+   "pos": {
+    "goda": "br"
+   }
   },
   {
    "fx": [],
@@ -1419,7 +1422,10 @@
     ]
    ],
    "refs": [],
-   "place": "STATION"
+   "place": "STATION",
+   "pos": {
+    "kaito": "tl"
+   }
   },
   {
    "fx": [],

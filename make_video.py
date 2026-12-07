@@ -1135,9 +1135,9 @@ def pick_oval_spot(dmap, text, wanted, prefer, size, font_file, width, height, e
         _, a, b = oval_size(text, sz, font_file)
         mx, top, bot = a + edge + 12, height * 0.045 + b + edge, height * 0.955 - b
         cands = [(mx + (width - 2 * mx) * i / 10, top + (bot - top) * j / 6) for i in range(11) for j in range(7)]
-        if wanted and len(wanted) == 2:  # "tl", "br", ...: only that part of the frame (a fix by hand after an audit)
-            cands = [(x, y) for x, y in cands if (y < height / 2) == (wanted[0] == "t")
-                     and {"l": x < width * 0.4, "c": width * 0.3 < x < width * 0.7, "r": x > width * 0.6}[wanted[1]]]
+        corner = wanted and len(wanted) == 2  # "tl", "br", ...: a fix by hand after an audit
+        if corner:  # that row only, as close to that side as the bubble's width allows
+            cands = [(x, y) for x, y in cands if (y < height / 2) == (wanted[0] == "t")]
         for x, y in cands:
             over = oval_overlap(x, y, a, b, hard)
             cost = oval_cost(dmap, x, y, a, b, width, height, False) if dmap else 0.0
@@ -1146,6 +1146,8 @@ def pick_oval_spot(dmap, text, wanted, prefer, size, font_file, width, height, e
             cost *= 1 + 0.5 * edge_dist
             if wanted in ("l", "r") and (x < width / 2) != (wanted == "l"):
                 cost *= 1.35
+            if corner:
+                cost = (cost + 1.0) * (1 + 20 * abs(x - {"l": 0, "c": width / 2, "r": width}[wanted[1]]) / width)
             if prefer:
                 cost *= 1 + 0.25 * min(1.0, abs(x - prefer[0]) / width + abs(y - prefer[1]) / height)
             key = (over > 0, over, cost)

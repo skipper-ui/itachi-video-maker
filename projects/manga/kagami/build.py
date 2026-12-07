@@ -468,7 +468,7 @@ scenes = [
     S("close-up of a thick brown envelope of cash held out in a hand with a gold cufflink, no faces, night street",
       L("goda", "Three million. Cash. Go home to your mother's town. Start over. The audit closes and everyone forgets.",
         "smooth"),
-      L("goda", "That's ten times what you'd save in a year. Be smart for once.", "smooth")),
+      L("goda", "That's ten times what you'd save in a year. Be smart for once.", "smooth"), pos="goda:br"),
     S("only one person: close-up of {KAITO_HOME} standing alone on the outdoor stairs, looking at the envelope, then up at Goda, "
       "his eyes going cold behind his glasses, a brown envelope held out toward him from the edge of the picture, "
       "outside a small apartment building at night, a quiet empty street",
@@ -489,7 +489,7 @@ scenes = [
       L(N, "Any ticket machine in Tokyo will print your last twenty trips. Nobody ever thinks to ask.", "dry")),
     S("close-up of a long paper ticket receipt in a hand, {W}, a pencil circle around one line, no faces, {STATION}",
       L("kaito", "Kichijoji in, nine thirty-one. Mitaka out, nine thirty-five. When the vault opened, I was buying "
-                 "milk in another town.", "excited, careful")),
+                 "milk in another town.", "excited, careful"), pos="kaito:tl"),
 
     # ---- The bench ----
     S("wide shot of the bench outside the station at night, {SHION_COAT} on the left sitting at one end, {KAITO_HOME} "
