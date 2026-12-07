@@ -310,6 +310,18 @@ Auditor Was the Only One Who Believed Me". Trend: "cheated on and falsely accuse
 - **Cast:** Kaito/narrator (Liam), Shion (Lily), Rena (Jessica), Goda (Roger), Mrs. Tachibana (Grandma), mother
   (Matilda), Director Okuma (George), Mr. Sato (Bill), detectives/clerks (Daniel), Hana (Aerisita).
 
+## AMAYADORI (manga dub, ~18 min)
+`projects/manga/amayadori/`. Title: "My Wife Left Me for My Boss While Pregnant... 10 Years Later, a Soaked Girl
+Knocked on My Shop Door Calling Me Dad". Trend: "years later, she came back" (462K, 6.8x).
+- **Story:** bento shop owner Ren Aoki takes in Hina (10). The DNA test says she's Kurosaki's daughter; he makes her
+  lunch anyway. Mayu and Kurosaki want her back before her 11th birthday for her late grandfather Mr. Hayami's trust.
+  Hina's diary (via Ms. Shirakawa), Grandma Tome, Hina herself and Mr. Hayami's sealed letter (kept unopened) win
+  the hearing; Mayu breaks and confesses.
+- **Ended on:** Grandma Tome has a second sealed envelope from Mr. Hayami: "open it when Hina turns twelve, or if her
+  mother comes back." Keyword **AMAYADORI**.
+- **Cast:** Ren/narrator (Chris), Hina (Laura), Ms. Shirakawa (Sarah), Mayu (Matilda), Kurosaki (Callum), Grandma Tome
+  (Grandma), Mr. Hayami (George), lawyer/social worker/judge (Daniel), Hana (Aerisita).
+
 **Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
 free keys run out. The keys live only in the gitignored .env.

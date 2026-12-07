@@ -1,0 +1,2679 @@
+{
+ "title": "My Wife Left Me for My Boss While Pregnant... 10 Years Later, a Soaked Girl Knocked on My Shop Door Calling Me Dad | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "ren": "am_michael",
+  "hina": "af_sky",
+  "shira": "af_bella",
+  "mayu": "bf_isabella",
+  "kuro": "am_eric",
+  "tome": "af_nicole",
+  "hayami": "bm_george",
+  "guest": "am_puck",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "iP95p4xoKVk53GoZ742B",
+   "ren": "iP95p4xoKVk53GoZ742B",
+   "hina": "FGY2WhTYpPnrIDTdsKH5",
+   "shira": "EXAVITQu4vr4xnSDxMaL",
+   "mayu": "XrExE9yKIg1WjnnlVkGX",
+   "kuro": "N2lVS1w4EtoT3dr4eOWO",
+   "tome": "vFLqXa8bgbofGarf6fZh",
+   "hayami": "JBFqnCBsd6RMkjVDRZzb",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "ren",
+   "hina",
+   "shira",
+   "mayu",
+   "kuro",
+   "tome",
+   "hayami",
+   "guest"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "ren",
+    "kuro",
+    "hayami",
+    "guest"
+   ],
+   "female": [
+    "hina",
+    "shira",
+    "mayu",
+    "tome",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "ren": "character reference portrait, waist-up front view of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "hina": "character reference portrait, waist-up front view of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "shira": "character reference portrait, waist-up front view of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "mayu": "character reference portrait, waist-up front view of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kuro": "character reference portrait, waist-up front view of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "tome": "character reference portrait, waist-up front view of Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "hayami": "character reference portrait, waist-up front view of old Mr. Hayami (a thin dignified 75-year-old Japanese man with white hair and a white mustache, wearing a gray felt hat and a long gray coat), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "wide shot of the sliding glass door of a tiny bento shop at midnight in heavy rain, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse and a gray pleated skirt, holding a broken pink umbrella) standing alone outside under the paper lantern, at the sliding glass door of a tiny old bento shop at midnight in heavy rain, a paper lantern glowing over the door, a dark wet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Midnight. Heavy rain. I was closing the shop when someone knocked on the glass.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "DOOR"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) sliding the door open, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse and a gray pleated skirt, holding a broken pink umbrella) looking up at him, shivering, at the sliding glass door of a tiny old bento shop at midnight in heavy rain, a paper lantern glowing over the door, a dark wet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "Are you Ren Aoki?",
+     {
+      "tone": "small, shivering"
+     }
+    ],
+    [
+     "ren",
+     "...I am. Are you lost? Where are your parents?",
+     {
+      "tone": "worried"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "DOOR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse and a gray pleated skirt, holding a broken pink umbrella) gripping her broken pink umbrella, rain running down her face, at the sliding glass door of a tiny old bento shop at midnight in heavy rain, a paper lantern glowing over the door, a dark wet street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "Mom said you're my dad. Can I stay one night? Just one. I'll wash the dishes.",
+     {
+      "tone": "trembling, brave"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "DOOR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) frozen in the doorway, eyes wide, at the sliding glass door of a tiny old bento shop at midnight in heavy rain, a paper lantern glowing over the door, a dark wet street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Ren Aoki. Ten years ago, my wife left me. She was pregnant.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "She said if it was a girl, she'd call her Hina.",
+     {
+      "tone": "quiet, heavy"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "DOOR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: 25-year-old Mayu (a pretty young Japanese woman with long straight chestnut hair and sharp eyes, wearing a beige knit dress, her hand resting on her pregnant belly) standing by a dining table, a small ring lying on the table, a suitcase beside her, cold face, in a small modern apartment in the evening, a dining table, a window with the city behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Ten years earlier.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "mayu",
+     "Mr. Kurosaki can give the baby a real life. A house. Good schools.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "OLD_APT",
+   "bridge": "time card: ten years earlier"
+  },
+  {
+   "fx": [],
+   "image": "only two people: 26-year-old Ren (a young Japanese man with short neat black hair and warm dark eyes, clean-shaven, wearing a white office shirt with a loosened tie) on the left reaching out, 25-year-old Mayu (a pretty young Japanese woman with long straight chestnut hair and sharp eyes, wearing a beige knit dress, her hand resting on her pregnant belly) on the right picking up her suitcase, in a small modern apartment in the evening, a dining table, a window with the city behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Mr. Kurosaki? My boss? Mayu, I'll work harder. I'll get the promotion.",
+     {
+      "tone": "desperate"
+     }
+    ],
+    [
+     "mayu",
+     "You make the bento for the office party, Ren. That's all you'll ever be.",
+     {
+      "tone": "cruel, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu",
+    "ren"
+   ],
+   "place": "OLD_APT",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of 26-year-old Ren (a young Japanese man with short neat black hair and warm dark eyes, clean-shaven, wearing a white office shirt with a loosened tie) alone at the window, looking down at a black car leaving in the rain, in a small modern apartment in the evening, a dining table, a window with the city behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "At least tell me her name. If it's a girl.",
+     {
+      "tone": "broken"
+     }
+    ],
+    [
+     "mayu",
+     "...Hina. Goodbye, Ren.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "OLD_APT"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a white rice ball on a wooden counter at dawn, wrapped in a small paper band, its writing drawn only as neat rows of short gray dashes and lines, a hand setting it apart from the others, no faces, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She changed her number. I quit the company and opened a tiny bento shop in an old shopping street.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "And every morning, the first rice ball I made, I set aside. For Hina. A girl I'd never met.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP_DAY",
+   "bridge": "time-lapse: the shop he opened afterward"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the tiny bento shop at midnight, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse and a gray pleated skirt, holding a broken pink umbrella) wrapped in a big towel sitting at the counter, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter putting a plate in front of her, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Back to that night. I didn't know what to say. So I did the only thing I know how to do.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "ren",
+     "Eat first. Then you can tell me anything you want.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP",
+   "bridge": "back to the present: he brings her inside"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse and a gray pleated skirt, holding a broken pink umbrella) biting into a rice ball, her eyes suddenly filling with tears, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "...This tastes like Grandpa's Fridays.",
+     {
+      "tone": "small, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter, puzzled, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Grandpa's Fridays?",
+     {
+      "tone": "confused, soft"
+     }
+    ],
+    [
+     "hina",
+     "He brought me one every Friday. From a shop he wouldn't tell me the name of. Until he died.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old cream envelope sealed with red wax tucked in a drawer under a rice cooker, its writing drawn only as neat rows of short gray dashes and lines, no faces, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I knew one old man who bought two rice balls every Friday for three years. He never said who the second one was for.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "Before he died, he gave me an envelope. 'If anyone ever fights over my granddaughter, give this to the judge.' I'd promised never to open it.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) washing dishes standing on a wooden crate at the sink, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) beside her packing bento boxes, morning light, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The next morning, she was up before me. Washing dishes. Standing on a crate.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "hina",
+     "I washed everything. So I can stay another night, right?",
+     {
+      "tone": "anxious"
+     }
+    ],
+    [
+     "ren",
+     "You can stay because you're welcome. Not because of the dishes.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP_DAY",
+   "bridge": "the next morning in the shop"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) holding a phone to his ear behind the counter, his face going hard, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Mr. Aoki, I represent Mr. and Mrs. Kurosaki. Send the girl home by tonight, or we report a kidnapping.",
+     {
+      "tone": "cold, formal"
+     }
+    ],
+    [
+     "ren",
+     "She was soaked and scared at midnight. She'll have breakfast first. Then your clients can come and talk to me.",
+     {
+      "tone": "calm, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) at the sink, listening, gripping a plate, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "...You're not sending me back?",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) kneeling down to her eye level, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) looking at him, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Not until I know why you ran away in the rain at midnight.",
+     {
+      "tone": "gentle, serious"
+     }
+    ],
+    [
+     "hina",
+     "...I can't tell you yet.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop at noon, a line of office workers at the counter, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) wrapping bento boxes in cloth with great concentration, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) at the rice cooker, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At lunchtime, she wouldn't sit still. She wrapped every bento in the shop.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "hina",
+     "One cloth, two corners, tie. Is that right? Is that how you do it?",
+     {
+      "tone": "serious"
+     }
+    ],
+    [
+     "ren",
+     "Better than me. Don't tell the customers.",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) at the counter with her cane, smiling down at Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times), inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Ten years I've bought one bento a day here. First time the wrapping's been pretty.",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "hina",
+     "...Thank you, ma'am.",
+     {
+      "tone": "shy, happy"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "tome"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) at the low table upstairs at night, writing in a small school diary with a pencil, its writing drawn only as neat rows of short gray dashes and lines, in a small tatami room above a shop, a low table, a folded futon, one window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night she wrote in a little school notebook for a long time. She hid it when I came up.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "UPSTAIRS",
+   "bridge": "that night upstairs"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop in the afternoon, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left stepping in through the sliding door, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter on the right, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three days later, someone came looking for her.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "shira",
+     "Mr. Ren Aoki? I'm Saki Shirakawa, Hina Kurosaki's homeroom teacher. She's missed three days of school.",
+     {
+      "tone": "formal, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP_DAY",
+   "bridge": "three days later, the teacher arrives at the shop",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left with her arms crossed, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) across the counter, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Her mother says you took her. Are you really her father, Mr. Aoki?",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "ren",
+     "I don't know. But I'm the one she came to.",
+     {
+      "tone": "quiet, honest"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP_DAY",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) pausing, her strict face softening slightly, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "...That is the most honest answer I've heard from any parent this year.",
+     {
+      "tone": "surprised, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) peeking out from behind Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt)'s apron, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left crouching down to her level, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Hina Kurosaki. Your diary is overdue. Three days.",
+     {
+      "tone": "strict, kind"
+     }
+    ],
+    [
+     "hina",
+     "...I brought it. It's upstairs. You can read it, Sensei. Only you.",
+     {
+      "tone": "shy"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP_DAY",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a cold luxurious mansion living room at night, Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right on a gray sofa scrolling her phone, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) standing by the dark window with a glass of whisky, in a cold luxurious living room of a modern mansion at night, white marble floor, a big dark glass window, a long gray sofa, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, in a house I'd never been invited to.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "kuro",
+     "Three days, Mayu. Your daughter is sleeping above a rice shop.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "mayu"
+   ],
+   "place": "MANSION",
+   "bridge": "Meanwhile box: the Kurosaki mansion",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right looking up calmly, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) turning from the window, in a cold luxurious living room of a modern mansion at night, white marble floor, a big dark glass window, a long gray sofa, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "Relax. Ren can't even afford a lawyer. We'll have her back before the thirtieth.",
+     {
+      "tone": "calm, bored"
+     }
+    ],
+    [
+     "kuro",
+     "We'd better. The bank calls me every morning now.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "mayu"
+   ],
+   "place": "MANSION",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) looking at his reflection in the dark window, in a cold luxurious living room of a modern mansion at night, white marble floor, a big dark glass window, a long gray sofa, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kuro",
+     "Eleven years old on the thirtieth. And then she finally earns her keep.",
+     {
+      "tone": "cold, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "MANSION"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of an empty classroom after school, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left at her desk reading a small notebook, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) standing awkwardly by the small desks, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The next day, Ms. Shirakawa asked me to come to the school. Alone.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "shira",
+     "Mr. Aoki. I need you to read one page. Only one. I won't show you the rest.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SCHOOL",
+   "bridge": "the next day at school",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a child's school diary open on a desk, its writing drawn only as neat rows of short gray dashes and lines, a small drawing of a rice ball in the corner, a woman's finger pointing at one line, no faces, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "(from the diary) Mom says when I turn eleven, Grandpa's money comes to whoever I live with.",
+     {
+      "tone": "small, reading"
+     }
+    ],
+    [
+     "hina",
+     "(from the diary) Then they'll send me to a school in Switzerland. Far away. So I won't be in the way.",
+     {
+      "tone": "small, reading"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SCHOOL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) reading, his hand slowly closing into a fist, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Her grandfather left her money. That's why they want her back.",
+     {
+      "tone": "quiet, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SCHOOL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left closing the diary, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) looking at her, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "I've been her teacher for two years. Her mother has never once come to a parent meeting.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "shira",
+     "I'm not supposed to take sides, Mr. Aoki. I'm telling you anyway.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SCHOOL",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the classroom at lunch time, children at their small desks, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) opening a bento box with a cat drawn in seaweed on the rice, two girls leaning over to look, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The next day, Hina went back to school. With a bento.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "hina",
+     "My... my dad made it. It's a cat.",
+     {
+      "tone": "shy, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "SCHOOL",
+   "bridge": "the next day, lunchtime at school"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) at the teacher's desk, glancing at Hina's bento, a tiny smile she hides behind a book, in an empty elementary school classroom after school, small desks, a blackboard, warm afternoon light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "(to herself) Two years, and she's never once shown anyone her lunch.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "SCHOOL"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a small clinic waiting room, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) sitting alone on a plastic chair holding a white envelope, in a small bright clinic waiting room, plastic chairs, a reception window, a potted plant, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Kurosaki's lawyer demanded a DNA test. I agreed. I wanted to know too.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "CLINIC",
+   "bridge": "a week later at the clinic for the test result"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a medical test result letter in two hands, its writing drawn only as neat rows of short gray dashes and lines, one line circled in red, no faces, in a small bright clinic waiting room, plastic chairs, a reception window, a potted plant, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Mr. Aoki, the probability that you are the biological father is zero percent.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "narrator",
+     "Hina was born seven months after Mayu left. She wasn't mine. She was Kurosaki's.",
+     {
+      "tone": "quiet, heavy"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CLINIC"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) staring at the letter, his eyes empty, in a small bright clinic waiting room, plastic chairs, a reception window, a potted plant, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "...Zero percent.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "CLINIC"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop at noon, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter carefully packing a small bento box with a cat drawn in seaweed on the rice, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I walked home. Then I went into the kitchen and made her lunch for tomorrow. Like every day that week.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP_DAY",
+   "bridge": "he walks home to the shop"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) at the counter leaning on her cane, watching him with a knowing smile, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Ren-chan. You got the paper that says she isn't yours. And you're drawing a cat on her rice.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "ren",
+     "The paper didn't say she doesn't like cats.",
+     {
+      "tone": "quiet, stubborn"
+     }
+    ]
+   ],
+   "refs": [
+    "tome"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) patting Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt)'s hand on the counter, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Ten years I've bought one bento a day from you. I know a father when I see one.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "tome"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: in the small tatami room upstairs at night, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) sitting on a futon hugging her knees, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) sitting on the floor near the door, in a small tatami room above a shop, a low table, a folded futon, one window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, she was waiting for me upstairs.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "hina",
+     "You got the test back. I heard Grandma Tome. You're not my dad.",
+     {
+      "tone": "small, scared"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "UPSTAIRS",
+   "bridge": "that night upstairs"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) crying, holding her knees tighter, in a small tatami room above a shop, a low table, a folded futon, one window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "I knew. I heard them say it. Mom said you'd believe her anyway because you're the kind of man who believes people.",
+     {
+      "tone": "crying"
+     }
+    ],
+    [
+     "hina",
+     "I'm sorry I lied. Now you'll send me back.",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "UPSTAIRS"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) sitting beside Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) on the futon, holding out a small bento box wrapped in a cloth, in a small tatami room above a shop, a low table, a folded futon, one window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Tomorrow's lunch. There's a cat on the rice.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "hina",
+     "...Why? You're not my dad.",
+     {
+      "tone": "confused, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "UPSTAIRS"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) smiling softly, in a small tatami room above a shop, a low table, a folded futon, one window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "For ten years, I made a rice ball every morning for a girl named Hina. You're the only Hina who ever knocked.",
+     {
+      "tone": "soft, steady"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "UPSTAIRS"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the old shopping street outside the bento shop at night, a black luxury car parked in front, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) stepping out, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) at the shop door, on a quiet old shopping street at night, small closed shops, wet pavement under street lamps, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two days later, a black car stopped in front of my shop.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "kuro",
+     "Aoki. Still making rice balls. Some things never change.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "ren"
+   ],
+   "place": "STREET",
+   "bridge": "two days later, a black car stops outside the shop"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a legal document and a thick brown envelope of cash on a wooden counter, its writing drawn only as neat rows of short gray dashes and lines, a hand with a gold watch pushing them forward, no faces, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He walked into my shop like he owned it.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "kuro",
+     "On paper, you're still her legal father. She was born before your divorce was final. Sign this denial of paternity.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "kuro",
+     "And this is five million yen. For your trouble. More than this shop makes in two years.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP",
+   "bridge": "Kurosaki follows him inside the shop"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter sliding the papers back, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) across from him with a cold smile, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "You want me to sign that I'm not her father. Before the thirtieth.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "ren",
+     "Funny. For ten years I hated paper. For once I agree with it.",
+     {
+      "tone": "dry, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "ren"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch), his smile gone, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kuro",
+     "Then I'll see you in family court. Bring your rice balls. You'll need something to eat when you lose.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) on the dark staircase at the back of the shop, listening, her hands over her mouth, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "(whisper) He didn't sign.",
+     {
+      "tone": "whisper, amazed"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop in the morning, a woman in a gray suit with a clipboard standing at the counter, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) facing her, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) hiding behind the rice cooker, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The next morning, child services came. Someone had made an anonymous report.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "guest",
+     "A ten-year-old girl living above a shop with a man who isn't related to her. You understand why I'm here.",
+     {
+      "tone": "formal"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP_DAY",
+   "bridge": "the next morning, a visitor at the shop"
+  },
+  {
+   "fx": [],
+   "image": "close-up of an official family register document on the counter, its writing drawn only as neat rows of short gray dashes and lines, a finger pointing at one line, no faces, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "On the family register, I'm her father. She was born before the divorce was final.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "ren",
+     "Kurosaki made the report. And Kurosaki's paper says I'm her father. He can't have both.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the woman in the gray suit closing her clipboard, almost smiling, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "...Legally, she's home. I'll write that she's fed, clean, and very good at wrapping bento.",
+     {
+      "tone": "dry, kind"
+     }
+    ],
+    [
+     "guest",
+     "But a court will decide. Get ready.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of an elementary school gate in the afternoon, Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right in her cream coat waiting, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) walking out with her red backpack, stopping, at an elementary school gate in the afternoon, cherry trees in bloom, a quiet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, Mayu went to the one place she'd never bothered to go. Hina's school.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "mayu",
+     "Hina, sweetheart. Mommy missed you. Get in the car. We'll go shopping.",
+     {
+      "tone": "sweet, fake"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "mayu"
+   ],
+   "place": "GATE",
+   "bridge": "Meanwhile box: the school gate",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left stepping between them at the gate, Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right, at an elementary school gate in the afternoon, cherry trees in bloom, a quiet street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Mrs. Kurosaki. Pickups are arranged through the office. Hina's guardian has asked that she go home with him.",
+     {
+      "tone": "polite, steel"
+     }
+    ],
+    [
+     "mayu",
+     "Her guardian? The rice man? Who do you think you are?",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu",
+    "shira"
+   ],
+   "place": "GATE",
+   "pos": {
+    "shira": "l",
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) perfectly calm, adjusting her glasses, at an elementary school gate in the afternoon, cherry trees in bloom, a quiet street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Her homeroom teacher. For two years. I recognize every parent who comes to this gate, Mrs. Kurosaki.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "shira",
+     "This is the first time I've seen you.",
+     {
+      "tone": "quiet, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "GATE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right, her face going red with anger, at an elementary school gate in the afternoon, cherry trees in bloom, a quiet street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "You'll regret this. Both of you.",
+     {
+      "tone": "angry"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "GATE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) on the left and Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) beside him on a park bench at dusk, a small gap between them, watching Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) on a swing in the distance, in a small neighborhood park at dusk, swings, a wooden bench under a street lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That evening, Ms. Shirakawa walked Hina to the park where I was waiting.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "ren",
+     "You didn't have to do that. You could lose your job.",
+     {
+      "tone": "worried"
+     }
+    ],
+    [
+     "shira",
+     "I've lost jobs before. I've never lost a student.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren",
+    "shira"
+   ],
+   "place": "PARK",
+   "bridge": "that evening, the teacher walks Hina to the park",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) looking at the swings, a little sad, in a small neighborhood park at dusk, swings, a wooden bench under a street lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "My father left when I was eight. Nobody came to my parent meetings either.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "shira",
+     "I became a teacher so I could be the one who notices.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "PARK"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) and Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the bench, both looking at each other for a moment, then away, in a small neighborhood park at dusk, swings, a wooden bench under a street lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Then she's lucky. Hina has a teacher who notices.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "shira",
+     "...And a rice man who doesn't sign things.",
+     {
+      "tone": "small smile"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "PARK",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of an official court summons letter on the shop counter next to a rice cooker, its writing drawn only as neat rows of short gray dashes and lines, a red stamp in the corner, no faces, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The court letter came the next morning. Hearing on the twenty-ninth. One day before her birthday.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP",
+   "bridge": "the next morning, the court letter arrives at the shop"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) sitting at the counter rubbing his face, Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) beside him with her cane, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Kurosaki has three lawyers. I have a rice cooker.",
+     {
+      "tone": "tired"
+     }
+    ],
+    [
+     "tome",
+     "And an envelope you promised an old man you'd never open. Isn't it time?",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "tome"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) looking at the drawer under the rice cooker, hesitating, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "He said give it to the judge. Not open it. I'll keep my promise.",
+     {
+      "tone": "firm, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: a memory in soft warm light, old Mr. Hayami (a thin dignified 75-year-old Japanese man with white hair and a white mustache, wearing a gray felt hat and a long gray coat) at the counter of the tiny bento shop holding two rice balls, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I remembered the old man. Mr. Hayami. Mayu's father. He'd disowned her the day she left me.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "hayami",
+     "Two, please. The second one is for someone who doesn't know she has a dad yet.",
+     {
+      "tone": "gentle, old"
+     }
+    ]
+   ],
+   "refs": [
+    "hayami",
+    "ren"
+   ],
+   "place": "MEMORY",
+   "bridge": "flashback: Mr. Hayami at the counter, years before"
+  },
+  {
+   "fx": [],
+   "image": "only one person: a memory in soft warm light, close-up of old Mr. Hayami (a thin dignified 75-year-old Japanese man with white hair and a white mustache, wearing a gray felt hat and a long gray coat) sliding a cream envelope sealed with red wax across the counter, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hayami",
+     "Ren-kun. If anyone ever fights over my granddaughter, give this to the judge. Don't open it. Promise me.",
+     {
+      "tone": "serious"
+     }
+    ],
+    [
+     "ren",
+     "...I promise, Mr. Hayami.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "hayami"
+   ],
+   "place": "MEMORY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) back in the dark shop at night, holding the sealed envelope, eyes wet, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every Friday for three years, he'd carried my rice balls to Hina. She'd been eating my cooking since she was six.",
+     {
+      "tone": "quiet, moved"
+     }
+    ],
+    [
+     "narrator",
+     "Neither of us knew.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP",
+   "bridge": "back to the present, the shop at night"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right at the sliding glass door at closing time, rain behind her, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter wiping it, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two nights before the hearing, someone came in at closing time. Alone.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "mayu",
+     "...Do you still sell the plum rice ball?",
+     {
+      "tone": "quiet, stiff"
+     }
+    ],
+    [
+     "ren",
+     "Every day for ten years.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu",
+    "ren"
+   ],
+   "place": "SHOP",
+   "bridge": "two nights later, closing time at the shop",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right biting a rice ball, her eyes going wide, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "...This is Dad's Friday rice ball. He brought them home every week. He never told me where from.",
+     {
+      "tone": "shocked, soft"
+     }
+    ],
+    [
+     "ren",
+     "He bought them here. Every Friday. For three years.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right looking down at the counter, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) across from her, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "Does she eat well?",
+     {
+      "tone": "very quiet"
+     }
+    ],
+    [
+     "ren",
+     "She eats like someone who's been waiting a long time for lunch.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "mayu",
+     "...I have to go.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu",
+    "ren"
+   ],
+   "place": "SHOP",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the cold mansion living room, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) on the sofa with papers, Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right standing, in a cold luxurious living room of a modern mansion at night, white marble floor, a big dark glass window, a long gray sofa, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, at the mansion.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "kuro",
+     "My lawyers have the DNA result. The judge will give her to her real parents. Then the trust is ours to manage.",
+     {
+      "tone": "pleased"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "mayu"
+   ],
+   "place": "MANSION",
+   "bridge": "Meanwhile box: the mansion",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right hesitating, looking at a small framed photo of a little girl with a pink umbrella, in a cold luxurious living room of a modern mansion at night, white marble floor, a big dark glass window, a long gray sofa, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "...And Switzerland? Is that really necessary?",
+     {
+      "tone": "unsure"
+     }
+    ],
+    [
+     "kuro",
+     "She's a child, Mayu. Children forget.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "MANSION"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the closed bento shop at night, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left sitting at the counter with a notepad and a cup of tea, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) across the counter, a single lamp glowing, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The night before the hearing, Ms. Shirakawa came to the shop with a notepad. 'Witness preparation,' she called it.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "shira",
+     "Mr. Aoki. If their lawyer asks why a bento shop owner should raise a child, what do you say?",
+     {
+      "tone": "strict"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP",
+   "bridge": "the night before the hearing, the closed shop",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) thinking, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left waiting with her pen, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "That I get up at four, I'm home all day, and I know what she likes. And what she doesn't say.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "shira",
+     "...That's a good answer. Don't change a word.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) looking down at her tea, a small blush, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "For the record, I don't usually do witness preparation at eleven at night.",
+     {
+      "tone": "flustered"
+     }
+    ],
+    [
+     "ren",
+     "For the record, I don't usually make tea for anyone after closing.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a quiet family court corridor, Ren (a 36-year-old Japanese man with short neatly combed black hair, light stubble and warm tired dark eyes, wearing a plain dark gray suit, a white shirt and no tie) sitting on a wooden bench, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) beside him swinging her legs, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left standing with a folder, in a quiet family court corridor, wooden benches along a plain wall, tall windows with soft light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The twenty-ninth. I wore the only suit I owned. It was ten years old.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "shira",
+     "Your tie is crooked. Hold still.",
+     {
+      "tone": "strict, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren",
+    "shira"
+   ],
+   "place": "CORRIDOR",
+   "bridge": "time card: the twenty-ninth, the family court corridor",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) looking up at Ren, nervous, holding a small cloth-wrapped bento, in a quiet family court corridor, wooden benches along a plain wall, tall windows with soft light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "If the judge says I have to go... will you still make me lunch?",
+     {
+      "tone": "small"
+     }
+    ],
+    [
+     "ren",
+     "Every day. I'll deliver it to Switzerland if I have to.",
+     {
+      "tone": "gentle, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "CORRIDOR"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a family court hearing room, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) and Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right at one table with three lawyers in suits, Ren (a 36-year-old Japanese man with short neatly combed black hair, light stubble and warm tired dark eyes, wearing a plain dark gray suit, a white shirt and no tie) alone at the other table on the left, an older judge in a black robe at the bench, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "This hearing will decide the guardianship of Hina Kurosaki. Mr. Kurosaki's counsel.",
+     {
+      "tone": "formal"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "mayu",
+    "ren"
+   ],
+   "place": "COURT",
+   "bridge": "they walk into the hearing room",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) standing at his table holding up a document, a smug smile, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kuro",
+     "Your Honor, a DNA test. Mr. Aoki is not her father. Zero percent. I am.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "kuro",
+     "A man who isn't related to her is keeping my daughter above a rice shop. It's that simple.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short neatly combed black hair, light stubble and warm tired dark eyes, wearing a plain dark gray suit, a white shirt and no tie) standing up at his table, calm, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "He's right. I'm not her father. Not by blood.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "ren",
+     "I only have two things to give the court. One page from a child's diary. And a promise I kept.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left standing at the witness stand holding the small diary, the judge reading, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Your Honor, I'm Hina's homeroom teacher. With Hina's permission, one entry.",
+     {
+      "tone": "clear"
+     }
+    ],
+    [
+     "shira",
+     "'When I turn eleven, Grandpa's money comes to whoever I live with. Then they'll send me to Switzerland. So I won't be in the way.'",
+     {
+      "tone": "steady, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "COURT",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right at her table, looking down, pale, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Mayu didn't look at anyone.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) snapping, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kuro",
+     "A child's fantasy! Children write all kinds of nonsense!",
+     {
+      "tone": "angry"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a cream envelope sealed with red wax being placed on the judge's bench, the seal unbroken, no faces, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Three years ago, Hina's grandfather, Mr. Hayami, gave me this. Sealed. He told me to give it to a judge if anyone ever fought over her.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "ren",
+     "I never opened it. You can see the seal.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the older judge in a black robe breaking the wax seal and reading a letter, its writing drawn only as neat rows of short gray dashes and lines, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "It's dated three years ago. Witnessed by a notary.",
+     {
+      "tone": "surprised, formal"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: a memory in soft warm light, old Mr. Hayami (a thin dignified 75-year-old Japanese man with white hair and a white mustache, wearing a gray felt hat and a long gray coat) sitting alone at a small desk writing a letter with a fountain pen, its writing drawn only as neat rows of short gray dashes and lines, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hayami",
+     "My daughter left a good man for a rich one. The rich one will one day spend my granddaughter's money and send her away.",
+     {
+      "tone": "old, firm"
+     }
+    ],
+    [
+     "hayami",
+     "The good man has made her a rice ball every Friday for three years without knowing I gave them to her.",
+     {
+      "tone": "old, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "hayami"
+   ],
+   "place": "MEMORY",
+   "bridge": "the letter in his voice: Mr. Hayami writing it"
+  },
+  {
+   "fx": [],
+   "image": "only one person: a memory in soft warm light, close-up of old Mr. Hayami (a thin dignified 75-year-old Japanese man with white hair and a white mustache, wearing a gray felt hat and a long gray coat) signing the letter, a small smile, its writing drawn only as neat rows of short gray dashes and lines, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hayami",
+     "I name Ren Aoki the guardian of Hina's trust, and ask the court to let her stay with the man she chooses.",
+     {
+      "tone": "old, firm"
+     }
+    ],
+    [
+     "hayami",
+     "She will choose the rice.",
+     {
+      "tone": "old, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "hayami"
+   ],
+   "place": "MEMORY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) at his table, his face going gray, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kuro",
+     "That's... that old man hated me. That letter is spite!",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "COURT",
+   "bridge": "back in the hearing room"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) standing up from the public benches, leaning on her cane, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Your Honor! I'm eighty years old next month. I've bought one bento a day from that shop for ten years.",
+     {
+      "tone": "brave"
+     }
+    ],
+    [
+     "tome",
+     "Every Friday, that old gentleman bought two. And every Sunday last year, a little girl with a pink umbrella sat on the bench across the street, watching the shop.",
+     {
+      "tone": "warm, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "tome"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) in the public benches, standing up, small but brave, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "That was me! Grandpa told me the name of the shop before he died. I went every Sunday. I was too scared to go in.",
+     {
+      "tone": "brave, shaky"
+     }
+    ],
+    [
+     "hina",
+     "Until it rained so hard I couldn't go home.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short neatly combed black hair, light stubble and warm tired dark eyes, wearing a plain dark gray suit, a white shirt and no tie) turning to look at her, stunned, eyes wet, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "...The rice ball on the bench. Every Sunday I left one there. For whoever was waiting.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the hearing room, everyone silent, the judge looking down at Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) kindly, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Hina. You're almost eleven. The court would like to hear it from you. Where do you want to live?",
+     {
+      "tone": "kind"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing a navy school cardigan over a white blouse and a gray pleated skirt) holding her cloth-wrapped bento to her chest, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "With Ren. He's not my dad by blood.",
+     {
+      "tone": "shaky"
+     }
+    ],
+    [
+     "hina",
+     "But he's the only one who ever made me lunch.",
+     {
+      "tone": "crying, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right standing up suddenly, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) grabbing her arm, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "Stop! It's true. The diary is true. He was going to send her away the day after the money came.",
+     {
+      "tone": "breaking"
+     }
+    ],
+    [
+     "kuro",
+     "Mayu! Sit down!",
+     {
+      "tone": "furious"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro",
+    "mayu"
+   ],
+   "place": "COURT",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right crying, pulling her arm free, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "His company is bankrupt. He needed Dad's money. I knew. I let him.",
+     {
+      "tone": "sobbing"
+     }
+    ],
+    [
+     "mayu",
+     "I left the only man who ever believed me... and I did the same thing to my own daughter.",
+     {
+      "tone": "broken"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the hearing room, the judge raising a hand for silence, Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) sinking into his chair, in a family court hearing room, wooden tables facing a judge's bench, plain wood-paneled walls, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "The court grants temporary guardianship to Mr. Ren Aoki, effective immediately.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "guest",
+     "And the court will refer the trust question to the prosecutor's office.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "COURT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: in the court corridor after the hearing, Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right standing alone by the window, Ren (a 36-year-old Japanese man with short neatly combed black hair, light stubble and warm tired dark eyes, wearing a plain dark gray suit, a white shirt and no tie) stopping beside her, in a quiet family court corridor, wooden benches along a plain wall, tall windows with soft light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "After the hearing, Mayu was waiting by the window.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "mayu",
+     "I thought he'd give us everything. A house. Good schools.",
+     {
+      "tone": "hollow"
+     }
+    ],
+    [
+     "ren",
+     "He gave you exactly what he gives everyone, Mayu. A price.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu",
+    "ren"
+   ],
+   "place": "CORRIDOR",
+   "bridge": "after the hearing, the corridor",
+   "pos": {
+    "mayu": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) on the right with tears, looking at Hina far down the corridor, in a quiet family court corridor, wooden benches along a plain wall, tall windows with soft light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mayu",
+     "Can I... see her sometimes?",
+     {
+      "tone": "small"
+     }
+    ],
+    [
+     "ren",
+     "That's for Hina to decide. But I'll always set a place.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "CORRIDOR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Kurosaki (a tall 52-year-old Japanese man with slicked-back black hair streaked with silver, thin rimless glasses and a cold thin smile, wearing a black three-piece suit and a gold watch) sitting alone in an empty office with bare shelves and cardboard boxes, his tie loose, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three months later. Kurosaki's company went bankrupt. The prosecutor found he'd been using client funds to cover the losses.",
+     {
+      "tone": "neutral"
+     }
+    ]
+   ],
+   "refs": [
+    "kuro"
+   ],
+   "place": "KURO_OFFICE",
+   "bridge": "time card: three months later (epilogue)"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mayu (a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes and red lipstick, wearing a cream designer coat and pearl earrings) in a small plain apartment, wearing a simple apron, looking at a children's drawing pinned to the wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Mayu divorced him and took a job at a flower shop. On the first Sunday of every month, Hina visits her.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mayu"
+   ],
+   "place": "MAYU_APT",
+   "bridge": "epilogue montage"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a bank document with a gold seal on a wooden table, its writing drawn only as neat rows of short gray dashes and lines, no faces, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The trust stays untouched until Hina is twenty. I signed one paper about it. In pencil first. Then pen.",
+     {
+      "tone": "warm, dry"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "TRUST",
+   "bridge": "epilogue montage"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop at night decorated with paper streamers, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) in front of a small cake with eleven candles, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt), Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) and Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left around the counter, warm light, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The thirtieth. Hina's eleventh birthday. The first one she ever had a cake for.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "tome",
+     "Make a wish, little one!",
+     {
+      "tone": "cheerful"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren",
+    "shira",
+    "tome"
+   ],
+   "place": "SHOP",
+   "bridge": "time card: the thirtieth, her birthday at the shop",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) with her eyes closed, making a wish in candlelight, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "...Done. I can't tell, right? Or it won't come true.",
+     {
+      "tone": "happy, shy"
+     }
+    ]
+   ],
+   "refs": [
+    "hina"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a phone screen glowing on the counter beside the cake, its writing drawn only as neat rows of short gray dashes and lines, a single flower emoji shape, no faces, inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a sliding glass door with rain on it, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At nine o'clock, a message came from Mayu. Just a photo of a flower. Hina kept it as her phone background.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the bento shop at dawn, Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) standing on her wooden crate shaping a rice ball, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) beside her, warm golden light, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And now, every morning, the first rice ball is made by Hina.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "hina",
+     "Mine is lumpy.",
+     {
+      "tone": "pouting"
+     }
+    ],
+    [
+     "ren",
+     "Mine were lumpy for three years.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "ren"
+   ],
+   "place": "SHOP_DAY",
+   "bridge": "back to the shop, dawn, months later"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left at the sliding door holding a slightly squashed bento box, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) behind the counter, morning light, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "Mr. Aoki. I made a bento. It's terrible. The rice is hard and the egg is burned.",
+     {
+      "tone": "flustered, stiff"
+     }
+    ],
+    [
+     "ren",
+     "Then why did you bring it?",
+     {
+      "tone": "amused"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shira"
+   ],
+   "place": "SHOP_DAY",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) blushing, looking away, adjusting her glasses, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shira",
+     "So you'd teach me. If you have time. Which I'm sure you don't.",
+     {
+      "tone": "embarrassed"
+     }
+    ]
+   ],
+   "refs": [
+    "shira"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) smiling, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Five o'clock. Every morning. Wear an apron.",
+     {
+      "tone": "warm, teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Hina (a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big wary brown eyes, wearing an oversized gray sweatshirt with the sleeves rolled up many times) peeking over the counter between them with a huge grin, Ms. Shirakawa (a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder and serious kind eyes behind round tortoiseshell glasses, wearing a soft gray cardigan over a white blouse and a long navy skirt) on the left blushing, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hina",
+     "Sensei, you'll need a crate. You're short too.",
+     {
+      "tone": "cheeky"
+     }
+    ],
+    [
+     "shira",
+     "Hina Kurosaki. Your diary is due Monday.",
+     {
+      "tone": "flustered, strict"
+     }
+    ]
+   ],
+   "refs": [
+    "hina",
+    "shira"
+   ],
+   "place": "SHOP_DAY",
+   "pos": {
+    "shira": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of three rice balls side by side on a wooden counter in golden dawn light, one neat, one lumpy, one very lumpy, no faces, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three rice balls. None of them perfect. All of them made for somebody.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Tome (a tiny 78-year-old Japanese woman with white hair in a small bun and a kind wrinkled smile, wearing a purple knitted shawl over a dark top, holding a wooden cane) at the counter holding out a small cream envelope sealed with red wax, Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) staring at it, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tome",
+     "Ren-chan. I almost forgot. Mr. Hayami gave me one too.",
+     {
+      "tone": "mysterious"
+     }
+    ],
+    [
+     "tome",
+     "He said, open it when Hina turns twelve. Or if her mother comes back.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "tome"
+   ],
+   "place": "SHOP_DAY",
+   "react": [
+    {
+     "who": "ren",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt) holding the second envelope, the seal unbroken, inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight through the sliding glass door, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "...What else did you know, Mr. Hayami?",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP_DAY"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with a big cheerful smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "Zero percent by blood, one hundred percent dad! I cried at the bench. Did you?",
+     {
+      "tone": "teary, excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "the host outro"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing at the viewer with a cheerful wink, one eye fully closed, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "What's in the second envelope? Comment AMAYADORI for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "ren_shock": {
+   "image": "only one person: close-up of the face and shoulders of Ren (a 36-year-old Japanese man with short slightly messy black hair, light stubble and warm tired dark eyes, a white towel tied around his head as a headband, wearing an indigo cook's apron over a white T-shirt), shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ren"
+   ]
+  }
+ }
+}
