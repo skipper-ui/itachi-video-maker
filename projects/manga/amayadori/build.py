@@ -216,8 +216,8 @@ scenes = [
         "cold, formal"),
       L("ren", "She was soaked and scared at midnight. She'll have breakfast first. Then your clients can come and "
                "talk to me.", "calm, firm")),
-    S("only one person in the whole picture, nobody else in the room: close-up of {HINA_HOME} alone at the sink, listening, "
-      "looking over her shoulder, gripping a plate, {SHOP_DAY}",
+    S("only two people: close-up of {HINA_HOME} at the sink, looking over her shoulder, gripping a plate, and {REN} seen "
+      "from behind in the foreground on the right, {SHOP_DAY}",
       L("hina", "...You're not sending me back?", "whisper")),
     S("only two people: {REN} kneeling down to her eye level, {HINA_HOME} looking at him, {SHOP_DAY}, {SPACE}",
       L("ren", "Not until I know why you ran away in the rain at midnight.", "gentle, serious"),
@@ -368,7 +368,8 @@ scenes = [
       "faces, {SHOP_DAY}",
       L("ren", "On the family register, I'm her father. She was born before the divorce was final.", "calm"),
       L("ren", "Kurosaki made the report. And Kurosaki's paper says I'm her father. He can't have both.", "dry")),
-    S("only one person: close-up of the woman in the gray suit closing her clipboard, almost smiling, a plain empty wall "
+    S("only one person, a single woman drawn once: medium shot of a social worker, a Japanese woman in her forties with "
+      "short dark hair in a gray suit, closing her clipboard, almost smiling, standing alone, a plain empty wall "
       "behind her with no signs or posters, {SHOP_DAY}",
       L("guest", "...Legally, she's home. I'll write that she's fed, clean, and very good at wrapping bento.", "dry, kind"),
       L("guest", "But a court will decide. Get ready.", "serious")),
@@ -515,8 +516,8 @@ scenes = [
       L("ren", "Three years ago, Hina's grandfather, Mr. Hayami, gave me this. Sealed. He told me to give it to a judge "
                "if anyone ever fought over her.", "calm"),
       L("ren", "I never opened it. You can see the seal.", "steady")),
-    S("only one person: close-up of the older judge in a black robe breaking the wax seal and reading a letter, {W}, "
-      "{COURT}",
+    S("close-up of two old hands in black robe sleeves holding an opened letter over a wooden table, the broken red wax "
+      "seal on the table, {W}, no faces, nobody else, {COURT}",
       L("guest", "It's dated three years ago. Witnessed by a notary.", "surprised, formal")),
     S("only one person: a memory in soft warm light, {HAYAMI} sitting alone at a small desk writing a letter with a "
       "fountain pen, {W}",
@@ -543,8 +544,8 @@ scenes = [
       L("hina", "That was me! Grandpa told me the name of the shop before he died. I went every Sunday. I was too "
                 "scared to go in.", "brave, shaky"),
       L("hina", "Until it rained so hard I couldn't go home.", "small")),
-    S("only one person in the whole picture, a single man: close-up of {REN_SUIT} turning to look at her, stunned, "
-      "eyes wet, {COURT}",
+    S("only one person in the whole picture, a single man drawn once: a front-facing portrait close-up of {REN_SUIT}, "
+      "stunned, eyes wet, an empty wood-paneled wall behind him, {COURT}",
       L("ren", "...The rice ball on the bench. Every Sunday I left one there. For whoever was waiting.", "whisper")),
     S("wide shot of the hearing room, everyone silent, the judge looking down at {HINA} kindly, {COURT}",
       L("guest", "Hina. You're almost eleven. The court would like to hear it from you. Where do you want to live?",
@@ -591,9 +592,9 @@ scenes = [
         "warm, dry"), place="TRUST", bridge="epilogue montage"),
 
     # ---- The thirtieth ----
-    S("only four people, each one drawn once, nobody else: wide shot of the bento shop at night decorated with paper "
+    S("only three people, each one drawn once, nobody else: wide shot of the bento shop at night decorated with paper "
       "streamers, {HINA_HOME} in the middle in front of a small cake with eleven candles, {REN} behind the counter, "
-      "{TOME} on the right and {SHIRA} on the left, warm light, {SHOP}, {SPACE}",
+      "{TOME} on the right, warm light, {SHOP}, {SPACE}",
       L(N, "The thirtieth. Hina's eleventh birthday. The first one she ever had a cake for.", "warm"),
       L("tome", "Make a wish, little one!", "cheerful"), pos="shira:l", bridge="time card: the thirtieth, her birthday at the shop"),
     S("only one person: close-up of {HINA_HOME} with her eyes closed, making a wish in candlelight, {SHOP}",
