@@ -77,6 +77,12 @@ Build it with tools/dub_thumb.py (see projects/manga/shiki/thumb_dub.py).
   sign shows its writing only as neat rows of short gray dashes and lines, never Japanese or any other language;
   say so in the prompt ("its writing drawn only as neat rows of short gray dashes and lines") and don't name the
   shop on a sign.
+  AMAYADORI lesson: even with the dashes wording, FLUX wrote kana or kanji on about half the close-ups of paper
+  (a rice-ball band, a letter, a register, a court letter, wax seals, a wall sign). For a close-up of paper, ask for
+  "the paper completely blank, only faint thin gray ruled lines, nothing written anywhere", a plain wax seal, a plain
+  red circle for a stamp, and "a plain empty wall with no signs or posters" where a sign would appear.
+- **Night windows:** dark rainy glass grows ghost people. Say "the empty dark street behind it" and, for a close-up,
+  "only one person in the whole picture, nobody else in the room".
 - **Bubbles never cover a face or the key object (channel owner's rule; HOTARU's first cut broke it about 30 times).**
   make_video.py finds every face and hand with two anime face detectors (tools/face_boxes.py, sceneNN.faces.json) and
   never puts a bubble on a face, the hair above it or a reaction circle, through the whole Ken Burns move; hands and

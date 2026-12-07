@@ -55,7 +55,7 @@ P = {
     "DOOR": ("at the sliding glass door of a tiny old bento shop at midnight in heavy rain, a paper lantern glowing over "
              "the door, a dark wet street"),
     "SHOP": ("inside a tiny old bento shop at night, a small wooden counter, rice cookers with steam, paper lanterns, a "
-             "sliding glass door with rain on it"),
+             "sliding glass door with rain on it and the empty dark street behind it"),
     "SHOP_DAY": ("inside a tiny old bento shop on a bright morning, a wooden counter with rows of bento boxes, sunlight "
                  "through the sliding glass door"),
     "UPSTAIRS": "in a small tatami room above a shop, a low table, a folded futon, one window",
@@ -81,7 +81,7 @@ SPACE = "the people in the lower two thirds of the frame, plain empty wall, sky 
 # Every panel with people leaves room for the speech bubbles, so a bubble never has to cover a face (STYLE.md).
 ROOM = ("the people placed in the lower two thirds of the frame, slightly off center, the same place continuing "
         "across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads")
-W = "its writing drawn only as neat rows of short gray dashes and lines"  # never real text (STYLE.md)
+W = "the paper completely blank, only faint thin gray ruled lines, nothing written anywhere"  # never real text (STYLE.md)
 
 # ElevenLabs v3 voices (premade, plus the host from the voice library)
 CAST = {
@@ -368,7 +368,8 @@ scenes = [
       "faces, {SHOP_DAY}",
       L("ren", "On the family register, I'm her father. She was born before the divorce was final.", "calm"),
       L("ren", "Kurosaki made the report. And Kurosaki's paper says I'm her father. He can't have both.", "dry")),
-    S("only one person: close-up of the woman in the gray suit closing her clipboard, almost smiling, {SHOP_DAY}",
+    S("only one person: close-up of the woman in the gray suit closing her clipboard, almost smiling, a plain empty wall "
+      "behind her with no signs or posters, {SHOP_DAY}",
       L("guest", "...Legally, she's home. I'll write that she's fed, clean, and very good at wrapping bento.", "dry, kind"),
       L("guest", "But a court will decide. Get ready.", "serious")),
 
@@ -405,8 +406,8 @@ scenes = [
       L("shira", "...And a rice man who doesn't sign things.", "small smile"), pos="shira:l"),
 
     # ---- The court summons ----
-    S("close-up of an official court summons letter on the shop counter next to a rice cooker, {W}, a red stamp in "
-      "the corner, no faces, {SHOP}",
+    S("close-up of an official court summons letter on the shop counter next to a rice cooker, {W}, a plain solid "
+      "red circle in the corner, no faces, {SHOP}",
       L(N, "The court letter came the next morning. Hearing on the twenty-ninth. One day before her birthday.", "tense"),
       bridge="the next morning, the court letter arrives at the shop"),
     S("only two people: {REN} sitting at the counter rubbing his face, {TOME} beside him with her cane, {SHOP}, "
@@ -427,7 +428,7 @@ scenes = [
       L("hayami", "Ren-kun. If anyone ever fights over my granddaughter, give this to the judge. Don't open it. "
                   "Promise me.", "serious"),
       L("ren", "...I promise, Mr. Hayami.", "quiet"), place="MEMORY"),
-    S("only one person: close-up of {REN} back in the dark shop at night, holding the sealed envelope, eyes wet, "
+    S("only one person in the whole picture, nobody else in the closed shop: close-up of {REN} back in the dark shop at night, holding the sealed envelope, eyes wet, "
       "{SHOP}",
       L(N, "Every Friday for three years, he'd carried my rice balls to Hina. She'd been eating my cooking since she "
            "was six.", "quiet, moved"),
@@ -470,7 +471,8 @@ scenes = [
     S("only two people: {REN} thinking, {SHIRA} on the left waiting with her pen, {SHOP}, {SPACE}",
       L("ren", "That I get up at four, I'm home all day, and I know what she likes. And what she doesn't say.", "quiet"),
       L("shira", "...That's a good answer. Don't change a word.", "soft"), pos="shira:l"),
-    S("only one person: close-up of {SHIRA} looking down at her tea, a small blush, {SHOP}",
+    S("only one person in the whole picture, nobody else in the closed shop: close-up of {SHIRA} looking down at her "
+      "tea, a small blush, {SHOP}",
       L("shira", "For the record, I don't usually do witness preparation at eleven at night.", "flustered"),
       L("ren", "For the record, I don't usually make tea for anyone after closing.", "smiling")),
 
