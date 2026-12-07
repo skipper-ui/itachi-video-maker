@@ -524,11 +524,12 @@ scenes = [
                   "money and send her away.", "old, firm"),
       L("hayami", "The good man has made her a rice ball every Friday for three years without knowing I gave them to "
                   "her.", "old, soft"), place="MEMORY", bridge="the letter in his voice: Mr. Hayami writing it"),
-    S("only one person: a memory in soft warm light, close-up of {HAYAMI} signing the letter, a small smile, {W}",
+    S("only one person in the whole picture, a single old man alone at a desk: a memory in soft warm light, close-up "
+      "of {HAYAMI} signing the letter, a small smile, {W}",
       L("hayami", "I name Ren Aoki the guardian of Hina's trust, and ask the court to let her stay with the man she "
                   "chooses.", "old, firm"),
       L("hayami", "She will choose the rice.", "old, warm"), place="MEMORY"),
-    S("only one person: close-up of {KURO} at his table, his face going gray, {COURT}",
+    S("only one person: close-up of {KURO} at his table, his face pale with shock, sweating, normal skin color, {COURT}",
       L("kuro", "That's... that old man hated me. That letter is spite!", "panicking"),
       bridge="back in the hearing room"),
 
@@ -542,7 +543,8 @@ scenes = [
       L("hina", "That was me! Grandpa told me the name of the shop before he died. I went every Sunday. I was too "
                 "scared to go in.", "brave, shaky"),
       L("hina", "Until it rained so hard I couldn't go home.", "small")),
-    S("only one person: close-up of {REN_SUIT} turning to look at her, stunned, eyes wet, {COURT}",
+    S("only one person in the whole picture, a single man: close-up of {REN_SUIT} turning to look at her, stunned, "
+      "eyes wet, {COURT}",
       L("ren", "...The rice ball on the bench. Every Sunday I left one there. For whoever was waiting.", "whisper")),
     S("wide shot of the hearing room, everyone silent, the judge looking down at {HINA} kindly, {COURT}",
       L("guest", "Hina. You're almost eleven. The court would like to hear it from you. Where do you want to live?",
@@ -559,7 +561,8 @@ scenes = [
     S("only one person: close-up of {MAYU} on the right crying, pulling her arm free, {COURT}",
       L("mayu", "His company is bankrupt. He needed Dad's money. I knew. I let him.", "sobbing"),
       L("mayu", "I left the only man who ever believed me... and I did the same thing to my own daughter.", "broken")),
-    S("wide shot of the hearing room, the judge raising a hand for silence, {KURO} sinking into his chair, {COURT}",
+    S("wide shot of the hearing room, the white-haired old judge in a black robe high at the bench raising a hand for "
+      "silence, {KURO} small at a side table on the left sinking into his chair, {COURT}",
       L("guest", "The court grants temporary guardianship to Mr. Ren Aoki, effective immediately.", "firm"),
       L("guest", "And the court will refer the trust question to the prosecutor's office.", "firm")),
 
@@ -570,8 +573,8 @@ scenes = [
       L("mayu", "I thought he'd give us everything. A house. Good schools.", "hollow"),
       L("ren", "He gave you exactly what he gives everyone, Mayu. A price.", "quiet"), pos="mayu:r",
       bridge="after the hearing, the corridor"),
-    S("only one person: close-up of {MAYU} on the right with tears, looking at Hina far down the corridor, "
-      "{CORRIDOR}",
+    S("only one person in the whole picture: close-up of {MAYU} alone on the right with tears, looking off to the "
+      "left, the corridor behind her empty, {CORRIDOR}",
       L("mayu", "Can I... see her sometimes?", "small"),
       L("ren", "That's for Hina to decide. But I'll always set a place.", "gentle")),
 
@@ -588,8 +591,9 @@ scenes = [
         "warm, dry"), place="TRUST", bridge="epilogue montage"),
 
     # ---- The thirtieth ----
-    S("wide shot of the bento shop at night decorated with paper streamers, {HINA_HOME} in front of a small cake with "
-      "eleven candles, {REN}, {TOME} and {SHIRA} on the left around the counter, warm light, {SHOP}, {SPACE}",
+    S("only four people, each one drawn once, nobody else: wide shot of the bento shop at night decorated with paper "
+      "streamers, {HINA_HOME} in the middle in front of a small cake with eleven candles, {REN} behind the counter, "
+      "{TOME} on the right and {SHIRA} on the left, warm light, {SHOP}, {SPACE}",
       L(N, "The thirtieth. Hina's eleventh birthday. The first one she ever had a cake for.", "warm"),
       L("tome", "Make a wish, little one!", "cheerful"), pos="shira:l", bridge="time card: the thirtieth, her birthday at the shop"),
     S("only one person: close-up of {HINA_HOME} with her eyes closed, making a wish in candlelight, {SHOP}",
