@@ -584,8 +584,11 @@ scenes = [
       L("rena", "...You never change, do you. You're so boring, Kaito.", "cold"), pos="rena:r"),
     S("only one person: close-up of {RENA_COAT} standing at the door, looking back with cold eyes, {APARTMENT}",
       L("rena", "You'll count your coins all the way to prison.", "cold, hurt")),
-    S("only two people: on the street below in the rain, {RENA_COAT} on the right getting into a white sports car, "
-      "and across the street {SHION_COAT} on the left under a black umbrella watching, {SPACE}",
+    S("only two people: wide shot of a quiet residential street at night in the rain outside a small apartment "
+      "building, on the street below in the rain, {RENA_COAT} on the right walking toward a white sports car parked at "
+      "the curb, holding her bag over her head, the whole car fully visible beside her, and across the street "
+      "{SHION_COAT} on the left standing still under a black umbrella by a street lamp, watching, wet pavement "
+      "reflecting the lamps, {SPACE}",
       L("shion", "(to herself) A brand-new car. On a branch manager's salary.", "cold, thinking"), pos="shion:l"),
 
     # ---- Shion taken off the case ----
