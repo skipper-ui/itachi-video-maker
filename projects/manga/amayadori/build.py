@@ -547,7 +547,8 @@ scenes = [
       L("hina", "Until it rained so hard I couldn't go home.", "small")),
     S("only one person in the whole picture, a single man drawn once: a front-facing portrait close-up of {REN_SUIT}, "
       "stunned, eyes wet, an empty wood-paneled wall behind him, {COURT}",
-      L("ren", "...The rice ball on the bench. Every Sunday I left one there. For whoever was waiting.", "whisper")),
+      L("ren", "...The rice ball on the bench.", "whisper"),
+      L("ren", "Every Sunday I left one there. For whoever was waiting.", "whisper"), pos="ren:l"),
     S("wide shot of the hearing room, everyone silent, the judge looking down at {HINA} kindly, {COURT}",
       L("guest", "Hina. You're almost eleven. The court would like to hear it from you. Where do you want to live?",
         "kind")),
@@ -597,7 +598,7 @@ scenes = [
       "streamers, {HINA_HOME} in the middle in front of a small cake with eleven candles, {REN} behind the counter, "
       "{TOME} on the right, warm light, {SHOP}, {SPACE}",
       L(N, "The thirtieth. Hina's eleventh birthday. The first one she ever had a cake for.", "warm"),
-      L("tome", "Make a wish, little one!", "cheerful"), pos="shira:l", bridge="time card: the thirtieth, her birthday at the shop"),
+      L("tome", "Make a wish, little one!", "cheerful"), pos="tome:br", bridge="time card: the thirtieth, her birthday at the shop"),
     S("only one person: close-up of {HINA_HOME} with her eyes closed, making a wish in candlelight, {SHOP}",
       L("hina", "...Done. I can't tell, right? Or it won't come true.", "happy, shy")),
     S("close-up of a phone screen glowing on the counter beside the cake, {W}, a single flower emoji shape, no faces, "

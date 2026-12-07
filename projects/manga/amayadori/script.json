@@ -2143,7 +2143,14 @@
    "lines": [
     [
      "ren",
-     "...The rice ball on the bench. Every Sunday I left one there. For whoever was waiting.",
+     "...The rice ball on the bench.",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "ren",
+     "Every Sunday I left one there. For whoever was waiting.",
      {
       "tone": "whisper"
      }
@@ -2152,7 +2159,10 @@
    "refs": [
     "ren"
    ],
-   "place": "COURT"
+   "place": "COURT",
+   "pos": {
+    "ren": "l"
+   }
   },
   {
    "fx": [],
@@ -2410,7 +2420,7 @@
    "place": "SHOP",
    "bridge": "time card: the thirtieth, her birthday at the shop",
    "pos": {
-    "shira": "l"
+    "tome": "br"
    }
   },
   {
