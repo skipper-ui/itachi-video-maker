@@ -22,8 +22,9 @@ REN_FACE = ("a 36-year-old Japanese man with short slightly messy black hair, li
             "a white towel tied around his head as a headband")
 HINA_FACE = ("a small 10-year-old Japanese girl with shoulder-length black hair held by a yellow hair clip and big "
              "wary brown eyes")
-SHIRA_FACE = ("a calm 33-year-old Japanese woman with straight dark brown hair in a neat low ponytail over one shoulder "
-              "and serious kind eyes behind round tortoiseshell glasses")
+SHIRA_FACE = ("a beautiful 33-year-old Japanese woman with glossy honey-brown hair in a loose elegant side braid over "
+              "her shoulder with a few soft strands framing her face, bright green-hazel eyes, long lashes and small "
+              "pearl earrings")
 MAYU_FACE = ("a glamorous 35-year-old Japanese woman with glossy wavy chestnut shoulder-length hair, sharp cat-like eyes "
              "and red lipstick")
 C = {
@@ -36,7 +37,7 @@ C = {
     "HINA_WET": (f"Hina ({HINA_FACE}, soaking wet, her hair dripping, wearing a navy school cardigan over a white blouse "
                  "and a gray pleated skirt, holding a broken pink umbrella)"),
     "HINA_HOME": (f"Hina ({HINA_FACE}, wearing an oversized gray sweatshirt with the sleeves rolled up many times)"),
-    "SHIRA": f"Ms. Shirakawa ({SHIRA_FACE}, wearing a soft gray cardigan over a white blouse and a long navy skirt)",
+    "SHIRA": f"Ms. Shirakawa ({SHIRA_FACE}, wearing a soft blush-pink knit top and a long white skirt)",
     "MAYU": f"Mayu ({MAYU_FACE}, wearing a cream designer coat and pearl earrings)",
     "MAYU_YOUNG": ("25-year-old Mayu (a pretty young Japanese woman with long straight chestnut hair and sharp eyes, "
                    "wearing a beige knit dress, her hand resting on her pregnant belly)"),
@@ -379,7 +380,7 @@ scenes = [
       L("shira", "Mrs. Kurosaki. Pickups are arranged through the office. Hina's guardian has asked that she go home "
                  "with him.", "polite, steel"),
       L("mayu", "Her guardian? The rice man? Who do you think you are?", "sharp"), pos=SM),
-    S("only one person: close-up of {SHIRA} perfectly calm, adjusting her glasses, {GATE}",
+    S("only one person: close-up of {SHIRA} perfectly calm, tucking a strand of hair behind her ear, {GATE}",
       L("shira", "Her homeroom teacher. For two years. I recognize every parent who comes to this gate, Mrs. Kurosaki.",
         "calm"),
       L("shira", "This is the first time I've seen you.", "quiet, cutting")),
@@ -604,7 +605,7 @@ scenes = [
       "counter, morning light, {SHOP_DAY}, {SPACE}",
       L("shira", "Mr. Aoki. I made a bento. It's terrible. The rice is hard and the egg is burned.", "flustered, stiff"),
       L("ren", "Then why did you bring it?", "amused"), pos="shira:l"),
-    S("only one person: close-up of {SHIRA} blushing, looking away, adjusting her glasses, {SHOP_DAY}",
+    S("only one person: close-up of {SHIRA} blushing, looking away, playing with the end of her braid, {SHOP_DAY}",
       L("shira", "So you'd teach me. If you have time. Which I'm sure you don't.", "embarrassed")),
     S("only one person: close-up of {REN} smiling, {SHOP_DAY}",
       L("ren", "Five o'clock. Every morning. Wear an apron.", "warm, teasing")),
