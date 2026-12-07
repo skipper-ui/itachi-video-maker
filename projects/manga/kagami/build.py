@@ -737,7 +737,7 @@ scenes = [
       L("kaito", "And cancel the hall. Goda paid for the white orchids, didn't he? I never had eight hundred thousand "
                  "yen. Somebody did.", "quiet")),
 
-    # ---- Mother ----
+    # ---- Salmon onigiri ----
     S("only two people: {MOTHER} standing by the station bench at night holding a cloth-wrapped lunch box, "
       "{KAITO_SUIT} stopping in surprise, {STATION}, {SPACE}",
       L("mother", "Your favorite. Salmon onigiri. I made too many.", "awkward, soft"),
