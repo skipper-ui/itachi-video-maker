@@ -37,6 +37,7 @@ C = {
     "SHIN_SUIT": f"Shin ({SHIN_FACE}, wearing a charcoal gray suit, a white shirt and a dark navy tie)",
     "RYO": f"Ryo ({RYO_FACE}, wearing a white designer jacket over a black shirt and a gold wristwatch)",
     "RYO_TUX": f"Ryo ({RYO_FACE}, wearing a white tuxedo with a white bow tie)",
+    "RYO_WORK": f"Ryo ({RYO_FACE}, wearing a navy canvas work apron over a plain black t-shirt, no jacket)",
     "KANADE": f"Kanade ({KANADE_FACE}, wearing a beige trench coat over a fitted black knee-length dress)",
     "KANADE_BRIDE": (f"Kanade ({KANADE_FACE}, wearing a modest white wedding dress with long lace sleeves and a high "
                      "lace neckline, a short veil)"),
@@ -192,7 +193,7 @@ scenes = [
       "phone away, {WORKSHOP_NIGHT}, {SPACE}",
       L("sae", "That's IT? He steals your fiancée and you give him nutrition tips?!", "furious"),
       L("shin", "The baby didn't do anything wrong, Sae.", "gentle"), pos="sae:l"),
-    S("only one person: close-up of {SAE} biting her lip, angry, her eyes a little wet, {WORKSHOP_NIGHT}",
+    S("only one person: close-up of {SAE} with her lips pressed tight, angry, her eyes a little wet, nothing in her mouth, both hands down at her sides, {WORKSHOP_NIGHT}",
       L("sae", "...You're an idiot. A big, stupid, kind idiot.", "muttering"),
       L(N, "Sae Kurokawa. My apprentice for five years. She measures everything twice. Including people.", "warm")),
 
@@ -218,7 +219,7 @@ scenes = [
       L(N, "At twenty-eight, my first chair design. Ryo showed it to his company as his own.", "dry"),
       L("ryo", "I call it the Mizuhara Curve. Took me months!", "proud, fake modest"),
       bridge="memory: two years ago, Ryo's furniture company showroom"),
-    S("close-up of a worn little wooden spinning top standing on an old workbench among wood shavings, warm lamp "
+    S("close-up of a small worn wooden spinning top, a classic Japanese koma toy shaped like a wide flat round disc with a short pointed stem on top, standing on an old workbench among wood shavings, warm lamp "
       "light, no people, {WORKSHOP_NIGHT}",
       L(N, "Grandpa died four years ago. He left me his workshop, his tools, and that one saying.", "warm"),
       L(N, "The land under the workshop still belongs to his wife. Grandma Kiyo.", "neutral"),
@@ -263,7 +264,7 @@ scenes = [
       "looking up toward the door, {DINING}, {SPACE}",
       L("ryo", "Look who came! Big bro! No hard feelings, right? You always said share with your brother.", "smug"),
       L("kanade", "Hello, Shin. You look... tired.", "sweet, cool"), pos="ryo:l"),
-    S("only one person: close-up of {SHIN} standing at the sliding door holding a small wrapped gift box, {DINING}",
+    S("only one person: close-up of a single man standing alone, {SHIN} at the sliding door holding a small wrapped gift box, nobody else in the picture, {DINING}",
       L("shin", "I brought a gift. A wooden rattle. For the baby.", "calm"), react="ryo:smirk:l"),
     S("only one person: close-up of {KANADE} holding up {US} between red-nailed fingers with a proud smile, {DINING}",
       L("kanade", "Want to see? Our first picture. Look, it's waving!", "proud, sweet")),
@@ -279,10 +280,10 @@ scenes = [
       L("kiyo", "Hmm? My ears, dear. Say that slower.", "innocent"), pos="michiko:l"),
     S("only one person: close-up of {KIYO} sipping tea with a sly little smile, {DINING}",
       L("kiyo", "Fine, fine. I'll sign it at the wedding. As my gift to the baby.", "sly"), react="michiko:smile:l"),
-    S("only one person: close-up of {MICHIKO} turning coldly toward the door, {DINING}",
+    S("only one person: head-and-shoulders close-up of a single woman alone, {MICHIKO} turning her head coldly to the side, her face filling the frame, nobody else in the picture, {DINING}",
       L("michiko", "And Shin, clear out the workshop by the wedding. And don't come. It would upset Kanade.", "cold"),
       L(N, "Not invited to my own brother's wedding. On my own grandfather's land.", "dry")),
-    S("only one person: close-up of {RYO} raising a glass of beer with a mocking grin, {DINING}",
+    S("only one person: close-up of {RYO} raising a glass of beer with a mocking grin, nobody else in the picture, {DINING}",
       L("ryo", "Don't look like that, bro. You'll find another girl. Maybe one who likes sawdust.", "mocking"),
       react="shin:frown:r"),
     S("only two people: {KIYO} on the left sitting on a wooden veranda at night, {SHIN} on the right sitting beside "
@@ -317,8 +318,7 @@ scenes = [
       "her, {WORKSHOP_NIGHT}, {SPACE}",
       L(N, "Three nights later, she came to the workshop. Alone.", "tense"),
       bridge="three nights later, the workshop doors"),
-    S("only two people: {SHIN} on the left at the workbench, {KANADE} on the right running a finger along the old "
-      "cradle, {WORKSHOP_NIGHT}, {SPACE}",
+    S("only two people: {SHIN} on the left at the workbench, {KANADE} on the right running a finger along an old wooden baby cradle with curved wooden rockers, {WORKSHOP_NIGHT}, {SPACE}",
       L("kanade", "You're making a cradle. For me. You always made things for me.", "soft, sweet"),
       L("shin", "For the baby. What do you want, Kanade?", "flat"), pos="kanade:r"),
     S("only one person: close-up of {KANADE} leaning forward with half-closed eyes and a sultry smile, "
@@ -541,13 +541,13 @@ scenes = [
       L("sae", "A big, stupid, kind idiot. I've been saying it for five years.", "soft")),
 
     # ---- Three months later ----
-    S("only two people: {SAE} on the left pointing and scolding, {RYO} on the right in a work apron awkwardly "
-      "sanding a board, sawdust everywhere, {WORKSHOP}, {SPACE}",
+    S("only two people: {SAE} on the left pointing and scolding, {RYO_WORK} on the right awkwardly "
+      "sanding a board, wood shavings on the floor, {WORKSHOP}, {SPACE}",
       L(N, "Three months later.", "warm"),
       L("sae", "Against the grain AGAIN? Ryo! The wood has feelings!", "barking"),
       L("ryo", "The wood has feelings?! Since when?!", "whining"), pos="sae:l",
       bridge="time card: three months later, the workshop"),
-    S("only one person: close-up of {RYO} with sawdust on his face, proudly holding up a lopsided little wooden box, "
+    S("only one person: close-up of {RYO_WORK} grinning sheepishly, proudly holding up a lopsided little wooden box, "
       "{WORKSHOP}",
       L("ryo", "Look, bro. My first box. It's... a parallelogram.", "proud, sheepish"),
       L("shin", "It's yours. Nobody can take it.", "warm")),
@@ -555,8 +555,8 @@ scenes = [
       "{KIYO} on the right beside her with a cane and a satisfied smile, {WORKSHOP}, {SPACE}",
       L(N, "Grandma Kiyo put the corner in a trust. For whoever keeps the workshop working.", "warm"),
       L("michiko", "I... made rice balls. For the workers. All three of you.", "awkward, sincere"), pos="michiko:l"),
-    S("wide shot of the old shopping street, every small shop open, people walking, a soba shop with steam drifting "
-      "from its door, no people in focus, {STREET}",
+    S("wide shot of the old shopping street, every small shop open with plain wooden fronts and no signboards anywhere, people walking, a soba shop with "
+      "steam drifting from its door, no people in focus, {STREET}",
       L(N, "The tower plan fell apart when the last two lots stayed put. Tsuji's company let him go.", "dry"),
       L(N, "Kanade, I heard, moved to Osaka. With a new cousin.", "dry"),
       bridge="out on the street, the shops all still open"),
