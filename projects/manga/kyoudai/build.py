@@ -8,10 +8,10 @@ dying tycoon Tetsuzo Hoshimiya; he buys Takeru's debt and hires him for one year
 and his three grown daughters, who suspect each other of wanting the inheritance: ice-cold eldest Kaori (32), wild
 middle sister Erina (28) and sweet youngest Mai (24). All three fall for him. Takeru keeps a paramedic's care log of
 every meal and every dose, and two potted plants on his windowsill. The log shows the old man gets worse only after
-Mai's Sunday herb tea; the plant he watered with that tea dies. Mai, pushed by her fiance, the family doctor Kurosu,
-wanted the house before her father changed his will. The truth comes out at Tetsuzo's seventieth birthday dinner.
+Mai's Sunday herb tea; the plant he watered with that tea dies. Mai never knew: her fiance, the family doctor
+Kurosu, gave her the "heart blend" every Saturday so the old man would die before changing his will. The truth comes out at Tetsuzo's seventieth birthday dinner.
 Theme: who takes care of you when nobody is watching. Adult cast (24-70; Takeru's mother only in a sepia memory).
-No kisses; Takeru stays loyal to Kaori. Fixed sides: Kaori always on the right of the frame, Erina always on the left.
+No kisses; Takeru cares for all three sisters and chooses none of them (the channel owner's call). Fixed sides: Kaori always on the right of the frame, Erina always on the left.
 Every change of place is bridged (tools/transitions.py); papers, screens and labels never show real text (STYLE.md).
 """
 import json
@@ -404,17 +404,18 @@ scenes = [
       L("takeru", "I'm driving your father. Then I'm sleeping. Both of you, eat something.", "exhausted")),
 
     # ---- Meanwhile ----
-    S("only two people: {KUROSU} on the left and {MAI} on the right sitting close on the greenhouse bench at night, "
-      "his hand on hers, {GREENHOUSE}, {SPACE}",
+    S("only two people: {KUROSU} on the left handing a small cloth pouch of dried leaves to {MAI} on the right on the "
+      "greenhouse bench at night, {GREENHOUSE}, {SPACE}",
       L(N, "Meanwhile, in the greenhouse.", "neutral"),
-      L("kurosu", "He's changing the will on his birthday, Mai. To a hospital. You'll get nothing.", "soft, urgent"),
-      pos="mai:r", bridge="meanwhile, the greenhouse at night"),
-    S("only one person: close-up of {MAI} staring at the teapot in her lap, her sweet face gone blank, {US}, "
+      L("kurosu", "A new blend for your father's heart, Mai. From a specialist. A little more in Sunday's pot.",
+        "soft, kind"), pos="kurosu:l", bridge="meanwhile, the greenhouse at night"),
+    S("only one person: close-up of {MAI} hugging the little pouch to her chest, eyes shining, {GREENHOUSE}",
+      L("mai", "Really? I can help Papa? Kaori runs the company, Erina's famous... I just make tea.", "happy, shy"),
+      L("mai", "Thank you, Kurosu-san. You're the only one who lets me help.", "grateful")),
+    S("only one person: close-up of {KUROSU} alone in the dark greenhouse after she leaves, his smile turning cold, "
       "{GREENHOUSE}",
-      L("mai", "Kaori gets the company. Erina gets the attention. I get to make tea.", "hollow"),
-      L("mai", "Just a little more in Sunday's pot. Like you showed me.", "flat, cold")),
-    S("only one person: close-up of {KUROSU} smiling and stroking her hair, {GREENHOUSE}",
-      L("kurosu", "And if anything is found, there's a caretaker who brings his tray every night.", "smooth")),
+      L("kurosu", "He changes the will on his birthday. Before that, the old man has to go.", "cold, quiet"),
+      L("kurosu", "Mai brews it. The caretaker carries it. And the doctor signs the certificate.", "smug")),
 
     # ---- The memory ----
     S("only two people: a young version of Takeru at 25 in a paramedic uniform sitting beside a hospital bed, holding "
@@ -453,22 +454,24 @@ scenes = [
       L("takeru", "The healthy one gets water. The dead one got three Sundays of your father's tea.", "quiet"),
       L("kaori", "Three Sundays... and it's dead?", "whisper")),
     S("only one person: close-up of {KAORI_HOME} with her hand over her mouth, eyes filling with tears, {STAFF_ROOM}",
-      L("kaori", "Mai...? No. Mai cries over spiders.", "breaking")),
+      L("kaori", "Mai...? No. Mai cries over spiders.", "breaking"),
+      L("takeru", "Not Mai. Mai only brews what she's given. Who gives Mai the leaves, Kaori?", "quiet")),
     S("only two people: {TAKERU} on the left holding both her hands, {KAORI_HOME} on the right crying, {STAFF_ROOM}, "
       "{SPACE}",
-      L("takeru", "I know. That's why I need you to trust me tomorrow. Even if it breaks your heart.", "gentle"),
-      L("kaori", "...It's already broken. Fix it. You fix everything.", "crying, small"), pos="kaori:r"),
+      L("takeru", "Fuyu sees the doctor in the greenhouse every Saturday. With a little cloth pouch.", "gentle"),
+      L("kaori", "Kurosu... Then protect Mai tomorrow. Whatever happens. Promise me.", "crying, fierce"),
+      pos="kaori:r"),
     S("only two people: {TETSUZO} on the left sitting up in bed, {TAKERU} on the right showing him the notebook, "
       "{BEDROOM}, {SPACE}",
-      L("takeru", "Tonight, whatever she pours you, drink only a sip. Then trust me.", "quiet, urgent"),
-      L("tetsuzo", "You're telling me my youngest...", "shaking"), pos="tetsuzo:l",
+      L("takeru", "Tonight, drink only a sip of the tea. Mai doesn't know what's in it. Her fiancé does.", "quiet, urgent"),
+      L("tetsuzo", "Kurosu? The boy I trusted with my heart...", "shaking"), pos="tetsuzo:l",
       bridge="the morning of the birthday, the old man's bedroom"),
     S("only one person: close-up of {TETSUZO} with tears in his eyes, gripping the bedsheet, {BEDROOM}",
       L("tetsuzo", "If you're wrong, I'll throw you in the harbor myself.", "breaking"),
-      L("tetsuzo", "...If you're right, it's my fault. I never once looked at her.", "quiet")),
+      L("tetsuzo", "...And Mai trusted him because I never once looked at her. That part is my fault.", "quiet")),
     S("only two people: {ERINA} on the left and {KAORI} on the right standing side by side on the terrace at night, not "
       "looking at each other, {TERRACE}, {SPACE}",
-      L("erina", "Takeru told me everything. About Mai.", "quiet"),
+      L("erina", "Takeru told me everything. About the doctor. And poor Mai.", "quiet"),
       L("kaori", "Then you know I need you tonight. Can you play the brat one more time?", "tired"),
       pos="erina:l,kaori:r", bridge="the evening of the birthday, the terrace"),
     S("only one person: close-up of {ERINA} smiling sadly, {TERRACE}",
@@ -504,25 +507,28 @@ scenes = [
     S("only one person: {TAKERU_SUIT} setting two small potted basil plants on the white tablecloth, one green and one "
       "wilted, guests leaning in, {BIRTHDAY}, {SPACE}",
       L("takeru", "Same soil. Same window. One got water. One got that teapot.", "quiet")),
-    S("only one person: close-up of {MAI_DRESS} frozen with the teapot in her hands, {US}, {BIRTHDAY}",
-      L("mai", "...It's chamomile. It's just chamomile.", "trembling"), react="kaori:sad:r"),
+    S("only one person: close-up of {MAI_DRESS} frozen with the teapot in her hands, white as paper, {US}, {BIRTHDAY}",
+      L("mai", "No... It's a heart blend. For Papa. Kurosu-san gave it to me. Every Saturday.", "trembling"),
+      react="kaori:sad:r"),
+    S("only one person: close-up of {KUROSU} standing and pointing at Mai, his voice sharp, {BIRTHDAY}",
+      L("kurosu", "She grows the herbs! She brews the tea! I'm a doctor, I never touched that pot!", "loud, cold"),
+      react="mai:sad:l"),
+    S("only one person: close-up of {TAKERU_SUIT} holding up a small cloth pouch of dried leaves, calm, {BIRTHDAY}",
+      L("takeru", "Mai grows chamomile. These aren't chamomile. They came in your pouch, Doctor.", "clear"),
+      L("takeru", "I took one from her shelf a week ago. The police lab has the rest.", "clear")),
     S("only one person: close-up of {FUYU} stepping forward from the wall, stern, {BIRTHDAY}",
-      L("fuyu", "And on Saturdays, Doctor, I've seen you in that greenhouse. Long after visiting hours.", "sharp"),
+      L("fuyu", "Every Saturday, Doctor, I watched you hand her that pouch. Long after visiting hours.", "sharp"),
       L("fuyu", "Forty years in this house. I see everything.", "iron")),
-    S("only one person: close-up of {KUROSU} going pale, his polite smile gone, {BIRTHDAY}",
-      L("kurosu", "Mai, don't say anything. You don't have to say anything.", "hissing")),
-    S("only one person: close-up of {TETSUZO} turning his head slowly toward his youngest daughter, eyes wet, "
-      "{BIRTHDAY}",
-      L("tetsuzo", "Mai. My little Mai. Look at me.", "broken, quiet")),
     S("only one person: close-up of {MAI_DRESS} breaking, tears streaming, the teapot slipping from her hands, "
       "{BIRTHDAY}",
-      L("mai", "You never looked at me, Papa! Kaori got the company! Erina got the parties! I got to make tea!",
-        "sobbing, screaming")),
-    S("only one person: close-up of {MAI_DRESS} pointing a shaking finger at the doctor, {BIRTHDAY}",
-      L("mai", "He said it would only make you tired! So you'd sign everything over before the hospital got it!",
-        "sobbing")),
+      L("mai", "You said it would make Papa strong! You said I was finally helping!", "sobbing, screaming"),
+      L("mai", "I gave it to him every Sunday... I gave it to him with my own hands...", "sobbing")),
+    S("only one person: close-up of {TETSUZO} reaching out a shaking hand toward his youngest daughter, eyes wet, "
+      "{BIRTHDAY}",
+      L("tetsuzo", "Mai. Come here. You made me tea every Sunday because you love me. He used that.", "broken, gentle"),
+      L("tetsuzo", "That's his crime. Not yours.", "firm")),
     S("only one person: close-up of {KUROSU} backing away toward the door, {BIRTHDAY}",
-      L("kurosu", "She's hysterical. I'm leaving. I have patients.", "panicking")),
+      L("kurosu", "This is slander. I'm leaving. I have patients.", "panicking")),
     S("only one person: close-up of {ERINA_DRESS} standing in the doorway with her arms crossed, smiling dangerously, "
       "{BIRTHDAY}",
       L("erina", "Leaving? I called the police an hour ago, Doctor. Takeru told me to.", "sweet, dangerous"),
@@ -531,8 +537,8 @@ scenes = [
     # ---- After ----
     S("only two people: {KAORI_DRESS} on the right holding her crying sister {MAI_DRESS} on the left, both kneeling on "
       "the floor, {BIRTHDAY}, {SPACE}",
-      L("kaori", "You stupid girl. You only had to say you were lonely.", "crying"),
-      L(N, "Kurosu was arrested that night. Mai turned herself in the next morning.", "quiet"), pos="kaori:r"),
+      L("kaori", "You silly girl. You were only trying to help him. We should have helped YOU.", "crying"),
+      L(N, "Kurosu was arrested that night. Mai stayed home. With her family.", "quiet"), pos="kaori:r"),
     S("only two people: {TETSUZO} on the left in his bed, {TAKERU} on the right sitting beside it holding the old "
       "notebook, {BEDROOM}, {SPACE}",
       L("tetsuzo", "Five million. You turned it down. Then you saved my life twice.", "gruff, emotional"),
@@ -543,23 +549,24 @@ scenes = [
       L("tetsuzo", "...Stubborn idiot. Exactly what this family needs.", "laughing hoarsely")),
 
     # ---- Three months later ----
-    S("only two people: {ERINA} on the left at the kitchen table eating his eggs, {FUYU} beside the stove, {KITCHEN}, "
-      "{SPACE}",
-      L(N, "Three months later.", "warm"),
-      L("erina", "Too much salt. Make it again tomorrow. And marry me.", "teasing"),
-      L("fuyu", "Too late, miss. Look at the window.", "dry"), pos="erina:l",
-      bridge="time card: three months later, the kitchen"),
-    S("only two people: {TAKERU} and {KAORI_HOME} sitting side by side on a stone bridge over a koi pond in the morning, "
-      "eating from two bowls of ramen with eggs, {GARDEN}, {SPACE}",
-      L(N, "Mai visits her father every Sunday now. She brings water. Just water.", "soft"),
-      L("kaori", "Father wants you on the board. I want you in the kitchen. Choose.", "dry"), pos="kaori:r",
-      bridge="the garden at sunrise"),
-    S("only one person: close-up of {TAKERU} smiling at her, {GARDEN}",
-      L("takeru", "Can I make you breakfast before the board meeting?", "warm")),
-    S("only one person: close-up of {KAORI_HOME} blushing, looking down at her bowl, a tiny smile, {GARDEN}",
-      L("kaori", "...Every day. That's a contract. You can't quit.", "flustered")),
-    S("only two people: {TAKERU} and {KAORI_HOME} on the stone bridge, her head resting on his shoulder, the koi pond "
-      "shining in the sunrise, {GARDEN}, {SPACE}",
+    S("only three people: {ERINA} on the left, {MAI} in the middle and {KAORI_HOME} on the right sitting at the big "
+      "kitchen table with bowls of ramen with eggs, all three looking up toward the stove, {KITCHEN}, {SPACE}",
+      L(N, "Three months later. Breakfast had become a war.", "warm"),
+      L("erina", "Takeru! Mine has one egg. Kaori's has two. Explain.", "accusing"),
+      L("kaori", "Seniority.", "smug"), pos="erina:l,kaori:r", bridge="time card: three months later, the kitchen"),
+    S("only one person: close-up of {MAI} holding up her bowl shyly, {KITCHEN}",
+      L("mai", "Um... can mine have a smiley face? Like yesterday?", "shy"),
+      L(N, "Mai brings her father water on Sundays now. Just water. He says it's the best tea he's ever had.", "soft")),
+    S("only one person: close-up of {TAKERU} at the stove holding a frying pan, sweating and smiling, {KITCHEN}",
+      L("takeru", "Everybody gets two eggs! And a smiley face! Nobody throws a glass!", "exasperated, warm")),
+    S("only three people: {ERINA} on the left, {MAI} in the middle and {KAORI_HOME} on the right all leaning across the "
+      "kitchen table toward the camera at once, {KITCHEN}, {SPACE}",
+      L("erina", "So which one of us do you like best?", "teasing"),
+      L("kaori", "Answer carefully.", "dangerous"), pos="erina:l,kaori:r"),
+    S("only one person: close-up of {TAKERU} smiling warmly, cheeks a little red, {KITCHEN}",
+      L("takeru", "I take care of this family. All of it. I'm not choosing.", "warm, firm")),
+    S("only one person: close-up of {TETSUZO} in his robe in the kitchen doorway with a cane, laughing, {KITCHEN}",
+      L("tetsuzo", "Good answer, caretaker. Coward's answer. But good.", "laughing"),
       L(N, "I was sold to this family for one year. I think I'll stay a little longer.", "warm")),
 
     # ---- Episode 2 door ----
@@ -575,7 +582,7 @@ scenes = [
     S("{HOST} waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four "
       "fingers, five fingers in total, a big cheerful smile, soft pink sparkly background",
       L("host", "The dead basil plant was the real detective!", "teary, excited"),
-      L("host", "And Kaori's 'every day, that's a contract'? I can't!", "excited"), pos="host:br", place="HOST",
+      L("host", "And poor Mai! Two eggs AND a smiley face for her, please!", "excited"), pos="host:br", place="HOST",
       bridge="the host outro"),
     S("{HOST} pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft "
       "pink sparkly background",

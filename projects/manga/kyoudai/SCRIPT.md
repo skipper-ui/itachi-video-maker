@@ -6,7 +6,7 @@
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-110 panels. Fixed sides: Erina on the left, Kaori on the right. Every change of place opens with a bridge.
+111 panels. Fixed sides: Erina on the left, Kaori on the right. Every change of place opens with a bridge.
 
 
 ## Cold open: the birthday
@@ -199,12 +199,13 @@
 ## Meanwhile
 
 - *Meanwhile, in the greenhouse.*
-- **KUROSU:** He's changing the will on his birthday, Mai. To a hospital. You'll get nothing.
+- **KUROSU:** A new blend for your father's heart, Mai. From a specialist. A little more in Sunday's pot.
 
-- **MAI:** Kaori gets the company. Erina gets the attention. I get to make tea.
-- **MAI:** Just a little more in Sunday's pot. Like you showed me.
+- **MAI:** Really? I can help Papa? Kaori runs the company, Erina's famous... I just make tea.
+- **MAI:** Thank you, Kurosu-san. You're the only one who lets me help.
 
-- **KUROSU:** And if anything is found, there's a caretaker who brings his tray every night.
+- **KUROSU:** He changes the will on his birthday. Before that, the old man has to go.
+- **KUROSU:** Mai brews it. The caretaker carries it. And the doctor signs the certificate.
 
 
 ## The memory
@@ -241,17 +242,18 @@
 - **KAORI:** Three Sundays... and it's dead?
 
 - **KAORI:** Mai...? No. Mai cries over spiders.
+- **TAKERU:** Not Mai. Mai only brews what she's given. Who gives Mai the leaves, Kaori?
 
-- **TAKERU:** I know. That's why I need you to trust me tomorrow. Even if it breaks your heart.
-- **KAORI:** ...It's already broken. Fix it. You fix everything.
+- **TAKERU:** Fuyu sees the doctor in the greenhouse every Saturday. With a little cloth pouch.
+- **KAORI:** Kurosu... Then protect Mai tomorrow. Whatever happens. Promise me.
 
-- **TAKERU:** Tonight, whatever she pours you, drink only a sip. Then trust me.
-- **TETSUZO:** You're telling me my youngest...
+- **TAKERU:** Tonight, drink only a sip of the tea. Mai doesn't know what's in it. Her fiancé does.
+- **TETSUZO:** Kurosu? The boy I trusted with my heart...
 
 - **TETSUZO:** If you're wrong, I'll throw you in the harbor myself.
-- **TETSUZO:** ...If you're right, it's my fault. I never once looked at her.
+- **TETSUZO:** ...And Mai trusted him because I never once looked at her. That part is my fault.
 
-- **ERINA:** Takeru told me everything. About Mai.
+- **ERINA:** Takeru told me everything. About the doctor. And poor Mai.
 - **KAORI:** Then you know I need you tonight. Can you play the brat one more time?
 
 - **ERINA:** Big sister. I've been practicing my whole life.
@@ -280,28 +282,31 @@
 
 - **TAKERU:** Same soil. Same window. One got water. One got that teapot.
 
-- **MAI:** ...It's chamomile. It's just chamomile.
+- **MAI:** No... It's a heart blend. For Papa. Kurosu-san gave it to me. Every Saturday.
 
-- **FUYU:** And on Saturdays, Doctor, I've seen you in that greenhouse. Long after visiting hours.
+- **KUROSU:** She grows the herbs! She brews the tea! I'm a doctor, I never touched that pot!
+
+- **TAKERU:** Mai grows chamomile. These aren't chamomile. They came in your pouch, Doctor.
+- **TAKERU:** I took one from her shelf a week ago. The police lab has the rest.
+
+- **FUYU:** Every Saturday, Doctor, I watched you hand her that pouch. Long after visiting hours.
 - **FUYU:** Forty years in this house. I see everything.
 
-- **KUROSU:** Mai, don't say anything. You don't have to say anything.
+- **MAI:** You said it would make Papa strong! You said I was finally helping!
+- **MAI:** I gave it to him every Sunday... I gave it to him with my own hands...
 
-- **TETSUZO:** Mai. My little Mai. Look at me.
+- **TETSUZO:** Mai. Come here. You made me tea every Sunday because you love me. He used that.
+- **TETSUZO:** That's his crime. Not yours.
 
-- **MAI:** You never looked at me, Papa! Kaori got the company! Erina got the parties! I got to make tea!
-
-- **MAI:** He said it would only make you tired! So you'd sign everything over before the hospital got it!
-
-- **KUROSU:** She's hysterical. I'm leaving. I have patients.
+- **KUROSU:** This is slander. I'm leaving. I have patients.
 
 - **ERINA:** Leaving? I called the police an hour ago, Doctor. Takeru told me to.
 
 
 ## After
 
-- **KAORI:** You stupid girl. You only had to say you were lonely.
-- *Kurosu was arrested that night. Mai turned herself in the next morning.*
+- **KAORI:** You silly girl. You were only trying to help him. We should have helped YOU.
+- *Kurosu was arrested that night. Mai stayed home. With her family.*
 
 - **TETSUZO:** Five million. You turned it down. Then you saved my life twice.
 - **TETSUZO:** Your debt's gone. You're free. Leave if you want.
@@ -312,17 +317,21 @@
 
 ## Three months later
 
-- *Three months later.*
-- **ERINA:** Too much salt. Make it again tomorrow. And marry me.
-- **FUYU:** Too late, miss. Look at the window.
+- *Three months later. Breakfast had become a war.*
+- **ERINA:** Takeru! Mine has one egg. Kaori's has two. Explain.
+- **KAORI:** Seniority.
 
-- *Mai visits her father every Sunday now. She brings water. Just water.*
-- **KAORI:** Father wants you on the board. I want you in the kitchen. Choose.
+- **MAI:** Um... can mine have a smiley face? Like yesterday?
+- *Mai brings her father water on Sundays now. Just water. He says it's the best tea he's ever had.*
 
-- **TAKERU:** Can I make you breakfast before the board meeting?
+- **TAKERU:** Everybody gets two eggs! And a smiley face! Nobody throws a glass!
 
-- **KAORI:** ...Every day. That's a contract. You can't quit.
+- **ERINA:** So which one of us do you like best?
+- **KAORI:** Answer carefully.
 
+- **TAKERU:** I take care of this family. All of it. I'm not choosing.
+
+- **TETSUZO:** Good answer, caretaker. Coward's answer. But good.
 - *I was sold to this family for one year. I think I'll stay a little longer.*
 
 
@@ -337,6 +346,6 @@
 ## Host outro
 
 - **HOST:** The dead basil plant was the real detective!
-- **HOST:** And Kaori's 'every day, that's a contract'? I can't!
+- **HOST:** And poor Mai! Two eggs AND a smiley face for her, please!
 
 - **HOST:** Who is the fourth sister? Comment KYOUDAI for episode two!
