@@ -1432,7 +1432,7 @@ def main():
     motion = spec.get("visuals") == "motion"
     prompts = [] if motion else [f"{s['image'].format(character=spec['character'])}, {spec['style']}" for s in scenes]
 
-    print(f"Generating narration{"" if motion else " and images"} for {len(scenes)} scenes...")
+    print(f"Generating narration{'' if motion else ' and images'} for {len(scenes)} scenes...")
     if spec.get("cast"):
         prepare_emotive(spec, out_dir)
     with ThreadPoolExecutor(max_workers=4) as pool:
