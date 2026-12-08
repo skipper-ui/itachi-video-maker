@@ -42,9 +42,8 @@ BUBBLES = [
     ("tl", "I LOVE YOU... AGAIN.", "f", (0.25, 0.3), 34, 10),
     ("bl", "CHRISTMAS EVE... AGAIN?!", "m", (0.25, 0.3), 34, 10),
     ("bl", "THAT'S LOOP 42.", "m", (0.22, 0.78), 32, 9),
-    ("r", "DON'T SAY IT.", "m", (0.3, 0.12), 36, 8),
-    ("r", "IF I SAY IT, YOU DIE.", "f", (0.72, 0.3), 32, 10),
-    ("r", "THEN LET'S SAVE TOMORROW.", "m", (0.3, 0.9), 30, 11),
+    ("r", "IF I SAY IT, YOU DIE.", "f", (0.82, 0.88), 32, 10),
+    ("r", "THEN LET'S SAVE TOMORROW.", "m", (0.2, 0.55), 30, 11),
 ]
 
 def draw():

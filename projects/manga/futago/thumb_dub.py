@@ -41,9 +41,9 @@ BUBBLES = [
     ("tl", "...OR SHOULD I CALL YOU SHION?", "f", (0.25, 0.3), 30, 11),
     ("bl", "MY TWIN TOOK MY NAME.", "m", (0.25, 0.3), 32, 10),
     ("bl", "SO I TOOK HIS.", "m", (0.22, 0.78), 34, 8),
-    ("r", "THAT MAN IS SHION!", "f", (0.72, 0.12), 32, 9),
-    ("r", "PROVE IT.", "m", (0.3, 0.3), 38, 8),
-    ("r", "YOU PUSHED THE WRONG TWIN.", "m", (0.3, 0.9), 30, 11),
+    ("r", "THAT MAN IS SHION!", "f", (0.85, 0.72), 30, 8),
+    ("r", "PROVE IT.", "m", (0.18, 0.55), 38, 8),
+    ("r", "YOU PUSHED THE WRONG TWIN.", "m", (0.25, 0.9), 30, 11),
 ]
 
 def draw():
