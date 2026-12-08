@@ -453,7 +453,7 @@ scenes = [
       L("shige", "My wife is in that same hospital. Third floor. I visit every Sunday night.", "gentle"),
       L("shige", "I was there, son. I saw her fall. I take pictures of everything. It's a sickness.", "wry")),
     S("close-up of one single glossy photograph lying on a wooden bench under a streetlight, no newspaper, no writing, "
-      "the photo shows a man carrying a young woman toward glowing glass doors under a plain red cross lamp, {PARK}",
+      "the photo shows a man carrying an unconscious young woman with long black hair in both arms, her eyes closed and one arm hanging limp, toward glowing glass doors, a big plain red cross shape glowing above the doors, no signs, no numbers, {PARK}",
       L(N, "The same moment. But not cropped.", "intense"),
       L(N, "The red cross over the door. Her limp arm. And in the corner of the frame...", "intense")),
     S("close-up of the corner of a photograph: a young woman with light-brown hair tied with a pale blue ribbon, "
