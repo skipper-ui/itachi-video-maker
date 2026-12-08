@@ -1,0 +1,2392 @@
+{
+ "title": "Everyone Called Me the Copy Machine Guy... Then the Woman I Stopped From Eating a Cookie at a Bar Walked In as Our New CEO | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "yuma": "am_michael",
+  "reika": "bf_emma",
+  "yurika": "af_sky",
+  "oshima": "am_eric",
+  "sawa": "af_nicole",
+  "gen": "bm_george",
+  "tanabe": "am_puck",
+  "dad": "bm_lewis",
+  "master": "am_adam",
+  "guest": "am_adam",
+  "staff": "af_heart",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "TX3LPaxmHKxFdv7VOQHJ",
+   "yuma": "TX3LPaxmHKxFdv7VOQHJ",
+   "reika": "Xb7hH8MSUJpSbSDYk0k2",
+   "yurika": "cgSgspJ2msm6clMCkdW9",
+   "oshima": "nPczCjzI2devNBz1zQrb",
+   "sawa": "vFLqXa8bgbofGarf6fZh",
+   "gen": "JBFqnCBsd6RMkjVDRZzb",
+   "tanabe": "IKne3meq5aSn9XLyUdCD",
+   "dad": "pqHfZKP75CvOlQylNhV4",
+   "master": "onwK4e9ZLuTAKqWW03F9",
+   "guest": "CwhRBWXzGAHq8TQ4Fs17",
+   "staff": "FGY2WhTYpPnrIDTdsKH5",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "yuma",
+   "reika",
+   "yurika",
+   "oshima",
+   "sawa",
+   "gen",
+   "tanabe",
+   "dad",
+   "master",
+   "guest",
+   "staff"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "yuma",
+    "oshima",
+    "gen",
+    "tanabe",
+    "dad",
+    "master",
+    "guest"
+   ],
+   "female": [
+    "reika",
+    "yurika",
+    "sawa",
+    "staff",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "yuma": "character reference portrait, waist-up front view of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "reika": "character reference portrait, waist-up front view of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "yurika": "character reference portrait, waist-up front view of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "oshima": "character reference portrait, waist-up front view of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "sawa": "character reference portrait, waist-up front view of Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "gen": "character reference portrait, waist-up front view of Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "tanabe": "character reference portrait, waist-up front view of Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) at a podium on stage spreading his arms proudly, holding up a round golden butter cookie shaped like a smiling sun in a clear plastic wrapper with no printing, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Sunny Cookies! One hundred percent peanut-free! In every school lunch in Japan from Monday!",
+     {
+      "tone": "booming, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) pushing through a row of reporters at the front of the hall, carrying a small white cooler box with a blue lid, out of breath, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Please! Don't open those boxes!",
+     {
+      "tone": "urgent, breathless"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) standing at the side of the stage, cool gray eyes fixed on the crowd, one hand raised, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Let him speak.",
+     {
+      "tone": "calm, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "LAUNCH",
+   "react": [
+    {
+     "who": "oshima",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) catching his breath and holding up the small white cooler box, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three weeks ago, I was the copy machine guy.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "My name is Yuma Asahina. And I was about to stop the biggest launch in our company's history.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) kneeling and pulling a jammed sheet of paper out of a big office copier, Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie) behind him holding a coffee and grinning, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "Asahina! The copier's eating my slides again!",
+     {
+      "tone": "offscreen, desperate"
+     }
+    ],
+    [
+     "narrator",
+     "Three weeks earlier. Hinata Foods, general affairs. Copiers, coffee machines, broken chairs. That's me.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "tanabe",
+    "yuma"
+   ],
+   "place": "OFFICE",
+   "bridge": "time card: three weeks earlier, the general affairs office"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie) laughing with a coffee mug, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tanabe",
+     "Twelve years he's kept this place running, and they still call him the copy machine guy!",
+     {
+      "tone": "cheerful"
+     }
+    ],
+    [
+     "yuma",
+     "The copy machine likes me. That's more than I can say for the printer.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "tanabe"
+   ],
+   "place": "OFFICE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) walking past the copier with a stack of folders, giving a small cool wave, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Yurika Hanazawa, the top seller in sales. My girlfriend of two years. At work, she pretended not to know me.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "yurika",
+     "Asahina-san. The coffee machine on six is broken. Again.",
+     {
+      "tone": "polite, distant"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "OFFICE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) leaning on a desk with a thick folder, smiling greasily, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Section Chief Oshima. Sunny Cookies were his project. If they went into every school lunch in Japan, he'd be a director.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "oshima",
+     "Asahina! Stay late tonight. I have a little job for you.",
+     {
+      "tone": "jovial, loud"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "OFFICE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) on the left holding out one sheet of paper with a small red dot sticker in its corner, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right beside a paper shredder, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Shred this. Lab's being fussy. A rerun said it's clean.",
+     {
+      "tone": "casual"
+     }
+    ],
+    [
+     "narrator",
+     "A sheet from the quality lab. With a small red dot in the corner.",
+     {
+      "tone": "slow"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima",
+    "yuma"
+   ],
+   "place": "COPY",
+   "bridge": "that night, the copy room",
+   "pos": {
+    "oshima": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of a hand holding one sheet of paper with a small round red dot sticker in its top corner, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, a paper shredder below it, no faces, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Twelve years of fixing things teaches you to read stickers. A red dot meant one thing.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "narrator",
+     "Peanut. Found in the peanut-free cookies.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "COPY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) looking up from the paper, calm and firm, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Chief. This batch failed. These are going into school lunches.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "COPY",
+   "react": [
+    {
+     "who": "oshima",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) leaning in close with a cold smile, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "The rerun was clean. Shred it, or tomorrow you're the copy machine guy in the basement.",
+     {
+      "tone": "menacing"
+     }
+    ],
+    [
+     "oshima",
+     "Your choice, Asahina.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "COPY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) alone at a desk at night typing on a computer with a blank screen, his face lit by the monitor, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I didn't shred it. I put the batch on hold in the system. Anyone could do that. Nobody ever did.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "OFFICE",
+   "bridge": "later that night, back at his desk"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) opening a white chest freezer in a dim basement and placing one small sealed box inside, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And I did one more thing nobody does. Company rule: keep one retained sample from every batch.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "I put one box of that batch in the basement freezer. Just in case.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BASEMENT",
+   "bridge": "after midnight, the basement freezer"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) pointing angrily at Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) in front of the office, coworkers at their desks staring, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Asahina LOST the lab report! Twelve years and he can't keep one piece of paper!",
+     {
+      "tone": "shouting"
+     }
+    ],
+    [
+     "oshima",
+     "Basement archive. Starting today.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima",
+    "yuma"
+   ],
+   "place": "OFFICE",
+   "bridge": "the next morning, the office"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) at her desk looking away, saying nothing, in a busy open-plan general affairs office in the morning, rows of desks with computers showing only blank screens, a big gray office copier by the wall, potted plants, big windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Yurika didn't look up from her screen.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "OFFICE",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) on the left holding out a small silver key, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right looking at it, the rooftop at dusk, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "Chief Oshima is going to be a director. You're going to the basement.",
+     {
+      "tone": "matter-of-fact"
+     }
+    ],
+    [
+     "yurika",
+     "I can't date the basement, Yuma. Here. Your spare key.",
+     {
+      "tone": "cool"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma",
+    "yurika"
+   ],
+   "place": "ROOF",
+   "bridge": "that evening, the rooftop",
+   "pos": {
+    "yurika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) taking the key quietly, a tired small smile, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "...I hope he fixes your coffee machine.",
+     {
+      "tone": "quiet, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) turning away with a little smirk, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "He won't have to. Directors have people for that.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) at a short wooden counter with a beer, a woman further down the counter alone, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) staring into a glass, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, I went to the only bar where nobody knew my name.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "narrator",
+     "There was one other customer. A woman in a gray hoodie, drinking like she'd lost a war.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "BAR",
+   "bridge": "that night, a standing bar under the railway"
+  },
+  {
+   "fx": [],
+   "image": "only one person: an old bar master in a black apron setting a small plate on the counter with a round golden butter cookie shaped like a smiling sun in a clear plastic wrapper with no printing, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "master",
+     "On the house. Some salesman left a box. Peanut-free, he said. For kids.",
+     {
+      "tone": "gruff"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left grabbing the wrist of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) on the right just as she lifts a round golden butter cookie shaped like a smiling sun in a clear plastic wrapper with no printing, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Don't eat that.",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "yuma",
+     "...Sorry. Are you allergic to peanuts?",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "BAR",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) staring at him wide-eyed, the cookie frozen in her hand, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Very. Since I was six. How did you know?",
+     {
+      "tone": "stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) letting go and looking down at the cookie, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "I didn't. But that batch failed a peanut test. And I'm the only one who didn't shred the report.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) putting the cookie down slowly, her eyes sharp now, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Tell me everything. I'm buying.",
+     {
+      "tone": "intense"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) and Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) leaning on the counter side by side, talking, empty glasses between them, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I told a stranger everything. The red dot. The freezer. The basement.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "reika",
+     "You didn't shred it. Even knowing it would cost you everything.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) shrugging with a small smile, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Somebody's kid eats those. The copier can wait.",
+     {
+      "tone": "simple"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BAR"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) fixing a bent spoke of a black umbrella with a tiny screwdriver from his tool pouch, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) watching him with her chin on her hand, the wet alley, in a narrow alley under a railway bridge at night, wet pavement, red paper lanterns with no writing, a train passing above, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "You carry a screwdriver to a bar?",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "yuma",
+     "I carry a screwdriver everywhere. Things break everywhere.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "ALLEY",
+   "bridge": "outside, in the rain, under the railway",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) under the fixed umbrella, smiling softly for the first time, in a narrow alley under a railway bridge at night, wet pavement, red paper lanterns with no writing, a train passing above, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "I start a new job on Monday. I was dreading it. Not anymore.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "reika",
+     "Call me Rei.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "ALLEY"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the company auditorium full of employees, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) walking onto the stage to the podium, in a company auditorium, a stage with a podium, rows of employees in office clothes seen from behind, a big screen showing only a plain blue background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Monday. An all-hands meeting. The founder's granddaughter, back from London, was our new CEO.",
+     {
+      "tone": "neutral"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "AUDITORIUM",
+   "bridge": "Monday morning, the company auditorium"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at the podium, cool and composed, in a company auditorium, a stage with a podium, rows of employees in office clothes seen from behind, a big screen showing only a plain blue background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "I'm Reika Sumeragi. I don't like speeches. I like people who do their jobs when nobody's watching.",
+     {
+      "tone": "cool"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "AUDITORIUM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) in the back row with his mouth open, a paper coffee cup tipping out of his hand, in a company auditorium, a stage with a podium, rows of employees in office clothes seen from behind, a big screen showing only a plain blue background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Rei.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "narrator",
+     "I dropped my coffee on the archive manager's shoes.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "AUDITORIUM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) in the front row clapping loudly with a fawning smile, in a company auditorium, a stage with a podium, rows of employees in office clothes seen from behind, a big screen showing only a plain blue background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Welcome, President! Sunny Cookies launch in three weeks. You'll love them!",
+     {
+      "tone": "fawning"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "AUDITORIUM",
+   "react": [
+    {
+     "who": "reika",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at the podium, her eyes finding someone at the back of the hall, in a company auditorium, a stage with a podium, rows of employees in office clothes seen from behind, a big screen showing only a plain blue background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "I'm sure I will, Chief Oshima. I'm sure I will.",
+     {
+      "tone": "cool, meaningful"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "AUDITORIUM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left at a small desk with a desk lamp, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right standing between the metal shelves, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That afternoon, the new CEO walked into the basement. Alone.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "reika",
+     "So. The copy machine guy.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "BASEMENT",
+   "bridge": "that afternoon, the basement archive",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) standing up stiffly and bowing deeply, sweating, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "President. About Friday. I'm sorry I grabbed your wrist.",
+     {
+      "tone": "nervous"
+     }
+    ],
+    [
+     "reika",
+     "You stopped me eating our own cookie. I know what you did.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) laying her hand flat on the lid of the white chest freezer, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Is it still in there?",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "yuma",
+     "One box. Sealed. Nobody's touched it.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) looking at him with a faint smile, arms crossed, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Then I need you upstairs. My assistant. Officially... the CEO's copy machine guy.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BASEMENT",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) glancing back at the humming freezer, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "If I go upstairs, who watches the freezer?",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) raising one eyebrow, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Then the freezer comes with you.",
+     {
+      "tone": "deadpan"
+     }
+    ],
+    [
+     "narrator",
+     "That's how a chest freezer ended up in the president's office.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left kneeling and tightening the base of a leather office chair with a screwdriver, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right at her glass desk reading a blank document, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Working for her was easy. She said exactly what she meant. Usually in four words or less.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "reika",
+     "Chair. Squeaks. Left side.",
+     {
+      "tone": "without looking up"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "CEO",
+   "bridge": "the next week, the president's office",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at her desk at night eating a convenience-store pudding with a plastic spoon, caught, cheeks puffed, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She also ate convenience-store pudding at three in the morning and pretended she didn't.",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "reika",
+     "This is a business dinner.",
+     {
+      "tone": "defensive, mouth full"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small handwritten list card pinned to a glass desk beside a cup of pudding, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, a small drawing of a smiling sun crossed out with a red line, no faces, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I made her a list. Every snack in the building that was safe for her. I checked every one.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) holding the little card, her cheeks turning pink, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Nobody has ever checked for me. I always check alone.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "yuma",
+     "Now there are two of us. Measure twice.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "only three people: three young office women crowding around Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) in the cafeteria holding out a broken umbrella, a phone and a stapler, in a bright company cafeteria at lunchtime, long tables, trays, a glass wall onto a garden, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "Asahina-san! Since you went upstairs you're so cool! Can you fix my umbrella? And my heart?",
+     {
+      "tone": "flirty, giggling"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "CAFETERIA",
+   "bridge": "lunchtime, the cafeteria"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) watching from the cafeteria doorway with a dark scowl, holding a tray, in a bright company cafeteria at lunchtime, long tables, trays, a glass wall onto a garden, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Asahina. My office. Now. The chair squeaks.",
+     {
+      "tone": "icy"
+     }
+    ],
+    [
+     "yuma",
+     "I fixed it this morning.",
+     {
+      "tone": "confused"
+     }
+    ],
+    [
+     "reika",
+     "It squeaks NOW.",
+     {
+      "tone": "jealous"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "CAFETERIA"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) at a cafeteria table watching them with narrowed eyes, in a bright company cafeteria at lunchtime, long tables, trays, a glass wall onto a garden, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Yurika saw all of it.",
+     {
+      "tone": "ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "CAFETERIA",
+   "react": [
+    {
+     "who": "yurika",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) on the left leaning against the copier close to Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right, who steps back, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "Yuma. I made a mistake. Oshima's a pig. You were always the sweet one.",
+     {
+      "tone": "soft, sultry"
+     }
+    ],
+    [
+     "yurika",
+     "Take me back? The CEO's assistant needs a girlfriend.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma",
+    "yurika"
+   ],
+   "place": "COPY",
+   "bridge": "that evening, the copy room",
+   "pos": {
+    "yurika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) calm, holding up a small silver key, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "You gave this back, remember? I changed the lock the same day.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "yuma",
+     "Fixing things is my job. Some things you don't fix. You replace.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "COPY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) with a flash of anger, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "You'll regret this. Basement boys don't get second chances.",
+     {
+      "tone": "hissing"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "COPY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) standing just outside the copy room door, listening, a tiny satisfied smile, in a small windowless copy room at night, a big gray office copier, a paper shredder, shelves of paper reams, one buzzing fluorescent light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I didn't know the president was outside the door.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "COPY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) on the left and Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right standing side by side facing the elevator doors, not looking at each other, both with crossed arms, inside a mirrored office elevator with brushed steel walls, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "He'll get bored of you, President. He likes things that are broken.",
+     {
+      "tone": "sweet, poisonous"
+     }
+    ],
+    [
+     "reika",
+     "Then why did he throw you out?",
+     {
+      "tone": "cool"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yurika"
+   ],
+   "place": "ELEVATOR",
+   "bridge": "the next morning, the elevator",
+   "pos": {
+    "yurika": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) gritting her teeth, cheeks red with anger, inside a mirrored office elevator with brushed steel walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "...!",
+     {
+      "tone": "furious silence"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "ELEVATOR",
+   "react": [
+    {
+     "who": "reika",
+     "face": "smirk",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) on the left and Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) on the right in the back seat of a black car, her hand on his arm, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, in a car outside the building.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "yurika",
+     "He turned me down. In a copy room. Me.",
+     {
+      "tone": "seething"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima",
+    "yurika"
+   ],
+   "place": "CAR",
+   "bridge": "meanwhile, a black car outside the building",
+   "pos": {
+    "oshima": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) smiling and patting a thick folder on his knee, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Good. Let him play assistant. The release form for that batch is signed. With HIS seal.",
+     {
+      "tone": "smug"
+     }
+    ],
+    [
+     "oshima",
+     "If one kid gets sick, it's Asahina's batch. Not mine.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "CAR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) holding up a small new plastic seal stamp between two fingers, smiling, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "He kept his late father's seal in his desk drawer. I had a copy made while he slept.",
+     {
+      "tone": "proud"
+     }
+    ],
+    [
+     "yurika",
+     "Two years of dating him had to be good for something.",
+     {
+      "tone": "cruel"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "CAR"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) laughing, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "And the vice chairman will be very happy when his niece's first launch is a disaster.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "CAR"
+  },
+  {
+   "fx": [],
+   "image": "an 8-year-old Japanese boy with short black hair dropping a small wooden seal stamp on a workshop floor, a gentle middle-aged craftsman with a towel around his neck turning toward him, in warm sepia flashback light, in a tiny old wooden workshop full of carving tools, twenty years ago, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My father carved seals for a living. When I was eight, I dropped the one he'd made for me.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY",
+   "bridge": "memory: twenty years earlier, his father's workshop"
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of an old wooden seal stamp in a man's palm, a tiny notch chipped out of its round rim, warm sepia light, no characters visible, in warm sepia flashback light, in a tiny old wooden workshop full of carving tools, twenty years ago, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Don't cry. A seal anyone can copy. A chip like this, nobody can.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "dad",
+     "Now it's really yours.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) at his apartment table at night holding the same old wooden seal, thinking, in a small tidy one-room apartment at night, a low table, a toolbox, a futon, a window with city lights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I'd stamped my name with that chip for twenty years.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "APT",
+   "bridge": "back to today, Yuma's apartment"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) slapping a form down on a glass desk in front of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high), Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) standing beside the desk, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "President! The failed batch was released. And look whose seal is on it!",
+     {
+      "tone": "triumphant"
+     }
+    ],
+    [
+     "oshima",
+     "Asahina approved it! Then he 'lost' the report to cover himself!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima",
+    "reika",
+    "yuma"
+   ],
+   "place": "CEO",
+   "bridge": "two days later, the president's office"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a white form on a glass desk with a round red ink seal mark on white paper, a plain red ring with a tiny notch chipped out of its rim, no characters inside, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, no faces, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name. My seal. On a release I never saw.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) standing in the doorway with folded hands and a thin smile, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gen",
+     "Reika. The board is concerned. Your assistant must be suspended. Today.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "narrator",
+     "Vice Chairman Sumeragi. Her uncle. He'd wanted the president's chair for twenty years.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "gen"
+   ],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) with her hands pressed flat on the desk, jaw tight, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Asahina. You're suspended until the review.",
+     {
+      "tone": "strained"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "CEO",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "sad",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) bowing calmly, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Understood, President. I'll keep the freezer cold.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "CEO"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) sitting alone on the floor of the dark basement with his back against the white chest freezer, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The freezer went back to the basement. So did I.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BASEMENT",
+   "bridge": "that night, the basement"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) sitting down on the floor next to Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt), holding out a convenience-store pudding, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Business dinner.",
+     {
+      "tone": "small"
+     }
+    ],
+    [
+     "reika",
+     "I know it isn't you. I can't prove it in a board room.",
+     {
+      "tone": "frustrated"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "BASEMENT",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair loose and a little messy, wearing an oversized gray hoodie and black jeans) with tears in her eyes, angry at herself, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "I suspended the only person who told me the truth. I hate this job.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) smiling gently, holding up the old wooden seal, in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest freezer, one fluorescent light, a small desk with a desk lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "You don't have to prove it, Rei. The freezer will. And my father will.",
+     {
+      "tone": "warm, certain"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "BASEMENT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left and Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat) on the right at a white lab bench, Sawa scowling over her thick glasses, in a bright food quality lab, white benches, microscopes, rows of small glass bottles with no labels, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sawa",
+     "The suspended boy. In my lab. Do you want me fired too?",
+     {
+      "tone": "gruff"
+     }
+    ],
+    [
+     "yuma",
+     "You put the red dot on that report, Chief Sawa. Didn't you?",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sawa",
+    "yuma"
+   ],
+   "place": "LAB",
+   "bridge": "the next morning, the quality lab",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat) taking off her glasses and rubbing her eyes, in a bright food quality lab, white benches, microscopes, rows of small glass bottles with no labels, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sawa",
+     "Oshima made me run it again with a 'cleaner' sample. Then told me to forget the first one.",
+     {
+      "tone": "bitter"
+     }
+    ],
+    [
+     "sawa",
+     "Thirty years I've tested cookies. I never forgot a single one.",
+     {
+      "tone": "fierce"
+     }
+    ]
+   ],
+   "refs": [
+    "sawa"
+   ],
+   "place": "LAB"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat) holding up a small white test strip, in a bright food quality lab, white benches, microscopes, rows of small glass bottles with no labels, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "The launch is Saturday. If I bring the retained sample from that batch...",
+     {
+      "tone": "steady"
+     }
+    ],
+    [
+     "sawa",
+     "Then I bring a strip. Five minutes. Red line means peanut. In front of everybody.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": [
+    "sawa"
+   ],
+   "place": "LAB"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the launch hall, reporters with cameras, Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) at the podium beside a long table of cookie boxes, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Saturday. The launch.",
+     {
+      "tone": "tense"
+     }
+    ],
+    [
+     "narrator",
+     "Three hundred schools had signed up. The first boxes would ship that night.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH",
+   "bridge": "Saturday, the launch hall"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) on the left in the front row smiling thinly, Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) on the right in the second row smiling, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Her uncle was in the front row. Yurika was right behind him.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "gen",
+    "yurika"
+   ],
+   "place": "LAUNCH",
+   "pos": {
+    "yurika": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) at a podium on stage spreading his arms proudly, holding up a round golden butter cookie shaped like a smiling sun in a clear plastic wrapper with no printing, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Sunny Cookies! One hundred percent peanut-free! In every school lunch in Japan from Monday!",
+     {
+      "tone": "booming"
+     }
+    ],
+    [
+     "narrator",
+     "And then I walked in.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) on the left setting a small white cooler box with a blue lid on the long table, Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right on stage watching him, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "This is the retained sample from batch three. The batch on that table.",
+     {
+      "tone": "clear"
+     }
+    ],
+    [
+     "yuma",
+     "The lab found peanut in it. Someone told them to forget.",
+     {
+      "tone": "clear"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "LAUNCH",
+   "pos": {
+    "yuma": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) red-faced, pointing, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "He's suspended! He's a liar who lost a report! Security!",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) stepping to the front of the stage, cold, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Nobody touches that box. Chief Sawa. Please.",
+     {
+      "tone": "iron"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat) walking up onto the stage in her white lab coat carrying a small test kit, reporters turning their cameras toward her, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sawa",
+     "Five minutes. Somebody time it.",
+     {
+      "tone": "gruff"
+     }
+    ]
+   ],
+   "refs": [
+    "sawa"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of a small white test strip held in tweezers above a cookie broken in half, one bright red line appearing on the strip, no text, no numbers, no faces, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The longest five minutes of my life. Then the line came up.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "sawa",
+     "Red. Peanut. Same as the first time.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a shocked female reporter lowering her camera, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "In a school lunch?! Three hundred schools?!",
+     {
+      "tone": "shocked"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) sweating, waving a white form with a round red ink seal mark on white paper, a plain red ring with a tiny notch chipped out of its rim, no characters inside, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Then he's guilty! His seal is on the release! HIS!",
+     {
+      "tone": "desperate"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) taking an old wooden seal stamp out of his breast pocket, calm, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "My father carved my seal. I dropped it when I was eight. It has a chip in the rim.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "close-up of two round red ink seal marks side by side on white paper on a table, the left one a plain perfect red ring, the right one a red ring with a tiny notch chipped out of its rim, no characters inside either, no faces, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Mine has the chip. The one on that form doesn't. It's a copy.",
+     {
+      "tone": "clear"
+     }
+    ],
+    [
+     "narrator",
+     "Every reporter in the room leaned in.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) going pale in her seat, both hands over her mouth, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Only one person ever had my desk drawer key, Yurika.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "LAUNCH",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) jumping up and pointing at the stage in panic, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yurika",
+     "He told me to! Oshima said Yuma would take the fall! He said nobody would ever check!",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "yurika"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) turning on her, furious, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oshima",
+     "Shut up, you idiot!",
+     {
+      "tone": "roaring"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima"
+   ],
+   "place": "LAUNCH",
+   "react": [
+    {
+     "who": "yurika",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses and a stern mouth, wearing a white lab coat) folding her arms, glaring at Oshima over her thick glasses, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sawa",
+     "And for the record, Chief. I remember the first test. You told me to forget it. I didn't.",
+     {
+      "tone": "iron"
+     }
+    ]
+   ],
+   "refs": [
+    "sawa"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at the front of the stage, calm and absolute, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Batch three is recalled. Today. Every box. Chief Oshima, you're relieved of duty.",
+     {
+      "tone": "absolute"
+     }
+    ],
+    [
+     "reika",
+     "Miss Hanazawa, so are you.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) in the front row standing up quietly and buttoning his jacket, his thin smile gone, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Her uncle left before anyone could ask him a question.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "gen"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) turning to the cameras with one hand toward Yuma, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "This man is the only reason no child got hurt. Write that down.",
+     {
+      "tone": "fierce"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "LAUNCH",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "wide shot of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) and Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) being walked out of the hall by two security guards, reporters' flashes, in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a photo of a golden cookie, rows of reporters with cameras, white flowers, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Oshima was fired that week. The police took an interest in the forged seal.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "narrator",
+     "Yurika kept her job offer from a rival company for exactly one day. News travels.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "oshima",
+    "yurika"
+   ],
+   "place": "LAUNCH"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie) on the left lifting a white chest freezer with both arms, grinning, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right holding the door open, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tanabe",
+     "Twelve years, and the copy machine guy brings down a section chief! I'm framing this freezer!",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "tanabe",
+    "yuma"
+   ],
+   "place": "CEO",
+   "bridge": "the next Monday, the president's office",
+   "pos": {
+    "tanabe": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) and Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) leaning on the railing side by side at dusk, the city glowing below, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Director of Quality. Your own team. Your own lab. Say yes.",
+     {
+      "tone": "dry, nervous"
+     }
+    ],
+    [
+     "yuma",
+     "Can I keep the basement?",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "ROOF",
+   "bridge": "that evening, the rooftop"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) laughing for the first time, hand over her mouth, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "Only if I can visit. With pudding.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) smiling gently at her, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "yuma",
+     "Rei. Is that still allowed? Calling you Rei?",
+     {
+      "tone": "shy"
+     }
+    ]
+   ],
+   "refs": [
+    "yuma"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) blushing hard, holding the sleeve of his jacket, looking away, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "reika",
+     "...Only you. Nobody else. That's an order.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "reika"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a navy suit, a white shirt and a gray knit tie) holding a black umbrella over Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) as the first raindrops fall, her hand on his sleeve, on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I fixed copiers for twelve years. It turns out I was waiting for one thing worth keeping.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "reika",
+    "yuma"
+   ],
+   "place": "ROOF"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) sitting alone in the back of a dark car at night holding an old faded photograph, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And that night, in a dark car, her uncle was looking at an old photograph.",
+     {
+      "tone": "mysterious"
+     }
+    ]
+   ],
+   "refs": [
+    "gen"
+   ],
+   "place": "CAR",
+   "bridge": "that night, the vice chairman's car"
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old faded photograph in a gloved hand: two young men in work clothes smiling in front of a small wooden workshop, one holding a carving knife, no text, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gen",
+     "Asahina... the seal carver's son. So you came back after all.",
+     {
+      "tone": "cold, quiet"
+     }
+    ],
+    [
+     "gen",
+     "Your father knew my secret. Let's see if you do.",
+     {
+      "tone": "menacing"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CAR"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four fingers, five fingers in total, a big cheerful smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "The chip in the seal! I knew that dad was a genius!",
+     {
+      "tone": "teary, excited"
+     }
+    ],
+    [
+     "host",
+     "And Rei only for him? I'm screaming!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "the host outro",
+   "pos": {
+    "host": "br"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "What is the uncle's secret? Comment SHACHO for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "oshima_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit and a maroon tie), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "oshima"
+   ]
+  },
+  "oshima_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit and a maroon tie), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "oshima"
+   ]
+  },
+  "reika_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a charcoal gray suit jacket), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "reika"
+   ]
+  },
+  "reika_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Reika (a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her hair in a low ponytail, wearing a charcoal gray suit jacket), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "reika"
+   ]
+  },
+  "yuma_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt and a gray knit tie), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yuma"
+   ]
+  },
+  "yuma_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt and a gray knit tie), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yuma"
+   ]
+  },
+  "yuma_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt and a gray knit tie), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yuma"
+   ]
+  },
+  "yurika_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a cream blouse with a bow at the neck), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yurika"
+   ]
+  },
+  "yurika_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a cream blouse with a bow at the neck), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yurika"
+   ]
+  }
+ }
+}
