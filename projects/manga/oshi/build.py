@@ -349,7 +349,7 @@ scenes = [
       L(N, "Which brings us back to the confetti.", "dry"),
       L("ruri", "Is it Seira? Is it the money? I'll take half my pay. I'll stop complaining about the tea.", "desperate"),
       pos="ruri:l", bridge="back to the dressing room, six days before Budokan"),
-    S("only one person: close-up of {TAKUMI} looking at her, unable to say it, {DRESSING}",
+    S("only one person: close-up of a single man standing alone, {TAKUMI} looking down to the side with his lips pressed, unable to say it, {DRESSING}",
       L("takumi", "It's not the tea. Ruri, I can't tell you yet. Just trust me for one week.", "pained")),
     S("only one person: close-up of {RURI} with tears she refuses to drop, chin up, {DRESSING}",
       L("ruri", "Everyone who says trust me leaves anyway. ...Go. Your hands are cold anyway.", "proud, breaking")),
@@ -376,7 +376,7 @@ scenes = [
       L("fumi", "So she fainted at my door. Silly girl. She never eats when she's scared.", "frail, fond"),
       L("takumi", "She'll be fine. The doctor says rice and sleep.", "gentle"),
       bridge="at dawn, upstairs in Grandma Fumi's room"),
-    S("only one person: close-up of {FUMI} looking at him knowingly, {HOSP_ROOM}",
+    S("only one person: close-up of a single old woman sitting alone, {FUMI} with a knowing little smile, looking to the side, {HOSP_ROOM}",
       L("fumi", "She told me you're leaving her. She cried on the phone for an hour, then said it was allergies.",
         "dry"),
       L("fumi", "Whatever you're doing, young man, do it quickly. She's not as strong as her voice.", "serious")),
@@ -410,8 +410,9 @@ scenes = [
       L(N, "He bowed so low. He looked so sorry.", "bitter"), bridge="that afternoon, the press conference"),
     S("only one person: close-up of {SEIRA} at the end of the press table wiping a tear with a handkerchief, {PRESS}",
       L("seira", "I'll protect STELLAR for Ruri. Until she can come back. If she ever can.", "tearful, gentle")),
-    S("only two people: a stern middle-aged TV director in a black cap holding a phone, {KYOSUKE} with his arms "
-      "crossed, {SET}, {SPACE}",
+    S("{KYOSUKE} standing on the right with his arms crossed and a cold stare, and on the left edge in the foreground "
+      "the back of a short heavy man in a black cap and a gray windbreaker holding a phone, seen only from behind, "
+      "{SET}, {SPACE}",
       L("guest", "We're recasting her role. The sponsors are calling. The scandal girl is out.", "harried"),
       L("kyosuke", "Then recast mine too. I don't act opposite a replacement for a girl who did nothing.", "cold"),
       bridge="the same day, the drama set"),
@@ -451,8 +452,8 @@ scenes = [
     S("only two people: {SHIGE} sitting beside {TAKUMI} on the bench, holding out his old film camera, {PARK}, {SPACE}",
       L("shige", "My wife is in that same hospital. Third floor. I visit every Sunday night.", "gentle"),
       L("shige", "I was there, son. I saw her fall. I take pictures of everything. It's a sickness.", "wry")),
-    S("close-up of old printed photographs spread on a wooden bench under a streetlight, a man carrying a young woman "
-      "toward glowing glass doors under a plain red cross lamp, no faces, {PARK}",
+    S("close-up of one single glossy photograph lying on a wooden bench under a streetlight, no newspaper, no writing, "
+      "the photo shows a man carrying a young woman toward glowing glass doors under a plain red cross lamp, {PARK}",
       L(N, "The same moment. But not cropped.", "intense"),
       L(N, "The red cross over the door. Her limp arm. And in the corner of the frame...", "intense")),
     S("close-up of the corner of a photograph: a young woman with light-brown hair tied with a pale blue ribbon, "
@@ -503,7 +504,7 @@ scenes = [
       L(N, "Six years ago, I fell on a stage like this. Knee first. I never danced again.", "soft"),
       L(N, "I promised myself that if I ever stood near a stage again, I'd keep someone else on her feet.", "soft"),
       place="MEMORY", bridge="a memory: his last show as a dancer"),
-    S("only one person: close-up of {RURI_STAGE} in the dark wings, taking a deep breath, gripping a microphone, "
+    S("only one person: close-up of {RURI_STAGE} standing backstage behind black curtains, a normal human girl, taking a deep breath, gripping a microphone, "
       "{WINGS}",
       L("ruri", "If this goes wrong, I'll never sing again.", "trembling"),
       L("takumi", "Then sing like it's the last time. You always do anyway.", "steady"),
@@ -527,8 +528,8 @@ scenes = [
     S("only one person: close-up of {RURI_STAGE} looking toward the wings, {ARENA}",
       L("ruri", "And the man carrying me is the only person who never once asked me to smile for him.", "soft"),
       react="seira:shock:r"),
-    S("wide shot of the arena, the giant screen above the stage lighting up with an old photograph, {SCREEN}: a man "
-      "carrying a young woman toward glass doors under a plain red cross lamp at night, {ARENA}",
+    S("wide shot of the arena, the giant screen above the stage showing one single photograph of a man carrying a young "
+      "woman at night under a small red cross lamp, {SCREEN}, the stage below the screen empty, {ARENA}",
       L(N, "That was my cue. The tech booth put up a photo from row one, seat one.", "intense"),
       L("staff", "That's a hospital! That's a hospital sign!", "crowd")),
     S("only one person: close-up of {SHIGE} in the front row holding up his star fan with both hands, proud, tears in "
