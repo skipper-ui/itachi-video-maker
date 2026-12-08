@@ -322,7 +322,7 @@ Knocked on My Shop Door Calling Me Dad". Trend: "years later, she came back" (46
 - **Cast:** Ren/narrator (Chris), Hina (Laura), Ms. Shirakawa (Sarah), Mayu (Matilda), Kurosaki (Callum), Grandma Tome
   (Grandma), Mr. Hayami (George), lawyer/social worker/judge (Daniel), Hana (Aerisita).
 
-## OSHI (manga dub, ~17 min; storyboard written, not drawn yet)
+## OSHI (manga dub, 18 min)
 `projects/manga/oshi/`. Title: "I Tried to Quit as Manager of Japan's Brattiest Idol... She Tore Up My Resignation,
 Then Someone Leaked a Fake Scandal Photo of Us". Trend: the bratty idol who won't let her manager quit (the fastest
 riser, December 2026). OPTIONS.md holds the two options not chosen (SHITSUJI the butler, HIMITSU the secret marriage).
@@ -337,6 +337,8 @@ riser, December 2026). OPTIONS.md holds the two options not chosen (SHITSUJI the
   still jump." Keyword **OSHI**.
 - **Cast:** Takumi/narrator (Will), Ruri (Jessica), Seira (Sarah), Kuga (Brian), Kyosuke (Charlie), Grandpa Shige
   (Bill), Grandma Fumi (Grandma), director/crew (Daniel), anchor/crowd/scout (Laura), Hana (Aerisita).
+- **Made:** 119 panels (13 redrawn: doubled people, black wings, newsprint), 8 reaction faces, 18:00 video, 48 s
+  promo, dub thumbnail; description in projects/manga/oshi/description.md.
 
 **Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the

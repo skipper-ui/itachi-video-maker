@@ -1,6 +1,6 @@
 # Title
 
-Japan's Top Idol Tore Up My Resignation Six Days Before Budokan... Then Her Best Friend Sold Our Secret | Manga Dub
+I Tried to Quit as Manager of Japan's Brattiest Idol... She Tore Up My Resignation, Then Someone Leaked a Fake Scandal Photo of Us | Manga Dub
 
 # Description
 
@@ -26,7 +26,24 @@ Want Episode 2? Comment "OSHI"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-[run projects/manga/oshi/chapters.py after the render]
+0:00 You don't get to quit
+0:38 One month earlier
+1:44 Sunday is hers
+3:37 Double knot
+3:59 Grandpa Shige
+4:32 Very jealous
+5:53 Three hundred million
+7:25 Two more steps
+8:32 Post it at midnight
+8:59 Secret midnight date
+10:13 He left the tea
+10:45 Row one, seat one
+12:28 Is that... RURI?!
+14:22 He promised me the center
+15:54 My knot held
+16:20 Now you can never quit
+17:31 Not Ruri. Me.
+17:47 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people or groups is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
