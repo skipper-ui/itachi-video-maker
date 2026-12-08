@@ -456,21 +456,21 @@ scenes = [
       "{CHAPEL}, {SPACE}",
       L("michiko", "Mr. Tsuji, we're so glad Kanade's family could come.", "gracious"),
       L("tsuji", "Family is everything, Mrs. Mizuhara.", "smooth"), pos="michiko:l"),
-    S("only one person: close-up of {RYO_TUX} glancing at the empty seat in the front row, a flicker of doubt, {CHAPEL}",
+    S("only one person: close-up of {RYO_TUX} glancing sideways at an empty white chair, a doubtful uneasy frown, not smiling, {CHAPEL}",
       L(N, "Ryo told me later that he looked for me once. At the empty seat they'd taken my name off.", "quiet")),
     S("only two people: {SAE_DRESS} on the left and {SHIN_SUIT} on the right standing in the open doors of the hall, "
-      "Shin carrying the old wooden cradle in both arms, {CHAPEL}, {SPACE}",
+      "Shin carrying a traditional wooden baby cradle, a small open wooden bed with low slatted sides on two curved rocking runners in both arms, {CHAPEL}, {SPACE}",
       L(N, "Then the doors opened.", "tense"), pos="sae:l"),
-    S("only one person: close-up of {MICHIKO} jumping up from her seat, furious, {CHAPEL}",
+    S("only one person: close-up of {MICHIKO} standing up from her chair in the front row, furious, pointing, {CHAPEL}",
       L("michiko", "Shin! You were told not to come! Somebody call security!", "furious")),
     S("only one person: close-up of {KIYO} in the front row raising one small hand, a blank document on her lap, {W}, "
       "{CHAPEL}",
       L("kiyo", "He was invited. By me. Sit down, Michiko. It's my land and my gift.", "calm, iron")),
-    S("only two people: {SHIN_SUIT} on the left setting the old wooden cradle down beside the gold easel, "
+    S("only two people: {SHIN_SUIT} on the left setting a traditional wooden baby cradle, a small open wooden bed with low slatted sides on two curved rocking runners down on the floor beside the gold easel, "
       "{RYO_TUX} on the right staring at it, {CHAPEL}, {SPACE}",
       L("shin", "Congratulations, Ryo. Kanade. Grandpa made this cradle. Ryo and I both slept in it.", "warm"),
       L("shin", "I restored it for the baby.", "gentle"), pos="shin:l"),
-    S("only one person: close-up of {RYO_TUX} caught off guard, his smirk gone, {CHAPEL}",
+    S("only one person: close-up of {RYO_TUX} caught off guard, eyes wide, mouth slightly open, stunned, not smiling, {CHAPEL}",
       L("ryo", "...You fixed it? You did that... for my kid?", "thrown")),
     S("only one person: close-up of {KANADE_BRIDE} with a tight smile, one hand on her stomach, {CHAPEL}",
       L("kanade", "How sweet. Can we start? Grandma has a paper to sign.", "tight smile")),
@@ -491,7 +491,7 @@ scenes = [
       react="kanade:shock:r"),
     S("only one person: close-up of {KANADE_BRIDE} stammering, eyes darting, {CHAPEL}",
       L("kanade", "So? I used a cute picture for the board! The real one is at home!", "flustered, sharp")),
-    S("only one person: close-up of {RYO_TUX} turning slowly to look at her, pale, {CHAPEL}",
+    S("only one person: close-up of {RYO_TUX} turning his head to the side, pale, frowning in fear, sweat drop, not smiling, {CHAPEL}",
       L("ryo", "...Then show them, Kanade. Your doctor. Your clinic. Anything.", "shaking")),
     S("only one person: close-up of {KANADE_BRIDE} silent, her eyes sliding toward the front row, {CHAPEL}",
       L(N, "She didn't look at Ryo. She looked at her cousin.", "cold")),
@@ -501,12 +501,12 @@ scenes = [
       L("sae", "Him, and every shop on our street. The Mizuhara corner is the last piece.", "sharp"), pos="sae:l"),
     S("only one person: close-up of {TSUJI} with his polite smile cracking, rising from his seat, {CHAPEL}",
       L("tsuji", "What a vivid imagination. I believe I have another appointment.", "smooth, cracking")),
-    S("only one person: close-up of {RYO_TUX} realizing, shaking, {CHAPEL}",
+    S("only one person: close-up of {RYO_TUX} in horror, eyes wide, teeth clenched, trembling, tears welling, not smiling, {CHAPEL}",
       L("ryo", "Two hundred million... You said he was family. You said... the baby...", "breaking")),
     S("only one person: close-up of {KANADE_BRIDE} dropping the act with a cold sneer, {CHAPEL}",
       L("kanade", "Oh, grow up, Ryo. You really thought I'd marry you? You can't even boil an egg.", "cold, cruel"),
       react="ryo:sad:l"),
-    S("only one person: close-up of {MICHIKO} slumped in her chair, pale, {CHAPEL}",
+    S("only one person: close-up of {MICHIKO} slumped in her chair, pale, eyes wide in shock, mouth open, not smiling, {CHAPEL}",
       L("michiko", "There's... no baby? But I already bought the stroller...", "faint")),
     S("only one person: close-up of {KIYO} holding up the document for everyone to see, {W}, {CHAPEL}",
       L("kiyo", "Oh, and this? It's blank. I never meant to sign anything today.", "sweet"),
@@ -516,7 +516,7 @@ scenes = [
       L(N, "Kanade and her cousin left before the cake. Nobody stopped them. Nobody followed them either.", "dry")),
 
     # ---- The brothers ----
-    S("only two people: {RYO_TUX} on the left sitting on the floor beside the old wooden cradle, his bow tie undone, "
+    S("only two people: {RYO_TUX} on the left sitting on the floor beside a traditional wooden baby cradle, a small open wooden bed with low slatted sides on two curved rocking runners, his bow tie undone, "
       "{SHIN_SUIT} on the right sitting down next to him, {HALL_EMPTY}, {SPACE}",
       L(N, "An hour later, the hall was empty. Except for my brother. And Grandpa's cradle.", "quiet"),
       pos="ryo:l", bridge="an hour later, the empty wedding hall"),
@@ -525,7 +525,7 @@ scenes = [
     S("only one person: close-up of {SHIN_SUIT} looking at the cradle with a gentle face, {HALL_EMPTY}",
       L("shin", "You borrowed them. Grandpa said what we make with our hands can't be taken. Only borrowed.",
         "gentle")),
-    S("only one person: close-up of {RYO_TUX} staring at his empty hands, {HALL_EMPTY}",
+    S("only one person: close-up of {RYO_TUX} looking down sadly at his own open empty palms, eyes wet, not smiling, {HALL_EMPTY}",
       L("ryo", "I never made anything in my life. I only took.", "small")),
     S("only one person: close-up of {RYO_TUX} wiping his eyes with the back of his hand, a small bitter laugh, "
       "{HALL_EMPTY}",
