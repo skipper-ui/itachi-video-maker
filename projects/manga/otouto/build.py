@@ -29,8 +29,7 @@ RYO_FACE = ("a 26-year-old Japanese man with styled bleached light-brown hair, a
             "and a smug grin")
 KANADE_FACE = ("a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a "
                "small beauty mark under her left eye")
-SAE_FACE = ("a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a "
-            "smudge of sawdust on her cheek")
+SAE_FACE = "a 27-year-old Japanese woman with a short black bob, sharp dark eyes and a small stubborn frown"
 ODA_FACE = "a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes"
 C = {
     "SHIN": (f"Shin ({SHIN_FACE}, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, "
@@ -42,7 +41,7 @@ C = {
     "KANADE_BRIDE": (f"Kanade ({KANADE_FACE}, wearing a modest white wedding dress with long lace sleeves and a high "
                      "lace neckline, a short veil)"),
     "SAE": f"Sae ({SAE_FACE}, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck)",
-    "SAE_DRESS": (f"Sae ({SAE_FACE.replace(' and a smudge of sawdust on her cheek', '')}, wearing a simple dark green "
+    "SAE_DRESS": (f"Sae ({SAE_FACE}, wearing a simple dark green "
                   "knee-length dress with long sleeves)"),
     "MICHIKO": ("Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple "
                 "cardigan and a pearl necklace)"),
