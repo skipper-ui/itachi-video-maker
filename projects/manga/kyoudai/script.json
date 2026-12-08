@@ -1,0 +1,2691 @@
+{
+ "title": "A Dying Billionaire Bought My Debt and Made Me Live With His Three Daughters... One of Them Is Poisoning Him | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "takeru": "am_michael",
+  "kaori": "bf_emma",
+  "erina": "af_sky",
+  "mai": "af_bella",
+  "tetsuzo": "bm_george",
+  "kurosu": "am_eric",
+  "fuyu": "bf_isabella",
+  "mom": "af_heart",
+  "guest": "am_adam",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "iP95p4xoKVk53GoZ742B",
+   "takeru": "iP95p4xoKVk53GoZ742B",
+   "kaori": "pFZP5JQG7iQjIQuC4Bku",
+   "erina": "cgSgspJ2msm6clMCkdW9",
+   "mai": "EXAVITQu4vr4xnSDxMaL",
+   "tetsuzo": "pqHfZKP75CvOlQylNhV4",
+   "kurosu": "CwhRBWXzGAHq8TQ4Fs17",
+   "fuyu": "Xb7hH8MSUJpSbSDYk0k2",
+   "mom": "FGY2WhTYpPnrIDTdsKH5",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "takeru",
+   "kaori",
+   "erina",
+   "mai",
+   "tetsuzo",
+   "kurosu",
+   "fuyu",
+   "mom",
+   "guest"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "takeru",
+    "tetsuzo",
+    "kurosu",
+    "guest"
+   ],
+   "female": [
+    "kaori",
+    "erina",
+    "mai",
+    "fuyu",
+    "mom",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "takeru": "character reference portrait, waist-up front view of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kaori": "character reference portrait, waist-up front view of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "erina": "character reference portrait, waist-up front view of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "mai": "character reference portrait, waist-up front view of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "tetsuzo": "character reference portrait, waist-up front view of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kurosu": "character reference portrait, waist-up front view of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "fuyu": "character reference portrait, waist-up front view of Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) at the head of a long birthday table, gripping the tablecloth, pale and sweating, a teacup tipped over beside his plate, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "...Again. It's happening again.",
+     {
+      "tone": "weak, gasping"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing a gold off-the-shoulder knee-length cocktail dress) on the left pointing across the table at Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a long-sleeved deep red evening dress with a high neck) on the right, both standing, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "You did this! You want the company so badly you can't wait for him to die!",
+     {
+      "tone": "shrill"
+     }
+    ],
+    [
+     "kaori",
+     "Me? You owe forty million yen to people with tattoos, Erina.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori"
+   ],
+   "place": "BIRTHDAY",
+   "pos": {
+    "erina": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a long-sleeved deep red evening dress with a high neck) turning her cold eyes toward the side of the table, pointing, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Or him. The caretaker. He brings Father's tray every single night.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "BIRTHDAY",
+   "react": [
+    {
+     "who": "takeru",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a dark gray suit, a white shirt and a black tie) kneeling beside the old man's chair, two fingers on his wrist, calm and serious, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Nobody touch his cup. Nobody leave this room.",
+     {
+      "tone": "calm, commanding"
+     }
+    ],
+    [
+     "narrator",
+     "Three months ago, I sold rice balls at three in the morning. Now three heiresses were accusing each other of murder.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) standing behind the others, both hands over her mouth, tears in her eyes, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "Please stop fighting! Papa needs a doctor!",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a dark gray suit, a white shirt and a black tie) looking down at a small notebook in his hand, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Takeru Mochizuki. And I already knew which one of them it was.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a green-and-white convenience store uniform vest over a gray shirt) carrying a bag of trash out of a convenience store into the rain at night, outside a small convenience store late at night, bright glass windows, a parking lot, a vending machine, rain on the pavement, signs with no writing, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three months earlier. The night shift. I used to be a paramedic.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "Then my mother got sick, and I worked three jobs, and she still died. The bills didn't.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "STORE_OUT",
+   "bridge": "time card: three months earlier, a convenience store at night"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a green-and-white convenience store uniform vest over a gray shirt) kneeling in the rain beside Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a long black wool coat and a gray scarf) who has collapsed by a vending machine, Takeru pressing two fingers to the old man's neck, outside a small convenience store late at night, bright glass windows, a parking lot, a vending machine, rain on the pavement, signs with no writing, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Sir! Can you hear me? Stay with me. Look at me.",
+     {
+      "tone": "urgent, steady"
+     }
+    ],
+    [
+     "narrator",
+     "Old habits. I knew what to do before I knew I was doing it.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru",
+    "tetsuzo"
+   ],
+   "place": "STORE_OUT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a long black wool coat and a gray scarf) lying on a hospital bed with an oxygen tube, his sharp eyes open, in a quiet hospital corridor at night, a row of chairs, a vending machine, soft green floor, a window with city lights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "The doctor says you saved my life, boy. Name a number.",
+     {
+      "tone": "gruff"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "HOSPITAL",
+   "bridge": "the next morning, the hospital"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a green-and-white convenience store uniform vest over a gray shirt) shaking his head with a tired small smile, in a quiet hospital corridor at night, a row of chairs, a vending machine, soft green floor, a window with city lights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "No number. You'd have done the same.",
+     {
+      "tone": "simple"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "HOSPITAL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a long black wool coat and a gray scarf) laughing hoarsely, in a quiet hospital corridor at night, a row of chairs, a vending machine, soft green floor, a window with city lights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "I would not. I'd have stepped over me. That's how I got rich.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "tetsuzo",
+     "Eight million yen. Your mother's hospital bill. I bought it this morning.",
+     {
+      "tone": "sly"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "HOSPITAL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a long black wool coat and a gray scarf) holding up a blank sheet of paper between two fingers, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a quiet hospital corridor at night, a row of chairs, a vending machine, soft green floor, a window with city lights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "Now you owe me. One year. Live in my house and take care of it. And my daughters.",
+     {
+      "tone": "commanding"
+     }
+    ],
+    [
+     "narrator",
+     "That's how I was sold to the Hoshimiya family.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "HOSPITAL"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) standing small in front of huge black iron gates opening slowly, carrying one old sports bag, in front of the tall black iron gates of a huge old Japanese-Western mansion, stone walls, pine trees, a gray sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Tetsuzo Hoshimiya. Hotels, shipping, half the harbor. And, the doctors said, maybe one year left.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "GATE",
+   "bridge": "three days later, the gates of the Hoshimiya mansion"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) on the left looking him up and down, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right holding his bag, the grand staircase behind them, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "fuyu",
+     "Fuyu. Housekeeper. Forty years. Six caretakers before you. Longest lasted nine days.",
+     {
+      "tone": "clipped"
+     }
+    ],
+    [
+     "takeru",
+     "What happened on day ten?",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "fuyu",
+     "Ask the daughters.",
+     {
+      "tone": "ominous"
+     }
+    ]
+   ],
+   "refs": [
+    "fuyu",
+    "takeru"
+   ],
+   "place": "HALL",
+   "bridge": "inside, the entrance hall",
+   "pos": {
+    "fuyu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) coming down the grand staircase with a tablet, not looking at him, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The eldest. Kaori. She ran the company while her father was sick. Everyone said she wanted his chair.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "kaori",
+     "A convenience store clerk. Father's taste gets worse every year.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) leaning over the stair railing above with a wicked grin, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The middle one. Erina. Fashion designer. Famous at every club in Tokyo.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "erina",
+     "Ooh, this one's cute. I give him three days.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) at the foot of the stairs holding a small teapot, smiling shyly, a small round ceramic teapot painted with little green leaves, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And the youngest. Mai. Studying herbal medicine. The only one who said welcome.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "mai",
+     "Welcome, Mochizuki-san. I made tea. It's chamomile from my greenhouse.",
+     {
+      "tone": "sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left and Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) on the right glaring at each other across a long dinner table, Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) between them looking down at her plate, in a long formal dining room of an old mansion at night, a long table with a white cloth, silver candlesticks, a chandelier, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Pass the salt, Madam President. Or is that in the will too?",
+     {
+      "tone": "sarcastic"
+     }
+    ],
+    [
+     "kaori",
+     "Pay your tailor, Erina. He called the office again.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori",
+    "mai"
+   ],
+   "place": "DINING",
+   "bridge": "that evening, the first dinner",
+   "pos": {
+    "erina": "l",
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) pushing peas around her plate, forcing a smile, in a long formal dining room of an old mansion at night, a long table with a white cloth, silver candlesticks, a chandelier, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "Um... Mochizuki-san, do you like the soup? I helped Fuyu make it.",
+     {
+      "tone": "small, hopeful"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "erina",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) with a spoon halfway to his mouth, sweating, in a long formal dining room of an old mansion at night, a long table with a white cloth, silver candlesticks, a chandelier, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "It's very good. Is dinner always like this?",
+     {
+      "tone": "careful"
+     }
+    ],
+    [
+     "erina",
+     "No. Usually someone throws a glass.",
+     {
+      "tone": "cheerful"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kaori",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) clearing plates, muttering, in a long formal dining room of an old mansion at night, a long table with a white cloth, silver candlesticks, a chandelier, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "fuyu",
+     "Day ten, the last caretaker got the glass. Duck early.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "fuyu"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) sitting up in his bed, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) beside the bed writing in a small notebook, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That first night, I started a care log. Paramedic habit. Every meal, every pill, every cup.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "tetsuzo",
+     "You write down my tea? What are you, the tax office?",
+     {
+      "tone": "grumpy"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru",
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "bridge": "that night, the old man's bedroom",
+   "pos": {
+    "tetsuzo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) lowering his voice, eyes sharp, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "Listen. I'm changing my will on my seventieth birthday. Everything to a children's hospital. In my wife's name.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "tetsuzo",
+     "Somebody in this house would rather I didn't make it to seventy.",
+     {
+      "tone": "grim"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) holding out a thick envelope, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "Take this. Five million. Tell me which daughter, and you walk away debt-free tomorrow.",
+     {
+      "tone": "testing"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "react": [
+    {
+     "who": "takeru",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) pushing the envelope back across the bedside table, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "I'm not a spy, Mr. Hoshimiya. I'm your caretaker.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "takeru",
+     "If someone's hurting you, I'll find out. Not for money. Because it's my job.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) smiling slowly for the first time, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "...Good answer. The last six took the envelope.",
+     {
+      "tone": "satisfied"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) frying eggs at a big stove, Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) watching with her arms crossed, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I cooked. I fixed the boiler. I learned the house.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "fuyu",
+     "Too much salt. ...Do it again tomorrow.",
+     {
+      "tone": "grudging"
+     }
+    ]
+   ],
+   "refs": [
+    "fuyu",
+    "takeru"
+   ],
+   "place": "KITCHEN",
+   "bridge": "the next morning, the kitchen"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) peeling an apple with a small knife, eyes narrowed, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "fuyu",
+     "A word of advice, boy. The doctor comes on Mondays. Lately he also comes on Saturdays.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "fuyu",
+     "Nobody in this house is sick on Saturdays.",
+     {
+      "tone": "meaningful"
+     }
+    ]
+   ],
+   "refs": [
+    "fuyu"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) pausing with the frying pan, thinking, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Why tell me?",
+     {
+      "tone": "curious"
+     }
+    ],
+    [
+     "fuyu",
+     "Because you're the first one who asked how my knee was.",
+     {
+      "tone": "gruff, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) at the kitchen table at two in the morning slurping instant ramen, caught, eyes wide, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And I learned that the ice queen couldn't sleep. And ate instant ramen at two in the morning.",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "kaori",
+     "If you tell anyone, I'll have you deported.",
+     {
+      "tone": "mouth full"
+     }
+    ],
+    [
+     "takeru",
+     "I'm Japanese.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that night, the kitchen"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the left setting down a bowl of real homemade ramen with an egg in front of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) on the right, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Instant ramen is a cry for help. Here.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "kaori",
+     "...It has an egg. Nobody makes me an egg.",
+     {
+      "tone": "quiet, stunned"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "KITCHEN",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) eating with her eyes lowered, cheeks pink, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Everyone thinks I want the company. I want my father to stop dying. That's all.",
+     {
+      "tone": "small"
+     }
+    ],
+    [
+     "narrator",
+     "That was the first night she slept more than three hours. She told me that a month later.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) on the right behind a big desk flipping through a small notebook, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the left standing in front of the desk, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a dark wood-paneled study at night, a big desk with a green banker's lamp, shelves of books with plain spines, a leather sofa, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Fuyu says you write everything down. Meals. Pills. Even his tea. Why?",
+     {
+      "tone": "suspicious"
+     }
+    ],
+    [
+     "takeru",
+     "I was a paramedic. If you don't write it down, it didn't happen.",
+     {
+      "tone": "simple"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "STUDY",
+   "bridge": "the next day, the study",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) closing the notebook and looking up at him, something changing in her eyes, in a dark wood-paneled study at night, a big desk with a green banker's lamp, shelves of books with plain spines, a leather sofa, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "A paramedic who sells rice balls at three in the morning.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "takeru",
+     "My mother's bills. Paramedics don't make three jobs' worth.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "STUDY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) handing the notebook back, cheeks faintly pink, in a dark wood-paneled study at night, a big desk with a green banker's lamp, shelves of books with plain spines, a leather sofa, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "...Keep writing. And add a line. Kaori ate ramen at two a.m. She liked the egg.",
+     {
+      "tone": "stiff, shy"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "STUDY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) lounging on the stone railing of the terrace in the moonlight, holding a wine glass, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Caretaker! Take care of ME. I'm lonely, and the moon is boring.",
+     {
+      "tone": "flirty"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "TERRACE",
+   "bridge": "a week later, the terrace at night"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left leaning close to Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right, who holds a blanket out at arm's length, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Everyone in this house wants something from Daddy. What do you want, cutie?",
+     {
+      "tone": "sultry"
+     }
+    ],
+    [
+     "takeru",
+     "For you to put on a blanket. It's eight degrees.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "takeru"
+   ],
+   "place": "TERRACE",
+   "pos": {
+    "erina": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) laughing and wrapping the blanket around herself, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Ugh, you're a grandpa. ...Fine. You're the first man who ever gave me a blanket instead of a drink.",
+     {
+      "tone": "softening"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "TERRACE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) at a dark window above the terrace, watching them, frowning, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Somebody was watching from the window upstairs.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "TERRACE",
+   "react": [
+    {
+     "who": "kaori",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left kneeling and pinning the hem of a simple blue dress on a mannequin, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right holding a box of pins, backstage at a small fashion show at night, racks of colorful dresses, a mirror with round light bulbs, a curtain to the runway, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Everyone thinks the forty million went on parties. Want to know where it really went?",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "takeru"
+   ],
+   "place": "SHOW",
+   "bridge": "that weekend, backstage at Erina's show",
+   "pos": {
+    "erina": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) with pins in her mouth, not looking at him, backstage at a small fashion show at night, racks of colorful dresses, a mirror with round light bulbs, a curtain to the runway, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "A sewing school. For girls with no money. Daddy calls it my expensive hobby.",
+     {
+      "tone": "bitter"
+     }
+    ],
+    [
+     "erina",
+     "Tell anyone and I'll dress you in sequins.",
+     {
+      "tone": "threatening, soft"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "SHOW"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) smiling gently, backstage at a small fashion show at night, racks of colorful dresses, a mirror with round light bulbs, a curtain to the runway, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Your secret's safe. The sequins too.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "SHOW",
+   "react": [
+    {
+     "who": "erina",
+     "face": "pout",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only three people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left sitting on the kitchen counter, Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) on the right in the doorway frozen, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) at the stove between them holding a ladle, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Oh! Big sister! Takeru makes ramen at two a.m. Did you know? We're on a date.",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "kaori",
+     "That is MY ramen. He makes it for ME.",
+     {
+      "tone": "furious, blushing"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori",
+    "takeru"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that night, the kitchen at two a.m.",
+   "pos": {
+    "erina": "l",
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) sweating, holding two bowls, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "There's enough for both of you. Please don't throw a glass.",
+     {
+      "tone": "nervous"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) on the left pouring tea from a small round ceramic teapot painted with little green leaves into two cups, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right on a wooden bench, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "I make Papa's Sunday tea myself. My own herbs. It's the only thing he lets me do.",
+     {
+      "tone": "sweet"
+     }
+    ],
+    [
+     "mai",
+     "Everyone treats me like a baby. Even Papa.",
+     {
+      "tone": "sad"
+     }
+    ]
+   ],
+   "refs": [
+    "mai",
+    "takeru"
+   ],
+   "place": "GREENHOUSE",
+   "bridge": "Sunday afternoon, Mai's greenhouse",
+   "pos": {
+    "mai": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) smiling at him over her teacup, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "You're the only one who listens to me, Mochizuki-san.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "GREENHOUSE",
+   "react": [
+    {
+     "who": "takeru",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) on the left in his bed and Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right on a chair, a wooden shogi board on a tray between them, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "My wife used to beat me at this. Mai has her hands. Gentle. She was four when her mother died.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "takeru",
+     "Do you tell her that?",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru",
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "bridge": "that evening, the old man's bedroom",
+   "pos": {
+    "tetsuzo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) looking at the shogi pieces, ashamed, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "I never tell any of them anything. That's how I raised three strangers.",
+     {
+      "tone": "regretful"
+     }
+    ],
+    [
+     "tetsuzo",
+     "Your move, caretaker.",
+     {
+      "tone": "gruff"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small open notebook on a desk under a lamp, a pen, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, no faces, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Six weeks of care log. And a pattern I didn't want to see.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "narrator",
+     "Every Monday morning, he was worse. Dizzy, sweating, his heart racing.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "STAFF_ROOM",
+   "bridge": "six weeks later, Takeru's room at night"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) at his desk at night staring at the notebook, troubled, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Every Sunday afternoon, he drank one thing nobody else touched.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "Mai's tea.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) rubbing his face with both hands, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "No. Not her. She cries when Fuyu kills a spider.",
+     {
+      "tone": "denial"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) watering one of two small identical potted basil plants on a windowsill with tea from a cup, the other plant beside it, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "So I did the only honest thing I could think of.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "Two plants. One got water. One got the tea she poured for her father.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) on the left closing a doctor's bag beside the bed, Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) on the right asleep, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And there was Dr. Kurosu. The family doctor. And Mai's fiancé.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "kurosu",
+     "His heart is simply old, Mochizuki-san. You worry too much. Leave the medicine to doctors.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu",
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "bridge": "Monday morning, the old man's bedroom",
+   "pos": {
+    "kurosu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) smiling politely with cold eyes behind rimless glasses, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "A convenience store clerk with a notebook. How sweet.",
+     {
+      "tone": "condescending"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "BEDROOM",
+   "react": [
+    {
+     "who": "takeru",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) on the left resting her head on the shoulder of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right on the greenhouse bench, a teacup in his hands untouched, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "I'm so tired, Mochizuki-san. Can I stay like this a little?",
+     {
+      "tone": "sleepy, sweet"
+     }
+    ],
+    [
+     "narrator",
+     "I held the cup. I didn't drink it. I hated myself for not drinking it.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "mai",
+    "takeru"
+   ],
+   "place": "GREENHOUSE",
+   "bridge": "Sunday afternoon, the greenhouse",
+   "pos": {
+    "mai": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) at the greenhouse door, gripping the frame, jaw tight, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Mai. Father's asking for you.",
+     {
+      "tone": "tight"
+     }
+    ],
+    [
+     "kaori",
+     "And you. My study. Now. The log is late.",
+     {
+      "tone": "jealous, icy"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "GREENHOUSE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) on the left blocking Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right in the dim entrance hall at night, smiling, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "Mai says you didn't drink her tea today. That hurt her feelings.",
+     {
+      "tone": "soft, threatening"
+     }
+    ],
+    [
+     "takeru",
+     "I'm a coffee man.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu",
+    "takeru"
+   ],
+   "place": "HALL",
+   "bridge": "that night, the entrance hall",
+   "pos": {
+    "kurosu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) leaning in, rimless glasses glinting, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "Caretakers come and go, Mochizuki-san. Six before you. Be careful you're not the seventh.",
+     {
+      "tone": "whisper, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "takeru",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left grabbing the arm of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) at the foot of the stairs, Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) on the right coming down with a cold glare, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Takeru's driving me to my fashion show tonight. Right, Takeru?",
+     {
+      "tone": "sweet, possessive"
+     }
+    ],
+    [
+     "kaori",
+     "Takeru is driving Father to the cardiologist tonight. He's not your chauffeur.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori",
+    "takeru"
+   ],
+   "place": "HALL",
+   "bridge": "that evening, the entrance hall",
+   "pos": {
+    "erina": "l",
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) sticking her tongue out, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Since when do you call him Takeru, big sister?",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "kaori",
+     "face": "pout",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) blushing furiously and turning away, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Since he became an employee of this house. It's a name. People have them.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) sweating between them with his car keys raised, in the grand entrance hall of an old mansion, a wide wooden staircase, a crystal chandelier, dark wood panels, a tall grandfather clock, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "I'm driving your father. Then I'm sleeping. Both of you, eat something.",
+     {
+      "tone": "exhausted"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) on the left and Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) on the right sitting close on the greenhouse bench at night, his hand on hers, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, in the greenhouse.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "kurosu",
+     "He's changing the will on his birthday, Mai. To a hospital. You'll get nothing.",
+     {
+      "tone": "soft, urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu",
+    "mai"
+   ],
+   "place": "GREENHOUSE",
+   "bridge": "meanwhile, the greenhouse at night",
+   "pos": {
+    "mai": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a soft pastel green cardigan over a white blouse and a long beige skirt) staring at the teapot in her lap, her sweet face gone blank, a small round ceramic teapot painted with little green leaves, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "Kaori gets the company. Erina gets the attention. I get to make tea.",
+     {
+      "tone": "hollow"
+     }
+    ],
+    [
+     "mai",
+     "Just a little more in Sunday's pot. Like you showed me.",
+     {
+      "tone": "flat, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "GREENHOUSE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) smiling and stroking her hair, inside a glass greenhouse full of potted herbs and small flowers, a wooden bench with a teapot and cups, afternoon sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "And if anything is found, there's a caretaker who brings his tray every night.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "GREENHOUSE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: a young version of Takeru at 25 in a paramedic uniform sitting beside a hospital bed, holding the hand of a thin smiling middle-aged woman in the bed, in warm sepia flashback light, in a small hospital room years ago, a narrow bed, a window, a paper crane hanging from the curtain rail, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Takeru. Don't save me. Save the ones nobody's watching.",
+     {
+      "tone": "weak, smiling"
+     }
+    ],
+    [
+     "narrator",
+     "My mother's last words. She never liked a fuss.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY",
+   "bridge": "memory: five years earlier"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) at his window at night looking at the two potted plants, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Somebody was hurting the old man while everyone watched the wrong daughter.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "STAFF_ROOM",
+   "bridge": "back to the present, Takeru's room"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) holding up a small pill bottle with no label in front of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) and Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron), in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "I found this in the caretaker's room. Heart pills. The wrong ones. Hidden in his desk.",
+     {
+      "tone": "grave"
+     }
+    ],
+    [
+     "narrator",
+     "Two days before the birthday, it happened. Exactly the way he planned.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "kurosu",
+    "takeru"
+   ],
+   "place": "BEDROOM",
+   "bridge": "two days before the birthday, the old man's bedroom"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) looking at Takeru, torn and pale, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Takeru. Tell me that isn't yours.",
+     {
+      "tone": "shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) meeting her eyes calmly, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "It isn't mine. But I can't prove it tonight. Give me until the birthday.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) in the doorway with her arms crossed, unusually serious, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Oh, please. Takeru gave me a blanket. Poisoners don't give blankets.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "erina",
+     "...I'm with him. Weirdly.",
+     {
+      "tone": "grudging"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) closing her eyes, then nodding once, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Until the birthday. If you're wrong, I'll call the police myself.",
+     {
+      "tone": "quiet, iron"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) on the left sitting on the edge of his narrow bed, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right at his desk, the two potted plants on the windowsill between them, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The night before the birthday, she came to my room. For the first time.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "kaori",
+     "I lied. I never thought it was you. Not for one second.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "STAFF_ROOM",
+   "bridge": "the night before the birthday, Takeru's room",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) looking at the windowsill, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Why is one of your plants dead?",
+     {
+      "tone": "curious"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "close-up of two small identical potted basil plants side by side on a windowsill, the left one green and healthy, the right one wilted, brown and drooping, a teacup beside the wilted one, moonlight, no faces, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "The healthy one gets water. The dead one got three Sundays of your father's tea.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "kaori",
+     "Three Sundays... and it's dead?",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) with her hand over her mouth, eyes filling with tears, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Mai...? No. Mai cries over spiders.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "STAFF_ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the left holding both her hands, Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) on the right crying, in a small plain staff bedroom in a mansion at night, a narrow bed, a desk with a notebook, a windowsill with two small potted plants side by side, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "I know. That's why I need you to trust me tomorrow. Even if it breaks your heart.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "kaori",
+     "...It's already broken. Fix it. You fix everything.",
+     {
+      "tone": "crying, small"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "STAFF_ROOM",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) on the left sitting up in bed, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right showing him the notebook, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Tonight, whatever she pours you, drink only a sip. Then trust me.",
+     {
+      "tone": "quiet, urgent"
+     }
+    ],
+    [
+     "tetsuzo",
+     "You're telling me my youngest...",
+     {
+      "tone": "shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru",
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "bridge": "the morning of the birthday, the old man's bedroom",
+   "pos": {
+    "tetsuzo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) with tears in his eyes, gripping the bedsheet, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "If you're wrong, I'll throw you in the harbor myself.",
+     {
+      "tone": "breaking"
+     }
+    ],
+    [
+     "tetsuzo",
+     "...If you're right, it's my fault. I never once looked at her.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left and Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a fitted black blazer over a white turtleneck and black trousers) on the right standing side by side on the terrace at night, not looking at each other, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Takeru told me everything. About Mai.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "kaori",
+     "Then you know I need you tonight. Can you play the brat one more time?",
+     {
+      "tone": "tired"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori"
+   ],
+   "place": "TERRACE",
+   "bridge": "the evening of the birthday, the terrace",
+   "pos": {
+    "erina": "l",
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) smiling sadly, on a wide stone terrace of a mansion at night, a stone railing, a garden with lanterns below, the moon, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Big sister. I've been practicing my whole life.",
+     {
+      "tone": "sad, wry"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "TERRACE"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the long birthday table with guests in evening clothes, Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) at the head, a big white cake, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "His seventieth birthday. Lawyers. Guests. The new will on a silver tray.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BIRTHDAY",
+   "bridge": "the birthday dinner"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) pouring tea from a small round ceramic teapot painted with little green leaves into her father's cup with a sweet smile, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "Your favorite, Papa. Happy birthday.",
+     {
+      "tone": "sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) at the head of a long birthday table, gripping the tablecloth, pale and sweating, a teacup tipped over beside his plate, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He had only touched the cup to his lips. It was enough.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing a gold off-the-shoulder knee-length cocktail dress) on the left pointing across the table at Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a long-sleeved deep red evening dress with a high neck) on the right, both standing, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Everyone stop! Let Takeru talk!",
+     {
+      "tone": "shouting"
+     }
+    ],
+    [
+     "kaori",
+     "...Erina, that's not what we rehearsed.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "kaori"
+   ],
+   "place": "BIRTHDAY",
+   "pos": {
+    "erina": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a dark gray suit, a white shirt and a black tie) kneeling beside the old man's chair, checking his pulse, then looking up, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "His pulse is fast but steady. He'll be fine. He only drank a sip.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "takeru",
+     "I made sure of that this morning. I told him to drink only a sip tonight.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) standing up with a grave face, pointing, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "This is absurd! The pills were in YOUR room! Somebody call the police!",
+     {
+      "tone": "urgent"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a long-sleeved deep red evening dress with a high neck) standing up, cold and absolute, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "Sit down, Doctor. My caretaker is speaking.",
+     {
+      "tone": "iron"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "BIRTHDAY",
+   "react": [
+    {
+     "who": "kurosu",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a dark gray suit, a white shirt and a black tie) holding up his small worn notebook, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Please do. Twelve Sundays. Twelve Mondays. Every meal, every pill, every cup. Written down.",
+     {
+      "tone": "clear"
+     }
+    ],
+    [
+     "takeru",
+     "He got worse after one thing only. The Sunday tea.",
+     {
+      "tone": "clear"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a dark gray suit, a white shirt and a black tie) setting two small potted basil plants on the white tablecloth, one green and one wilted, guests leaning in, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Same soil. Same window. One got water. One got that teapot.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) frozen with the teapot in her hands, a small round ceramic teapot painted with little green leaves, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "...It's chamomile. It's just chamomile.",
+     {
+      "tone": "trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "BIRTHDAY",
+   "react": [
+    {
+     "who": "kaori",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) stepping forward from the wall, stern, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "fuyu",
+     "And on Saturdays, Doctor, I've seen you in that greenhouse. Long after visiting hours.",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "fuyu",
+     "Forty years in this house. I see everything.",
+     {
+      "tone": "iron"
+     }
+    ]
+   ],
+   "refs": [
+    "fuyu"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) going pale, his polite smile gone, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "Mai, don't say anything. You don't have to say anything.",
+     {
+      "tone": "hissing"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) turning his head slowly toward his youngest daughter, eyes wet, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "Mai. My little Mai. Look at me.",
+     {
+      "tone": "broken, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) breaking, tears streaming, the teapot slipping from her hands, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "You never looked at me, Papa! Kaori got the company! Erina got the parties! I got to make tea!",
+     {
+      "tone": "sobbing, screaming"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) pointing a shaking finger at the doctor, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mai",
+     "He said it would only make you tired! So you'd sign everything over before the hospital got it!",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "mai"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses and a soft polite smile, wearing a light gray suit and a lavender tie) backing away toward the door, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kurosu",
+     "She's hysterical. I'm leaving. I have patients.",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "kurosu"
+   ],
+   "place": "BIRTHDAY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing a gold off-the-shoulder knee-length cocktail dress) standing in the doorway with her arms crossed, smiling dangerously, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "erina",
+     "Leaving? I called the police an hour ago, Doctor. Takeru told me to.",
+     {
+      "tone": "sweet, dangerous"
+     }
+    ]
+   ],
+   "refs": [
+    "erina"
+   ],
+   "place": "BIRTHDAY",
+   "react": [
+    {
+     "who": "kurosu",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a long-sleeved deep red evening dress with a high neck) on the right holding her crying sister Mai (a gentle 24-year-old Japanese woman with soft light-brown hair in a loose low braid over one shoulder, big innocent eyes and a shy smile, wearing a long-sleeved pale pink dress with a lace collar) on the left, both kneeling on the floor, in a long formal dining room of an old mansion at night decorated for a birthday, a long table with a white cloth and a big white cake with no writing, silver candlesticks, a chandelier, guests in evening clothes, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "You stupid girl. You only had to say you were lonely.",
+     {
+      "tone": "crying"
+     }
+    ],
+    [
+     "narrator",
+     "Kurosu was arrested that night. Mai turned herself in the next morning.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "mai"
+   ],
+   "place": "BIRTHDAY",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) on the left in his bed, Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) on the right sitting beside it holding the old notebook, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "Five million. You turned it down. Then you saved my life twice.",
+     {
+      "tone": "gruff, emotional"
+     }
+    ],
+    [
+     "tetsuzo",
+     "Your debt's gone. You're free. Leave if you want.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru",
+    "tetsuzo"
+   ],
+   "place": "BEDROOM",
+   "bridge": "a week later, the old man's bedroom",
+   "pos": {
+    "tetsuzo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) smiling and writing in his notebook, in an old man's large bedroom in a mansion, a big wooden bed, a bedside table with a water glass and a teacup, heavy curtains, a reading lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Who'll write down your tea, then?",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "tetsuzo",
+     "...Stubborn idiot. Exactly what this family needs.",
+     {
+      "tone": "laughing hoarsely"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "BEDROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing an oversized cream knit sweater slipping off one shoulder and short denim shorts) on the left at the kitchen table eating his eggs, Mrs. Fuyu (a small round 68-year-old Japanese housekeeper with gray hair in a tight bun and sharp little eyes, wearing a black dress with a white apron) beside the stove, in a big old-fashioned mansion kitchen early in the morning, copper pots on the wall, a wide wooden table, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three months later.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "erina",
+     "Too much salt. Make it again tomorrow. And marry me.",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "fuyu",
+     "Too late, miss. Look at the window.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "erina",
+    "fuyu"
+   ],
+   "place": "KITCHEN",
+   "bridge": "time card: three months later, the kitchen",
+   "pos": {
+    "erina": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) and Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) sitting side by side on a stone bridge over a koi pond in the morning, eating from two bowls of ramen with eggs, in a Japanese garden of a mansion in the morning, a koi pond, a stone bridge, maple trees, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Mai visits her father every Sunday now. She brings water. Just water.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "kaori",
+     "Father wants you on the board. I want you in the kitchen. Choose.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "GARDEN",
+   "bridge": "the garden at sunrise",
+   "pos": {
+    "kaori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) smiling at her, in a Japanese garden of a mansion in the morning, a koi pond, a stone bridge, maple trees, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "takeru",
+     "Can I make you breakfast before the board meeting?",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "takeru"
+   ],
+   "place": "GARDEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) blushing, looking down at her bowl, a tiny smile, in a Japanese garden of a mansion in the morning, a koi pond, a stone bridge, maple trees, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaori",
+     "...Every day. That's a contract. You can't quit.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori"
+   ],
+   "place": "GARDEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black long-sleeved shirt with the sleeves pushed up, dark trousers and a black apron) and Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, her hair loose, wearing a long gray knit cardigan over white pajamas) on the stone bridge, her head resting on his shoulder, the koi pond shining in the sunrise, in a Japanese garden of a mansion in the morning, a koi pond, a stone bridge, maple trees, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I was sold to this family for one year. I think I'll stay a little longer.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaori",
+    "takeru"
+   ],
+   "place": "GARDEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Tetsuzo Hoshimiya (a frail 70-year-old Japanese man with thick white hair swept back, bushy white eyebrows and a sharp hawk nose, wearing a dark green silk robe over pajamas) alone in his dark study holding an old photograph, a lamp on, in a dark wood-paneled study at night, a big desk with a green banker's lamp, shelves of books with plain spines, a leather sofa, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, the old man asked me to bring him an old box from his study.",
+     {
+      "tone": "mysterious"
+     }
+    ]
+   ],
+   "refs": [
+    "tetsuzo"
+   ],
+   "place": "STUDY",
+   "bridge": "that night, the study"
+  },
+  {
+   "fx": [],
+   "image": "close-up of an old faded photograph in a wrinkled hand: a young woman in a paramedic uniform holding a baby girl, no text, in a dark wood-paneled study at night, a big desk with a green banker's lamp, shelves of books with plain spines, a leather sofa, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tetsuzo",
+     "There's a fourth daughter, Takeru. I've never met her.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "tetsuzo",
+     "And she was your mother's patient.",
+     {
+      "tone": "grave"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "STUDY"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four fingers, five fingers in total, a big cheerful smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "The dead basil plant was the real detective!",
+     {
+      "tone": "teary, excited"
+     }
+    ],
+    [
+     "host",
+     "And Kaori's 'every day, that's a contract'? I can't!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "the host outro",
+   "pos": {
+    "host": "br"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "Who is the fourth sister? Comment KYOUDAI for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "erina_pout": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing a cream knit sweater), the face filling the frame, nothing below the chest, pouting angrily with puffed cheeks, blushing, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erina"
+   ]
+  },
+  "erina_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erina (a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, smoky eye makeup and gold hoop earrings, wearing a cream knit sweater), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erina"
+   ]
+  },
+  "kaori_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a black blazer over a white turtleneck), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaori"
+   ]
+  },
+  "kaori_pout": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a black blazer over a white turtleneck), the face filling the frame, nothing below the chest, pouting angrily with puffed cheeks, blushing, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaori"
+   ]
+  },
+  "kaori_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaori (a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold narrow dark eyes, red lips and small pearl earrings, wearing a black blazer over a white turtleneck), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaori"
+   ]
+  },
+  "kurosu_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Dr. Kurosu (a handsome 38-year-old Japanese man with neat slicked-back black hair, rimless glasses, wearing a light gray suit and a lavender tie), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kurosu"
+   ]
+  },
+  "takeru_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black shirt), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "takeru"
+   ]
+  },
+  "takeru_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black shirt), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "takeru"
+   ]
+  },
+  "takeru_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Takeru (a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a thin white scar on the back of his left hand, wearing a plain black shirt), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "takeru"
+   ]
+  }
+ }
+}
