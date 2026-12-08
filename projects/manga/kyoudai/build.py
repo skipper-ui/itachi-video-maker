@@ -56,8 +56,9 @@ C = {
 }
 REFS = {k: k.split("_")[0].lower() for k in C}
 P = {
-    "STORE_OUT": ("outside a small convenience store late at night, bright glass windows, a parking lot, a vending "
-                  "machine, rain on the pavement, signs with no writing"),
+    "STORE_OUT": ("outside a small plain convenience store late at night, bright glass windows with nothing stuck on "
+                  "them, a plain blank white sign board, a plain white vending machine with no labels, rain on the "
+                  "pavement, no writing anywhere"),
     "STORE": ("inside a small convenience store late at night, a counter, shelves of snacks with no writing on the "
               "packages, bright white light"),
     "GATE": ("in front of the tall black iron gates of a huge old Japanese-Western mansion, stone walls, pine trees, "
@@ -184,8 +185,8 @@ scenes = [
       "{BIRTHDAY}",
       L("kaori", "Or him. The caretaker. He brings Father's tray every single night.", "cold"),
       react="takeru:shock:l"),
-    S("only one person: close-up of {TAKERU_SUIT} kneeling beside the old man's chair, two fingers on his wrist, calm "
-      "and serious, {BIRTHDAY}",
+    S("only one person: only two people: {TAKERU_SUIT} kneeling beside the chair of {TETSUZO} who is slumped and pale at the head of the "
+      "table, Takeru holding two fingers to the old man's wrist, calm and serious, {BIRTHDAY}",
       L("takeru", "Nobody touch his cup. Nobody leave this room.", "calm, commanding"),
       L(N, "Three months ago, I sold rice balls at three in the morning. Now three heiresses were accusing each other "
            "of murder.", "dry")),
@@ -229,11 +230,11 @@ scenes = [
       L("fuyu", "Fuyu. Housekeeper. Forty years. Six caretakers before you. Longest lasted nine days.", "clipped"),
       L("takeru", "What happened on day ten?", "dry"),
       L("fuyu", "Ask the daughters.", "ominous"), pos="fuyu:l", bridge="inside, the entrance hall"),
-    S("only one person: {KAORI} coming down the grand staircase with a tablet, not looking at him, {HALL}, {SPACE}",
+    S("only one person, nobody else in the hall: {KAORI} coming down the grand staircase with a tablet, not looking at him, the hall empty, {HALL}, {SPACE}",
       L(N, "The eldest. Kaori. She ran the company while her father was sick. Everyone said she wanted his chair.",
         "low"),
       L("kaori", "A convenience store clerk. Father's taste gets worse every year.", "cold")),
-    S("only one person: {ERINA} leaning over the stair railing above with a wicked grin, {HALL}, {SPACE}",
+    S("only one person, nobody else in the hall: {ERINA} leaning over the stair railing above with a wicked grin, the hall empty, {HALL}, {SPACE}",
       L(N, "The middle one. Erina. Fashion designer. Famous at every club in Tokyo.", "dry"),
       L("erina", "Ooh, this one's cute. I give him three days.", "teasing")),
     S("only one person: close-up of {MAI} at the foot of the stairs holding a small teapot, smiling shyly, {US}, {HALL}",
@@ -244,10 +245,10 @@ scenes = [
       L("erina", "Pass the salt, Madam President. Or is that in the will too?", "sarcastic"),
       L("kaori", "Pay your tailor, Erina. He called the office again.", "icy"), pos="erina:l,kaori:r",
       bridge="that evening, the first dinner"),
-    S("only one person: close-up of {MAI} pushing peas around her plate, forcing a smile, {DINING}",
+    S("only one person: close-up of a single young woman sitting alone at the table, {MAI} pushing peas around her plate, forcing a smile, nobody else in the picture, {DINING}",
       L("mai", "Um... Mochizuki-san, do you like the soup? I helped Fuyu make it.", "small, hopeful"),
       react="erina:smirk:l"),
-    S("only one person: close-up of {TAKERU} with a spoon halfway to his mouth, sweating, {DINING}",
+    S("only one person: close-up of a single man sitting alone at the table, {TAKERU} with a spoon halfway to his mouth, a big comic sweat drop, nobody else in the picture, {DINING}",
       L("takeru", "It's very good. Is dinner always like this?", "careful"),
       L("erina", "No. Usually someone throws a glass.", "cheerful"), react="kaori:frown:r"),
     S("only one person: close-up of {FUYU} clearing plates, muttering, {DINING}",
@@ -299,11 +300,11 @@ scenes = [
       L("kaori", "Fuyu says you write everything down. Meals. Pills. Even his tea. Why?", "suspicious"),
       L("takeru", "I was a paramedic. If you don't write it down, it didn't happen.", "simple"), pos="kaori:r",
       bridge="the next day, the study"),
-    S("only one person: close-up of {KAORI} closing the notebook and looking up at him, something changing in her eyes, "
-      "{STUDY}",
+    S("only one person: close-up of a single woman standing alone behind a desk, {KAORI} closing a notebook and looking up, "
+      "something changing in her eyes, nobody else in the picture, {STUDY}",
       L("kaori", "A paramedic who sells rice balls at three in the morning.", "quiet"),
       L("takeru", "My mother's bills. Paramedics don't make three jobs' worth.", "dry")),
-    S("only one person: close-up of {KAORI} handing the notebook back, cheeks faintly pink, {STUDY}",
+    S("only one person: close-up of a single woman alone, {KAORI} holding out a small notebook toward the viewer, cheeks faintly pink, nobody else in the picture, {STUDY}",
       L("kaori", "...Keep writing. And add a line. Kaori ate ramen at two a.m. She liked the egg.", "stiff, shy")),
     S("only one person: {ERINA} lounging on the stone railing of the terrace in the moonlight, holding a wine glass, "
       "{TERRACE}, {SPACE}",
