@@ -14,8 +14,9 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 ---
 
 ## Up next
-- **Rule from the channel owner (December 2026): never skip the review.** Send the owner every panel review
-  sheet (all panels, numbered, with their lines) before the render, not just a summary.
+- **Rule from the channel owner (December 2026): never skip the review.** Review every panel first, redraw the bad
+  ones, then send the owner the final panels (all of them, numbered, with their lines) and wait for their
+  confirmation before the render.
 - **Rule from the channel owner: every video has a male main lead.** Love stories should be spicy: twists, betrayal,
   jealousy (YouTube-safe, nothing explicit).
 - **Rule: every video is about 15 minutes** (about 1,800 words, 220 lines, 150 panels; see STYLE.md "Length").
