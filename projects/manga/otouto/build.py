@@ -555,8 +555,9 @@ scenes = [
       "{KIYO} on the right beside her with a cane and a satisfied smile, {WORKSHOP}, {SPACE}",
       L(N, "Grandma Kiyo put the corner in a trust. For whoever keeps the workshop working.", "warm"),
       L("michiko", "I... made rice balls. For the workers. All three of you.", "awkward, sincere"), pos="michiko:l"),
-    S("wide shot of the old shopping street, every small shop open with plain wooden fronts and no signboards anywhere, people walking, a soba shop with "
-      "steam drifting from its door, no people in focus, {STREET}",
+    S("high wide view over the low tiled rooftops of an old shopping street on a sunny day, small wooden houses, "
+      "potted plants on balconies, a thin trail of steam rising from one chimney, blue sky, tiny distant people, "
+      "no signboards, no banners, no writing anywhere, {STREET}",
       L(N, "The tower plan fell apart when the last two lots stayed put. Tsuji's company let him go.", "dry"),
       L(N, "Kanade, I heard, moved to Osaka. With a new cousin.", "dry"),
       bridge="out on the street, the shops all still open"),
