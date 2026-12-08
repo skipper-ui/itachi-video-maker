@@ -644,7 +644,9 @@ scenes = [
 ]
 
 # Faces for the reaction circles (tools/draw_faces.py draws them from each character's portrait).
-FACES = {f"{who}_{face}": {"image": f"only one person: close-up of the face and shoulders of {C[FACE_KEY[who]]}, "
+FACE_DESC = {"ruri": f"Ruri ({RURI_FACE}, wearing an oversized white hoodie)"}  # no skirt, so she is drawn head and shoulders
+FACES = {f"{who}_{face}": {"image": f"only one person: extreme close-up portrait of the head and shoulders of "
+                                    f"{FACE_DESC.get(who, C[FACE_KEY[who]])}, the face filling the frame, nothing below the chest, "
                                     f"{EXPR[face]}, looking at the viewer, plain soft pastel background, " + STYLE,
                            "refs": [who]}
          for who, face in sorted(USED_FACES)}
