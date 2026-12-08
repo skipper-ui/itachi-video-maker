@@ -33,7 +33,7 @@ SAE_FACE = "a 27-year-old Japanese woman with a short black bob, sharp dark eyes
 ODA_FACE = "a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes"
 C = {
     "SHIN": (f"Shin ({SHIN_FACE}, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, "
-             "a flat carpenter's pencil behind his ear)"),
+             "nothing behind his ears)"),
     "SHIN_SUIT": f"Shin ({SHIN_FACE}, wearing a charcoal gray suit, a white shirt and a dark navy tie)",
     "RYO": f"Ryo ({RYO_FACE}, wearing a white designer jacket over a black shirt and a gold wristwatch)",
     "RYO_TUX": f"Ryo ({RYO_FACE}, wearing a white tuxedo with a white bow tie)",
