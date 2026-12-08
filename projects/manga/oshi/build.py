@@ -178,8 +178,9 @@ scenes = [
       L("ruri", "Fine. Leave. Everyone leaves. Just... tie my shoes first. Nobody else does it right.", "small, proud")),
 
     # ---- One month earlier: who they are ----
-    S("wide shot of the dance rehearsal studio, three idols in practice clothes dancing in a line in front of the "
-      "mirror, {TAKUMI} standing by the wall holding a dented silver thermos, {STUDIO}, {SPACE}",
+    S("only three people, all three young women, no men: wide shot of three idol girls in matching pink practice "
+      "t-shirts and black track pants dancing in a line in front of the mirror, one with long black hair in two side "
+      "buns, one with wavy light brown hair and a blue ribbon, one with a short black bob, {STUDIO}, {SPACE}",
       L(N, "One month earlier. STELLAR. Three girls, five years, and in thirty days, the Budokan.", "warm"),
       L(N, "Every manager before me lasted three weeks with Ruri. I'd lasted two years.", "dry"),
       bridge="time card: one month earlier, the rehearsal studio"),
@@ -229,7 +230,7 @@ scenes = [
       L("ruri", "She raised me. Mom left, Dad left. She sold her house to pay for my dance lessons.", "quiet"),
       L("ruri", "If Kuga finds out I have a weakness, he'll use it. That man uses everything.", "bitter"),
       pos="ruri:l", bridge="outside the hospital at dusk"),
-    S("only one person: close-up of {RURI_HIDE} looking at him sideways, guarded, {HOSP_OUT}",
+    S("only one person: close-up of a single woman standing alone, {RURI_HIDE} glancing sideways to the right, guarded, {HOSP_OUT}",
       L("ruri", "So? Are you going to tell him? You'd get a bonus.", "testing")),
     S("only one person: close-up of {TAKUMI} standing up and putting his hands in his pockets, {HOSP_OUT}",
       L("takumi", "Tell him what? I scheduled your Sundays wrong. For two years. My mistake.", "calm")),
@@ -248,7 +249,7 @@ scenes = [
       bridge="the next day, in the van"),
     S("only one person: close-up of {TAKUMI} holding the rice ball, a small smile, {VAN}",
       L("takumi", "Because Sunday is hers. You told the whole world.", "simple")),
-    S("only one person: close-up of {RURI} staring out the van window, bright red, {VAN}",
+    S("only one person: close-up of a single woman sitting alone in the back seat, {RURI} looking away to the side, cheeks flushed pink, {VAN}",
       L("ruri", "...Don't be cool. It's annoying. Do it less.", "flustered"),
       L("takumi", "Noted.", "deadpan")),
 
@@ -287,7 +288,7 @@ scenes = [
     S("only one person: close-up of {TAKUMI} at the edge of the set, a metal clipboard bending in his grip, {SET}",
       L("takumi", "...Her schedule doesn't have a princess slot.", "flat"),
       react="takumi:frown:r"),
-    S("only two people: {KYOSUKE} leaning close to {RURI} on the left by the camera, {SET}, {SPACE}",
+    S("only two people: {KYOSUKE} on the left leaning in with a grin toward {RURI} on the right, one man and one woman, {SET}, {SPACE}",
       L("kyosuke", "Dinner after the shoot? I know a place with no cameras.", "smooth"),
       L("ruri", "Ask my manager. He's very strict. And very jealous.", "loud, glancing over"), pos="ruri:l"),
     S("only one person: close-up of {TAKUMI} with a sweat drop, looking away, {SET}",
@@ -563,8 +564,8 @@ scenes = [
       L("seira", "You PROMISED me center!", "screaming"),
       L("kuga", "I promise everyone center! That's what center is for!", "snapping"), pos="seira:r",
       bridge="in the wings, the two of them face off"),
-    S("only two people: two security guards in black walking {KUGA} away down a backstage corridor, his tie crooked, "
-      "{WINGS}, {SPACE}",
+    S("only one man in a suit: {KUGA} walking alone down a backstage corridor with his head down, his tie crooked, "
+      "a gray-haired man in a navy suit, crew in black far away in the background, {WINGS}, {SPACE}",
       L(N, "The Crown Star people left before the second song. The board of the agency met at midnight.", "dry"),
       L(N, "By morning, President Kuga wasn't a president anymore.", "dry")),
     S("only two people: {RURI_STAGE} on the left and {SEIRA_STAGE} on the right face to face on the bright stage, "
@@ -616,7 +617,7 @@ scenes = [
       L(N, "Before every show, I still tie her boots.", "soft"),
       L("ruri", "Hey, Takumi. When I'm thirty and retired... who ties my shoes then?", "shy, looking away"),
       L("takumi", "Same guy. Double knot.", "warm"), pos="ruri:l", bridge="that night, before her comeback show"),
-    S("only one person: close-up of {RURI_STAGE} turning bright red, then grinning, {WINGS}",
+    S("only one person: close-up of {RURI_STAGE} with soft pink blushing cheeks and a wide embarrassed grin, {WINGS}",
       L("ruri", "...That sounded like a proposal, President.", "flustered, delighted"),
       L("takumi", "It's a work schedule.", "deadpan")),
 
