@@ -23,7 +23,7 @@ N = "narrator"
 
 TAKERU_FACE = ("a 30-year-old Japanese man with short messy dark brown hair, warm steady brown eyes, a strong jaw and a "
                "thin white scar on the back of his left hand")
-KAORI_FACE = ("a beautiful 32-year-old Japanese woman with long straight jet-black hair with a sharp side part, cold "
+KAORI_FACE = ("a beautiful 32-year-old Japanese woman with long glossy jet-black hair tied in a sleek high ponytail, a few loose strands framing her face, cold "
               "narrow dark eyes, red lips and small pearl earrings")
 ERINA_FACE = ("a glamorous 28-year-old Japanese woman with wavy ash-blonde hair to her shoulders, a playful smirk, "
               "smoky eye makeup and gold hoop earrings")
@@ -36,7 +36,7 @@ C = {
                      "shirt)"),
     "TAKERU_SUIT": f"Takeru ({TAKERU_FACE}, wearing a dark gray suit, a white shirt and a black tie)",
     "KAORI": (f"Kaori ({KAORI_FACE}, wearing a fitted black blazer over a white turtleneck and black trousers)"),
-    "KAORI_HOME": f"Kaori ({KAORI_FACE}, her hair loose, wearing a long gray knit cardigan over white pajamas)",
+    "KAORI_HOME": f"Kaori ({KAORI_FACE}, wearing a long gray knit cardigan over white pajamas)",
     "KAORI_DRESS": f"Kaori ({KAORI_FACE}, wearing a long-sleeved deep red evening dress with a high neck)",
     "ERINA": (f"Erina ({ERINA_FACE}, wearing an oversized cream knit sweater slipping off one shoulder and short "
               "denim shorts)"),
