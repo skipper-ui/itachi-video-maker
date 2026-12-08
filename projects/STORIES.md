@@ -340,6 +340,6 @@ riser, December 2026). OPTIONS.md holds the two options not chosen (SHITSUJI the
 - **Made:** 119 panels (13 redrawn: doubled people, black wings, newsprint), 8 reaction faces, 18:00 video, 48 s
   promo, dub thumbnail; description in projects/manga/oshi/description.md.
 
-**Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6) first and
+**Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6, _7) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
 free keys run out. The keys live only in the gitignored .env.
