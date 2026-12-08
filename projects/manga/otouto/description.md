@@ -24,7 +24,21 @@ Want Episode 2? Comment "OTOUTO"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-[run projects/manga/otouto/chapters.py after the render]
+0:00 She's carrying my baby, bro
+1:02 You're the big one
+2:14 The waving baby
+2:59 Our first picture
+4:41 Measure twice
+5:19 What's the land worth?
+6:03 Meanwhile...
+7:00 The man in the gray suit
+8:12 When is the baby due?
+9:02 I'll make sure
+9:59 Those are the same picture
+12:50 I only took
+13:46 My first box
+14:47 Your father isn't who you think
+15:00 Thanks for watching!
 
 This is an original story with original characters. Any resemblance to real people is coincidental.
 Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
