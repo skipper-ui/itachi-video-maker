@@ -2900,7 +2900,14 @@
    "lines": [
     [
      "host",
-     "Row one, seat one! Grandpa Shige is the real hero, and I will not be taking questions!",
+     "Row one, seat one! Grandpa Shige is the real hero!",
+     {
+      "tone": "teary, excited"
+     }
+    ],
+    [
+     "host",
+     "And I will not be taking questions!",
      {
       "tone": "teary, excited"
      }
@@ -2910,7 +2917,10 @@
     "host"
    ],
    "place": "HOST",
-   "bridge": "the host outro"
+   "bridge": "the host outro",
+   "pos": {
+    "host": "br"
+   }
   },
   {
    "fx": [],

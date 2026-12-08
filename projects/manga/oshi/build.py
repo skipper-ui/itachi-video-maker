@@ -635,8 +635,9 @@ scenes = [
     # ---- Host outro ----
     S("{HOST} waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four "
       "fingers, five fingers in total, a big cheerful smile, soft pink sparkly background",
-      L("host", "Row one, seat one! Grandpa Shige is the real hero, and I will not be taking questions!",
-        "teary, excited"), place="HOST", bridge="the host outro"),
+      L("host", "Row one, seat one! Grandpa Shige is the real hero!", "teary, excited"),
+      L("host", "And I will not be taking questions!", "teary, excited"), pos="host:br", place="HOST",
+      bridge="the host outro"),
     S("{HOST} pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft "
       "pink sparkly background",
       L("host", "Who's the woman with the photo? Comment OSHI for episode two!", "energetic, playful")),
