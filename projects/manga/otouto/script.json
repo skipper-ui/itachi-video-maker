@@ -1,0 +1,2696 @@
+{
+ "title": "My Little Brother Took Everything I Owned... Then He Called to Brag My Ex-Fiancée Is Carrying His Baby | Manga Dub",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "shin": "am_michael",
+  "ryo": "am_puck",
+  "kanade": "bf_emma",
+  "sae": "af_sky",
+  "michiko": "af_nicole",
+  "kiyo": "af_nicole",
+  "tsuji": "am_eric",
+  "oda": "bf_isabella",
+  "grandpa": "bm_george",
+  "soba": "bm_lewis",
+  "guest": "am_adam",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "cjVigY5qzO86Huf0OWal",
+   "shin": "cjVigY5qzO86Huf0OWal",
+   "ryo": "N2lVS1w4EtoT3dr4eOWO",
+   "kanade": "pFZP5JQG7iQjIQuC4Bku",
+   "sae": "FGY2WhTYpPnrIDTdsKH5",
+   "michiko": "XrExE9yKIg1WjnnlVkGX",
+   "kiyo": "vFLqXa8bgbofGarf6fZh",
+   "tsuji": "CwhRBWXzGAHq8TQ4Fs17",
+   "oda": "Xb7hH8MSUJpSbSDYk0k2",
+   "grandpa": "pqHfZKP75CvOlQylNhV4",
+   "soba": "JBFqnCBsd6RMkjVDRZzb",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "shin",
+   "ryo",
+   "kanade",
+   "sae",
+   "michiko",
+   "kiyo",
+   "tsuji",
+   "oda",
+   "grandpa",
+   "soba",
+   "guest"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "shin",
+    "ryo",
+    "tsuji",
+    "grandpa",
+    "soba",
+    "guest"
+   ],
+   "female": [
+    "kanade",
+    "sae",
+    "michiko",
+    "kiyo",
+    "oda",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "shin": "character reference portrait, waist-up front view of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "ryo": "character reference portrait, waist-up front view of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kanade": "character reference portrait, waist-up front view of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "sae": "character reference portrait, waist-up front view of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "michiko": "character reference portrait, waist-up front view of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kiyo": "character reference portrait, waist-up front view of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "tsuji": "character reference portrait, waist-up front view of Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "oda": "character reference portrait, waist-up front view of Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a pale pink nurse uniform), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left sweeping wood shavings and looking up, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right at a workbench holding a phone to his ear, a wooden hand plane frozen in his other hand, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Big bro! Guess what? Kanade's pregnant. Three months.",
+     {
+      "tone": "on the phone, gleeful"
+     }
+    ],
+    [
+     "ryo",
+     "And it's mine. Funny, right? Three months ago she was still wearing your ring.",
+     {
+      "tone": "on the phone, smug"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) with the phone at his ear, eyes lowered, the hand plane still in his hand, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My little brother has taken everything I ever owned.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "My bike. My college fund. My first chair design. And now, my fiancée.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) lounging on a black leather sofa, laughing into his phone, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Mom's thrilled! First grandchild! She's picking baby names with me right now.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "RYO_APT",
+   "bridge": "on the other end of the line, Ryo's apartment"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) closing his eyes and taking a slow breath, the phone at his ear, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "...Congratulations, Ryo. Tell Kanade to eat properly. She always skips breakfast.",
+     {
+      "tone": "calm, quiet"
+     }
+    ],
+    [
+     "narrator",
+     "And every time, I let him. Because I'm the big brother.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "back in the workshop"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left throwing her towel down on the workbench, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right putting the phone away, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "That's IT? He steals your fiancée and you give him nutrition tips?!",
+     {
+      "tone": "furious"
+     }
+    ],
+    [
+     "shin",
+     "The baby didn't do anything wrong, Sae.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) biting her lip, angry, her eyes a little wet, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "...You're an idiot. A big, stupid, kind idiot.",
+     {
+      "tone": "muttering"
+     }
+    ],
+    [
+     "narrator",
+     "Sae Kurokawa. My apprentice for five years. She measures everything twice. Including people.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "a 10-year-old Japanese boy with messy black hair holding a shiny red bicycle, a crying 6-year-old boy with light brown hair grabbing the handlebar, a sharp-faced young mother in a purple cardigan pointing at the older boy, in warm sepia flashback light, in front of an old wooden carpentry workshop on a summer day twenty years ago, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "Shin! Give the bike to your brother. You're the big one.",
+     {
+      "tone": "sharp"
+     }
+    ],
+    [
+     "narrator",
+     "It started with a red bicycle. I'd saved two years of New Year money for it.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY",
+   "bridge": "memory: twenty years earlier"
+  },
+  {
+   "fx": [],
+   "image": "a 10-year-old Japanese boy with messy black hair sitting alone on a wooden workshop step crying, an old carpenter with a white headband and a short gray beard kneeling and handing him a small wooden spinning top, in warm sepia flashback light, in front of an old wooden carpentry workshop on a summer day twenty years ago, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "grandpa",
+     "Shin. What you buy, people can take. What you make with your hands, they can only borrow.",
+     {
+      "tone": "gruff, warm"
+     }
+    ],
+    [
+     "grandpa",
+     "Sooner or later, it comes home.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY"
+  },
+  {
+   "fx": [],
+   "image": "an 18-year-old Japanese boy with messy black hair standing frozen in a doorway holding an empty envelope, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, a 14-year-old boy with light brown hair in the background holding a new game console, in warm sepia flashback light, in front of an old wooden carpentry workshop on a summer day twenty years ago, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At eighteen, my college fund. Ryo needed it more, Mother said. For a business.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "narrator",
+     "The business lasted three months. I went to work in Grandpa's shop instead.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "MEMORY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) in a bright furniture showroom proudly presenting an elegant curved wooden chair to an unseen audience, in a bright modern furniture showroom, pale wood floor, elegant chairs on low white platforms, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "At twenty-eight, my first chair design. Ryo showed it to his company as his own.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "ryo",
+     "I call it the Mizuhara Curve. Took me months!",
+     {
+      "tone": "proud, fake modest"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "SHOWROOM",
+   "bridge": "memory: two years ago, Ryo's furniture company showroom"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a worn little wooden spinning top standing on an old workbench among wood shavings, warm lamp light, no people, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Grandpa died four years ago. He left me his workshop, his tools, and that one saying.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "The land under the workshop still belongs to his wife. Grandma Kiyo.",
+     {
+      "tone": "neutral"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "back to today, the top on the workbench"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left planing a long board and frowning at it, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right holding out a mug of black coffee to her, in an old wooden carpentry workshop on a sunny morning, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings, big sliding doors open onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Mornings in the workshop were always the same. Sae arrived first. She'd never admit it.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "sae",
+     "You're late. The cedar's been waiting. And so has my coffee.",
+     {
+      "tone": "grumpy"
+     }
+    ],
+    [
+     "shin",
+     "Black. No sugar. Like your personality.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP",
+   "bridge": "the next morning, the workshop doors open to the street",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) sipping the coffee, trying not to smile, in an old wooden carpentry workshop on a sunny morning, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings, big sliding doors open onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "...It's fine. Don't get a big head.",
+     {
+      "tone": "grudging"
+     }
+    ],
+    [
+     "narrator",
+     "Five years, and she'd never once said thank you. She'd also never once been late.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) walking down the corridor carrying a wooden toolbox and a paper bag of old wooden toys, in a bright hospital maternity ward corridor, pale pink walls, a row of small framed pictures, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "It was the first Monday of the month. Grandpa's rule: fix the toys at the maternity ward. For free.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WARD",
+   "bridge": "later that morning, the maternity ward of the neighborhood hospital"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a pale pink nurse uniform) on the left handing a broken wooden baby rattle to Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear), both smiling, in a bright hospital maternity ward corridor, pale pink walls, a row of small framed pictures, a window with morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oda",
+     "Mizuhara-kun! The rattle you made in spring already lost a bead. Babies are monsters.",
+     {
+      "tone": "cheerful"
+     }
+    ],
+    [
+     "shin",
+     "Strong grip. That's a good sign.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "oda",
+    "shin"
+   ],
+   "place": "WARD",
+   "pos": {
+    "oda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "close-up of a small wooden picture frame hanging on a pale pink wall, a tiny crane carved into its corner, holding a small black-and-white ultrasound picture of a tiny baby raising one little hand as if waving, a soft heart-shaped shadow beside it, no text, no numbers, no people, in a bright hospital maternity ward corridor, pale pink walls, a row of small framed pictures, a window with morning light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oda",
+     "And our waving baby still looks lovely in your frame. Mei-chan. She's six now, you know.",
+     {
+      "tone": "fond"
+     }
+    ],
+    [
+     "narrator",
+     "I made that frame six years ago. I carved a small crane in the corner. Grandpa's mark.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "WARD"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a pale pink nurse uniform) chatting with a hand on her cheek, in a bright hospital maternity ward corridor, pale pink walls, a row of small framed pictures, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oda",
+     "Your fiancée loved it too, last spring. She took a photo of it on her phone. Said it was so cute.",
+     {
+      "tone": "chatty"
+     }
+    ],
+    [
+     "oda",
+     "...Oh. I heard. I'm sorry. Ex-fiancée.",
+     {
+      "tone": "awkward"
+     }
+    ]
+   ],
+   "refs": [
+    "oda"
+   ],
+   "place": "WARD",
+   "react": [
+    {
+     "who": "shin",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) with a sad small smile, turning the rattle in his hands, in a bright hospital maternity ward corridor, pale pink walls, a row of small framed pictures, a window with morning light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "It's fine. She always liked cute things.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WARD"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) and Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) sitting side by side at a low dining table, Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) beaming and filling Kanade's bowl, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That Saturday, Mother called a family dinner. I was invited. I should have known why.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "michiko",
+     "Eat, Kanade, eat! You're eating for two now!",
+     {
+      "tone": "doting"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "michiko",
+    "ryo"
+   ],
+   "place": "DINING",
+   "bridge": "that Saturday evening, dinner at Mother's house"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) on the left with his arm around Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) on the right, her hand on her stomach, both looking up toward the door, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Look who came! Big bro! No hard feelings, right? You always said share with your brother.",
+     {
+      "tone": "smug"
+     }
+    ],
+    [
+     "kanade",
+     "Hello, Shin. You look... tired.",
+     {
+      "tone": "sweet, cool"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "ryo"
+   ],
+   "place": "DINING",
+   "pos": {
+    "ryo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) standing at the sliding door holding a small wrapped gift box, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "I brought a gift. A wooden rattle. For the baby.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "ryo",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) holding up a small black-and-white ultrasound picture of a tiny baby raising one little hand as if waving, a soft heart-shaped shadow beside it, no text, no numbers between red-nailed fingers with a proud smile, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "Want to see? Our first picture. Look, it's waving!",
+     {
+      "tone": "proud, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of a small black-and-white ultrasound picture of a tiny baby raising one little hand as if waving, a soft heart-shaped shadow beside it, no text, no numbers held between two fingers with red nail polish, warm dinner light, no faces, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "A tiny baby. Raising one little hand. Like it was waving.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "narrator",
+     "I had seen that exact hand before. Every first Monday for six years.",
+     {
+      "tone": "cold, quiet"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) staring, eyes wide, a drop of sweat on his temple, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "...It's a beautiful picture.",
+     {
+      "tone": "careful"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kanade",
+     "face": "smirk",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) on the left sliding a document and a pen across the table toward Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono), the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "Mother, Ryo is starting a family. The workshop corner should be his. Shin can rent somewhere.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "kiyo",
+     "Hmm? My ears, dear. Say that slower.",
+     {
+      "tone": "innocent"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo",
+    "michiko"
+   ],
+   "place": "DINING",
+   "pos": {
+    "michiko": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) sipping tea with a sly little smile, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Fine, fine. I'll sign it at the wedding. As my gift to the baby.",
+     {
+      "tone": "sly"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "michiko",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) turning coldly toward the door, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "And Shin, clear out the workshop by the wedding. And don't come. It would upset Kanade.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "narrator",
+     "Not invited to my own brother's wedding. On my own grandfather's land.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) raising a glass of beer with a mocking grin, in a traditional Japanese family dining room in the evening, a long low wooden table with dishes, sliding paper doors, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Don't look like that, bro. You'll find another girl. Maybe one who likes sawdust.",
+     {
+      "tone": "mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "shin",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) on the left sitting on a wooden veranda at night, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right sitting beside her, on the wooden veranda of an old Japanese house at night, a small dark garden with a stone lantern, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Your brother talks a lot. Your mother listens to all of it. You talk too little.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "shin",
+     "Somebody in this family has to.",
+     {
+      "tone": "tired smile"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo",
+    "shin"
+   ],
+   "place": "VERANDA",
+   "bridge": "after dinner, the veranda of Mother's house",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) looking at the dark garden, on the wooden veranda of an old Japanese house at night, a small dark garden with a stone lantern, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Your grandfather's cradle is in the back of the shed. Under a cloth. Thirty years.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "kiyo",
+     "I've been waiting to see who would think of it.",
+     {
+      "tone": "meaningful"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "VERANDA"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left staring in disbelief, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right pulling a dusty cloth off an old wooden baby cradle, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "You're restoring THAT? For HER baby?",
+     {
+      "tone": "disbelieving"
+     }
+    ],
+    [
+     "shin",
+     "Grandpa made this cradle. Ryo and I both slept in it. The baby should have it.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "the next night, back at the workshop",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) with her arms crossed and cheeks puffed, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "And if there is no baby?",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) sanding the curved rail of the old cradle, calm, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Then I'm the jealous ex who called his brother's child a lie. At the family table.",
+     {
+      "tone": "steady"
+     }
+    ],
+    [
+     "shin",
+     "I have to be sure first, Sae. Measure twice.",
+     {
+      "tone": "small smile"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) blushing and looking away, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "...Don't use my line on me. And... do you still love her?",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left glancing at Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right, who looks at her gently over the cradle, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "I loved the person I thought she was. That person never existed.",
+     {
+      "tone": "honest"
+     }
+    ],
+    [
+     "sae",
+     "Good. I mean... good for the cradle. Fewer distractions.",
+     {
+      "tone": "tsundere"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) standing alone in the open doorway of the workshop at night, rain falling behind her, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three nights later, she came to the workshop. Alone.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "three nights later, the workshop doors"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the left at the workbench, Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) on the right running a finger along the old cradle, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "You're making a cradle. For me. You always made things for me.",
+     {
+      "tone": "soft, sweet"
+     }
+    ],
+    [
+     "shin",
+     "For the baby. What do you want, Kanade?",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "pos": {
+    "kanade": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) leaning forward with half-closed eyes and a sultry smile, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "Ryo's a child. He can't even boil an egg.",
+     {
+      "tone": "whisper, sultry"
+     }
+    ],
+    [
+     "kanade",
+     "Maybe the baby's yours, Shin. We could start over.",
+     {
+      "tone": "whisper, sultry"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) stepping back with one hand raised, firm, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "You're my brother's fiancée. Go home, Kanade.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) glancing coolly around the workshop walls, calculating, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "Fine. But tell me one thing. This corner lot... what's it worth, these days?",
+     {
+      "tone": "light, too casual"
+     }
+    ],
+    [
+     "narrator",
+     "Not 'how are you.' Not 'I'm sorry.' What's the land worth.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) standing outside in the rain holding two paper cups of takeout coffee, staring at the glowing window in shock, outside an old wooden carpentry workshop at night in the rain, warm light from its window, a dark narrow shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I didn't see Sae at the window. With two coffees. One of them was for me.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_OUT",
+   "bridge": "outside, in the rain, at the workshop window"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) on the right leaning on the shoulder of Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) in velvet armchairs, wine glasses on the table, in a dim luxury hotel lounge at night, velvet armchairs, a low marble table with wine glasses, a grand piano in the background, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, at a hotel lounge across town.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "tsuji",
+     "Well? Did the carpenter bite?",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "tsuji"
+   ],
+   "place": "LOUNGE",
+   "bridge": "meanwhile, a hotel lounge across town",
+   "pos": {
+    "tsuji": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) on the left smiling and swirling wine, Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) on the right checking her nails, in a dim luxury hotel lounge at night, velvet armchairs, a low marble table with wine glasses, a grand piano in the background, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "No. He's boring. Ryo's easier. He inherits the corner at the wedding and sells it to you the next day.",
+     {
+      "tone": "bored"
+     }
+    ],
+    [
+     "tsuji",
+     "Two hundred million for him. The tower people pay us four times that.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "tsuji"
+   ],
+   "place": "LOUNGE",
+   "pos": {
+    "tsuji": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) raising a wine glass with a polite smile, in a dim luxury hotel lounge at night, velvet armchairs, a low marble table with wine glasses, a grand piano in the background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tsuji",
+     "Every shop on that street is ours. Except a stubborn soba shop and the Mizuhara corner.",
+     {
+      "tone": "pleased"
+     }
+    ]
+   ],
+   "refs": [
+    "tsuji"
+   ],
+   "place": "LOUNGE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) with a cold little smile, in a dim luxury hotel lounge at night, velvet armchairs, a low marble table with wine glasses, a grand piano in the background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "And after the sale? The baby's a false alarm. So sad. A quick divorce, and I keep half.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "tsuji",
+     "You're terrifying, cousin.",
+     {
+      "tone": "amused"
+     }
+    ],
+    [
+     "kanade",
+     "Don't call me that when we're alone.",
+     {
+      "tone": "smirking"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "LOUNGE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) on the left signing a document at a glass table, Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) on the right leaning over his shoulder holding a pen, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "Just a little promise to my cousin, darling. So he can buy the lot the day after the wedding.",
+     {
+      "tone": "sweet"
+     }
+    ],
+    [
+     "ryo",
+     "Two hundred million... Mom's going to cry. Big bro's going to cry harder.",
+     {
+      "tone": "gleeful"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "ryo"
+   ],
+   "place": "RYO_APT",
+   "bridge": "the same night, Ryo's apartment",
+   "pos": {
+    "ryo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat over a fitted black knee-length dress) smiling over Ryo's head with cold eyes, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "You're so smart, Ryo. Nobody can take anything from you.",
+     {
+      "tone": "sweet, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "RYO_APT",
+   "react": [
+    {
+     "who": "ryo",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) sitting alone at the wooden counter in front of a bowl of noodles, chin on her hand, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Sae didn't come to work the next day. Or the day after.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "soba",
+     "Sulking in my shop again? Your noodles are getting soggy.",
+     {
+      "tone": "gruff, offscreen"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "SOBA",
+   "bridge": "two days later, Sae's father's soba shop"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) walking past outside the shop window holding a gift box, smiling politely, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "soba",
+     "That man in the gray suit. Third time this month. He's bought every shop on this street.",
+     {
+      "tone": "grumbling"
+     }
+    ],
+    [
+     "soba",
+     "Except mine. And the Mizuhara corner.",
+     {
+      "tone": "grumbling"
+     }
+    ]
+   ],
+   "refs": [
+    "tsuji"
+   ],
+   "place": "SOBA"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) narrowing her eyes at the window, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "...Measure twice.",
+     {
+      "tone": "narrow-eyed"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "SOBA"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left at the counter, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right in the doorway holding a repaired wooden curtain pole, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Your dad's curtain pole was cracked. And... I'm sorry about the other night.",
+     {
+      "tone": "awkward"
+     }
+    ],
+    [
+     "sae",
+     "Why are YOU sorry? You can hug your ex if you want. It's a free country.",
+     {
+      "tone": "sharp, hurt"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "SOBA",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) shaking his head calmly, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "I didn't hug her. I told her to go home. Then she asked me what the land was worth.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "SOBA"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) with her eyes going wide as she realizes, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "What the land is worth... Shin. The gray suit. He's buying up our whole street.",
+     {
+      "tone": "realizing"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "SOBA",
+   "react": [
+    {
+     "who": "shin",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left leaning toward Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right at the counter, both looking at each other, in a tiny old soba noodle shop, a wooden counter, steam from the kitchen, a plain dark blue cloth curtain at the door with no writing, a window onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "And for the record, I wasn't jealous. I just measured the gap between you two. Twice.",
+     {
+      "tone": "flustered"
+     }
+    ],
+    [
+     "shin",
+     "And?",
+     {
+      "tone": "small smile"
+     }
+    ],
+    [
+     "sae",
+     "Too small. Way too small.",
+     {
+      "tone": "pouting"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "SOBA",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left and Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right walking side by side down the old shopping street at night, on an old narrow shopping street at night, paper lanterns glowing, shop shutters down, nobody else around, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "Five years I've been in that workshop. Do you know why I stayed?",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "shin",
+     "Because I pay on time?",
+     {
+      "tone": "innocent"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "STREET_NIGHT",
+   "bridge": "that night, walking home down the shopping street",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) stopping under a paper lantern, blushing and furious, on an old narrow shopping street at night, paper lanterns glowing, shop shutters down, nobody else around, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "You pay LATE. Every single month. Idiot.",
+     {
+      "tone": "flustered"
+     }
+    ],
+    [
+     "sae",
+     "...Forget it. Go warn your stupid brother. You're going to anyway.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "STREET_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the left standing just inside the door, Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) on the right sprawled on the black sofa with a glass of wine, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I'm the big brother. So I went to warn him.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "ryo",
+     "The loser came to visit! Here to take something back? Oh wait. You never do.",
+     {
+      "tone": "mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo",
+    "shin"
+   ],
+   "place": "RYO_APT",
+   "bridge": "later that night, Ryo's apartment",
+   "pos": {
+    "ryo": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) serious, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Ryo. Don't sell Grandpa's corner. Not to Tsuji. Not to anyone.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "RYO_APT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) with a smug grin, tapping his gold watch, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Too late. Tsuji's paying two hundred million. He's Kanade's cousin. He's family.",
+     {
+      "tone": "smug"
+     }
+    ],
+    [
+     "ryo",
+     "Your fiancée, your workshop, Mom. I won. Again. You just can't stand it.",
+     {
+      "tone": "vicious"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "RYO_APT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) quiet and steady, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Then answer one thing. When is the baby due?",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "RYO_APT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) hesitating, a drop of sweat on his temple, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "It's... uh. Spring. Or... Kanade knows that stuff! Get out!",
+     {
+      "tone": "flustered, angry"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "RYO_APT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) at the door, looking back over his shoulder, in a flashy modern apartment at night, a black leather sofa, a huge dark TV, city lights through a glass wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Grandpa's cradle will be ready by Saturday. Whatever happens, it's for the baby.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "RYO_APT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) on the left sitting on a stool with a cup of tea, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right packing hand planes into cardboard boxes, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The night before the wedding, I packed Grandpa's tools into boxes.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "kiyo",
+     "Fifty years of shavings in this floor, and you box it up in one night.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "the night before the wedding, the workshop half packed",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) looking up over her round glasses, sharp, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Shin. Do you believe there's a baby?",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) holding the restored cradle's rail, thoughtful, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "I think the picture is a lie. But if I'm wrong, a child loses its family.",
+     {
+      "tone": "steady"
+     }
+    ],
+    [
+     "shin",
+     "So I won't guess. I'll make sure.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) on the left patting the hand of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right, smiling slyly, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Your grandfather always said the hands remember. Come tomorrow. Bring your gift.",
+     {
+      "tone": "warm, sly"
+     }
+    ],
+    [
+     "shin",
+     "I'm not invited.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "kiyo",
+     "You are now. By the landowner. And bring the girl with the sawdust.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a pale pink nurse uniform) on the left and Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right talking quietly in front of the small framed picture on the wall, in a quiet hospital maternity ward corridor at night, pale pink walls in dim light, a row of small framed pictures, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Head Nurse Oda. Was the waving baby ever printed anywhere else? Anywhere at all?",
+     {
+      "tone": "urgent"
+     }
+    ],
+    [
+     "oda",
+     "Never. Mei's mother gave us the only print. You framed it yourself.",
+     {
+      "tone": "certain"
+     }
+    ]
+   ],
+   "refs": [
+    "oda",
+    "shin"
+   ],
+   "place": "WARD_NIGHT",
+   "bridge": "later that night, the maternity ward",
+   "pos": {
+    "oda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a pale pink nurse uniform) with a determined little smile, in a quiet hospital maternity ward corridor at night, pale pink walls in dim light, a row of small framed pictures, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Would you come to a wedding tomorrow? And bring the frame?",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "oda",
+     "I've been to a hundred weddings. Never with a picture off my own wall. Let's go.",
+     {
+      "tone": "wry, determined"
+     }
+    ]
+   ],
+   "refs": [
+    "oda"
+   ],
+   "place": "WARD_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the wedding hall, a gold easel by the aisle holding a large printed copy of a small black-and-white ultrasound picture of a tiny baby raising one little hand as if waving, a soft heart-shaped shadow beside it, no text, no numbers framed with white roses, guests taking their seats, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Saturday. The wedding hall was white roses and champagne.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "By the aisle, on a gold easel, they'd printed it big. Their little miracle.",
+     {
+      "tone": "bitter"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CHAPEL",
+   "bridge": "Saturday, the wedding hall"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) on the left and Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) on the right greeting guests arm in arm, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Everyone's staring at you, Kanade. You look incredible.",
+     {
+      "tone": "proud"
+     }
+    ],
+    [
+     "kanade",
+     "They're staring at the corner lot, darling. Smile.",
+     {
+      "tone": "whisper, sweet"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "ryo"
+   ],
+   "place": "CHAPEL",
+   "pos": {
+    "ryo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) on the left in the front row turning to Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) on the right, both smiling, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "Mr. Tsuji, we're so glad Kanade's family could come.",
+     {
+      "tone": "gracious"
+     }
+    ],
+    [
+     "tsuji",
+     "Family is everything, Mrs. Mizuhara.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko",
+    "tsuji"
+   ],
+   "place": "CHAPEL",
+   "pos": {
+    "michiko": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) glancing at the empty seat in the front row, a flicker of doubt, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Ryo told me later that he looked for me once. At the empty seat they'd taken my name off.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown, wearing a simple dark green knee-length dress with long sleeves) on the left and Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a charcoal gray suit, a white shirt and a dark navy tie) on the right standing in the open doors of the hall, Shin carrying the old wooden cradle in both arms, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Then the doors opened.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "CHAPEL",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) jumping up from her seat, furious, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "Shin! You were told not to come! Somebody call security!",
+     {
+      "tone": "furious"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) in the front row raising one small hand, a blank document on her lap, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "He was invited. By me. Sit down, Michiko. It's my land and my gift.",
+     {
+      "tone": "calm, iron"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a charcoal gray suit, a white shirt and a dark navy tie) on the left setting the old wooden cradle down beside the gold easel, Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) on the right staring at it, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Congratulations, Ryo. Kanade. Grandpa made this cradle. Ryo and I both slept in it.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "shin",
+     "I restored it for the baby.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo",
+    "shin"
+   ],
+   "place": "CHAPEL",
+   "pos": {
+    "shin": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) caught off guard, his smirk gone, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "...You fixed it? You did that... for my kid?",
+     {
+      "tone": "thrown"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) with a tight smile, one hand on her stomach, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "How sweet. Can we start? Grandma has a paper to sign.",
+     {
+      "tone": "tight smile"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) uncapping a fountain pen with a sly smile, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "In a moment, dear. My grandson brought a second gift.",
+     {
+      "tone": "sly"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a navy blue dress and a beige cardigan) walking down the white aisle carrying a small wooden picture frame against her chest, guests turning to look, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Head Nurse Oda walked down the aisle, carrying a picture from a hospital wall.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "oda"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "close-up of a gold easel holding a large print of a small black-and-white ultrasound picture of a tiny baby raising one little hand as if waving, a soft heart-shaped shadow beside it, no text, no numbers, and right beside it on a small stand a little wooden frame with a tiny crane carved in its corner holding the very same ultrasound picture, white roses, no people, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She set it beside the easel. The same baby. The same tiny waving hand.",
+     {
+      "tone": "slow"
+     }
+    ],
+    [
+     "guest",
+     "Wait... those are the same picture.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Head Nurse Oda (a sturdy 55-year-old Japanese woman with short gray hair and kind crinkled eyes, wearing a navy blue dress and a beige cardigan) speaking firmly and kindly, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "oda",
+     "This picture has hung in our maternity ward for six years. That's our Mei. She just started first grade.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "oda",
+     "And I remember you, miss. Last spring you photographed it. With your phone.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "oda"
+   ],
+   "place": "CHAPEL",
+   "react": [
+    {
+     "who": "kanade",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) stammering, eyes darting, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "So? I used a cute picture for the board! The real one is at home!",
+     {
+      "tone": "flustered, sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) turning slowly to look at her, pale, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "...Then show them, Kanade. Your doctor. Your clinic. Anything.",
+     {
+      "tone": "shaking"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) silent, her eyes sliding toward the front row, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "She didn't look at Ryo. She looked at her cousin.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown, wearing a simple dark green knee-length dress with long sleeves) on the left standing up and pointing across the aisle at Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) on the right, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "And this 'cousin' has tried to buy my father's soba shop three times this month.",
+     {
+      "tone": "loud"
+     }
+    ],
+    [
+     "sae",
+     "Him, and every shop on our street. The Mizuhara corner is the last piece.",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "tsuji"
+   ],
+   "place": "CHAPEL",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) with his polite smile cracking, rising from his seat, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "tsuji",
+     "What a vivid imagination. I believe I have another appointment.",
+     {
+      "tone": "smooth, cracking"
+     }
+    ]
+   ],
+   "refs": [
+    "tsuji"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) realizing, shaking, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Two hundred million... You said he was family. You said... the baby...",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) dropping the act with a cold sneer, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kanade",
+     "Oh, grow up, Ryo. You really thought I'd marry you? You can't even boil an egg.",
+     {
+      "tone": "cold, cruel"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade"
+   ],
+   "place": "CHAPEL",
+   "react": [
+    {
+     "who": "ryo",
+     "face": "sad",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) slumped in her chair, pale, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "There's... no baby? But I already bought the stroller...",
+     {
+      "tone": "faint"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) holding up the document for everyone to see, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Oh, and this? It's blank. I never meant to sign anything today.",
+     {
+      "tone": "sweet"
+     }
+    ],
+    [
+     "kiyo",
+     "I only wanted to see who would cry for the baby. And who would cry for the land.",
+     {
+      "tone": "sharp"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a modest white wedding dress with long lace sleeves and a high lace neckline, a short veil) and Tsuji (a 40-year-old Japanese man with slicked-back black hair, thin silver glasses and a fixed polite smile, wearing a gray three-piece suit) hurrying up the aisle toward the doors, every guest turned to stare at them, in a bright elegant wedding hall, white roses everywhere, rows of white chairs with guests, a white aisle, tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Kanade and her cousin left before the cake. Nobody stopped them. Nobody followed them either.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kanade",
+    "tsuji"
+   ],
+   "place": "CHAPEL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) on the left sitting on the floor beside the old wooden cradle, his bow tie undone, Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a charcoal gray suit, a white shirt and a dark navy tie) on the right sitting down next to him, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "An hour later, the hall was empty. Except for my brother. And Grandpa's cradle.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo",
+    "shin"
+   ],
+   "place": "HALL_EMPTY",
+   "bridge": "an hour later, the empty wedding hall",
+   "pos": {
+    "ryo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) crying, hair messed up, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Why did you even come? I took everything from you. The bike. The money. Her.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "HALL_EMPTY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a charcoal gray suit, a white shirt and a dark navy tie) looking at the cradle with a gentle face, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "You borrowed them. Grandpa said what we make with our hands can't be taken. Only borrowed.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "shin"
+   ],
+   "place": "HALL_EMPTY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) staring at his empty hands, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "I never made anything in my life. I only took.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "HALL_EMPTY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) wiping his eyes with the back of his hand, a small bitter laugh, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "You know why I always took your stuff? Because Mom only ever looked at things after you made them.",
+     {
+      "tone": "bitter, honest"
+     }
+    ],
+    [
+     "ryo",
+     "I thought if I held them, she'd look at me like that.",
+     {
+      "tone": "small"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "HALL_EMPTY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white tuxedo with a white bow tie) on the left taking a folded handkerchief from Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a charcoal gray suit, a white shirt and a dark navy tie) on the right, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Then start. Monday, seven a.m., the workshop. Bring coffee. Two cups. Sae drinks it black.",
+     {
+      "tone": "simple"
+     }
+    ],
+    [
+     "ryo",
+     "...You're an idiot, bro.",
+     {
+      "tone": "laughing through tears"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo",
+    "shin"
+   ],
+   "place": "HALL_EMPTY",
+   "pos": {
+    "ryo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown, wearing a simple dark green knee-length dress with long sleeves) leaning in the doorway of the empty hall with her arms crossed, smiling softly, in the same elegant wedding hall, now empty, scattered white chairs, fallen rose petals, late afternoon light through tall windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "A big, stupid, kind idiot. I've been saying it for five years.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "HALL_EMPTY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left pointing and scolding, Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) on the right in a work apron awkwardly sanding a board, sawdust everywhere, in an old wooden carpentry workshop on a sunny morning, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings, big sliding doors open onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three months later.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "sae",
+     "Against the grain AGAIN? Ryo! The wood has feelings!",
+     {
+      "tone": "barking"
+     }
+    ],
+    [
+     "ryo",
+     "The wood has feelings?! Since when?!",
+     {
+      "tone": "whining"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo",
+    "sae"
+   ],
+   "place": "WORKSHOP",
+   "bridge": "time card: three months later, the workshop",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white designer jacket over a black shirt and a gold wristwatch) with sawdust on his face, proudly holding up a lopsided little wooden box, in an old wooden carpentry workshop on a sunny morning, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings, big sliding doors open onto an old shopping street, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ryo",
+     "Look, bro. My first box. It's... a parallelogram.",
+     {
+      "tone": "proud, sheepish"
+     }
+    ],
+    [
+     "shin",
+     "It's yours. Nobody can take it.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "ryo"
+   ],
+   "place": "WORKSHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) on the left at the workshop doors awkwardly holding out a plate of rice balls, Grandma Kiyo (a tiny 82-year-old Japanese woman with white hair in a neat bun, round glasses on a thin chain and a sly little smile, wearing a dark indigo haori jacket over a gray kimono) on the right beside her with a cane and a satisfied smile, in an old wooden carpentry workshop on a sunny morning, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings, big sliding doors open onto an old shopping street, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Grandma Kiyo put the corner in a trust. For whoever keeps the workshop working.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "michiko",
+     "I... made rice balls. For the workers. All three of you.",
+     {
+      "tone": "awkward, sincere"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo",
+    "michiko"
+   ],
+   "place": "WORKSHOP",
+   "pos": {
+    "michiko": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the old shopping street, every small shop open, people walking, a soba shop with steam drifting from its door, no people in focus, on an old narrow shopping street in Tokyo on a sunny day, small wooden shops with plain cloth curtains with no writing, bicycles, potted plants, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The tower plan fell apart when the last two lots stayed put. Tsuji's company let him go.",
+     {
+      "tone": "dry"
+     }
+    ],
+    [
+     "narrator",
+     "Kanade, I heard, moved to Osaka. With a new cousin.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "STREET",
+   "bridge": "out on the street, the shops all still open"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) on the left and Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a navy canvas work apron over a white henley shirt with rolled-up sleeves, a flat carpenter's pencil behind his ear) on the right at the workbench in the evening, Shin holding out a small hand-carved wooden hairpin shaped like a crane, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shin",
+     "Sae. I made this. So nobody can ever take it from you.",
+     {
+      "tone": "shy"
+     }
+    ]
+   ],
+   "refs": [
+    "sae",
+    "shin"
+   ],
+   "place": "WORKSHOP_NIGHT",
+   "bridge": "that evening, back in the workshop",
+   "pos": {
+    "sae": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) blushing hard, holding the little crane hairpin, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "A crane? Grandpa's mark? Do you even know what you're saying, idiot?",
+     {
+      "tone": "flustered"
+     }
+    ],
+    [
+     "shin",
+     "I measured twice.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Sae (a 27-year-old Japanese woman with a short black bob, sharp dark eyes, a small stubborn frown and a smudge of sawdust on her cheek, wearing denim overalls over a mustard yellow t-shirt, a white towel around her neck) smiling softly as she slides the crane hairpin into her short black hair, in an old wooden carpentry workshop at night, workbenches, hand planes and chisels hanging on the wall, curls of wood shavings on the floor, one warm hanging lamp, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "sae",
+     "...Then cut once. And don't you dare make another one for anybody else.",
+     {
+      "tone": "soft, happy"
+     }
+    ]
+   ],
+   "refs": [
+    "sae"
+   ],
+   "place": "WORKSHOP_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) sitting alone at the empty table at night holding an old faded envelope with nothing written on it, tears in her eyes, in a dim traditional family dining room at night, one lamp on, sliding paper doors, the table empty, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night, Mother called me. She said there was something she should have told me twenty years ago.",
+     {
+      "tone": "mysterious"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko"
+   ],
+   "place": "MOTHER_NIGHT",
+   "bridge": "that night, Mother's house"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace) trembling, looking up, in a dim traditional family dining room at night, one lamp on, sliding paper doors, the table empty, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "michiko",
+     "Shin... I gave Ryo everything because I owed it to him.",
+     {
+      "tone": "trembling"
+     }
+    ],
+    [
+     "michiko",
+     "Your father isn't who you think he is.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "michiko"
+   ],
+   "place": "MOTHER_NIGHT"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four fingers, five fingers in total, a big cheerful smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "The waving baby was the real hero!",
+     {
+      "tone": "teary, excited"
+     }
+    ],
+    [
+     "host",
+     "And Sae's crane hairpin? I'm not crying, you're crying!",
+     {
+      "tone": "teary, excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "the host outro",
+   "pos": {
+    "host": "br"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "What is Mom hiding? Comment OTOUTO for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "kanade_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kanade"
+   ]
+  },
+  "kanade_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kanade (a glamorous 28-year-old Japanese woman with long wavy chestnut hair, red lipstick, long lashes and a small beauty mark under her left eye, wearing a beige trench coat), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kanade"
+   ]
+  },
+  "michiko_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Michiko (a sharp-faced 56-year-old Japanese woman with short permed dark hair, wearing a purple cardigan and a pearl necklace), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "michiko"
+   ]
+  },
+  "ryo_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white jacket over a black shirt), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryo"
+   ]
+  },
+  "ryo_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryo (a 26-year-old Japanese man with styled bleached light-brown hair, a silver stud earring, narrow eyes and a smug grin, wearing a white jacket over a black shirt), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryo"
+   ]
+  },
+  "shin_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a white henley shirt), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shin"
+   ]
+  },
+  "shin_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a white henley shirt), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shin"
+   ]
+  },
+  "shin_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shin (a 30-year-old Japanese man with short slightly messy black hair, warm tired dark eyes, a gentle face and light stubble, wearing a white henley shirt), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shin"
+   ]
+  }
+ }
+}
