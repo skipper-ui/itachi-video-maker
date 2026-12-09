@@ -41,8 +41,9 @@ C = {
                "pencil skirt)"),
     "OSHIMA": ("Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at "
                "the temples and a thin mustache, wearing a brown suit with a wide maroon tie)"),
-    "SAWA": ("Lab Chief Sawa (a small 62-year-old Japanese woman with short spiky gray hair, thick black-framed glasses "
-             "and a stern mouth, wearing a white lab coat)"),
+    "SAWA": ("Lab Chief Sawa (an older Japanese woman, a small 62-year-old grandmother with a feminine face, short "
+             "fluffy gray hair in a bob, thick black-framed glasses, small pearl earrings, light pink lipstick and a "
+             "stern mouth, wearing a white lab coat over a pink blouse)"),
     "GEN": ("Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face "
             "and cold eyes, wearing a black three-piece suit)"),
     "TANABE": ("Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a "
