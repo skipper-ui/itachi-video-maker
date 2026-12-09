@@ -315,7 +315,7 @@ scenes = [
       "calm and unimpressed, a small gap between them, {TERRACE}, {SPACE}",
       L("erina", "Everyone in this house wants something from Daddy. What do you want, cutie?", "sultry"),
       L("takeru", "For you to put on a blanket. It's eight degrees.", "deadpan"), pos="erina:l"),
-    S("only one person: head-and-shoulders close-up of {ERINA} wrapped up to her chin like a burrito in a thick beige wool blanket, her arms and hands hidden inside the blanket, only her head and the blanket visible, laughing with her cheeks a little pink, {TERRACE}",
+    S("only one person: close-up of {ERINA} with a thick beige wool blanket draped over her back and around both shoulders like a cape, her two hands pulling its two front edges together closed in front of her chest, laughing with her cheeks a little pink, exactly two arms and two hands, {TERRACE}",
       L("erina", "Ugh, you're a grandpa. ...Fine. You're the first man who ever gave me a blanket instead of a drink.",
         "softening")),
     S("only one person, nobody else in the picture: close-up of {KAORI} standing alone inside at a dark window, looking down through the glass, frowning, moonlight on her face, {TERRACE}",
