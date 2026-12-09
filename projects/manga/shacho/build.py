@@ -66,7 +66,7 @@ P = {
                    "behind, a big screen showing only a plain blue background"),
     "BASEMENT": ("in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest "
                  "freezer, one fluorescent light, a small desk with a desk lamp"),
-    "CEO": ("in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over "
+    "CEO": ("in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over "
             "Tokyo"),
     "LAB": ("in a bright food quality lab, white benches, microscopes, rows of small glass bottles with no labels"),
     "CAFETERIA": "in a bright company cafeteria at lunchtime, long tables, trays, a glass wall onto a garden",
@@ -259,11 +259,13 @@ scenes = [
         "quietly"),
       L("tanabe", "Twelve years, and nobody ever said thank you.", "sad")),
     # ---- The bar ----
-    S("only two people: {YUMA} at a short wooden counter with a beer, a woman further down the counter alone, {REIKA_HOOD} "
-      "staring into a glass, nobody behind the counter, no bartender, no third person, nobody in the background, {BAR}, {SPACE}",
+    S("side view of only two people standing at the same side of a short wooden counter: {YUMA} on the left with a "
+      "beer, {REIKA_HOOD} on the right staring into a glass, the space behind the counter empty, no bartender, no "
+      "third person, nobody in the background, in a tiny standing bar under a railway bridge at night, red paper "
+      "lanterns with no writing, a plain wooden wall behind the counter, warm light, {SPACE}",
       L(N, "That night.", "neutral"),
       L("yuma", "Only one other customer. She's drinking like she lost a war.", "thinking, dry"),
-      bridge="that night, a standing bar under the railway"),
+      place="BAR", bridge="that night, a standing bar under the railway"),
     S("only one person: an old bar master in a black apron setting a small plate on the counter with {US}, "
       "{BAR}, {SPACE}",
       L("master", "On the house. Some salesman left a box. Peanut-free, he said. For kids.", "gruff")),
@@ -345,7 +347,7 @@ scenes = [
       L("reika", "You stopped me eating our own cookie. I know what you did.", "quiet")),
     S("only one person: close-up of {REIKA} laying her hand flat on the lid of the white chest freezer, {BASEMENT}",
       L("reika", "Is it still in there?", "low"),
-      L("yuma", "One box. Sealed. Nobody's touched it.", "quiet")),
+      L("yuma", "One box. Sealed. Nobody's touched it.", "quiet"), react="yuma:frown:r"),
     S("only one person: close-up of {REIKA} looking at him with a faint smile, arms crossed, {BASEMENT}",
       L("reika", "Then I need you upstairs. My assistant. Officially... the CEO's copy machine guy.", "dry"),
       react="yuma:shock:l"),
@@ -368,7 +370,8 @@ scenes = [
     S("close-up of a small handwritten list card pinned to a glass desk beside a cup of pudding, {W}, a small drawing of "
       "a smiling sun crossed out with a red line, no faces, {CEO}",
       L("yuma", "I checked every snack in the building. Every one of these is safe for her.", "thinking, quiet")),
-    S("only one person: close-up of {REIKA} holding the little card, her cheeks turning pink, {CEO}",
+    S("only two people: {REIKA} sitting at the glass desk holding the little card, her cheeks turning pink, {YUMA} "
+      "standing beside the desk smiling gently at her, nobody else in the office, {CEO}, {SPACE}",
       L("reika", "...Nobody has ever checked for me. I always check alone.", "soft"),
       L("yuma", "Now there are two of us. Measure twice.", "gentle")),
     S("only three people: three young office women crowding around {YUMA} in the cafeteria holding out a broken "
@@ -390,11 +393,12 @@ scenes = [
       bridge="a few days later, the president's office"),
     S("only one person: close-up of {REIKA} looking at him with narrowed eyes and a faint blush, {CEO}",
       L("reika", "Who taught you to read reports like that?", "curious"),
-      L("yuma", "Nobody. When you fix copiers, you read every page that comes out. Somebody has to.", "simple")),
+      L("yuma", "Nobody. When you fix copiers, you read every page that comes out. Somebody has to.", "simple"),
+      react="yuma:smile:r"),
     S("only one person: close-up of {REIKA} turning away, hiding a smile behind a cup of coffee, {CEO}",
       L("reika", "...Asahina. Lunch. My treat. That's an order.", "flustered, stiff"),
       L("yuma", "Is it peanut-free?", "deadpan"),
-      L("reika", "I checked. Twice.", "smug")),
+      L("reika", "I checked. Twice.", "smug"), react="yuma:smile:l"),
     # ---- Yurika comes back ----
     S("only two people: {YURIKA} on the left leaning against the copier close to {YUMA} on the right, who steps back, "
       "{COPY}, {SPACE}",
@@ -426,8 +430,8 @@ scenes = [
     S("only one person: close-up of {OSHIMA} smiling and patting a thick folder on his knee, {CAR}",
       L("oshima", "Good. Let him play assistant. The release form for that batch is signed. With HIS seal.", "smug"),
       L("oshima", "If one kid gets sick, it's Asahina's batch. Not mine.", "cold")),
-    S("only one person: close-up of {YURIKA} holding up a small new plastic seal stamp between two fingers, smiling, "
-      "{CAR}",
+    S("only one person: close-up of {YURIKA} sitting in the back seat of the car, her face clearly visible, holding "
+      "up a small new plastic seal stamp between two fingers, smiling, {CAR}",
       L("yurika", "He kept his late father's seal in his desk drawer. I had a copy made while he slept.", "proud"),
       L("yurika", "Two years of dating him had to be good for something.", "cruel")),
     S("only one person: close-up of {OSHIMA} laughing, {CAR}",

@@ -609,7 +609,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) at a short wooden counter with a beer, a woman further down the counter alone, Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her waves a little messy, wearing an oversized baggy gray hoodie and black jeans, casual clothes, not a suit, no blazer, no white blouse) staring into a glass, nobody behind the counter, no bartender, no third person, nobody in the background, in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no writing, bottles on a shelf, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "side view of only two people standing at the same side of a short wooden counter: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left with a beer, Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, her waves a little messy, wearing an oversized baggy gray hoodie and black jeans, casual clothes, not a suit, no blazer, no white blouse) on the right staring into a glass, the space behind the counter empty, no bartender, no third person, nobody in the background, in a tiny standing bar under a railway bridge at night, red paper lanterns with no writing, a plain wooden wall behind the counter, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -1155,7 +1155,14 @@
    "refs": [
     "reika"
    ],
-   "place": "BASEMENT"
+   "place": "BASEMENT",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -1224,7 +1231,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left kneeling and tightening the base of a leather office chair with a screwdriver, Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right at her glass desk reading a blank document, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left kneeling and tightening the base of a leather office chair with a screwdriver, Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right at her glass desk reading a blank document, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -1253,7 +1260,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at her desk at night eating a convenience-store pudding with a plastic spoon, caught, cheeks puffed, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) at her desk at night eating a convenience-store pudding with a plastic spoon, caught, cheeks puffed, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yuma",
@@ -1277,7 +1284,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of a small handwritten list card pinned to a glass desk beside a cup of pudding, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, a small drawing of a smiling sun crossed out with a red line, no faces, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "close-up of a small handwritten list card pinned to a glass desk beside a cup of pudding, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, a small drawing of a smiling sun crossed out with a red line, no faces, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yuma",
@@ -1292,7 +1299,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) holding the little card, her cheeks turning pink, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) sitting at the glass desk holding the little card, her cheeks turning pink, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) standing beside the desk smiling gently at her, nobody else in the office, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "reika",
@@ -1310,7 +1317,8 @@
     ]
    ],
    "refs": [
-    "reika"
+    "reika",
+    "yuma"
    ],
    "place": "CEO"
   },
@@ -1389,7 +1397,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right at a meeting table looking at a thick blank report, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left pointing at a page, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) on the right at a meeting table looking at a thick blank report, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the left pointing at a page, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yuma",
@@ -1418,7 +1426,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) looking at him with narrowed eyes and a faint blush, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) looking at him with narrowed eyes and a faint blush, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "reika",
@@ -1438,11 +1446,18 @@
    "refs": [
     "reika"
    ],
-   "place": "CEO"
+   "place": "CEO",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) turning away, hiding a smile behind a cup of coffee, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) turning away, hiding a smile behind a cup of coffee, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "reika",
@@ -1469,7 +1484,14 @@
    "refs": [
     "reika"
    ],
-   "place": "CEO"
+   "place": "CEO",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
   },
   {
    "fx": [],
@@ -1666,7 +1688,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) holding up a small new plastic seal stamp between two fingers, smiling, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Yurika (a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round eyes and glossy pink lips, wearing a fitted cream blouse with a bow at the neck and a navy knee-length pencil skirt) sitting in the back seat of the car, her face clearly visible, holding up a small new plastic seal stamp between two fingers, smiling, in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yurika",
@@ -1816,7 +1838,7 @@
   },
   {
    "fx": [],
-   "image": "only three people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) slapping a form down on a glass desk in front of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high), Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) standing beside the desk, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only three people: Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at the temples and a thin mustache, wearing a brown suit with a wide maroon tie) slapping a form down on a glass desk in front of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high), Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) standing beside the desk, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "oshima",
@@ -1843,7 +1865,7 @@
   },
   {
    "fx": [],
-   "image": "close-up of a white form on a glass desk with a round red ink seal mark on white paper, a plain red ring with a tiny notch chipped out of its rim, no characters inside, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, no faces, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "close-up of a white form on a glass desk with a round red ink seal mark on white paper, a plain red ring with a tiny notch chipped out of its rim, no characters inside, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, no faces, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yuma",
@@ -1858,7 +1880,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) standing in the doorway with folded hands and a thin smile, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Vice Chairman Sumeragi (a tall thin 60-year-old Japanese man with silver hair combed back, a narrow face and cold eyes, wearing a black three-piece suit) standing in the doorway with folded hands and a thin smile, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "gen",
@@ -1882,7 +1904,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) with her hands pressed flat on the desk, jaw tight, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Reika (a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows and a small beauty mark on her chin, wearing a fitted charcoal gray pantsuit and a white silk blouse buttoned high) with her hands pressed flat on the desk, jaw tight, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "reika",
@@ -1906,7 +1928,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) bowing calmly, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) bowing calmly, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "yuma",
@@ -2596,7 +2618,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie) on the left lifting a white chest freezer with both arms, grinning, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right holding the door open, in a modern CEO office at the top of a tower, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Tanabe (a round-faced cheerful 32-year-old Japanese man with a buzz cut, wearing a white shirt with a loosened blue tie) on the left lifting a white chest freezer with both arms, grinning, Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee lanyard with a blank white card and a small black tool pouch on his belt) on the right holding the door open, in a private modern CEO office at the top of a tower, nobody else in the room, a glass desk, a leather chair, floor-to-ceiling windows over Tokyo, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "tanabe",
@@ -2955,6 +2977,12 @@
   },
   "yuma_shock": {
    "image": "only one person: extreme close-up portrait of the head and shoulders of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt and a gray knit tie), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "yuma"
+   ]
+  },
+  "yuma_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Yuma (a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark eyes and a small mole under his right eye, wearing a light blue work shirt and a gray knit tie), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "refs": [
     "yuma"
    ]
