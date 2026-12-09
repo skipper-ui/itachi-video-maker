@@ -31,20 +31,22 @@ LOOK = ("glossy modern anime illustration, vibrant saturated colors, soft glow, 
 PANELS = {  # panel: (prompt, size, characters)
     "tl": (f"close-up of {C['TETSUZO']} on the right side of the picture, pale and sweating, clutching his chest, a "
            f"tipped-over teacup on a white tablecloth, a candlelit dining room, plain wall on the left half, only one person in the whole picture, " + LOOK, "1024x576", ["TETSUZO"]),
-    "bl": (f"close-up of {C['MAI_DRESS']} on the right side of the picture, shocked with tears in her eyes, holding a "
-           f"small round ceramic teapot painted with little green leaves, a candlelit dining room, plain wall on the left half, only one person in the whole picture, " + LOOK,
+    "bl": (f"close-up of {C['MAI_DRESS']}, drawn as an elegant grown woman of 24 like "
+           f"an office lady, a mature slender face with a defined jaw, normal-sized calm adult eyes, light lipstick, "
+           f"tall adult body, not a child, not a teenager, not chibi, on the right side of the picture, a single tear on "
+           f"her cheek, shocked and pale, holding a small round ceramic teapot painted with little green leaves, a candlelit dining room, plain wall on the left half, only one person in the whole picture, " + LOOK,
            "1024x576", ["MAI_DRESS"]),
-    "r": (f"exactly four people, each drawn once, nobody else: {C['TAKERU']} in the middle looking calm and serious, "
-          f"a man of normal height, {C['KAORI']} on the right with a high ponytail holding his arm with a cold look, "
-          f"{C['ERINA']} on the left hugging his other arm with a flirty smile, and {C['MAI']} in front peeking up "
-          f"shyly, a grand mansion hall with a chandelier, plain light wall above their heads, " + LOOK, "768x864",
-          ["TAKERU", "KAORI", "ERINA", "MAI"]),
+    "r": (f"exactly three people, each drawn once, nobody else: {C['TAKERU']} in the middle, calm with one sweat drop, "
+          f"a man only slightly taller than the women, {C['ERINA']} on the left hugging his left arm with a flirty smile, "
+          f"and {C['KAORI']} on the right with a high ponytail holding his right arm with a cold jealous look, the two "
+          f"women glaring at each other across him, a grand mansion hall with a chandelier, plain light wall above "
+          f"their heads, " + LOOK, "768x864", ["TAKERU", "ERINA", "KAORI"]),
 }
 BUBBLES = [
     ("tl", "IT'S HAPPENING AGAIN...", "m", (0.25, 0.3), 32, 10),
     ("bl", "IT'S JUST CHAMOMILE!", "f", (0.25, 0.3), 32, 9),
-    ("r", "HE'S MINE.", "f", (0.84, 0.25), 32, 7),
-    ("r", "NO, MINE!", "f", (0.16, 0.25), 32, 7),
+    ("r", "NO, MINE!", "f", (0.14, 0.75), 32, 7),
+    ("r", "HE'S MINE.", "f", (0.86, 0.75), 32, 7),
     ("r", "ONE OF THEM IS A POISONER.", "m", (0.5, 0.93), 28, 12),
 ]
 
@@ -61,7 +63,7 @@ def draw():
         (work / "script.json").write_text(json.dumps({"characters": {r: r for r in who},
                                                       "scenes": [{"image": prompt, "refs": who}] * 2}, indent=1))
         subprocess.run([str(PY), str(ROOT / "tools" / "flux_local.py"), str(work / "script.json"), str(work),
-                        "--size", size, "--seed", "9400"], check=True, cwd=ROOT)
+                        "--size", size, "--seed", "9470"], check=True, cwd=ROOT)
         subprocess.run([str(PY), str(ROOT / "tools" / "upscale.py"), str(ESRGAN)]
                        + [str(work / f"scene{i:02d}.png") for i in range(2)], check=True, cwd=ROOT)
         shutil.rmtree(work / "flux_embeds", ignore_errors=True)
