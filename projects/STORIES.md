@@ -348,3 +348,17 @@ riser, December 2026). OPTIONS.md holds the two options not chosen (SHITSUJI the
 **Voice keys (channel owner's rule, December 2026):** make_video.py spends the free ElevenLabs keys (_5, _6, _7) first and
 uses a premium key (_1 to _4) only for a voice-library voice the free keys can't use (Hana's host voice) or after the
 free keys run out. The keys live only in the gitignored .env.
+
+## KYOUDAI (manga dub, 14:50)
+`projects/manga/kyoudai/`. Title: "A Dying Billionaire Bought My Debt and Made Me Live With His Three Daughters... One
+of Them Is Poisoning Him". Trend: "I Got Sold to a Rich Family, and Their 3 Daughters Fell for Me" (307K, 6.3x).
+- **Story:** ex-paramedic Takeru saves tycoon Tetsuzo, who buys his debt and makes him live-in caretaker for his three
+  daughters (ice-cold Kaori, party-girl Erina who secretly funds a sewing school, sweet Mai). His care log shows the old
+  man gets worse after Mai's Sunday tea; the basil plant watered with it dies. Mai never knew: her fiance, family doctor
+  Kurosu, gave her the "heart blend" every Saturday and framed Takeru with planted pills. Exposed at the 70th birthday
+  (the notebook, the two plants, Fuyu's testimony); Kurosu arrested, Mai stays home.
+- **Romance (owner's call):** all three sisters fall for Takeru; he cares for all three and chooses none.
+- **Ended on:** a photo of Takeru's mother as a paramedic holding a baby: a fourth daughter. Keyword **KYOUDAI**.
+- **Cast:** Takeru/narrator (Chris), Kaori (Lily), Erina (Jessica), Mai (Sarah), Tetsuzo (Bill), Kurosu (Roger), Fuyu
+  (Alice), mother (Laura), extras (Daniel), Hana (Aerisita).
+
