@@ -423,7 +423,7 @@ scenes = [
       "the hand of a thin smiling middle-aged woman in the bed, {MEMORY}, {SPACE}",
       L("mom", "Takeru. Don't save me. Save the ones nobody's watching.", "weak, smiling"),
       L(N, "My mother's last words. She never liked a fuss.", "soft"), bridge="memory: five years earlier"),
-    S("only one person: close-up of {TAKERU} at his window at night looking at the two potted plants, {STAFF_ROOM}",
+    S("only one person: close-up of a single man standing alone, {TAKERU} seen from the side at his window at night, looking down at two small potted plants on the sill, nobody else in the room, {STAFF_ROOM}",
       L(N, "Somebody was hurting the old man while everyone watched the wrong daughter.", "quiet"),
       bridge="back to the present, Takeru's room"),
 
@@ -435,7 +435,7 @@ scenes = [
       bridge="two days before the birthday, the old man's bedroom"),
     S("only one person: close-up of {KAORI} looking at Takeru, torn and pale, {BEDROOM}",
       L("kaori", "Takeru. Tell me that isn't yours.", "shaking")),
-    S("only one person: close-up of {TAKERU} meeting her eyes calmly, {BEDROOM}",
+    S("only one person: close-up of a single man alone, {TAKERU} facing the viewer, meeting her eyes calmly, nobody else in the picture, {BEDROOM}",
       L("takeru", "It isn't mine. But I can't prove it tonight. Give me until the birthday.", "steady")),
     S("only one person: close-up of {ERINA} in the doorway with her arms crossed, unusually serious, {BEDROOM}",
       L("erina", "Oh, please. Takeru gave me a blanket. Poisoners don't give blankets.", "dry"),
