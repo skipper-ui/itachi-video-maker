@@ -98,8 +98,8 @@ ROOM = ("the people placed in the lower two thirds of the frame, slightly off ce
 W = "the paper completely blank, only faint thin gray ruled lines, nothing written anywhere"  # never real text (STYLE.md)
 # The payoff objects, drawn the same way every time.
 US = ("a round golden butter cookie shaped like a smiling sun in a clear plastic wrapper with no printing")
-SEAL = ("a round red ink seal mark on white paper, a plain red ring with a tiny notch chipped out of its rim, no "
-        "characters inside")
+SEAL = ("a round red ink seal mark on white paper, a plain empty red circle like a drawn letter O with a tiny notch "
+        "chipped out of its rim, completely empty inside, no characters, no symbols inside")
 
 # ElevenLabs v3 voices (premade, plus the host and Sawa from the voice library)
 CAST = {
@@ -485,7 +485,7 @@ scenes = [
       L("reika", "I know it isn't you. I can't prove it in a board room.", "frustrated"), pos="yuma:l"),
     S("only one person: close-up of {REIKA_HOOD} with tears in her eyes, angry at herself, {BASEMENT}",
       L("reika", "I suspended the only person who told me the truth. I hate this job.", "breaking")),
-    S("only one person: close-up of {YUMA} smiling gently, holding up the old wooden seal, {BASEMENT}",
+    S("only one person: close-up of {YUMA} smiling gently, holding up a small old wooden seal stamp, a plain smooth round wooden cylinder the size of a lipstick, no handle, no carving on its sides, {BASEMENT}",
       L("yuma", "You don't have to prove it, Rei. The freezer will. And my father will.", "warm, certain")),
 
     # ---- The office stands up ----
@@ -543,15 +543,15 @@ scenes = [
     S("only one person: {SAWA} walking up onto the stage in her white lab coat carrying a small test kit, reporters "
       "turning their cameras toward her, {LAUNCH}, {SPACE}",
       L("sawa", "Five minutes. Somebody time it.", "gruff")),
-    S("extreme close-up of a small white test strip held in tweezers above a cookie broken in half, one bright red line "
-      "appearing on the strip, no text, no numbers, no faces, {LAUNCH}",
+    S("extreme close-up: a hand in a white lab glove holding up a thin white paper test strip with one bright red line "
+      "across it, a cookie broken in half on a small white plate below, no text, no numbers, no faces, {LAUNCH}",
       L("guest", "Look! The strip... a red line!", "slow"),
       L("sawa", "Red. Peanut. Same as the first time.", "flat")),
     S("only one person: close-up of a shocked female reporter lowering her camera, {LAUNCH}",
       L("staff", "In a school lunch?! Three hundred schools?!", "shocked")),
     S("only one person: close-up of {OSHIMA} sweating, waving a white form with {SEAL}, {W}, {LAUNCH}",
       L("oshima", "Then he's guilty! His seal is on the release! HIS!", "desperate")),
-    S("only one person: close-up of {YUMA_SUIT} taking an old wooden seal stamp out of his breast pocket, calm, "
+    S("only one person: close-up of {YUMA_SUIT} holding up a small old wooden seal stamp, a plain smooth round wooden cylinder the size of a lipstick, no handle, no carving on its sides between two fingers, calm, "
       "{LAUNCH}",
       L("yuma", "My father carved my seal. I dropped it when I was eight. It has a chip in the rim.", "calm")),
     S("extreme close-up filling the whole frame: two white sheets of paper lying side by side on a wooden table, each "
