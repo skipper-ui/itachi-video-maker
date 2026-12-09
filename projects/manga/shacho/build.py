@@ -25,7 +25,8 @@ N = "narrator"
 
 YUMA_FACE = ("a 29-year-old Japanese man with short neat black hair with a small cowlick at the back, kind sleepy dark "
              "eyes and a small mole under his right eye")
-REIKA_FACE = ("a striking 31-year-old Japanese woman with long sleek black hair, cool gray eyes, thin elegant eyebrows "
+REIKA_FACE = ("a striking 31-year-old Japanese woman with long glossy black hair falling in soft elegant waves past "
+              "her shoulders, long side-swept bangs, cool gray eyes, thin elegant eyebrows "
               "and a small beauty mark on her chin")
 YURIKA_FACE = ("a pretty 27-year-old Japanese woman with honey-brown hair in soft curls to her shoulders, big round "
                "eyes and glossy pink lips")
@@ -33,9 +34,9 @@ C = {
     "YUMA": (f"Yuma ({YUMA_FACE}, wearing a light blue work shirt with rolled-up sleeves, a gray knit tie, an employee "
              "lanyard with a blank white card and a small black tool pouch on his belt)"),
     "YUMA_SUIT": f"Yuma ({YUMA_FACE}, wearing a navy suit, a white shirt and a gray knit tie)",
-    "REIKA": (f"Reika ({REIKA_FACE}, her hair in a low ponytail, wearing a fitted charcoal gray pantsuit and a white "
+    "REIKA": (f"Reika ({REIKA_FACE}, wearing a fitted charcoal gray pantsuit and a white "
               "silk blouse buttoned high)"),
-    "REIKA_HOOD": (f"Reika ({REIKA_FACE}, her hair loose and a little messy, wearing an oversized gray hoodie and "
+    "REIKA_HOOD": (f"Reika ({REIKA_FACE}, her waves a little messy, wearing an oversized gray hoodie and "
                    "black jeans)"),
     "YURIKA": (f"Yurika ({YURIKA_FACE}, wearing a fitted cream blouse with a bow at the neck and a navy knee-length "
                "pencil skirt)"),
@@ -643,7 +644,7 @@ scenes = [
 # shoulders (a full outfit in the prompt makes FLUX draw the whole body, and the circle crops the top of the picture).
 FACE_DESC = {
     "yuma": f"Yuma ({YUMA_FACE}, wearing a light blue work shirt and a gray knit tie)",
-    "reika": f"Reika ({REIKA_FACE}, her hair in a low ponytail, wearing a charcoal gray suit jacket)",
+    "reika": f"Reika ({REIKA_FACE}, wearing a charcoal gray suit jacket)",
     "yurika": f"Yurika ({YURIKA_FACE}, wearing a cream blouse with a bow at the neck)",
     "oshima": "Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at "
               "the temples and a thin mustache, wearing a brown suit and a maroon tie)",
