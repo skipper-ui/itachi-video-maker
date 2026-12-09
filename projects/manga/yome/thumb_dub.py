@@ -41,10 +41,9 @@ PANELS = {  # panel: (prompt, size, characters)
 BUBBLES = [
     ("tl", "DISAPPEAR QUIETLY.", "f", (0.25, 0.3), 36, 9),
     ("bl", "EAT MINE FIRST.", "f", (0.25, 0.3), 38, 8),
-    ("bl", "I'M NOT GOING ANYWHERE.", "f", (0.22, 0.78), 30, 11),
-    ("r", "HE'S MY SON.", "f", (0.2, 0.12), 36, 8),
-    ("r", "HE'S MY FIANCE!", "f", (0.8, 0.12), 34, 8),
-    ("r", "MOM... AOI... PLEASE!", "m", (0.5, 0.9), 32, 10),
+    ("r", "HE'S MY SON.", "f", (0.16, 0.6), 34, 7),
+    ("r", "HE'S MY FIANCE!", "f", (0.84, 0.6), 32, 8),
+    ("r", "MOM... AOI... PLEASE!", "m", (0.5, 0.93), 32, 12),
 ]
 
 def draw():
