@@ -310,11 +310,11 @@ scenes = [
       "{TERRACE}, {SPACE}",
       L("erina", "Caretaker! Take care of ME. I'm lonely, and the moon is boring.", "flirty"),
       bridge="a week later, the terrace at night"),
-    S("only two people: {ERINA} on the left leaning close to {TAKERU} on the right, who holds a blanket out at arm's "
-      "length, {TERRACE}, {SPACE}",
+    S("only two people: {ERINA} on the left leaning toward {TAKERU} on the right with a flirty smile, Takeru gently "
+      "draping a thick beige wool blanket over her shoulders from beside her, calm and unimpressed, {TERRACE}, {SPACE}",
       L("erina", "Everyone in this house wants something from Daddy. What do you want, cutie?", "sultry"),
       L("takeru", "For you to put on a blanket. It's eight degrees.", "deadpan"), pos="erina:l"),
-    S("only one person: close-up of {ERINA} laughing and wrapping the blanket around herself, {TERRACE}",
+    S("only one person: close-up of {ERINA} wrapped up to her chin in a thick beige wool blanket around her shoulders, laughing with her cheeks a little pink, holding the blanket closed with both hands, {TERRACE}",
       L("erina", "Ugh, you're a grandpa. ...Fine. You're the first man who ever gave me a blanket instead of a drink.",
         "softening")),
     S("only one person, nobody else in the picture: close-up of {KAORI} standing alone inside at a dark window, looking down through the glass, frowning, moonlight on her face, {TERRACE}",
@@ -499,7 +499,7 @@ scenes = [
       "the table, Takeru holding two fingers to the old man's wrist and looking up, {BIRTHDAY}",
       L("takeru", "His pulse is fast but steady. He'll be fine. He only drank a sip.", "calm"),
       L("takeru", "I made sure of that this morning. I told him to drink only a sip tonight.", "steady")),
-    S("only one person: close-up of {KUROSU} filling the frame, standing at the table with a grave angry face, pointing at the viewer, {BIRTHDAY}",
+    S("only one person: head-and-shoulders close-up of {KUROSU} alone, his polite mask slipping, eyes wide and furious behind his glasses, teeth clenched, sweat on his temple, jabbing a finger at the viewer, the dark dining room blurred behind him, {BIRTHDAY}",
       L("kurosu", "This is absurd! The pills were in YOUR room! Somebody call the police!", "urgent")),
     S("only one person: close-up of {KAORI_DRESS} standing up, cold and absolute, {BIRTHDAY}",
       L("kaori", "Sit down, Doctor. My caretaker is speaking.", "iron"), react="kurosu:shock:l"),
@@ -521,12 +521,13 @@ scenes = [
     S("only one person: close-up of {FUYU} stepping forward from the wall, stern, {BIRTHDAY}",
       L("fuyu", "Every Saturday, Doctor, I watched you hand her that pouch. Long after visiting hours.", "sharp"),
       L("fuyu", "Forty years in this house. I see everything.", "iron")),
-    S("only one person: close-up of {MAI_DRESS} breaking, tears streaming, the teapot slipping from her hands, "
+    S("only one person: close-up of {MAI_DRESS} sobbing, tears streaming down her face, mouth open crying, both hands "
+      "raised empty and shaking, the small leaf-painted teapot falling to the floor in front of her, not smiling, "
       "{BIRTHDAY}",
       L("mai", "You said it would make Papa strong! You said I was finally helping!", "sobbing, screaming"),
       L("mai", "I gave it to him every Sunday... I gave it to him with my own hands...", "sobbing")),
-    S("only one person: close-up of {TETSUZO} reaching out a shaking hand toward his youngest daughter, eyes wet, "
-      "{BIRTHDAY}",
+    S("only two people: {TETSUZO} on the right standing up from his chair, reaching out a shaking hand with wet eyes "
+      "toward {MAI_DRESS} on the left, who is crying with both hands over her face, {BIRTHDAY}, {SPACE}",
       L("tetsuzo", "Mai. Come here. You made me tea every Sunday because you love me. He used that.", "broken, gentle"),
       L("tetsuzo", "That's his crime. Not yours.", "firm")),
     S("only one person: close-up of {KUROSU} backing away toward the door, {BIRTHDAY}",
@@ -537,8 +538,9 @@ scenes = [
       react="kurosu:shock:l"),
 
     # ---- After ----
-    S("only two people: {KAORI_DRESS} on the right holding her crying sister {MAI_DRESS} on the left, both kneeling on "
-      "the floor, {BIRTHDAY}, {SPACE}",
+    S("only two people: {KAORI_DRESS} on the right kneeling on the floor and hugging her sobbing little sister "
+      "{MAI_DRESS} tightly to her chest, Mai's face buried in Kaori's shoulder, both crying, nobody smiling, "
+      "{BIRTHDAY}, {SPACE}",
       L("kaori", "You silly girl. You were only trying to help him. We should have helped YOU.", "crying"),
       L(N, "Kurosu was arrested that night. Mai stayed home. With her family.", "quiet"), pos="kaori:r"),
     S("only two people: {TETSUZO} on the left in his bed, {TAKERU} on the right sitting beside it holding the old "
