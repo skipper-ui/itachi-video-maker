@@ -14,6 +14,8 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 ---
 
 ## Up next
+- **Rule from the channel owner (December 2026): the main female lead never gets the slicked-back low ponytail.**
+  Give her loose hair, waves, a bob or a half-up style.
 - **Rule from the channel owner (December 2026): description chapters list only the important moments** (about
   8 to 10 key turns: the hook, the twist, the betrayal, the reveal, the climax, the ending), not every section.
 - **Rule from the channel owner (December 2026): never skip the review.** Review every panel first, redraw the bad
