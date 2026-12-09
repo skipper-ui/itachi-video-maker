@@ -31,11 +31,13 @@ LOOK = ("glossy modern anime illustration, vibrant saturated colors, soft glow, 
 PANELS = {  # panel: (prompt, size, characters)
     "tl": (f"close-up of {C['SETSUKO']} on the right side of the picture with an ice-cold glare and a thin smile, "
            f"holding a glass of red wine, a luxury penthouse, plain wall on the left half, only one person in the whole picture, " + LOOK, "1024x576", ["SETSUKO"]),
-    "bl": (f"close-up of {C['AOI_CHEF']} on the right side of the picture glaring fiercely, gripping a ladle, a small "
-           f"busy restaurant kitchen, plain wall on the left half, only one person in the whole picture, " + LOOK, "1024x576", ["AOI_CHEF"]),
-    "r": (f"exactly three people, each drawn once, nobody else: {C['YUSEI']} in the middle panicking with a big sweat "
-          f"drop, {C['SETSUKO']} on the left pulling his left arm and glaring, and {C['AOI']} on the right pulling his "
-          f"right arm and glaring, the two women glaring at each other across him, a luxury hotel ballroom, plain light "
+    "bl": (f"close-up of {C['AOI_CHEF']} on the right side of the picture with a confident warm determined smile, one eyebrow "
+           f"raised playfully, holding a ladle, friendly and spirited, not evil, not scary, a small busy restaurant "
+           f"kitchen, plain wall on the left half, only one person in the whole picture, " + LOOK, "1024x576", ["AOI_CHEF"]),
+    "r": (f"exactly three people, each drawn once, nobody else: {C['YUSEI']} in the middle, a tall man a full head taller "
+          f"than both women, panicking with one big sweat drop on his own forehead, {C['SETSUKO']} on the left, calm "
+          f"and composed with no sweat at all, pulling his left arm and glaring, and {C['AOI']} on the right, no sweat, "
+          f"pulling his right arm and glaring, the two women glaring at each other across him, a luxury hotel ballroom, plain light "
           f"wall above their heads, " + LOOK, "768x864", ["YUSEI", "SETSUKO", "AOI"]),
 }
 BUBBLES = [

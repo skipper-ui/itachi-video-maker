@@ -310,11 +310,12 @@ scenes = [
       "{TERRACE}, {SPACE}",
       L("erina", "Caretaker! Take care of ME. I'm lonely, and the moon is boring.", "flirty"),
       bridge="a week later, the terrace at night"),
-    S("only two people: {ERINA} on the left leaning toward {TAKERU} on the right with a flirty smile, Takeru gently "
-      "draping a thick beige wool blanket over her shoulders from beside her, calm and unimpressed, {TERRACE}, {SPACE}",
+    S("only two people, each with exactly two arms and two hands: {ERINA} on the left standing with both arms crossed "
+      "and a flirty smile, {TAKERU} on the right holding one neatly folded beige blanket in both hands against his chest, "
+      "calm and unimpressed, a small gap between them, {TERRACE}, {SPACE}",
       L("erina", "Everyone in this house wants something from Daddy. What do you want, cutie?", "sultry"),
       L("takeru", "For you to put on a blanket. It's eight degrees.", "deadpan"), pos="erina:l"),
-    S("only one person: close-up of {ERINA} wrapped up to her chin in a thick beige wool blanket around her shoulders, laughing with her cheeks a little pink, holding the blanket closed with both hands, {TERRACE}",
+    S("only one person: head-and-shoulders close-up of {ERINA} wrapped up to her chin like a burrito in a thick beige wool blanket, her arms and hands hidden inside the blanket, only her head and the blanket visible, laughing with her cheeks a little pink, {TERRACE}",
       L("erina", "Ugh, you're a grandpa. ...Fine. You're the first man who ever gave me a blanket instead of a drink.",
         "softening")),
     S("only one person, nobody else in the picture: close-up of {KAORI} standing alone inside at a dark window, looking down through the glass, frowning, moonlight on her face, {TERRACE}",
@@ -538,9 +539,9 @@ scenes = [
       react="kurosu:shock:l"),
 
     # ---- After ----
-    S("only two people: {KAORI_DRESS} on the right kneeling on the floor and hugging her sobbing little sister "
-      "{MAI_DRESS} tightly to her chest, Mai's face buried in Kaori's shoulder, both crying, nobody smiling, "
-      "{BIRTHDAY}, {SPACE}",
+    S("only two adult women, both grown-ups of the same height and size: {KAORI_DRESS} on the right and {MAI_DRESS} on "
+      "the left kneeling face to face on the floor, Kaori's arms around Mai's shoulders, Mai crying with her forehead on "
+      "Kaori's shoulder, both adults in their twenties and thirties, both crying, nobody smiling, {BIRTHDAY}, {SPACE}",
       L("kaori", "You silly girl. You were only trying to help him. We should have helped YOU.", "crying"),
       L(N, "Kurosu was arrested that night. Mai stayed home. With her family.", "quiet"), pos="kaori:r"),
     S("only two people: {TETSUZO} on the left in his bed, {TAKERU} on the right sitting beside it holding the old "
