@@ -291,16 +291,18 @@ scenes = [
       L("reika", "You carry a screwdriver to a bar?", "amused"),
       L("yuma", "I carry a screwdriver everywhere. Things break everywhere.", "deadpan"), pos="yuma:l",
       bridge="outside, in the rain, under the railway"),
-    S("only one person: close-up of {REIKA_HOOD} under the fixed umbrella, smiling softly for the first time, {ALLEY}",
+    S("only one person: medium shot of {REIKA_HOOD} smiling softly for the first time, her right hand gripping the curved handle of a black umbrella at chest height, the straight shaft running up from her fist to the open canopy above her head, the umbrella clearly held in her hand, {ALLEY}",
       L("reika", "I start a new job on Monday. I was dreading it. Not anymore.", "soft"),
       L("reika", "Call me Rei.", "warm")),
-    S("only two people: {REIKA_HOOD} and {YUMA} side by side under the black umbrella in the rain, walking slowly "
-      "down the alley, {ALLEY}, {SPACE}",
+    S("only two people: {REIKA_HOOD} and {YUMA} side by side walking slowly down the alley in the rain, "
+      "Yuma holding one black umbrella over both of them, his right hand gripping the curved handle at chest height, the "
+      "straight shaft running up from his fist to the open canopy above their heads, the umbrella clearly held in his "
+      "hand, {ALLEY}, {SPACE}",
       L("reika", "Do you know why I was drinking? Everyone at my new job thinks I'm only there because of my family.",
         "quiet"),
       L("reika", "My own uncle told the board I'd ruin the company in a month.", "bitter"),
       L("yuma", "Then don't ruin it. Read every page. Check every label. It's boring, but it works.", "gentle")),
-    S("only one person: close-up of {REIKA_HOOD} laughing softly under the umbrella, {ALLEY}",
+    S("only one person: medium shot of {REIKA_HOOD} laughing softly, her right hand gripping the curved handle of a black umbrella at chest height, the straight shaft running up from her fist to the open canopy above her head, the umbrella clearly held in her hand, {ALLEY}",
       L("reika", "That's the worst pep talk I've ever heard.", "laughing"),
       L("reika", "...Thank you. I needed the boring version.", "soft")),
 
@@ -434,7 +436,7 @@ scenes = [
       "up a small new plastic seal stamp between two fingers, smiling, {CAR}",
       L("yurika", "He kept his late father's seal in his desk drawer. I had a copy made while he slept.", "proud"),
       L("yurika", "Two years of dating him had to be good for something.", "cruel")),
-    S("only one person: close-up of {OSHIMA} laughing, {CAR}",
+    S("only one person: {OSHIMA} sitting in the back seat seen from the side at waist height, leaning back and laughing, both hands resting on the thick folder on his lap, normal sized hands, {CAR}",
       L("oshima", "And the vice chairman will be very happy when his niece's first launch is a disaster.", "laughing")),
 
     S("only two people: {YURIKA} on the left with her arms crossed, {OSHIMA} on the right shouting at a phone, "
@@ -620,8 +622,10 @@ scenes = [
       L("yuma", "Rei. Is that still allowed? Calling you Rei?", "shy")),
     S("only one person: close-up of {REIKA} blushing hard, holding the sleeve of his jacket, looking away, {ROOF}",
       L("reika", "...Only you. Nobody else. That's an order.", "flustered")),
-    S("only two people: {YUMA_SUIT} holding a black umbrella over {REIKA} as the first raindrops fall, her hand on his "
-      "sleeve, {ROOF}, {SPACE}",
+    S("only two people: {YUMA_SUIT} and {REIKA} standing side by side as the first raindrops fall, "
+      "Yuma holding one black umbrella over both of them, his right hand gripping the curved handle at chest height, the "
+      "straight shaft running up from his fist to the open canopy above their heads, the umbrella clearly held in his "
+      "hand, her hand on his sleeve, {ROOF}, {SPACE}",
       L("yuma", "Twelve years of fixing things. Turns out I was waiting for one thing worth keeping.", "thinking, warm")),
 
     # ---- Episode 2 door ----
