@@ -60,8 +60,8 @@ P = {
              "reams, one buzzing fluorescent light"),
     "BAR": ("in a tiny standing bar under a railway bridge at night, a short wooden counter, red paper lanterns with no "
             "writing, bottles on a shelf, warm light"),
-    "ALLEY": ("in a narrow alley under a railway bridge at night, wet pavement, red paper lanterns with no writing, a "
-              "train passing above"),
+    "ALLEY": ("in a narrow alley under a railway bridge at night, wet pavement, a few plain smooth red paper lanterns, completely "
+              "blank lanterns with no calligraphy, no marks, no signs on the walls, a train passing above"),
     "AUDITORIUM": ("in a company auditorium, a stage with a podium, rows of employees in office clothes seen from "
                    "behind, a big screen showing only a plain blue background"),
     "BASEMENT": ("in a dim basement archive room, tall metal shelves of cardboard boxes, a humming white chest "
