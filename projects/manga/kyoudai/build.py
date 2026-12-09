@@ -390,7 +390,7 @@ scenes = [
       L("takeru", "I'm a coffee man.", "flat"), pos="kurosu:l", bridge="that night, the entrance hall"),
     S("only one person, nobody else in the hall: close-up of {KUROSU} leaning in toward the viewer, rimless glasses glinting, the dark hall empty behind him, {HALL}",
       L("kurosu", "Caretakers come and go, Mochizuki-san. Six before you. Be careful you're not the seventh.",
-        "whisper, cold"), react="takeru:frown:r"),
+        "whisper, cold"), pos="kurosu:tl", react="takeru:frown:r"),
 
     # ---- The jealousy ----
     S("only two people: {ERINA} on the left grabbing the arm of {TAKERU} at the foot of the stairs, {KAORI} on the "
@@ -536,7 +536,7 @@ scenes = [
     S("only one person: close-up of a single woman alone, {ERINA_DRESS} leaning in a doorway with her arms crossed, "
       "smiling dangerously, nobody else in the picture, {BIRTHDAY}",
       L("erina", "Leaving? I called the police an hour ago, Doctor. Takeru told me to.", "sweet, dangerous"),
-      react="kurosu:shock:l"),
+      pos="erina:br", react="kurosu:shock:r"),
 
     # ---- After ----
     S("only two adult women, both grown-ups of the same height and size: {KAORI_DRESS} on the right and {MAI_DRESS} on "

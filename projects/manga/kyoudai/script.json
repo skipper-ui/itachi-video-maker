@@ -1483,6 +1483,9 @@
     "kurosu"
    ],
    "place": "HALL",
+   "pos": {
+    "kurosu": "tl"
+   },
    "react": [
     {
      "who": "takeru",
@@ -2385,11 +2388,14 @@
     "erina"
    ],
    "place": "BIRTHDAY",
+   "pos": {
+    "erina": "br"
+   },
    "react": [
     {
      "who": "kurosu",
      "face": "shock",
-     "side": "l"
+     "side": "r"
     }
    ]
   },
