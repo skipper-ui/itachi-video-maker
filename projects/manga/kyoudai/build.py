@@ -479,12 +479,13 @@ scenes = [
       L("erina", "Big sister. I've been practicing my whole life.", "sad, wry")),
 
     # ---- The birthday ----
-    S("wide shot of the long birthday table with guests in evening clothes, {TETSUZO} at the head, a big white cake, "
-      "{BIRTHDAY}",
+    S("wide shot of the long birthday table seen from the far end, guests in black evening clothes seated along both "
+      "sides, and at the far head of the table one single old man, {TETSUZO}, the only person in a green robe, a big "
+      "white cake, {BIRTHDAY}",
       L(N, "His seventieth birthday. Lawyers. Guests. The new will on a silver tray.", "tense"),
       bridge="the birthday dinner"),
-    S("only one person: close-up of {MAI_DRESS} pouring tea from {US} into her father's cup with a sweet smile, "
-      "{BIRTHDAY}",
+    S("only one person: close-up of a single young woman alone, {MAI_DRESS} pouring tea from {US} into a small white "
+      "teacup on the table, a sweet smile, nobody else in the picture, {BIRTHDAY}",
       L("mai", "Your favorite, Papa. Happy birthday.", "sweet")),
     S("only one person: close-up of {TETSUZO} at the head of a long birthday table, gripping the tablecloth, pale and "
       "sweating, a teacup tipped over beside his plate, {BIRTHDAY}",
@@ -494,21 +495,21 @@ scenes = [
       L("erina", "Everyone stop! Let Takeru talk!", "shouting"),
       L("kaori", "...Erina, that's not what we rehearsed.", "whisper"),
       pos="erina:l"),
-    S("only one person: close-up of {TAKERU_SUIT} kneeling beside the old man's chair, checking his pulse, then "
-      "looking up, {BIRTHDAY}",
+    S("only two people: {TAKERU_SUIT} kneeling beside the chair of {TETSUZO} who sits pale and tired at the head of "
+      "the table, Takeru holding two fingers to the old man's wrist and looking up, {BIRTHDAY}",
       L("takeru", "His pulse is fast but steady. He'll be fine. He only drank a sip.", "calm"),
       L("takeru", "I made sure of that this morning. I told him to drink only a sip tonight.", "steady")),
-    S("only one person: close-up of {KUROSU} standing up with a grave face, pointing, {BIRTHDAY}",
+    S("only one person: close-up of {KUROSU} filling the frame, standing at the table with a grave angry face, pointing at the viewer, {BIRTHDAY}",
       L("kurosu", "This is absurd! The pills were in YOUR room! Somebody call the police!", "urgent")),
     S("only one person: close-up of {KAORI_DRESS} standing up, cold and absolute, {BIRTHDAY}",
       L("kaori", "Sit down, Doctor. My caretaker is speaking.", "iron"), react="kurosu:shock:l"),
     S("only one person: close-up of {TAKERU_SUIT} holding up his small worn notebook, {BIRTHDAY}",
       L("takeru", "Please do. Twelve Sundays. Twelve Mondays. Every meal, every pill, every cup. Written down.", "clear"),
       L("takeru", "He got worse after one thing only. The Sunday tea.", "clear")),
-    S("only one person: {TAKERU_SUIT} setting two small potted basil plants on the white tablecloth, one green and one "
-      "wilted, guests leaning in, {BIRTHDAY}, {SPACE}",
+    S("only one person: {TAKERU_SUIT} standing behind the white tablecloth, setting down {PLANTS}, on the table "
+      "between him and the viewer, guests leaning in behind him, {BIRTHDAY}, {SPACE}",
       L("takeru", "Same soil. Same window. One got water. One got that teapot.", "quiet")),
-    S("only one person: close-up of {MAI_DRESS} frozen with the teapot in her hands, white as paper, {US}, {BIRTHDAY}",
+    S("only one person: close-up of {MAI_DRESS} frozen in shock with the teapot in her hands, eyes wide, mouth open, pale and trembling, not smiling, {US}, {BIRTHDAY}",
       L("mai", "No... It's a heart blend. For Papa. Kurosu-san gave it to me. Every Saturday.", "trembling"),
       react="kaori:sad:r"),
     S("only one person: close-up of {KUROSU} standing and pointing at Mai, his voice sharp, {BIRTHDAY}",
@@ -530,8 +531,8 @@ scenes = [
       L("tetsuzo", "That's his crime. Not yours.", "firm")),
     S("only one person: close-up of {KUROSU} backing away toward the door, {BIRTHDAY}",
       L("kurosu", "This is slander. I'm leaving. I have patients.", "panicking")),
-    S("only one person: close-up of {ERINA_DRESS} standing in the doorway with her arms crossed, smiling dangerously, "
-      "{BIRTHDAY}",
+    S("only one person: close-up of a single woman alone, {ERINA_DRESS} leaning in a doorway with her arms crossed, "
+      "smiling dangerously, nobody else in the picture, {BIRTHDAY}",
       L("erina", "Leaving? I called the police an hour ago, Doctor. Takeru told me to.", "sweet, dangerous"),
       react="kurosu:shock:l"),
 
