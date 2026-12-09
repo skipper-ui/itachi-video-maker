@@ -36,8 +36,8 @@ C = {
     "YUMA_SUIT": f"Yuma ({YUMA_FACE}, wearing a navy suit, a white shirt and a gray knit tie)",
     "REIKA": (f"Reika ({REIKA_FACE}, wearing a fitted charcoal gray pantsuit and a white "
               "silk blouse buttoned high)"),
-    "REIKA_HOOD": (f"Reika ({REIKA_FACE}, her waves a little messy, wearing an oversized gray hoodie and "
-                   "black jeans)"),
+    "REIKA_HOOD": (f"Reika ({REIKA_FACE}, her waves a little messy, wearing an oversized baggy gray hoodie and "
+                   "black jeans, casual clothes, not a suit, no blazer, no white blouse)"),
     "YURIKA": (f"Yurika ({YURIKA_FACE}, wearing a fitted cream blouse with a bow at the neck and a navy knee-length "
                "pencil skirt)"),
     "OSHIMA": ("Section Chief Oshima (a 45-year-old Japanese man with a heavy jaw, slicked-back black hair graying at "
@@ -72,14 +72,14 @@ P = {
     "CAFETERIA": "in a bright company cafeteria at lunchtime, long tables, trays, a glass wall onto a garden",
     "ELEVATOR": "inside a mirrored office elevator with brushed steel walls",
     "CAR": "in the back seat of a black luxury car at night, leather seats, city lights through the tinted windows",
-    "ROOF": ("on the quiet rooftop of an office tower at dusk, a railing, a bench, the orange sky over Tokyo"),
-    "LAUNCH": ("in a bright product launch hall, a stage with a long table of cookie boxes, a big screen showing only a "
-               "photo of a golden cookie, rows of reporters with cameras, white flowers"),
+    "ROOF": ("on the quiet empty rooftop of an office tower at dusk, nobody else on the roof, no other people, a railing, a bench, the orange sky over Tokyo"),
+    "LAUNCH": ("in a bright product launch hall, a stage with a long table of cookie boxes, a big plain blank white screen "
+               "high on the wall, rows of reporters with cameras, white flowers"),
     "APT": "in a small tidy one-room apartment at night, a low table, a toolbox, a futon, a window with city lights",
     "COPY_DAY": ("in a busy open-plan office in the afternoon, a big gray office copier blinking with an error light, "
                  "paper jammed out of it, frustrated office workers around it"),
-    "IZAKAYA": ("in a lively Japanese pub at night, a wooden table with beer mugs and small plates, paper lanterns with "
-                "no writing, other customers blurred in the background"),
+    "IZAKAYA": ("in a lively Japanese pub at night, a wooden table with beer mugs and small plates, plain white paper lanterns "
+                "completely blank with no calligraphy, no wall scrolls, no posters, no signs, other customers blurred in the background"),
     "WAREHOUSE": ("in a cold remote warehouse office in winter, snow outside the small window, stacks of boxes, an old "
                   "beige copier"),
     "CAFE": "in a small quiet cafe by a window on a sunny afternoon, a little round table with two cups of coffee",
@@ -241,7 +241,7 @@ scenes = [
       bridge="that evening, the rooftop"),
     S("only one person: close-up of {YUMA} taking the key quietly, a tired small smile, {ROOF}",
       L("yuma", "...I hope he fixes your coffee machine.", "quiet, dry")),
-    S("only one person: close-up of {YURIKA} turning away with a little smirk, {ROOF}",
+    S("only one person: close-up of {YURIKA} alone turning away with a little smirk, the rooftop empty behind her, nobody else on the roof, no crowd at the railing, {ROOF}",
       L("yurika", "He won't have to. Directors have people for that.", "smug")),
 
     # ---- Meanwhile: the office without him ----
@@ -260,7 +260,7 @@ scenes = [
       L("tanabe", "Twelve years, and nobody ever said thank you.", "sad")),
     # ---- The bar ----
     S("only two people: {YUMA} at a short wooden counter with a beer, a woman further down the counter alone, {REIKA_HOOD} "
-      "staring into a glass, {BAR}, {SPACE}",
+      "staring into a glass, nobody behind the counter, no bartender, no third person, nobody in the background, {BAR}, {SPACE}",
       L(N, "That night.", "neutral"),
       L("yuma", "Only one other customer. She's drinking like she lost a war.", "thinking, dry"),
       bridge="that night, a standing bar under the railway"),
@@ -271,7 +271,7 @@ scenes = [
       "{BAR}, {SPACE}",
       L("yuma", "Don't eat that.", "sharp"),
       L("yuma", "...Sorry. Are you allergic to peanuts?", "urgent"), pos="yuma:l"),
-    S("only one person: close-up of {REIKA_HOOD} staring at him wide-eyed, the cookie frozen in her hand, {BAR}",
+    S("only one person: close-up of {REIKA_HOOD} staring at him wide-eyed, the cookie frozen in her hand, she wears the baggy gray hoodie, not a suit, no blazer, no white shirt, {BAR}",
       L("reika", "...Very. Since I was six. How did you know?", "stunned")),
     S("only one person: close-up of {YUMA} letting go and looking down at the cookie, {BAR}",
       L("yuma", "I didn't. But that batch failed a peanut test. And I'm the only one who didn't shred the report.",
@@ -340,7 +340,7 @@ scenes = [
       "metal shelves, {BASEMENT}, {SPACE}",
       L(N, "That afternoon.", "neutral"),
       L("reika", "So. The copy machine guy.", "dry"), pos="yuma:l", bridge="that afternoon, the basement archive"),
-    S("only one person: close-up of {YUMA} standing up stiffly and bowing deeply, sweating, {BASEMENT}",
+    S("only two people: {YUMA} on the left bowing deeply and sweating, {REIKA} on the right with her arms folded, looking at him calmly, {BASEMENT}, {SPACE}",
       L("yuma", "President. About Friday. I'm sorry I grabbed your wrist.", "nervous"),
       L("reika", "You stopped me eating our own cookie. I know what you did.", "quiet")),
     S("only one person: close-up of {REIKA} laying her hand flat on the lid of the white chest freezer, {BASEMENT}",
@@ -550,14 +550,15 @@ scenes = [
     S("only one person: close-up of {YUMA_SUIT} taking an old wooden seal stamp out of his breast pocket, calm, "
       "{LAUNCH}",
       L("yuma", "My father carved my seal. I dropped it when I was eight. It has a chip in the rim.", "calm")),
-    S("close-up of two round red ink seal marks side by side on white paper on a table, the left one a plain perfect "
-      "red ring, the right one a red ring with a tiny notch chipped out of its rim, no characters inside either, no "
-      "faces, {LAUNCH}",
+    S("extreme close-up filling the whole frame: two white sheets of paper lying side by side on a wooden table, each "
+      "with one small round red stamp ring in its lower corner, the left ring perfect, the right ring with a tiny notch "
+      "chipped out of its rim, faint gray lines on the paper and no readable text, no characters, no people, plain "
+      "table around the papers",
       L("yuma", "Mine has the chip. The one on that form doesn't. It's a copy.", "clear"),
       L("staff", "He's right... the one on the form has no chip!", "tense")),
     S("only one person: close-up of {YURIKA} going pale in her seat, both hands over her mouth, {LAUNCH}",
       L("yuma", "Only one person ever had my desk drawer key, Yurika.", "quiet"), react="yuma:frown:r"),
-    S("only one person: close-up of {YURIKA} jumping up and pointing at the stage in panic, {LAUNCH}",
+    S("only one person: close-up of {YURIKA} standing up from her seat, pointing toward the stage in panic, both feet on the floor, {LAUNCH}",
       L("yurika", "He told me to! Oshima said Yuma would take the fall! He said nobody would ever check!", "panicking")),
     S("only one person: close-up of {OSHIMA} turning on her, furious, {LAUNCH}",
       L("oshima", "Shut up, you idiot!", "roaring"), react="yurika:shock:l"),
