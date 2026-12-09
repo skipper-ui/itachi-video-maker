@@ -27,10 +27,25 @@ Fever's videos are not getting enough viewers. This file is what we learned and 
   happy moments). Oval speech bubbles.
 - **Ending:** a short pastel "Thanks for watching! Please subscribe" card with a cute mascot and chimes.
 
+## Their thumbnails (20 studied: 10 most viewed, 10 recent; aoharu_study/)
+
+Every one follows the same formula, very different from our three close-ups:
+- **Before → after:** two scenes split by a slanted line. Left: the injustice ("WE'RE NOT COMING TO YOUR WEDDING!",
+  "DADDY! FIRE HIM!"). Right: the payoff or the reversal ("YOUR COMPANY IS HIS NOW!", "PLEASE... WITHOUT YOU, WE'RE
+  OVER.."). A big curved pink, orange or purple arrow points from left to right.
+- **Yellow label boxes** with black capitals name who someone is or when it is: "CEO", "CEO'S DAUGHTER", "MY LITTLE
+  BRO", "MY MIL", "A FEW YEARS LATER...", "TEN YEARS LATER...".
+- **Four or five bubbles** of two to five words: blue for men, pink or red for women; black bubbles with red text for
+  ominous lines ("HE'S...", ".....", "WHO DO THEY THINK THEY ARE...?").
+- **Bright, glossy, saturated art**, big faces, emotion marks (anger marks, sweat, sparkles, hearts). The hero is always
+  a plain black-haired young man, often with shadowed eyes or a sweat drop; the villain is laughing; the woman on the
+  right blushes or cries.
+
 ## What changes for the test run
 
 | Ours now | Test run |
 |---|---|
+| Thumbnail: three close-ups with bubbles | Their before → after split with an arrow, yellow role labels, 4-5 short bubbles |
 | A long cold open (30 to 60 s) | A 13 to 15 second Highlights teaser (2 or 3 climax lines), then the story from the start |
 | 20 to 30% narration in the lead's voice | About 5%: the narrator only reads time cards; the lead's inner voice becomes thought bubbles |
 | Thrillers (poison, forgery, kidnapping) | Everyday injustice: credit stolen, unfair firing, family favoritism, a rude client; a fair, small punishment |
