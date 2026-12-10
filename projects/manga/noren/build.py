@@ -473,8 +473,8 @@ scenes = [
       bridge="Friday, four a.m., Kiyo's diner kitchen"),
     S("only one person: close-up of {KAITO} pressing a green sticker onto a black lid, a small fond smile, {DINER}",
       L("kaito", "Sixty-one lunches. Sixty-one people. That's all it ever was.", "thinking, warm")),
-    S("only one person: {REN} at a supermarket checkout with a cart full of shiny premium frozen meal boxes with no "
-      "labels, grinning, a bright supermarket with plain shelves, no signs, no posters, no writing on any package, "
+    S("only one person: {REN} at a supermarket checkout with a cart full of plain glossy solid gold and black boxes, "
+      "no pictures, no labels, no writing on the boxes, grinning, a bright supermarket with plain shelves, no signs, no posters, no writing on any package, "
       "{SPACE}",
       L("ren", "Premium frozen! The expensive kind! Nobody can tell the difference.", "confident"),
       place="SUPERMARKET", bridge="the same morning, a supermarket"),
@@ -576,7 +576,7 @@ scenes = [
       "curtain in his arms, his face fully visible, {MOM} on the left beside him, metal shutter half down, {SHOP}, {SPACE}",
       L(N, "At the end of the month, Mizuno Bento closed.", "neutral"),
       L("mom", "It's all Kaito's fault. He took our client. He took everything from his brother.", "bitter"),
-      pos="dad:l,mom:l", bridge="the end of the month, the shop doorway"),
+      pos="dad:l,mom:l", react="mom:pout:r", bridge="the end of the month, the shop doorway"),
     S("only one person: close-up of {DAD} folding the dark blue curtain, stubborn, {SHOP}",
       L("dad", "Ren did his best. Ren always does his best.", "stubborn"),
       L("dad", "...Who's going to make the rice at four now?", "under his breath")),

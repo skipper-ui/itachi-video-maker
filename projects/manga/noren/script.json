@@ -1935,7 +1935,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) at a supermarket checkout with a cart full of shiny premium frozen meal boxes with no labels, grinning, a bright supermarket with plain shelves, no signs, no posters, no writing on any package, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) at a supermarket checkout with a cart full of plain glossy solid gold and black boxes, no pictures, no labels, no writing on the boxes, grinning, a bright supermarket with plain shelves, no signs, no posters, no writing on any package, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "ren",
@@ -2637,7 +2637,14 @@
    "pos": {
     "dad": "l",
     "mom": "l"
-   }
+   },
+   "react": [
+    {
+     "who": "mom",
+     "face": "pout",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
