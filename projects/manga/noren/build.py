@@ -248,9 +248,9 @@ scenes = [
       L(N, "That Saturday. Dad's sixtieth birthday.", "neutral"),
       L("mom", "Kaito, put that down, Ren will be here any minute!", "excited"),
       bridge="that Saturday night, the family dining room"),
-    S("only two different people: {REN} on the left posing in the doorway with a big grin, one hand in his "
-      "jacket pocket, {MIYU} on the right clinging to his arm and taking a selfie, natural relaxed hands with five "
-      "fingers each, just one woman, {DINING}, {SPACE}",
+    S("only two different people: {REN} on the left posing in the doorway with a big grin, both of his hands "
+      "in his trouser pockets, {MIYU} on the right standing close beside him, not touching him, holding her phone up "
+      "high in one hand for a selfie, her other arm down at her side, just one woman, {DINING}, {SPACE}",
       L("ren", "Surprise! Your favorite son is home from Tokyo!", "loud, cocky"),
       L("miyu", "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!", "bubbly"), pos="ren:l,miyu:r"),
     S("only one person: close-up of {MOM} standing alone, clasping her hands with joy, nobody else, no children, {DINING_SOLO}",
