@@ -197,7 +197,8 @@ scenes = [
       L("kaito", "Four a.m. Rice on, salmon on, omelets rolled. Twelve years, the same every morning.", "thinking, calm"),
       bridge="time card: three months earlier, the family bento shop"),
     S("only one person: extreme close-up of a hand pressing small round colored stickers onto black bento box lids, "
-      "a green sticker, a yellow sticker, nothing written on the stickers, {KITCHEN}",
+      "one plain solid green dot and one plain solid yellow dot, the stickers completely blank with no marks, no "
+      "labels on anything, {KITCHEN}",
       L("kaito", "Green sticker, low salt, for Gonda-san's blood pressure. Yellow, no egg, for Kenta.", "thinking"),
       L("kaito", "And it's going to rain at noon. Miso soup for everyone.", "thinking, small smile")),
     S("only two people: {DAD} on the left yawning in the doorway, {KAITO} on the right tying boxes with cloth, "
@@ -212,7 +213,8 @@ scenes = [
       L("gonda", "Kaito! My doctor says my blood pressure's the best in ten years. I told him it's your fault.", "booming"),
       L("kaito", "Blame the green sticker, Gonda-san.", "smiling"), pos="gonda:l",
       bridge="the Hoshino factory loading yard"),
-    S("only one person: close-up of {KENTA} holding a box with a yellow sticker, eyes shining behind his glasses, "
+    S("only one person: close-up of {KENTA} holding a black bento box with one small plain solid yellow dot sticker on the lid, the sticker completely blank with no marks, eyes shining behind his "
+      "glasses, "
       "{YARD}",
       L("kenta", "No egg again! Nobody ever remembers my allergy. Only you.", "grateful")),
     S("only two people: {KAITO} on the left holding out a small paper cup of miso soup, {SHIORI} on the right taking it "
@@ -472,7 +474,8 @@ scenes = [
     S("only one person: close-up of {KAITO} pressing a green sticker onto a black lid, a small fond smile, {DINER}",
       L("kaito", "Sixty-one lunches. Sixty-one people. That's all it ever was.", "thinking, warm")),
     S("only one person: {REN} at a supermarket checkout with a cart full of shiny premium frozen meal boxes with no "
-      "labels, grinning, a bright supermarket, {SPACE}",
+      "labels, grinning, a bright supermarket with plain shelves, no signs, no posters, no writing on any package, "
+      "{SPACE}",
       L("ren", "Premium frozen! The expensive kind! Nobody can tell the difference.", "confident"),
       place="SUPERMARKET", bridge="the same morning, a supermarket"),
     S("wide shot of the factory break room full of workers in blue jumpsuits, two tables at the front each holding "
@@ -481,7 +484,8 @@ scenes = [
       L(N, "Friday. The tasting.", "neutral"),
       L("gonda", "Red box or blue box. Nobody knows who made which. One token each. Eat!", "booming, offscreen"),
       bridge="Friday, the factory break room"),
-    S("only two people: {REN} on the left arriving in his white jacket, {MIYU} beside him on the left filming, "
+    S("only two people and no other women: {REN} on the left arriving in his white jacket, {MIYU} close beside "
+      "him also on the left filming him with her phone, only men in blue jumpsuits in the background, "
       "{CANTEEN}, {SPACE}",
       L("ren", "A tasting? Fine. I'll crush him in front of everyone.", "cocky"),
       L("miyu", "Live from the factory! My man versus his loser brother!", "excited"), pos="ren:l,miyu:l"),
@@ -489,9 +493,11 @@ scenes = [
       "{CANTEEN}, {SPACE}",
       L("mom", "Ren will win. He always wins.", "whisper, hopeful"),
       L("dad", "Of course he will. Kaito only knows rice.", "gruff, sure"), pos="mom:l,dad:l"),
-    S("only one person: close-up of {GONDA} opening a box with a green sticker, his eyes widening, {CANTEEN}",
+    S("only one person: close-up of {GONDA} opening a black bento box with one small plain solid green dot sticker on the lid, the sticker completely blank with no marks, his eyes widening, "
+      "{CANTEEN}",
       L("gonda", "Low salt... and it still tastes like something. I know this hand.", "moved")),
-    S("only one person: close-up of {KENTA} holding a box with a yellow sticker, near tears behind his glasses, "
+    S("only one person: close-up of {KENTA} holding a black bento box with one small plain solid yellow dot sticker on the lid, the sticker completely blank with no marks, near tears behind his "
+      "glasses, "
       "{CANTEEN}",
       L("kenta", "No egg. Somebody remembered.", "choked up")),
     S("only one person: close-up of a woman factory worker with short hair in a blue jumpsuit holding {MISO}, "
@@ -510,7 +516,8 @@ scenes = [
       "cheering, {CANTEEN}, {SPACE}",
       L("shiori", "The red box was made by Kaito Mizuno.", "offscreen, warm"),
       L("guest", "I knew it! Kaito's back!", "cheering"), react="shiori:smile:r"),
-    S("only one person: close-up of {MOM} pointing at Shiori, red-faced and shrill, {CANTEEN}",
+    S("only one person: close-up of {MOM} standing alone and pointing angrily off to the right side of the frame, "
+      "red-faced and shrill, {CANTEEN}",
       L("mom", "Fifty-eight?! It's rigged! That woman wants Kaito, so she cheated for him!", "shrill"),
       react="shiori:frown:r"),
     S("only one person: close-up of {REN} pointing and shouting, red-faced, {CANTEEN}",
