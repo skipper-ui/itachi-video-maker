@@ -23,7 +23,7 @@ OFFSET = 0.0  # scene audio starts at the scene start
 FG_Y = 656  # where the 16:9 picture sits (1080x608)
 
 # the opening, straight through: the launch ("Don't open those boxes!"), three weeks earlier, the red dot: "Peanut."
-SCENES = list(range(0, 9))
+SCENES = [0, 1, 2, 3, 4, 7, 8]  # 5 and 6 (Yurika hello, boss in a good mood) cut to stay under 60 s
 TOP = [("THEY CALLED ME", "#FFFFFF", 70), ("THE COPY MACHINE GUY", "#4FB3FF", 74)]
 END_LINE = ("A shredded lab report, a stolen seal, and a stranger from the bar who turns out to be the new president. "
             "Watch the full story on the channel!")

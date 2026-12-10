@@ -364,3 +364,16 @@ of Them Is Poisoning Him". Trend: "I Got Sold to a Rich Family, and Their 3 Daug
 - **Cast:** Takeru/narrator (Chris), Kaori (Lily), Erina (Jessica), Mai (Sarah), Tetsuzo (Bill), Kurosu (Roger), Fuyu
   (Alice), mother (Laura), extras (Daniel), Hana (Aerisita).
 
+## SHACHO (manga dub, 14:50; AoHaru format test #1)
+`projects/manga/shacho/`. Title: "Everyone Called Me the Copy Machine Guy & My Boss Stole My GF! But the Woman I Saved
+at a Bar...". Format: projects/manga/AOHARU_FORMAT.md (13 s Highlights teaser, ~2% narration, before -> after thumbnail).
+- **Story:** office fixer Yuma Asahina refuses to shred a lab report with a red dot (peanut in the "peanut-free" school
+  cookies), freezes a retained sample and is sent to the basement by Chief Oshima; girlfriend Yurika dumps him for
+  Oshima. At a bar he stops a stranger in a hoodie (Rei) eating the cookie: she is allergic, and on Monday she is the
+  new president, Reika Sumeragi. Oshima and Yurika frame him with a copy of his late father's seal; the copy lacks the
+  chip Yuma knocked out of the rim as a boy. At the launch, Chief Sawa's strip turns red; Yurika confesses; Oshima ends
+  up in the Wakkanai warehouse. Yuma becomes Director of Quality.
+- **Ended on:** the Vice Chairman (Reika's uncle) holding an old photo of Yuma's father: "Your father knew my secret."
+  Keyword **SHACHO**.
+- **Voices:** ElevenLabs v3 (free keys _5 to _7 and keys _1, _2 were empty; it ran on a later premium key). Hana (Aerisita).
+- **Thumbnail:** thumb_aoharu.py (no new art): MY BOSS "BASEMENT! STARTING TODAY!" -> NEW CEO "ONLY YOU. THAT'S AN ORDER."

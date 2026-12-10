@@ -22,10 +22,19 @@ Want Episode 2? Comment "SHACHO"!
 👍 Like and 🔔 subscribe for more manga dub stories.
 
 CHAPTERS
-(times from chapters.py after the render)
+0:00 Highlights
+0:12 The copy machine guy
+1:56 My girlfriend dumps me
+2:46 The woman at the bar
+4:50 She's the new president
+7:52 The stolen seal
+9:44 Sixty-two signatures
+10:57 The launch: proof in five minutes
+13:13 What happened next
+14:27 Ending
 
 This is an original story with original characters. Any resemblance to real people or companies is coincidental.
-Artwork drawn with AI (FLUX.2 klein). Voices: VOICES.
+Artwork drawn with AI (FLUX.2 klein). Voices: ElevenLabs.
 
 #mangadub #manga #anime #romcom #office #ceo #betrayal #plottwist
 
