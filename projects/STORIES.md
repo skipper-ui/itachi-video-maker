@@ -377,3 +377,23 @@ at a Bar...". Format: projects/manga/AOHARU_FORMAT.md (13 s Highlights teaser, ~
   Keyword **SHACHO**.
 - **Voices:** ElevenLabs v3 (free keys _5 to _7 and keys _1, _2 were empty; it ran on a later premium key). Hana (Aerisita).
 - **Thumbnail:** thumb_aoharu.py (no new art): MY BOSS "BASEMENT! STARTING TODAY!" -> NEW CEO "ONLY YOU. THAT'S AN ORDER."
+
+## NOREN (manga dub, 13:45; AoHaru format test #2)
+`projects/manga/noren/`. Title: "My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to Leave! But His
+Biggest Client Only Trusted Me...". Theme: family favoritism (owner's pick). Format: projects/manga/AOHARU_FORMAT.md.
+- **Story:** Kaito Mizuno has made sixty-one lunches a day for the Hoshino factory for twelve years (green sticker =
+  low salt for Gonda, yellow = no egg for Kenta, miso soup when it rains). On Dad's sixtieth birthday, golden boy Ren
+  comes home from Tokyo with influencer fiancee Miyu; Dad gives Ren the shop, Ren offers Kaito "delivery boy", throws
+  away his notebook and switches to frozen food. Kaito cooks at Granny Kiyo's six-seat river diner; Gonda's wife
+  recognises the miso. Shiori (General Affairs, secretly the president's daughter) finds him, offers him her new
+  300-lunch cafeteria; he asks for a blind tasting first. Red box (Kaito) 58, blue box (Ren) 3. Miyu dumps Ren;
+  Kaito becomes head chef.
+- **Owner's rule for this one:** the parents favor Ren to the very end, no redemption ("It's all Kaito's fault").
+- **Ended on:** President Hoshino with Kaito's bento: "The cook who made my daughter cancel her arranged marriage."
+  Keyword **NOREN**.
+- **Cast:** Kaito (Chris), Shiori, Ren, Miyu, Mom, Dad, Gonda, Kenta, Kiyo (Grandma, voice library), Hoshino, extras,
+  Hana (Aerisita); voices in build.py CAST.
+- **Voices:** ElevenLabs v3. Keys ran dry at stage 1; a new free key (_8) voiced 69 lines and a paid key saved as a
+  network secret (the proxy injects it into every api.elevenlabs.io request) voiced the voice-library lines.
+- **Thumbnail:** thumb_aoharu.py: MY DAD "REN, THE SHOP IS YOURS." + SPOILED BRO "DELIVERY BOY. MINIMUM WAGE!" ->
+  PRESIDENT'S DAUGHTER "CHEF KAITO MIZUNO. IF HE SAYS YES." / Kaito "...YES."
