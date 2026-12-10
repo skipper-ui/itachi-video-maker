@@ -76,7 +76,7 @@ def mark(path, key):
 
 # Channel owner's rule: spend the free keys first; a premium key is used only for what the free ones can't do (a
 # voice-library voice such as Hana's host voice) or once they run out of credit.
-ELEVEN_FREE_KEY_VARS = ("ELEVENLABS_API_KEY_5", "ELEVENLABS_API_KEY_6", "ELEVENLABS_API_KEY_7")
+ELEVEN_FREE_KEY_VARS = ("ELEVENLABS_API_KEY_8", "ELEVENLABS_API_KEY_5", "ELEVENLABS_API_KEY_6", "ELEVENLABS_API_KEY_7")
 ELEVEN_PREMIUM_KEY_VARS = ("ELEVENLABS_API_KEY", "ELEVENLABS_API_KEY_2", "ELEVENLABS_API_KEY_3", "ELEVENLABS_API_KEY_4")
 ELEVEN_KEY_VARS = ELEVEN_FREE_KEY_VARS + ELEVEN_PREMIUM_KEY_VARS
 _spent_keys = set()          # key variables that have run out of credit this run
