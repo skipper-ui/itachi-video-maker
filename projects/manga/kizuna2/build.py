@@ -21,14 +21,16 @@ Episode 2 (the promised payoff: Mio finds her brother, and the money thief is ex
   never a burden (his own letter's words); he finally eats the strawberry.
 - Surgery for his leg. Then the CEO announcement: Mio exposes Saijo on stage, Haruto walks in in his old black suit
   ("I've never been inside a pachinko parlor in my life"), Kirishima shows the money trail, Nishino the copies. Saijo
-  blurts out that he was going to pay it back; he is removed and the police wait in the lobby. Mio turns down the CEO
+  blurts out that he was going to pay it back; he is fired and has to pay every yen back himself. Mio turns down the CEO
   chair and asks for the Tokyo office: "I have someone to make dinner for."
 - One year later: Haruto walks without the cane, makes the broth at Gondo's reopened shop, and graduates from night
   high school, twenty-two years late, with Mio shouting "That's my brother!" (his sports-day line). March 14, one cake,
   two forks: "Welcome home, onii-chan." "I'm home."
 - Episode 3 door: the girl he saved from the truck finds him; she has been looking for him for five years.
-Same look as episode 1: Mio narrates in first person in the white box at the top; the others speak in oval bubbles
-(blue for male speakers, pink for female ones), every line acted with ElevenLabs v3. Mio wears her hair loose in this
+AoHaru format (projects/manga/AOHARU_FORMAT.md, the owner's choice for this episode): a 13-second Highlights teaser
+from the climax, then the story; about 95% dialogue, the narrator only reads short time cards, and Mio's inner voice
+comes as thought bubbles; oval speech bubbles (blue for male speakers, pink for female ones), every line acted with
+ElevenLabs v3. Mio wears her hair loose in this
 episode (never a slicked-back low ponytail) and always the small yellow star hair clip. Adult cast except the girl
 (11) in the last scene. No kisses; family hugs only. Every change of place is bridged (tools/transitions.py); papers,
 screens, clippings and signs never show real text (STYLE.md).
@@ -192,19 +194,30 @@ def S(image, *lines, pos=None, react=None, place=None, bridge=None):
 
 
 scenes = [
-    # ---- Previously ----
+    # ---- Highlights ----
+    S("only one person: {SAIJO} at the podium on the big stage pointing at the audience with a fake pained smile, "
+      "{HALL}",
+      L("saijo", "Everyone, forgive her. Her brother is a gambler. He threw all her money away!", "smooth, loud"),
+      react="mio:frown:r"),
+    S("only one person: {HARUTO_SUIT} standing in the open ballroom doors at the back, leaning on his cane, calm, "
+      "every head in the room turning, {HALL}",
+      L("haruto", "I've never been inside a pachinko parlor in my life.", "calm, quiet"),
+      L("saijo", "...You?!", "offscreen, shocked"), react="saijo:shock:l"),
+
+    # ---- The Beginning ----
     S("only one person: {MIO} standing alone in the rain at night in front of the small boarding house, holding a "
       "thick brown envelope, pale and shaking, {BOARD}",
-      L(N, "Previously. For five years, I sent my brother money. Not one yen of it ever reached him.", "quiet, shaken"),
-      L(N, "And three days before I found him, he disappeared.", "breaking")),
+      L(N, "The boarding house by the river. Three days too late.", "quiet"),
+      L("mio", "Five years I sent my brother money. Not one yen of it ever reached him.", "thinking, shaken"),
+      bridge="the beginning: the night Haruto vanished, the boarding house by the river"),
     S("only one person: close-up of {MIO} kneeling on the floor of the empty room, holding a small folded note that is "
       "{W}, tears falling, {ROOM}",
       L("haruto", "If anyone ever comes looking for me... please don't tell my sister.", "offscreen, gentle, sad"),
       react="haruto:sad:r", bridge="inside his empty room"),
     S("only one person: {MIO} at the window of the empty room holding {CHARM} to her chest, the dark river outside, "
       "{ROOM}",
-      L(N, "My name is Mio Aoyama. This is the story of how I found my brother...", "soft, steady"),
-      L(N, "And the man who took him from me.", "cold")),
+      L("mio", "Onii-chan... where are you?", "thinking, trembling"),
+      L("mio", "I'll find you. And I'll find the man who did this to you.", "thinking, cold, resolved")),
 
     # ---- The man in the suit ----
     S("only two people: {TANAKA} on the left in the doorway of the empty room holding a cup of tea out to {MIO} on the "
@@ -236,7 +249,7 @@ scenes = [
       pos="kirishima:l,mio:r", bridge="the next morning, Kirishima's coffee shop"),
     S("only one person: close-up of {MIO} frozen in the booth, eyes wide, a coffee cup trembling in her hand, {CAFE}",
       L("mio", "...Mr. Saijo.", "whisper"),
-      L(N, "The man who looked me in the eye and said, you have my word.", "bitter")),
+      L("mio", "The man who looked me in the eye and said, you have my word.", "thinking, bitter")),
     S("only one person: {SAIJO} smiling on the phone in a glass office high above Tokyo at night, the city lights "
       "behind him, {SPACE}",
       L("saijo", "Ms. Aoyama! I heard you're in Tokyo. You should have told me!", "charming, warm"),
@@ -245,7 +258,7 @@ scenes = [
     S("only one person: {MIO} on the phone at the hotel window, a calm polite smile on her lips and ice-cold eyes, "
       "{HOTEL}",
       L("mio", "Of course, Mr. Saijo. I wouldn't miss it for the world.", "sweet, polite"),
-      L(N, "I smiled into the phone. For the first time in my life, I lied to him the way he'd lied to me.", "cold"),
+      L("mio", "For the first time in my life, I'm lying to him. The way he lied to me.", "thinking, cold"),
       bridge="Mio in her hotel room, on the other end of the call", react="saijo:smirk:l"),
     S("only two people: {KIRISHIMA} on the left at the hotel room table spreading out papers that are {W}, {MIO} on "
       "the right listening, {HOTEL}, {SPACE}",
@@ -254,12 +267,14 @@ scenes = [
       pos="kirishima:l,mio:r"),
     S("only one person: {MIO} alone on the edge of the hotel bed at night holding an old opened letter that is {W}, "
       "{HOTEL}",
-      L(N, "That night I read his letter again. The one he packed in my suitcase five years ago.", "quiet"),
-      L("haruto", "You were never a burden. Not for one day.", "offscreen, gentle, memory")),
+      L(N, "That night.", "quiet"),
+      L("mio", "His letter. The one he packed in my suitcase five years ago.", "thinking, quiet"),
+      L("haruto", "You were never a burden. Not for one day.", "offscreen, gentle, memory"),
+      react="haruto:smile:l"),
     S("only one person: close-up of {MIO} hugging the letter to her chest, crying silently, the city lights behind, "
       "{HOTEL}",
-      L(N, "He wrote that to me. And then someone told him that I was ashamed of him.", "breaking"),
-      L(N, "I promised myself that whoever did this would hear the truth in front of the whole world.", "cold, resolved")),
+      L("mio", "He wrote that to me. And then someone told him I was ashamed of him.", "thinking, breaking"),
+      L("mio", "Whoever did this is going to hear the truth. In front of the whole world.", "thinking, cold, resolved")),
 
     # ---- Gondo ----
     S("only one person: {GONDO} standing behind the dusty counter of his closed shop, arms crossed, gruff, {RAMEN}",
@@ -274,7 +289,8 @@ scenes = [
       "faces of people in the room, {RAMEN}",
       L("gondo", "He pinned up every one. Every article about you. Said you'd come back and see them someday.",
         "offscreen, rough"),
-      L(N, "Five years of my life, on one wall. He'd kept all of it.", "breaking")),
+      L("mio", "Five years of my life, on one wall... He kept all of it.", "thinking, breaking"),
+      react="mio:cry:r"),
     S("only one person: {HARUTO} sitting on a low stool at a steel sink washing a tall stack of bowls, his cane leaning "
       "on the wall, smiling to himself, in soft sepia flashback light, inside a small busy ramen shop kitchen at night",
       L("haruto", "Gondo-san, did you see? My sister's in the paper again. She's going to change the world.", "proud, happy"),
@@ -286,7 +302,7 @@ scenes = [
       react="mio:shock:r", bridge="back in the closed shop, now"),
     S("only one person: close-up of {MIO} with tears in her eyes, a hand over her mouth, {RAMEN}",
       L("mio", "...March fourteenth. That's four days from now.", "whisper"),
-      L(N, "Every year on my birthday, my brother bought one small strawberry cake. Just one.", "trembling")),
+      L("mio", "Every year on my birthday, he buys one small strawberry cake. Just one.", "thinking, trembling")),
 
     # ---- The money ----
     S("only two people: {KIRISHIMA} on the left laying a thick folder of papers that are {W} on the table, {MIO} on the "
@@ -315,7 +331,7 @@ scenes = [
     S("only one person: close-up of {SAIJO} leaning in with a cold smile behind his glasses, a hotel lobby with a "
       "chandelier behind",
       L("saijo", "Good. If he ever turns up, asking you for money... call me first. I'll handle it.", "soft, cold"),
-      L(N, "I'll handle it. The same words he used five years ago.", "icy"),
+      L("mio", "I'll handle it. The same words he used five years ago.", "thinking, icy"),
       react="mio:frown:r"),
 
     # ---- Nishino ----
@@ -351,17 +367,18 @@ scenes = [
     S("only two people: {NISHINO} on the left quickly hiding the papers behind her back, {MIO_EXEC} on the right "
       "smiling calmly, {STAIRS}, {SPACE}",
       L("mio", "My fault, Mr. Saijo. I was asking her about the ceremony. I want everything to be perfect.", "smooth"),
-      L(N, "He smiled. He went back inside. Nishino's hands didn't stop shaking for an hour.", "tense"),
+      L("mio", "He bought it... But Nishino-san's hands are still shaking.", "thinking, tense"),
       pos="nishino:l,mio:r", react="saijo:smirk:l"),
 
     # ---- March 14 ----
     S("only one person: {MIO} sitting alone on a bench across the street from the tiny bakery at dawn, wrapped in her "
       "coat, watching the door, {BAKERY}",
-      L(N, "March fourteenth. My twenty-eighth birthday.", "quiet"),
-      L(N, "I sat across from the little bakery from my childhood from the moment it opened.", "quiet"),
+      L(N, "March fourteenth. Mio's birthday.", "quiet"),
+      L("mio", "If he still keeps my birthday... he'll come to this bakery.", "thinking, hopeful, quiet"),
       bridge="March fourteenth at dawn, the little bakery from Mio's childhood"),
     S("only one person: {MIO} on the same bench at sunset, tired, the street empty, long shadows, {BAKERY}",
-      L(N, "Morning. Noon. Evening. He never came.", "fading hope")),
+      L(N, "Evening.", "quiet"),
+      L("mio", "Morning. Noon. Evening... He never came.", "thinking, fading hope")),
     S("only two people: {BAKER} on the left stepping out of the bakery door holding a broom, {MIO} on the right "
       "standing up from the bench, {BAKERY}, {SPACE}",
       L("baker", "Miss, you've been there all day. Are you waiting for the young man with the cane?", "kind"),
@@ -373,24 +390,24 @@ scenes = [
       react="mio:shock:r"),
     S("only one person: close-up of {MIO}'s hand holding {CHARM}, the hill and old stone steps blurred behind, "
       "evening light",
-      L(N, "The shrine by our old house. Where he bought the charm he gave me at the airport.", "rising"),
+      L("mio", "The shrine by our old house... where he bought my airport charm!", "thinking, rising"),
       place="BAKERY"),
     S("only one person: {MIO} running up the worn stone steps of the shrine at dusk, her coat flying, {SHRINE}",
-      L(N, "I ran. I hadn't run like that since I was a little girl on his back.", "breathless"),
+      L("mio", "I haven't run like this since I was a little girl on his back.", "thinking, breathless"),
       bridge="dusk, the stone steps up to the old shrine"),
 
-    # ---- The shrine ----
+    # ---- The shrine: one cake ----
     S("only one person: a wide shot of {HARUTO} sitting alone on the top stone step under the plum blossoms, {CAKE} "
       "beside him with one tiny candle, {DRAWING} rolled up next to it, {CAT} at his feet, {SHRINE}",
-      L(N, "He was there.", "whisper")),
+      L("mio", "...He's there.", "thinking, whisper"), react="mio:cry:r"),
     S("only one person: close-up of {HARUTO} looking down at the little candle with a soft sad smile, {SHRINE}",
       L("haruto", "Happy birthday, dear Mio... happy birthday to you.", "singing softly, alone")),
     S("only one person: close-up of {HARUTO} talking to {CAT}, {SHRINE}",
       L("haruto", "Twenty-eight, huh. She's probably eating fancy cake in New York right now.", "gentle"),
       L("haruto", "...Good. That's good. Don't look at me like that. You get the sponge.", "small laugh, sad")),
     S("only one person: {MIO} hiding behind a stone lantern, both hands over her mouth, crying, {SHRINE}",
-      L(N, "I had a whole speech ready. I'm sorry. I was wrong. I'm home.", "breaking"),
-      L(N, "I couldn't say a single word of it.", "crying")),
+      L("mio", "I had a whole speech ready. I'm sorry. I was wrong. I'm home.", "thinking, breaking"),
+      L("mio", "I can't say a single word of it.", "thinking, crying")),
     S("only one person: {MIO} stepping out from behind the stone lantern, tears on her face, {SHRINE}",
       L("mio", "...Onii-chan.", "trembling, barely a whisper"),
       react="haruto:shock:l"),
@@ -412,7 +429,7 @@ scenes = [
       L("haruto", "Gambled...? Mio... gambled what? What money?", "confused, gentle"),
       react="mio:shock:r"),
     S("only one person: close-up of {MIO} staring at him, crying, realizing, {SHRINE}",
-      L(N, "He didn't even know. Five years of money... and he'd never seen a single yen.", "devastated")),
+      L("mio", "He didn't even know. Five years of money... and he never saw a single yen.", "thinking, devastated")),
     S("only one person: close-up of {HARUTO} with a small sad smile, {SHRINE}",
       L("haruto", "That man said you were ashamed of me. And I thought... if that's what she wants, it's fine.", "soft"),
       L("haruto", "As long as you're happy. That's all I ever wanted.", "soft"),
@@ -432,7 +449,8 @@ scenes = [
       L("mio", "And you never ate it. Not once.", "teasing, teary"),
       pos="haruto:l,mio:r"),
     S("only one person: close-up of {HARUTO} eating a strawberry, eyes closed, tears running down his face, {SHRINE}",
-      L(N, "For the first time in twenty-two years, my brother ate the strawberry.", "tender, breaking")),
+      L("mio", "For the first time in twenty-two years... my brother ate the strawberry.", "thinking, tender, breaking"),
+      react="mio:cry:r"),
     S("only one person: close-up of {HARUTO} looking up at the plum blossoms with a gentle smile, {SHRINE}",
       L("haruto", "Mom and Dad brought us here every New Year. Do you remember?", "soft, nostalgic"),
       L("haruto", "You always fell asleep on the way home. I carried you down these steps every time.", "warm"),
@@ -448,14 +466,14 @@ scenes = [
       pos="haruto:l,mio:r"),
     S("only two people: {MIO} carrying {HARUTO}'s bag and helping him down the stone steps, his arm over her shoulder, "
       "{CAT} following them, the night sky, {SHRINE}, {SPACE}",
-      L(N, "When I was little, he carried me home every time I fell asleep somewhere.", "soft"),
-      L(N, "This time, I got to help him down the hill.", "soft, smiling through tears")),
+      L("mio", "When I was little, he carried me down these steps every time.", "thinking, soft"),
+      L("mio", "This time, it's my turn.", "thinking, soft, smiling through tears")),
 
     # ---- The hospital ----
     S("only two people: {HARUTO_BED} in the hospital bed on the left, {MIO} on the right peeling an apple on a chair, "
       "{HOSPITAL}, {SPACE}",
-      L(N, "One week later, my brother had the surgery he should have had five years ago.", "warm"),
-      L("haruto", "Mio, this is too expensive...", "worried"),
+      L(N, "One week later.", "warm"),
+      L("haruto", "Mio, this surgery... it's too expensive...", "worried"),
       pos="haruto:l,mio:r", bridge="one week later, a hospital in Tokyo"),
     S("only one person: close-up of {MIO} pointing the fruit knife's handle at him with a stern little smile, "
       "{HOSPITAL}",
@@ -478,10 +496,10 @@ scenes = [
       L("haruto", "I ran away once because a man in a suit told me to. I'm not running again.", "steady"),
       react="mio:shock:r"),
 
-    # ---- The CEO announcement ----
+    # ---- The CEO announcement: the truth ----
     S("only one person: a wide shot of {AMANE} at the podium on the big stage, the audience of executives below, "
       "{HALL}",
-      L(N, "The day Kaname Saijo was to become CEO, the whole company came to watch.", "steady"),
+      L(N, "The day of the CEO announcement.", "steady"),
       L("amane", "Stellaris is number one in the world. Today I hand this company to the man who built New York.", "proud"),
       bridge="the next day, the Stellaris ballroom, the CEO announcement"),
     S("only one person: {SAIJO} at the podium smiling and spreading his hands, {HALL}",
@@ -531,9 +549,10 @@ scenes = [
       pos="amane:l,saijo:r"),
     S("only one person: close-up of {SAIJO} freezing as he realizes what he said, the camera crews at the back aiming "
       "at him, {HALL}",
-      L(N, "He'd just confessed. In front of four hundred people and every camera in the room.", "cold")),
+      L("mio", "He just confessed. In front of four hundred people and every camera in the room.", "thinking, cold"),
+      react="mio:frown:r"),
     S("only one person: close-up of {AMANE} with ice-cold eyes, {HALL}",
-      L("amane", "You're finished at this company. And the police are waiting in the lobby.", "cold, final"),
+      L("amane", "You're fired. And every yen you took comes back to the Aoyamas, out of your own pocket.", "cold, final"),
       react="saijo:shock:r"),
     S("only one person: close-up of {SAIJO} sneering at Mio, bitter, {HALL}",
       L("saijo", "All this... for a dishwasher with a cane?!", "bitter, spitting")),
@@ -544,8 +563,7 @@ scenes = [
       react="saijo:sweat:l"),
     S("only one person: {SAIJO} walking out of the ballroom with his head down between two hotel security guards in "
       "black suits, the audience watching in silence, {HALL}",
-      L(N, "Kaname Saijo walked out of the ballroom between two security guards.", "cold"),
-      L(N, "Nobody stood up for him.", "flat")),
+      L("mio", "Not one person in the room stood up for him.", "thinking, cold"), react="mio:frown:r"),
     S("only two people: {AMANE} on the left bowing deeply to {HARUTO_SUIT} on the right, {HALL}, {SPACE}",
       L("amane", "Aoyama-san. On behalf of Stellaris, I'm deeply sorry. Every yen will be returned to you.", "grave"),
       L("haruto", "Give it to Mio. It was always hers.", "simple"),
@@ -557,11 +575,11 @@ scenes = [
       L("mio", "Thank you, sir. But I'd like the Tokyo office. I have someone to make dinner for.", "warm, sure"),
       pos="amane:l,mio:r"),
 
-    # ---- One year later ----
+    # ---- What happened next ----
     S("only one person: {HARUTO_HOME} walking in through the apartment door carrying grocery bags, no cane, smiling, "
       "{HOME}",
       L(N, "One year later.", "warm"),
-      L(N, "My brother walks without a cane now. Slowly, with a little limp. But he walks.", "warm, proud"),
+      L("haruto", "I'm home! Look, Mio. No cane. Two whole bags of groceries.", "proud, cheerful"),
       bridge="one year later, Mio and Haruto's new apartment"),
     S("only two people: {GONDO} on the left behind the counter grinning, {HARUTO_APRON} on the right stirring a big "
       "pot of broth, {SHOP}, {SPACE}",
@@ -574,7 +592,7 @@ scenes = [
       L("nishino", "Ms. Aoyama made me head of compliance. Now nobody turns a family call away. Ever.", "happy, proud"),
       pos="kirishima:l,nishino:r"),
     S("only one person: {MORI} on a simple stage holding out a rolled diploma tied with a red ribbon, {GRAD}",
-      L(N, "And this March, my brother graduated. High school. Twenty-two years late.", "proud, teary"),
+      L(N, "March. A night school graduation.", "warm"),
       L("mori", "Haruto Aoyama. I've waited a long time to give you this.", "warm, moved"),
       bridge="March, a night school graduation hall"),
     S("only two people: {MORI} on the left handing the diploma to {HARUTO_SUIT} on the right, who bows deeply, {GRAD}, "
@@ -587,8 +605,8 @@ scenes = [
       react="haruto:smile:l"),
     S("only one person: close-up of {HARUTO_SUIT} on the stage holding his diploma, embarrassed, laughing, tears "
       "running, {GRAD}",
-      L(N, "On my sports day, he was the loudest one there.", "warm"),
-      L(N, "This time, it was me.", "joyful, teary")),
+      L("mio", "On my sports day, he was the loudest one there. This time, it's me.", "thinking, joyful, teary"),
+      react="mio:smile:r"),
     S("only two people: {HARUTO_HOME} on the left and {MIO_HOME} on the right at the low table at night, {CAKE} with "
       "two forks between them, the superhero drawing on the wall, {HOME}, {SPACE}",
       L("haruto", "Happy birthday, Mio.", "warm"),
@@ -597,10 +615,10 @@ scenes = [
       pos="haruto:l,mio:r", bridge="March fourteenth, one year after the shrine"),
     S("only one person: close-up of the old crayon superhero drawing taped on the sunny wall, a small red shrine charm "
       "hanging beside it, {HOME}",
-      L(N, "My brother gave up everything for me. It took us twenty-two years...", "soft"),
-      L(N, "But this time, I'm the one who gets to give it back.", "warm, final")),
+      L("mio", "He gave up everything for me. It took twenty-two years...", "thinking, soft"),
+      L("mio", "But this time, I get to give it back.", "thinking, warm, final"), react="mio:smile:r"),
 
-    # ---- Episode 3 door ----
+    # ---- Ending: the episode 3 door ----
     S("only one person: {GIRL} standing at the apartment's open front door in the evening, holding a small envelope "
       "that is {W}, nervous and determined, at the front door of a small apartment in the evening, {SPACE}",
       L("girl", "Excuse me... is this where Haruto Aoyama lives?", "shy, brave"),
@@ -608,7 +626,7 @@ scenes = [
         "earnest"),
       place="HOME", react="haruto:shock:r"),
     S("only one person: close-up of {MIO_HOME} in the hallway, surprised, a hand on the door, {HOME}",
-      L(N, "The girl he saved that night had been searching for my brother too. But that's another story.", "soft, intrigued")),
+      L("mio", "The girl he saved... has been looking for him too?", "thinking, surprised")),
 
     # ---- Host outro ----
     S("only one person: {HOST} waving with teary eyes, sitting in a cozy pink streaming room with a soft pink "
@@ -638,8 +656,8 @@ FACES = {f"{who}_{face}": {"image": f"only one person: extreme close-up portrait
          for who, face in sorted(USED_FACES)}
 
 spec = {
-    "title": ("Try Not to Cry 😭 I Found My Brother Alone With One Birthday Cake... Then Exposed the Man Who Stole "
-              "Everything From Him | Part 2"),
+    "title": ("My Boss Swore My Brother Gambled Away All the Money I Sent Him! But on My Birthday I Found Him "
+              "Alone With One Cake…[Manga Dub Part 2]"),
     "character": "", "style": "",
     "width": 1920, "height": 1080, "title_card": False,
     "tts": "kokoro", "cast": KOKORO, "speed": 0.95, "scene_pad": 0.7,

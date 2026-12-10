@@ -1,5 +1,5 @@
 {
- "title": "Try Not to Cry 😭 I Found My Brother Alone With One Birthday Cake... Then Exposed the Man Who Stole Everything From Him | Part 2",
+ "title": "My Boss Swore My Brother Gambled Away All the Money I Sent Him! But on My Birthday I Found Him Alone With One Cake…[Manga Dub Part 2]",
  "character": "",
  "style": "",
  "width": 1920,
@@ -115,27 +115,83 @@
  "scenes": [
   {
    "fx": [],
+   "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) at the podium on the big stage pointing at the audience with a fake pained smile, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Everyone, forgive her. Her brother is a gambler. He threw all her money away!",
+     {
+      "tone": "smooth, loud"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) standing in the open ballroom doors at the back, leaning on his cane, calm, every head in the room turning, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "I've never been inside a pachinko parlor in my life.",
+     {
+      "tone": "calm, quiet"
+     }
+    ],
+    [
+     "saijo",
+     "...You?!",
+     {
+      "tone": "offscreen, shocked"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
    "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) standing alone in the rain at night in front of the small boarding house, holding a thick brown envelope, pale and shaking, in front of a small old wooden boarding house by a river at night, one lit window, a narrow path, a dark river, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
      "narrator",
-     "Previously. For five years, I sent my brother money. Not one yen of it ever reached him.",
+     "The boarding house by the river. Three days too late.",
      {
-      "tone": "quiet, shaken"
+      "tone": "quiet"
      }
     ],
     [
-     "narrator",
-     "And three days before I found him, he disappeared.",
+     "mio",
+     "Five years I sent my brother money. Not one yen of it ever reached him.",
      {
-      "tone": "breaking"
+      "tone": "thinking, shaken"
      }
     ]
    ],
    "refs": [
     "mio"
    ],
-   "place": "BOARD"
+   "place": "BOARD",
+   "bridge": "the beginning: the night Haruto vanished, the boarding house by the river"
   },
   {
    "fx": [],
@@ -167,17 +223,17 @@
    "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) at the window of the empty room holding a small red shrine charm pouch on a string, plain, with nothing written on it to her chest, the dark river outside, inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "My name is Mio Aoyama. This is the story of how I found my brother...",
+     "mio",
+     "Onii-chan... where are you?",
      {
-      "tone": "soft, steady"
+      "tone": "thinking, trembling"
      }
     ],
     [
-     "narrator",
-     "And the man who took him from me.",
+     "mio",
+     "I'll find you. And I'll find the man who did this to you.",
      {
-      "tone": "cold"
+      "tone": "thinking, cold, resolved"
      }
     ]
    ],
@@ -347,10 +403,10 @@
      }
     ],
     [
-     "narrator",
+     "mio",
      "The man who looked me in the eye and said, you have my word.",
      {
-      "tone": "bitter"
+      "tone": "thinking, bitter"
      }
     ]
    ],
@@ -403,10 +459,10 @@
      }
     ],
     [
-     "narrator",
-     "I smiled into the phone. For the first time in my life, I lied to him the way he'd lied to me.",
+     "mio",
+     "For the first time in my life, I'm lying to him. The way he lied to me.",
      {
-      "tone": "cold"
+      "tone": "thinking, cold"
      }
     ]
    ],
@@ -458,9 +514,16 @@
    "lines": [
     [
      "narrator",
-     "That night I read his letter again. The one he packed in my suitcase five years ago.",
+     "That night.",
      {
       "tone": "quiet"
+     }
+    ],
+    [
+     "mio",
+     "His letter. The one he packed in my suitcase five years ago.",
+     {
+      "tone": "thinking, quiet"
      }
     ],
     [
@@ -474,24 +537,31 @@
    "refs": [
     "mio"
    ],
-   "place": "HOTEL"
+   "place": "HOTEL",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
   },
   {
    "fx": [],
    "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) hugging the letter to her chest, crying silently, the city lights behind, inside a quiet hotel room in Tokyo at night, the city lights through a big window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "He wrote that to me. And then someone told him that I was ashamed of him.",
+     "mio",
+     "He wrote that to me. And then someone told him I was ashamed of him.",
      {
-      "tone": "breaking"
+      "tone": "thinking, breaking"
      }
     ],
     [
-     "narrator",
-     "I promised myself that whoever did this would hear the truth in front of the whole world.",
+     "mio",
+     "Whoever did this is going to hear the truth. In front of the whole world.",
      {
-      "tone": "cold, resolved"
+      "tone": "thinking, cold, resolved"
      }
     ]
    ],
@@ -566,15 +636,22 @@
      }
     ],
     [
-     "narrator",
-     "Five years of my life, on one wall. He'd kept all of it.",
+     "mio",
+     "Five years of my life, on one wall... He kept all of it.",
      {
-      "tone": "breaking"
+      "tone": "thinking, breaking"
      }
     ]
    ],
    "refs": [],
-   "place": "RAMEN"
+   "place": "RAMEN",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -645,10 +722,10 @@
      }
     ],
     [
-     "narrator",
-     "Every year on my birthday, my brother bought one small strawberry cake. Just one.",
+     "mio",
+     "Every year on my birthday, he buys one small strawberry cake. Just one.",
      {
-      "tone": "trembling"
+      "tone": "thinking, trembling"
      }
     ]
    ],
@@ -815,10 +892,10 @@
      }
     ],
     [
-     "narrator",
+     "mio",
      "I'll handle it. The same words he used five years ago.",
      {
-      "tone": "icy"
+      "tone": "thinking, icy"
      }
     ]
    ],
@@ -1045,10 +1122,10 @@
      }
     ],
     [
-     "narrator",
-     "He smiled. He went back inside. Nishino's hands didn't stop shaking for an hour.",
+     "mio",
+     "He bought it... But Nishino-san's hands are still shaking.",
      {
-      "tone": "tense"
+      "tone": "thinking, tense"
      }
     ]
    ],
@@ -1075,16 +1152,16 @@
    "lines": [
     [
      "narrator",
-     "March fourteenth. My twenty-eighth birthday.",
+     "March fourteenth. Mio's birthday.",
      {
       "tone": "quiet"
      }
     ],
     [
-     "narrator",
-     "I sat across from the little bakery from my childhood from the moment it opened.",
+     "mio",
+     "If he still keeps my birthday... he'll come to this bakery.",
      {
-      "tone": "quiet"
+      "tone": "thinking, hopeful, quiet"
      }
     ]
    ],
@@ -1100,9 +1177,16 @@
    "lines": [
     [
      "narrator",
-     "Morning. Noon. Evening. He never came.",
+     "Evening.",
      {
-      "tone": "fading hope"
+      "tone": "quiet"
+     }
+    ],
+    [
+     "mio",
+     "Morning. Noon. Evening... He never came.",
+     {
+      "tone": "thinking, fading hope"
      }
     ]
    ],
@@ -1169,10 +1253,10 @@
    "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers)'s hand holding a small red shrine charm pouch on a string, plain, with nothing written on it, the hill and old stone steps blurred behind, evening light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "The shrine by our old house. Where he bought the charm he gave me at the airport.",
+     "mio",
+     "The shrine by our old house... where he bought my airport charm!",
      {
-      "tone": "rising"
+      "tone": "thinking, rising"
      }
     ]
    ],
@@ -1186,10 +1270,10 @@
    "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) running up the worn stone steps of the shrine at dusk, her coat flying, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "I ran. I hadn't run like that since I was a little girl on his back.",
+     "mio",
+     "I haven't run like this since I was a little girl on his back.",
      {
-      "tone": "breathless"
+      "tone": "thinking, breathless"
      }
     ]
    ],
@@ -1204,17 +1288,24 @@
    "image": "only one person: a wide shot of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) sitting alone on the top stone step under the plum blossoms, one small round strawberry shortcake with a single strawberry on top, on a paper plate beside him with one tiny candle, an old faded child's crayon drawing of a smiling superhero in a red cape, the paper soft and creased from being rolled up, no writing on it rolled up next to it, a skinny little orange stray cat at his feet, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "He was there.",
+     "mio",
+     "...He's there.",
      {
-      "tone": "whisper"
+      "tone": "thinking, whisper"
      }
     ]
    ],
    "refs": [
     "haruto"
    ],
-   "place": "SHRINE"
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -1262,17 +1353,17 @@
    "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) hiding behind a stone lantern, both hands over her mouth, crying, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
+     "mio",
      "I had a whole speech ready. I'm sorry. I was wrong. I'm home.",
      {
-      "tone": "breaking"
+      "tone": "thinking, breaking"
      }
     ],
     [
-     "narrator",
-     "I couldn't say a single word of it.",
+     "mio",
+     "I can't say a single word of it.",
      {
-      "tone": "crying"
+      "tone": "thinking, crying"
      }
     ]
    ],
@@ -1431,10 +1522,10 @@
    "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) staring at him, crying, realizing, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "He didn't even know. Five years of money... and he'd never seen a single yen.",
+     "mio",
+     "He didn't even know. Five years of money... and he never saw a single yen.",
      {
-      "tone": "devastated"
+      "tone": "thinking, devastated"
      }
     ]
    ],
@@ -1568,17 +1659,24 @@
    "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) eating a strawberry, eyes closed, tears running down his face, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "For the first time in twenty-two years, my brother ate the strawberry.",
+     "mio",
+     "For the first time in twenty-two years... my brother ate the strawberry.",
      {
-      "tone": "tender, breaking"
+      "tone": "thinking, tender, breaking"
      }
     ]
    ],
    "refs": [
     "haruto"
    ],
-   "place": "SHRINE"
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -1669,17 +1767,17 @@
    "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) carrying Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane)'s bag and helping him down the stone steps, his arm over her shoulder, a skinny little orange stray cat following them, the night sky, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "When I was little, he carried me home every time I fell asleep somewhere.",
+     "mio",
+     "When I was little, he carried me down these steps every time.",
      {
-      "tone": "soft"
+      "tone": "thinking, soft"
      }
     ],
     [
-     "narrator",
-     "This time, I got to help him down the hill.",
+     "mio",
+     "This time, it's my turn.",
      {
-      "tone": "soft, smiling through tears"
+      "tone": "thinking, soft, smiling through tears"
      }
     ]
    ],
@@ -1695,14 +1793,14 @@
    "lines": [
     [
      "narrator",
-     "One week later, my brother had the surgery he should have had five years ago.",
+     "One week later.",
      {
       "tone": "warm"
      }
     ],
     [
      "haruto",
-     "Mio, this is too expensive...",
+     "Mio, this surgery... it's too expensive...",
      {
       "tone": "worried"
      }
@@ -1864,7 +1962,7 @@
    "lines": [
     [
      "narrator",
-     "The day Kaname Saijo was to become CEO, the whole company came to watch.",
+     "The day of the CEO announcement.",
      {
       "tone": "steady"
      }
@@ -2193,17 +2291,24 @@
    "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) freezing as he realizes what he said, the camera crews at the back aiming at him, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "He'd just confessed. In front of four hundred people and every camera in the room.",
+     "mio",
+     "He just confessed. In front of four hundred people and every camera in the room.",
      {
-      "tone": "cold"
+      "tone": "thinking, cold"
      }
     ]
    ],
    "refs": [
     "saijo"
    ],
-   "place": "HALL"
+   "place": "HALL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -2211,7 +2316,7 @@
    "lines": [
     [
      "amane",
-     "You're finished at this company. And the police are waiting in the lobby.",
+     "You're fired. And every yen you took comes back to the Aoyamas, out of your own pocket.",
      {
       "tone": "cold, final"
      }
@@ -2282,24 +2387,24 @@
    "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) walking out of the ballroom with his head down between two hotel security guards in black suits, the audience watching in silence, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "Kaname Saijo walked out of the ballroom between two security guards.",
+     "mio",
+     "Not one person in the room stood up for him.",
      {
-      "tone": "cold"
-     }
-    ],
-    [
-     "narrator",
-     "Nobody stood up for him.",
-     {
-      "tone": "flat"
+      "tone": "thinking, cold"
      }
     ]
    ],
    "refs": [
     "saijo"
    ],
-   "place": "HALL"
+   "place": "HALL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -2395,10 +2500,10 @@
      }
     ],
     [
-     "narrator",
-     "My brother walks without a cane now. Slowly, with a little limp. But he walks.",
+     "haruto",
+     "I'm home! Look, Mio. No cane. Two whole bags of groceries.",
      {
-      "tone": "warm, proud"
+      "tone": "proud, cheerful"
      }
     ]
    ],
@@ -2473,9 +2578,9 @@
    "lines": [
     [
      "narrator",
-     "And this March, my brother graduated. High school. Twenty-two years late.",
+     "March. A night school graduation.",
      {
-      "tone": "proud, teary"
+      "tone": "warm"
      }
     ],
     [
@@ -2543,24 +2648,24 @@
    "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) on the stage holding his diploma, embarrassed, laughing, tears running, inside a small school hall at night for an adult night school graduation, a simple stage, folding chairs, a few dozen adult graduates and families, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "On my sports day, he was the loudest one there.",
+     "mio",
+     "On my sports day, he was the loudest one there. This time, it's me.",
      {
-      "tone": "warm"
-     }
-    ],
-    [
-     "narrator",
-     "This time, it was me.",
-     {
-      "tone": "joyful, teary"
+      "tone": "thinking, joyful, teary"
      }
     ]
    ],
    "refs": [
     "haruto"
    ],
-   "place": "GRAD"
+   "place": "GRAD",
+   "react": [
+    {
+     "who": "mio",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -2604,22 +2709,29 @@
    "image": "only one person: close-up of the old crayon superhero drawing taped on the sunny wall, a small red shrine charm hanging beside it, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "My brother gave up everything for me. It took us twenty-two years...",
+     "mio",
+     "He gave up everything for me. It took twenty-two years...",
      {
-      "tone": "soft"
+      "tone": "thinking, soft"
      }
     ],
     [
-     "narrator",
-     "But this time, I'm the one who gets to give it back.",
+     "mio",
+     "But this time, I get to give it back.",
      {
-      "tone": "warm, final"
+      "tone": "thinking, warm, final"
      }
     ]
    ],
    "refs": [],
-   "place": "HOME"
+   "place": "HOME",
+   "react": [
+    {
+     "who": "mio",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
   },
   {
    "fx": [],
@@ -2657,10 +2769,10 @@
    "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, a bright smile, wearing a soft cream sweater) in the hallway, surprised, a hand on the door, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
    "lines": [
     [
-     "narrator",
-     "The girl he saved that night had been searching for my brother too. But that's another story.",
+     "mio",
+     "The girl he saved... has been looking for him too?",
      {
-      "tone": "soft, intrigued"
+      "tone": "thinking, surprised"
      }
     ]
    ],

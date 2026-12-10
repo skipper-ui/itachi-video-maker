@@ -1,23 +1,31 @@
-# KIZUNA2 — ONII-CHAN episode 2 script
+# KIZUNA2 — ONII-CHAN episode 2 script (AoHaru format)
 
-**Title:** Try Not to Cry 😭 I Found My Brother Alone With One Birthday Cake... Then Exposed the Man Who Stole Everything From Him | Part 2
+**Title:** My Boss Swore My Brother Gambled Away All the Money I Sent Him! But on My Birthday I Found Him Alone With One Cake…[Manga Dub Part 2]
 
-**Cast:** Mio (narrator, Matilda), Haruto (Chris), Saijo (Callum), Kirishima (Alice), Ms. Nishino (Lily, new), Gondo (Bill), Mrs. Tanaka (Grandma Oxley), Mr. Amane (Brian, new), Mr. Mori (George), the baker (Roger, new), the man in the suit (Daniel), the girl (Jessica, new), Hana (Aerisita)
+**Cast:** Mio (Matilda), Haruto (Chris), Saijo (Callum), Kirishima (Alice), Ms. Nishino (Lily, new), Gondo (Bill), Mrs. Tanaka (Grandma Oxley), Mr. Amane (Brian, new), Mr. Mori (George), the baker (Roger, new), the man in the suit (Daniel), the girl (Jessica, new), Hana (Aerisita)
 
 *Bold names = speech bubbles ((thinking) = the speaker's thoughts, still in a bubble). Italic lines = the narration box.*
 
-100 panels. Continues KIZUNA episode 1. Payoff: Mio finds her brother on her birthday, and Saijo is exposed on the day he becomes CEO.
+102 panels. AoHaru format: Highlights teaser, time cards only, Mio's thoughts as bubbles. Payoff: Mio finds her brother on her birthday, and Saijo is exposed on the day he becomes CEO.
 
 
-## Previously
+## Highlights
 
-- *Previously. For five years, I sent my brother money. Not one yen of it ever reached him.*
-- *And three days before I found him, he disappeared.*
+- **SAIJO:** Everyone, forgive her. Her brother is a gambler. He threw all her money away!
+
+- **HARUTO:** I've never been inside a pachinko parlor in my life.
+- **SAIJO:** ...You?!
+
+
+## The Beginning
+
+- *The boarding house by the river. Three days too late.*
+- **MIO:** *(thinking)* Five years I sent my brother money. Not one yen of it ever reached him.
 
 - **HARUTO:** If anyone ever comes looking for me... please don't tell my sister.
 
-- *My name is Mio Aoyama. This is the story of how I found my brother...*
-- *And the man who took him from me.*
+- **MIO:** *(thinking)* Onii-chan... where are you?
+- **MIO:** *(thinking)* I'll find you. And I'll find the man who did this to you.
 
 
 ## The man in the suit
@@ -41,22 +49,23 @@
 - **KIRISHIMA:** That number belongs to a Stellaris phone. The office of the vice president.
 
 - **MIO:** ...Mr. Saijo.
-- *The man who looked me in the eye and said, you have my word.*
+- **MIO:** *(thinking)* The man who looked me in the eye and said, you have my word.
 
 - **SAIJO:** Ms. Aoyama! I heard you're in Tokyo. You should have told me!
 - **SAIJO:** Next month the board names me CEO, here in Tokyo. I want you on stage beside me.
 
 - **MIO:** Of course, Mr. Saijo. I wouldn't miss it for the world.
-- *I smiled into the phone. For the first time in my life, I lied to him the way he'd lied to me.*
+- **MIO:** *(thinking)* For the first time in my life, I'm lying to him. The way he lied to me.
 
 - **KIRISHIMA:** Then we have one month. We need three things.
 - **KIRISHIMA:** Where the money went. Who answered your brother's call. And your brother.
 
-- *That night I read his letter again. The one he packed in my suitcase five years ago.*
+- *That night.*
+- **MIO:** *(thinking)* His letter. The one he packed in my suitcase five years ago.
 - **HARUTO:** You were never a burden. Not for one day.
 
-- *He wrote that to me. And then someone told him that I was ashamed of him.*
-- *I promised myself that whoever did this would hear the truth in front of the whole world.*
+- **MIO:** *(thinking)* He wrote that to me. And then someone told him I was ashamed of him.
+- **MIO:** *(thinking)* Whoever did this is going to hear the truth. In front of the whole world.
 
 
 ## Gondo
@@ -67,7 +76,7 @@
 - **GONDO:** Don't say it to me. Say it to him.
 
 - **GONDO:** He pinned up every one. Every article about you. Said you'd come back and see them someday.
-- *Five years of my life, on one wall. He'd kept all of it.*
+- **MIO:** *(thinking)* Five years of my life, on one wall... He kept all of it.
 
 - **HARUTO:** Gondo-san, did you see? My sister's in the paper again. She's going to change the world.
 - **GONDO:** You told me yesterday. And the day before. Wash the bowls.
@@ -76,7 +85,7 @@
 - **GONDO:** Said he had one more birthday to keep.
 
 - **MIO:** ...March fourteenth. That's four days from now.
-- *Every year on my birthday, my brother bought one small strawberry cake. Just one.*
+- **MIO:** *(thinking)* Every year on my birthday, he buys one small strawberry cake. Just one.
 
 
 ## The money
@@ -96,7 +105,7 @@
 - **MIO:** Really? How strange. I gave up on him a year ago, Mr. Saijo. You were there.
 
 - **SAIJO:** Good. If he ever turns up, asking you for money... call me first. I'll handle it.
-- *I'll handle it. The same words he used five years ago.*
+- **MIO:** *(thinking)* I'll handle it. The same words he used five years ago.
 
 
 ## Nishino
@@ -122,37 +131,38 @@
 - **SAIJO:** Nishino-san? There you are. I need the board slides by noon.
 
 - **MIO:** My fault, Mr. Saijo. I was asking her about the ceremony. I want everything to be perfect.
-- *He smiled. He went back inside. Nishino's hands didn't stop shaking for an hour.*
+- **MIO:** *(thinking)* He bought it... But Nishino-san's hands are still shaking.
 
 
 ## March 14
 
-- *March fourteenth. My twenty-eighth birthday.*
-- *I sat across from the little bakery from my childhood from the moment it opened.*
+- *March fourteenth. Mio's birthday.*
+- **MIO:** *(thinking)* If he still keeps my birthday... he'll come to this bakery.
 
-- *Morning. Noon. Evening. He never came.*
+- *Evening.*
+- **MIO:** *(thinking)* Morning. Noon. Evening... He never came.
 
 - **BAKER:** Miss, you've been there all day. Are you waiting for the young man with the cane?
 - **BAKER:** I put one strawberry cake aside for him every year. He picked it up at the back door at dawn.
 
 - **BAKER:** He always says it's for his little sister's birthday. Then he walks up the hill. To the old shrine.
 
-- *The shrine by our old house. Where he bought the charm he gave me at the airport.*
+- **MIO:** *(thinking)* The shrine by our old house... where he bought my airport charm!
 
-- *I ran. I hadn't run like that since I was a little girl on his back.*
+- **MIO:** *(thinking)* I haven't run like this since I was a little girl on his back.
 
 
-## The shrine
+## The shrine: one cake
 
-- *He was there.*
+- **MIO:** *(thinking)* ...He's there.
 
 - **HARUTO:** Happy birthday, dear Mio... happy birthday to you.
 
 - **HARUTO:** Twenty-eight, huh. She's probably eating fancy cake in New York right now.
 - **HARUTO:** ...Good. That's good. Don't look at me like that. You get the sponge.
 
-- *I had a whole speech ready. I'm sorry. I was wrong. I'm home.*
-- *I couldn't say a single word of it.*
+- **MIO:** *(thinking)* I had a whole speech ready. I'm sorry. I was wrong. I'm home.
+- **MIO:** *(thinking)* I can't say a single word of it.
 
 - **MIO:** ...Onii-chan.
 
@@ -168,7 +178,7 @@
 
 - **HARUTO:** Gambled...? Mio... gambled what? What money?
 
-- *He didn't even know. Five years of money... and he'd never seen a single yen.*
+- **MIO:** *(thinking)* He didn't even know. Five years of money... and he never saw a single yen.
 
 - **HARUTO:** That man said you were ashamed of me. And I thought... if that's what she wants, it's fine.
 - **HARUTO:** As long as you're happy. That's all I ever wanted.
@@ -182,7 +192,7 @@
 - **HARUTO:** ...You said that when you were seven.
 - **MIO:** And you never ate it. Not once.
 
-- *For the first time in twenty-two years, my brother ate the strawberry.*
+- **MIO:** *(thinking)* For the first time in twenty-two years... my brother ate the strawberry.
 
 - **HARUTO:** Mom and Dad brought us here every New Year. Do you remember?
 - **HARUTO:** You always fell asleep on the way home. I carried you down these steps every time.
@@ -193,14 +203,14 @@
 - **HARUTO:** Home? Mio, I don't have a—
 - **MIO:** Wherever you are. That's home.
 
-- *When I was little, he carried me home every time I fell asleep somewhere.*
-- *This time, I got to help him down the hill.*
+- **MIO:** *(thinking)* When I was little, he carried me down these steps every time.
+- **MIO:** *(thinking)* This time, it's my turn.
 
 
 ## The hospital
 
-- *One week later, my brother had the surgery he should have had five years ago.*
-- **HARUTO:** Mio, this is too expensive...
+- *One week later.*
+- **HARUTO:** Mio, this surgery... it's too expensive...
 
 - **MIO:** Your job is to rest. Mine is to worry about money. Don't steal my job.
 - **HARUTO:** ...You're so stubborn.
@@ -217,9 +227,9 @@
 - **HARUTO:** I ran away once because a man in a suit told me to. I'm not running again.
 
 
-## The CEO announcement
+## The CEO announcement: the truth
 
-- *The day Kaname Saijo was to become CEO, the whole company came to watch.*
+- *The day of the CEO announcement.*
 - **AMANE:** Stellaris is number one in the world. Today I hand this company to the man who built New York.
 
 - **SAIJO:** Thank you. I've always believed a company is a family.
@@ -253,17 +263,16 @@
 - **AMANE:** Saijo. Is this true?
 - **SAIJO:** Sir, I can explain! I was going to pay it back! The races, I was so close, one more—
 
-- *He'd just confessed. In front of four hundred people and every camera in the room.*
+- **MIO:** *(thinking)* He just confessed. In front of four hundred people and every camera in the room.
 
-- **AMANE:** You're finished at this company. And the police are waiting in the lobby.
+- **AMANE:** You're fired. And every yen you took comes back to the Aoyamas, out of your own pocket.
 
 - **SAIJO:** All this... for a dishwasher with a cane?!
 
 - **MIO:** That dishwasher raised a director of the number one company in the world. With three jobs and a rice cooker.
 - **MIO:** What have you ever done?
 
-- *Kaname Saijo walked out of the ballroom between two security guards.*
-- *Nobody stood up for him.*
+- **MIO:** *(thinking)* Not one person in the room stood up for him.
 
 - **AMANE:** Aoyama-san. On behalf of Stellaris, I'm deeply sorry. Every yen will be returned to you.
 - **HARUTO:** Give it to Mio. It was always hers.
@@ -274,10 +283,10 @@
 - **MIO:** Thank you, sir. But I'd like the Tokyo office. I have someone to make dinner for.
 
 
-## One year later
+## What happened next
 
 - *One year later.*
-- *My brother walks without a cane now. Slowly, with a little limp. But he walks.*
+- **HARUTO:** I'm home! Look, Mio. No cane. Two whole bags of groceries.
 
 - **GONDO:** I reopened the shop. The kid makes the broth now. I just yell at the customers.
 - **HARUTO:** He also eats half the chashu.
@@ -285,30 +294,29 @@
 - **KIRISHIMA:** My fee? Free ramen for life. I've already done the math. I'm winning.
 - **NISHINO:** Ms. Aoyama made me head of compliance. Now nobody turns a family call away. Ever.
 
-- *And this March, my brother graduated. High school. Twenty-two years late.*
+- *March. A night school graduation.*
 - **MORI:** Haruto Aoyama. I've waited a long time to give you this.
 
 - **HARUTO:** Sorry to keep you waiting, sensei.
 
 - **MIO:** Go, onii-chan! That's my brother! That's my brother!
 
-- *On my sports day, he was the loudest one there.*
-- *This time, it was me.*
+- **MIO:** *(thinking)* On my sports day, he was the loudest one there. This time, it's me.
 
 - **HARUTO:** Happy birthday, Mio.
 - **MIO:** Welcome home, onii-chan.
 - **HARUTO:** ...I'm home.
 
-- *My brother gave up everything for me. It took us twenty-two years...*
-- *But this time, I'm the one who gets to give it back.*
+- **MIO:** *(thinking)* He gave up everything for me. It took twenty-two years...
+- **MIO:** *(thinking)* But this time, I get to give it back.
 
 
-## Episode 3 door
+## Ending: the episode 3 door
 
 - **GIRL:** Excuse me... is this where Haruto Aoyama lives?
 - **GIRL:** Five years ago, a man on a bicycle saved me from a truck. I've been looking for him ever since.
 
-- *The girl he saved that night had been searching for my brother too. But that's another story.*
+- **MIO:** *(thinking)* The girl he saved... has been looking for him too?
 
 
 ## Host outro
