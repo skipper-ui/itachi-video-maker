@@ -478,7 +478,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left posing in the doorway with a big grin, Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on his arm taking a selfie, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two different people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left posing in the doorway with a big grin, Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on the right clinging to his arm and taking a selfie, just one woman, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "ren",
@@ -502,12 +502,12 @@
    "place": "DINING",
    "pos": {
     "ren": "l",
-    "miyu": "l"
+    "miyu": "r"
    }
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) clasping her hands with joy, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) standing alone, clasping her hands with joy, nobody else, no children, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "mom",
@@ -531,7 +531,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) quietly setting down the plate, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) standing alone at the empty table, quietly setting down a plate, nobody else, no children, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -633,7 +633,7 @@
   },
   {
    "fx": [],
-   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) frowning slightly, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) standing alone, frowning slightly, nobody else in the room, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "kaito",
@@ -2597,7 +2597,7 @@
   },
   {
    "fx": [],
-   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left pulling down the plain dark blue curtain from the shop doorway at dusk, Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left beside him, metal shutter half down, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left standing beside the shop doorway at dusk holding the folded plain dark blue curtain in his arms, his face fully visible, Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left beside him, metal shutter half down, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
    "lines": [
     [
      "narrator",
@@ -2771,14 +2771,7 @@
    "refs": [
     "kaito"
    ],
-   "place": "PARK",
-   "react": [
-    {
-     "who": "shiori",
-     "face": "blush",
-     "side": "r"
-    }
-   ]
+   "place": "PARK"
   },
   {
    "fx": [],

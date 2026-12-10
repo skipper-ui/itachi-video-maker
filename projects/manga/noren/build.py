@@ -237,14 +237,15 @@ scenes = [
       L(N, "That Saturday. Dad's sixtieth birthday.", "neutral"),
       L("mom", "Kaito, put that down, Ren will be here any minute!", "excited"),
       bridge="that Saturday night, the family dining room"),
-    S("only two people: {REN} on the left posing in the doorway with a big grin, {MIYU} on his arm taking a selfie, "
-      "{DINING}, {SPACE}",
+    S("only two different people: {REN} on the left posing in the doorway with a big grin, {MIYU} on the right "
+      "clinging to his arm and taking a selfie, just one woman, {DINING}, {SPACE}",
       L("ren", "Surprise! Your favorite son is home from Tokyo!", "loud, cocky"),
-      L("miyu", "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!", "bubbly"), pos="ren:l,miyu:l"),
-    S("only one person: close-up of {MOM} clasping her hands with joy, {DINING}",
+      L("miyu", "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!", "bubbly"), pos="ren:l,miyu:r"),
+    S("only one person: close-up of {MOM} standing alone, clasping her hands with joy, nobody else, no children, {DINING}",
       L("mom", "Ren! You look like a TV star! And a fiancée! Oh, I could cry!", "gushing"),
       react="kaito:sweat:r"),
-    S("only one person: close-up of {KAITO_CASUAL} quietly setting down the plate, {DINING}",
+    S("only one person: close-up of {KAITO_CASUAL} standing alone at the empty table, quietly setting down a plate, "
+      "nobody else, no children, {DINING}",
       L("kaito", "Ren left at eighteen. He came home twice in eight years. Both times he needed money.", "thinking, dry")),
     S("only two people: {REN} on the left handing {DAD} a shiny gift box with a gold ribbon, {DAD} opening it to show "
       "a big flashy gold wristwatch, {DINING}, {SPACE}",
@@ -259,7 +260,7 @@ scenes = [
       "seated, listening with crossed arms, {DINING}, {SPACE}",
       L("ren", "Dad, Mom, I have a plan. Mizuno Bento 2.0! Frozen central kitchen, cheap rice, a cute logo.", "salesy"),
       L("ren", "We double the clients, half the cost. And we post it all online!", "excited"), pos="ren:l"),
-    S("only one person: close-up of {KAITO_CASUAL} frowning slightly, {DINING}",
+    S("only one person: close-up of {KAITO_CASUAL} standing alone, frowning slightly, nobody else in the room, {DINING}",
       L("kaito", "Frozen? The Hoshino workers eat our food every day. Gonda-san needs low salt. Kenta can't have egg.",
         "careful")),
     S("only one person: close-up of {REN} laughing and waving a hand dismissively, {DINING}",
@@ -560,8 +561,8 @@ scenes = [
     S("only one person: close-up of {MOM} shouting into a phone in the empty shop, {KITCHEN}",
       L("mom", "My Ren, washing dishes?! For you?! How cruel can you be, Kaito?!", "shrieking"),
       react="kaito:sweat:r", bridge="that night, the closed shop"),
-    S("only two people: {DAD} on the left pulling down the plain dark blue curtain from the shop doorway at dusk, "
-      "{MOM} on the left beside him, metal shutter half down, {SHOP}, {SPACE}",
+    S("only two people: {DAD} on the left standing beside the shop doorway at dusk holding the folded plain dark blue "
+      "curtain in his arms, his face fully visible, {MOM} on the left beside him, metal shutter half down, {SHOP}, {SPACE}",
       L(N, "At the end of the month, Mizuno Bento closed.", "neutral"),
       L("mom", "It's all Kaito's fault. He took our client. He took everything from his brother.", "bitter"),
       pos="dad:l,mom:l", bridge="the end of the month, the shop doorway"),
@@ -588,8 +589,7 @@ scenes = [
       L("shiori", "Three years of your lunches. The best salmon. The soup on rainy days.", "shy"),
       L("shiori", "I fell for a lunch box before I ever met the man.", "very shy")),
     S("only one person: close-up of {KAITO_CASUAL} looking at her, blushing for the first time, {PARK}",
-      L("kaito", "Then let me make you dinner. Not in a box. On a plate. Hot.", "soft"),
-      react="shiori:blush:r"),
+      L("kaito", "Then let me make you dinner. Not in a box. On a plate. Hot.", "soft")),
     S("only one person: close-up of {SHIORI} smiling brightly, a little teary, the orange sky behind her, {PARK}",
       L("shiori", "...With miso soup?", "happy"),
       L("kaito", "Even if it isn't raining.", "offscreen, warm")),
