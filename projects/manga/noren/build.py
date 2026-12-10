@@ -71,6 +71,9 @@ P = {
              "cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van"),
     "DINING": ("in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small "
                "birthday cake, sliding paper doors, warm lamp light"),
+    "DINING_SOLO": ("in a cozy Japanese family dining room at night, sliding paper doors and a warm lamp behind, the "
+                    "edge of a low wooden table with a few dishes, the rest of the room empty, nobody else in the "
+                    "room, no children"),
     "CANTEEN": ("in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, "
                 "stacks of black bento boxes on a cart, big windows onto a factory yard"),
     "YARD": "in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky",
@@ -160,7 +163,7 @@ def S(image, *lines, pos=None, react=None, place=None, bridge=None):
           "lines": [list(l) for l in lines],
           "refs": sorted({REFS[k] for k in re.findall(r"\{(\w+)\}", image) if k in REFS})}
     keys = [k for k in re.findall(r"\{(\w+)\}", image) if k in P]
-    sc["place"] = place or (keys[0] if keys else LAST_PLACE[0])
+    sc["place"] = place or (keys[0].replace("_SOLO", "") if keys else LAST_PLACE[0])
     LAST_PLACE[0] = sc["place"]
     if bridge:
         sc["bridge"] = bridge
@@ -241,11 +244,11 @@ scenes = [
       "clinging to his arm and taking a selfie, just one woman, {DINING}, {SPACE}",
       L("ren", "Surprise! Your favorite son is home from Tokyo!", "loud, cocky"),
       L("miyu", "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!", "bubbly"), pos="ren:l,miyu:r"),
-    S("only one person: close-up of {MOM} standing alone, clasping her hands with joy, nobody else, no children, {DINING}",
+    S("only one person: close-up of {MOM} standing alone, clasping her hands with joy, nobody else, no children, {DINING_SOLO}",
       L("mom", "Ren! You look like a TV star! And a fiancée! Oh, I could cry!", "gushing"),
       react="kaito:sweat:r"),
     S("only one person: close-up of {KAITO_CASUAL} standing alone at the empty table, quietly setting down a plate, "
-      "nobody else, no children, {DINING}",
+      "nobody else, no children, {DINING_SOLO}",
       L("kaito", "Ren left at eighteen. He came home twice in eight years. Both times he needed money.", "thinking, dry")),
     S("only two people: {REN} on the left handing {DAD} a shiny gift box with a gold ribbon, {DAD} opening it to show "
       "a big flashy gold wristwatch, {DINING}, {SPACE}",
@@ -260,30 +263,31 @@ scenes = [
       "seated, listening with crossed arms, {DINING}, {SPACE}",
       L("ren", "Dad, Mom, I have a plan. Mizuno Bento 2.0! Frozen central kitchen, cheap rice, a cute logo.", "salesy"),
       L("ren", "We double the clients, half the cost. And we post it all online!", "excited"), pos="ren:l"),
-    S("only one person: close-up of {KAITO_CASUAL} standing alone, frowning slightly, nobody else in the room, {DINING}",
+    S("only one person: close-up of {KAITO_CASUAL} standing alone, frowning slightly, nobody else in the room, {DINING_SOLO}",
       L("kaito", "Frozen? The Hoshino workers eat our food every day. Gonda-san needs low salt. Kenta can't have egg.",
         "careful")),
-    S("only one person: close-up of {REN} laughing and waving a hand dismissively, {DINING}",
+    S("only one person: close-up of {REN} laughing and waving a hand dismissively, {DINING_SOLO}",
       L("ren", "Special boxes cost money, big brother. Old men can eat what everyone eats.", "mocking"),
       react="kaito:frown:r"),
     S("only two people: {DAD} on the left holding out a worn wooden shop key on a red cord, {REN} on the right "
       "reaching for it, {DINING}, {SPACE}",
       L("dad", "...I'm sixty. My back is done. Ren, the shop is yours.", "heavy"),
       L("ren", "Yes! President Ren! You won't regret it!", "triumphant"), pos="dad:l"),
-    S("only one person: close-up of {KAITO_CASUAL} frozen in shock, {DINING}",
+    S("only one person: close-up of {KAITO_CASUAL} frozen in shock, {DINING_SOLO}",
       L("kaito", "...Dad?", "stunned, quiet")),
-    S("only one person: close-up of {MOM} patting Kaito's shoulder with a pitying smile, {DINING}",
-      L("mom", "Kaito, dear. You only know how to cook. Ren knows how to sell. A shop needs a face.", "sweet, cutting")),
-    S("only one person: close-up of {REN} smirking, leaning back on his hands, {DINING}",
+    S("only one person: close-up of {MOM} reaching out a hand with a sweet pitying smile, {DINING_SOLO}",
+      L("mom", "Kaito, dear. You only know how to cook. Ren knows how to sell. A shop needs a face.", "sweet, cutting"),
+      react="kaito:sad:r"),
+    S("only one person: close-up of {REN} smirking, leaning back on his hands, {DINING_SOLO}",
       L("ren", "Don't worry, you can stay. As a delivery boy. Minimum wage. Starting Monday.", "smug"),
       react="kaito:shock:r"),
-    S("only one person: close-up of {MIYU} giggling behind her phone, {DINING}",
+    S("only one person: close-up of {MIYU} giggling behind her phone, {DINING_SOLO}",
       L("miyu", "Delivery boy! That's so cute! I'm putting it in my story!", "giggling")),
     S("only one person: {KAITO_CASUAL} standing up from the table and laying a rolled cloth knife case on it, his back "
-      "straight, {DINING}, {SPACE}",
+      "straight, {DINING_SOLO}, {SPACE}",
       L("kaito", "Twelve years I got up at four. Nobody asked me to. Nobody said thank you either.", "quiet"),
       L("kaito", "Happy birthday, Dad. I'm done.", "calm")),
-    S("only one person: close-up of {DAD} staring at the knife case, saying nothing, {DINING}",
+    S("only one person: close-up of {DAD} staring at the knife case, saying nothing, {DINING_SOLO}",
       L("dad", "......", "silent"), react="kaito:sad:r"),
 
     # ---- The rain ----
@@ -430,7 +434,7 @@ scenes = [
     S("only one person: {SHIORI} opening the sliding door of the tiny diner in the rain, shaking a wet umbrella, "
       "{DINER}, {SPACE}",
       L("kiyo", "Welcome! Sit anywhere, there's only six seats.", "offscreen, cheerful"),
-      bridge="that evening, Grandma Kiyo's diner in the rain"),
+      react="kiyo:smile:r", bridge="that evening, Grandma Kiyo's diner in the rain"),
     S("only two people: {KAITO} on the left behind the counter freezing with a ladle in his hand, {SHIORI} on the right "
       "sitting at the counter, {DINER}, {SPACE}",
       L("kaito", "...Shiori-san?", "stunned"),
