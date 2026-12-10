@@ -32,6 +32,8 @@ SHIORI_FACE = ("a beautiful 29-year-old Japanese woman with shoulder-length dark
                "her hair loose over her shoulders, not a ponytail")
 REN_FACE = ("a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a "
             "cocky grin")
+# The same face without the grin, for the panels where he falls apart (the grin in the description beats the mood).
+REN_PLAIN = "a 26-year-old Japanese man with bleached blond hair and a silver stud earring"
 C = {
     "KAITO": (f"Kaito ({KAITO_FACE}, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy "
               "bandana tied over his hair)"),
@@ -44,7 +46,9 @@ C = {
                      "shoulders)"),
     "REN": (f"Ren ({REN_FACE}, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big "
             "gold watch)"),
-    "REN_APRON": (f"Ren ({REN_FACE}, his blond hair messy and flat now, wearing a plain gray T-shirt and a wet black "
+    "REN_SAD": (f"Ren ({REN_PLAIN}, wearing a white designer jacket over a black T-shirt, slim black jeans and a big "
+                "gold watch)"),
+    "REN_APRON": (f"Ren ({REN_PLAIN}, his blond hair messy and flat now, wearing a plain gray T-shirt and a wet black "
                   "rubber dish apron and yellow rubber gloves)"),
     "MIYU": ("Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy "
              "lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case)"),
@@ -52,6 +56,8 @@ C = {
             "wearing a dark green work apron over a white undershirt)"),
     "MOM": ("Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a "
             "lavender cardigan and a long beige skirt)"),
+    "MOM_ANGRY": ("Mom (a plump 57-year-old Japanese woman with short permed dark brown hair, wearing a lavender cardigan "
+                  "and a long beige skirt)"),
     "GONDA": ("Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a "
               "blue factory work jumpsuit and a white hard hat)"),
     "KENTA": ("Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory "
@@ -242,8 +248,9 @@ scenes = [
       L(N, "That Saturday. Dad's sixtieth birthday.", "neutral"),
       L("mom", "Kaito, put that down, Ren will be here any minute!", "excited"),
       bridge="that Saturday night, the family dining room"),
-    S("only two different people: {REN} on the left posing in the doorway with a big grin, {MIYU} on the right "
-      "clinging to his arm and taking a selfie, just one woman, {DINING}, {SPACE}",
+    S("only two different people: {REN} on the left posing in the doorway with a big grin, one hand in his "
+      "jacket pocket, {MIYU} on the right clinging to his arm and taking a selfie, natural relaxed hands with five "
+      "fingers each, just one woman, {DINING}, {SPACE}",
       L("ren", "Surprise! Your favorite son is home from Tokyo!", "loud, cocky"),
       L("miyu", "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!", "bubbly"), pos="ren:l,miyu:r"),
     S("only one person: close-up of {MOM} standing alone, clasping her hands with joy, nobody else, no children, {DINING_SOLO}",
@@ -359,7 +366,7 @@ scenes = [
     S("only two people: {KIYO} on the left walking slowly with a heavy shopping bag that is tearing, {KAITO_CASUAL} on "
       "the right catching the falling vegetables, {PARK}, {SPACE}",
       L("kiyo", "Oh! My daikon! Thank you, young man.", "flustered"), pos="kiyo:l"),
-    S("only one person: close-up of {KIYO} squinting up at him with a kind smile, {PARK}",
+    S("only one person: close-up of {KIYO} looking up at him with a kind smile, both eyes open, gentle and clear, {PARK}",
       L("kiyo", "Your hands smell of dashi. You're a cook. My diner needs one. My knees don't.", "warm, sly")),
     S("only two people: {KAITO} on the right cooking at a small stove in the tiny diner kitchen, {KIYO} on the left "
       "sitting on a stool watching, {DINER}, {SPACE}",
@@ -433,8 +440,9 @@ scenes = [
       L("gonda", "My wife eats at a tiny diner by the river. She came home crying. Said the miso tastes like Kaito's.",
         "secretive"),
       L("shiori", "Where?", "instant"), pos="gonda:l", bridge="that afternoon, the general affairs office"),
-    S("only one person: {SHIORI} opening the sliding door of the tiny diner in the rain, shaking a wet umbrella, "
-      "{DINER}, {SPACE}",
+    S("only one person: {SHIORI} standing just inside the open door of the tiny diner, holding a closed folded wet "
+      "umbrella pointing down at her side, rain falling outside the open door behind her, no open umbrella, {DINER}, "
+      "{SPACE}",
       L("kiyo", "Welcome! Sit anywhere, there's only six seats.", "offscreen, cheerful"),
       react="kiyo:smile:r", bridge="that evening, Grandma Kiyo's diner in the rain"),
     S("only two people: {KAITO} on the left behind the counter freezing with a ladle in his hand, {SHIORI} on the right "
@@ -507,7 +515,8 @@ scenes = [
       "shiny frozen meal in a plastic tray, unimpressed, {CANTEEN}",
       L("guest", "The blue one's still cold in the middle. Is this... frozen?", "suspicious"),
       L("guest", "My mom's microwave dinners taste better.", "deadpan")),
-    S("only one person: close-up of {REN} sweating as he looks at the workers, {CANTEEN}",
+    S("only one person: close-up of {REN_SAD} panicking, eyes wide in horror, sweating heavily, teeth "
+      "clenched, no smile, looking at the workers, {CANTEEN}",
       L("ren", "Miso soup? Stickers? Nobody told me about stickers!", "thinking, panicking")),
     S("wide shot of a big clear glass jar full of red tokens next to a small glass jar with only three blue tokens, "
       "on a table, workers clapping behind, {CANTEEN}",
@@ -533,10 +542,12 @@ scenes = [
       "smiling dangerously, {CANTEEN}, {SPACE}",
       L("shiori", "He's busy. He has three hundred lunches to plan.", "sweet, icy"),
       L("kaito", "...I do?", "confused"), pos="miyu:l,shiori:r"),
-    S("only two people: {MIYU} on the left turning her back on {REN}, who reaches after her, {CANTEEN}, {SPACE}",
+    S("only two people: {MIYU} on the left turning her back on {REN_SAD}, who reaches after her "
+      "desperately, shocked, mouth open, no smile, {CANTEEN}, {SPACE}",
       L("miyu", "Ren, you said you were the genius. You're just the loud one. Bye!", "cold"),
       L("ren", "Miyu, wait! Miyu!", "desperate"), pos="miyu:l,ren:l"),
-    S("only one person: close-up of {REN} alone, his white jacket crumpled, staring at the floor, {CANTEEN}",
+    S("only one person: close-up of {REN_SAD} alone, devastated, pale and empty-eyed, no smile, his "
+      "white jacket crumpled, staring at the floor, {CANTEEN}",
       L("ren", "I had the plan. I had the logo. I had the jacket.", "thinking, hollow"),
       L("ren", "I just didn't have the notebook.", "thinking, small")),
     S("only one person: close-up of {SHIORI} speaking formally, holding a blank document, {W}, {CANTEEN}",
@@ -560,7 +571,8 @@ scenes = [
     S("only one person: close-up of {KAITO_CHEF} giving a small polite bow, {CAFETERIA}",
       L("kaito", "Then let Ren's heart make sixty-one lunches. Goodbye, Mom. Goodbye, Dad.", "calm, final"),
       react="mom:pout:l"),
-    S("only two people: {REN_APRON} on the left scrubbing a huge pot in a steel sink before dawn, {KAITO_CHEF} on the "
+    S("only two people: {REN_APRON} on the left exhausted and miserable, frowning, dark circles under "
+      "his eyes, no smile, scrubbing a huge pot in a steel sink before dawn, {KAITO_CHEF} on the "
       "right behind him checking a clipboard of blank paper, {W}, {DISH}, {SPACE}",
       L(N, "One month later.", "neutral"),
       L("ren", "Four a.m.? Every day? How did you do this for twelve years?", "exhausted"),
@@ -569,11 +581,13 @@ scenes = [
     S("only one person: close-up of {REN_APRON} looking at his wrinkled wet hands, quiet for once, {DISH}",
       L("ren", "...Miyu blocked me. Every client cancelled. The shop's closing.", "small"),
       L("ren", "Big brother... thanks for the job.", "mumbling")),
-    S("only one person: close-up of {MOM} shouting into a phone in the empty shop, {KITCHEN}",
+    S("only one person: close-up of {MOM_ANGRY} furious, red-faced, eyebrows furrowed, angry tears, "
+      "mouth wide open yelling into a phone, no smile, in the empty shop, {KITCHEN}",
       L("mom", "My Ren, washing dishes?! For you?! How cruel can you be, Kaito?!", "shrieking"),
       react="kaito:sweat:r", bridge="that night, the closed shop"),
     S("only two people: {DAD} on the left standing beside the shop doorway at dusk holding the folded plain dark blue "
-      "curtain in his arms, his face fully visible, {MOM} on the left beside him, metal shutter half down, {SHOP}, {SPACE}",
+      "curtain in his arms, his face fully visible, bitter and grim, frowning, no smile, {MOM_ANGRY} on the left "
+      "beside him sulking, metal shutter half down, {SHOP}, {SPACE}",
       L(N, "At the end of the month, Mizuno Bento closed.", "neutral"),
       L("mom", "It's all Kaito's fault. He took our client. He took everything from his brother.", "bitter"),
       pos="dad:l,mom:l", react="mom:pout:r", bridge="the end of the month, the shop doorway"),
