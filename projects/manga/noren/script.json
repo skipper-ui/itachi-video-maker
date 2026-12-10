@@ -1,0 +1,2957 @@
+{
+ "title": "My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to Leave! But His Biggest Client Only Trusted Me…[RomCom Manga Dub]",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "kaito": "am_michael",
+  "shiori": "af_bella",
+  "ren": "am_puck",
+  "miyu": "af_sky",
+  "mom": "af_heart",
+  "dad": "bm_lewis",
+  "gonda": "am_eric",
+  "kenta": "am_adam",
+  "kiyo": "af_nicole",
+  "hoshino": "bm_george",
+  "guest": "am_adam",
+  "staff": "af_heart",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "iP95p4xoKVk53GoZ742B",
+   "kaito": "iP95p4xoKVk53GoZ742B",
+   "shiori": "EXAVITQu4vr4xnSDxMaL",
+   "ren": "bIHbv24MWmeRgasZH58o",
+   "miyu": "cgSgspJ2msm6clMCkdW9",
+   "mom": "FGY2WhTYpPnrIDTdsKH5",
+   "dad": "pqHfZKP75CvOlQylNhV4",
+   "gonda": "nPczCjzI2devNBz1zQrb",
+   "kenta": "IKne3meq5aSn9XLyUdCD",
+   "kiyo": "vFLqXa8bgbofGarf6fZh",
+   "hoshino": "JBFqnCBsd6RMkjVDRZzb",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "staff": "Xb7hH8MSUJpSbSDYk0k2",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "kaito",
+   "shiori",
+   "ren",
+   "miyu",
+   "mom",
+   "dad",
+   "gonda",
+   "kenta",
+   "kiyo",
+   "hoshino",
+   "guest",
+   "staff"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "kaito",
+    "ren",
+    "dad",
+    "gonda",
+    "kenta",
+    "hoshino",
+    "guest"
+   ],
+   "female": [
+    "shiori",
+    "miyu",
+    "mom",
+    "kiyo",
+    "staff",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "kaito": "character reference portrait, waist-up front view of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "shiori": "character reference portrait, waist-up front view of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "ren": "character reference portrait, waist-up front view of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "miyu": "character reference portrait, waist-up front view of Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "dad": "character reference portrait, waist-up front view of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "mom": "character reference portrait, waist-up front view of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "gonda": "character reference portrait, waist-up front view of Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kenta": "character reference portrait, waist-up front view of Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory work jumpsuit), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kiyo": "character reference portrait, waist-up front view of Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "hoshino": "character reference portrait, waist-up front view of President Hoshino (a dignified 62-year-old Japanese man with neat silver hair, a silver short beard and sharp eyes, wearing a dark charcoal three-piece suit), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left sweating and holding up a cheap clear plastic takeout box of pale soggy frozen fried food and dry yellowish rice, no label, Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the right pushing a cart of returned lunch boxes back at him, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Why is everyone sending the lunches back?!",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "ren"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) with her arms folded, calm and cold, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Because they're not his lunches.",
+     {
+      "tone": "cold, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "ren",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) walking in through the canteen door carrying a stack of black bento boxes, workers turning to look, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "No way... it's Kaito!",
+     {
+      "tone": "amazed"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "ren",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) alone in the steamy kitchen before dawn, filling rows of black bento boxes with chopsticks, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Three months earlier.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "kaito",
+     "Four a.m. Rice on, salmon on, omelets rolled. Twelve years, the same every morning.",
+     {
+      "tone": "thinking, calm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "KITCHEN",
+   "bridge": "time card: three months earlier, the family bento shop"
+  },
+  {
+   "fx": [],
+   "image": "only one person: extreme close-up of a hand pressing small round colored stickers onto black bento box lids, a green sticker, a yellow sticker, nothing written on the stickers, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Green sticker, low salt, for Gonda-san's blood pressure. Yellow, no egg, for Kenta.",
+     {
+      "tone": "thinking"
+     }
+    ],
+    [
+     "kaito",
+     "And it's going to rain at noon. Miso soup for everyone.",
+     {
+      "tone": "thinking, small smile"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left yawning in the doorway, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the right tying boxes with cloth, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "You're up before the rice again.",
+     {
+      "tone": "gruff, sleepy"
+     }
+    ],
+    [
+     "kaito",
+     "The rice doesn't wait, Dad. Neither does the factory.",
+     {
+      "tone": "light"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "kaito"
+   ],
+   "place": "KITCHEN",
+   "pos": {
+    "dad": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) driving a small white delivery van at dawn, boxes stacked behind him, inside a small white delivery van, stacks of bento boxes in the back, morning light through the windshield, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mizuno Bento. Three tables, one van, and the Hoshino factory. Our biggest client. Sixty-one lunches a day.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "VAN",
+   "bridge": "six a.m., the delivery van"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the left laughing and taking a stack of bento boxes from Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the right at the back of the white van, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "Kaito! My doctor says my blood pressure's the best in ten years. I told him it's your fault.",
+     {
+      "tone": "booming"
+     }
+    ],
+    [
+     "kaito",
+     "Blame the green sticker, Gonda-san.",
+     {
+      "tone": "smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "kaito"
+   ],
+   "place": "YARD",
+   "bridge": "the Hoshino factory loading yard",
+   "pos": {
+    "gonda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory work jumpsuit) holding a box with a yellow sticker, eyes shining behind his glasses, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kenta",
+     "No egg again! Nobody ever remembers my allergy. Only you.",
+     {
+      "tone": "grateful"
+     }
+    ]
+   ],
+   "refs": [
+    "kenta"
+   ],
+   "place": "YARD"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the left holding out a small paper cup of miso soup, Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) on the right taking it with both hands under a light drizzle, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Miso soup, and it's starting to rain. How do you always know?",
+     {
+      "tone": "surprised, warm"
+     }
+    ],
+    [
+     "kaito",
+     "I check the weather at four a.m. Lunch tastes better warm.",
+     {
+      "tone": "simple"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "shiori"
+   ],
+   "place": "YARD",
+   "pos": {
+    "kaito": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) smiling over the steaming cup, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "I'm Shiori. General Affairs. I order your lunches, but I've never seen the cook.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "kaito",
+     "Just a guy with a rice cooker. Kaito.",
+     {
+      "tone": "thinking, shy"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "YARD"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) scratching his cheek, a little embarrassed, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Every day she eats the salmon first. I started putting the best piece on her box.",
+     {
+      "tone": "thinking, quiet"
+     }
+    ],
+    [
+     "kaito",
+     "She doesn't know that. Nobody needs to.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "YARD"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left at the shop counter talking happily on a phone, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the right washing big pots, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Ren! You're coming for Dad's birthday? Oh, we'll make all your favorites!",
+     {
+      "tone": "delighted"
+     }
+    ],
+    [
+     "mom",
+     "Kaito, make the karaage Ren likes. And the cake. And clean the good plates.",
+     {
+      "tone": "brisk"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "mom"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that afternoon, back at the shop",
+   "pos": {
+    "mom": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) scrubbing a pot with a small tired smile, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Ren is the baby. Ren is the charming one. Ren went to Tokyo to be somebody.",
+     {
+      "tone": "thinking, dry"
+     }
+    ],
+    [
+     "kaito",
+     "I'm the one who stayed. In this family, that's the same as being furniture.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only three people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) at the head of a low table, Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) beside him, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) bringing a big plate of food, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That Saturday. Dad's sixtieth birthday.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "mom",
+     "Kaito, put that down, Ren will be here any minute!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "kaito",
+    "mom"
+   ],
+   "place": "DINING",
+   "bridge": "that Saturday night, the family dining room"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left posing in the doorway with a big grin, Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on his arm taking a selfie, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Surprise! Your favorite son is home from Tokyo!",
+     {
+      "tone": "loud, cocky"
+     }
+    ],
+    [
+     "miyu",
+     "Hi, Mizuno family! I'm Miyu, Ren's fiancée! Say cheese!",
+     {
+      "tone": "bubbly"
+     }
+    ]
+   ],
+   "refs": [
+    "miyu",
+    "ren"
+   ],
+   "place": "DINING",
+   "pos": {
+    "ren": "l",
+    "miyu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) clasping her hands with joy, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Ren! You look like a TV star! And a fiancée! Oh, I could cry!",
+     {
+      "tone": "gushing"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "sweat",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) quietly setting down the plate, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Ren left at eighteen. He came home twice in eight years. Both times he needed money.",
+     {
+      "tone": "thinking, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left handing Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) a shiny gift box with a gold ribbon, Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) opening it to show a big flashy gold wristwatch, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Happy sixtieth, Dad! Swiss! Well... Swiss-style.",
+     {
+      "tone": "proud"
+     }
+    ],
+    [
+     "mom",
+     "Oh, Ren! So generous!",
+     {
+      "tone": "offscreen, gushing"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "ren"
+   ],
+   "place": "DINING",
+   "pos": {
+    "ren": "l"
+   },
+   "react": [
+    {
+     "who": "mom",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a small plain wooden box on the table holding a new kitchen knife with a pale wooden handle, a hand pushing it a little aside to make room, no faces, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Mine was a new knife. Dad's old one has a crack in the handle. He's been taping it for a year.",
+     {
+      "tone": "thinking, quiet"
+     }
+    ],
+    [
+     "kaito",
+     "He put it aside without opening it.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left standing and holding up a tablet with a blank glowing screen, Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) seated, listening with crossed arms, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Dad, Mom, I have a plan. Mizuno Bento 2.0! Frozen central kitchen, cheap rice, a cute logo.",
+     {
+      "tone": "salesy"
+     }
+    ],
+    [
+     "ren",
+     "We double the clients, half the cost. And we post it all online!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "ren"
+   ],
+   "place": "DINING",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) frowning slightly, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Frozen? The Hoshino workers eat our food every day. Gonda-san needs low salt. Kenta can't have egg.",
+     {
+      "tone": "careful"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) laughing and waving a hand dismissively, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Special boxes cost money, big brother. Old men can eat what everyone eats.",
+     {
+      "tone": "mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left holding out a worn wooden shop key on a red cord, Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the right reaching for it, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "...I'm sixty. My back is done. Ren, the shop is yours.",
+     {
+      "tone": "heavy"
+     }
+    ],
+    [
+     "ren",
+     "Yes! President Ren! You won't regret it!",
+     {
+      "tone": "triumphant"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "ren"
+   ],
+   "place": "DINING",
+   "pos": {
+    "dad": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) frozen in shock, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Dad?",
+     {
+      "tone": "stunned, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) patting Kaito's shoulder with a pitying smile, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Kaito, dear. You only know how to cook. Ren knows how to sell. A shop needs a face.",
+     {
+      "tone": "sweet, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) smirking, leaning back on his hands, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Don't worry, you can stay. As a delivery boy. Minimum wage. Starting Monday.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) giggling behind her phone, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "miyu",
+     "Delivery boy! That's so cute! I'm putting it in my story!",
+     {
+      "tone": "giggling"
+     }
+    ]
+   ],
+   "refs": [
+    "miyu"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) standing up from the table and laying a rolled cloth knife case on it, his back straight, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Twelve years I got up at four. Nobody asked me to. Nobody said thank you either.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "kaito",
+     "Happy birthday, Dad. I'm done.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINING"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) staring at the knife case, saying nothing, in a cozy Japanese family dining room at night, a low wooden table with a birthday feast, a small birthday cake, sliding paper doors, warm lamp light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "......",
+     {
+      "tone": "silent"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "DINING",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) walking alone down a rainy shopping street at night without an umbrella, on a quiet shopping street at night in the rain, closed shutters, wet pavement, warm streetlights, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Thirty years old. No job. No shop. Just a burn scar and a lot of rice.",
+     {
+      "tone": "thinking, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "STREET",
+   "bridge": "later that night, the street outside"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) looking at the old burn scar on the back of his left hand in the rain, on a quiet shopping street at night in the rain, closed shutters, wet pavement, warm streetlights, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Got this the first week, when Dad threw his back out and I took the rice off the fire.",
+     {
+      "tone": "thinking"
+     }
+    ],
+    [
+     "kaito",
+     "I was eighteen. Ren was out with his friends. Nobody remembers that either.",
+     {
+      "tone": "thinking, flat"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "STREET"
+  },
+  {
+   "fx": [],
+   "image": "sepia flashback of only two people: a younger Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) lying on the floor holding his back, an 18-year-old boy with short black hair lifting a big steaming rice pot off a stove, in warm sepia flashback light, the same small family bento shop kitchen twelve years ago, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Don't! It's too heavy, Kaito!",
+     {
+      "tone": "in pain, distant"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "MEMORY",
+   "bridge": "a memory, twelve years ago"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) on the right holding out a thick worn notebook with a brown cover, Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left with the van keys, in front of the shop in the early morning, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "The van keys. And this. Every client, every allergy, every birthday. Twelve years of notes.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "ren",
+     "A notebook? It's two thousand twenty-six, bro. I have an app.",
+     {
+      "tone": "laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "ren"
+   ],
+   "place": "SHOP",
+   "bridge": "the next morning, in front of the shop",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) tossing the brown notebook into a garbage bag by the shop door with a grin, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Bye, delivery boy! Don't cry in the van!",
+     {
+      "tone": "mocking"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SHOP",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) walking away down the morning street with a small bag over his shoulder, not looking back, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "I didn't look back. If I had, I'd have gone and taken the notebook out of the trash.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left handing out clear plastic boxes from the white van, Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the right frowning at one, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Monday.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "ren",
+     "New and improved! Mizuno Bento 2.0! Same price!",
+     {
+      "tone": "cheerful"
+     }
+    ],
+    [
+     "gonda",
+     "...Where's Kaito?",
+     {
+      "tone": "suspicious"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "ren"
+   ],
+   "place": "YARD",
+   "bridge": "Monday morning, the factory yard",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of a cheap clear plastic takeout box of pale soggy frozen fried food and dry yellowish rice, no label on a factory table beside an old cold paper cup, no faces, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "Fried. Salty. And the rice is dry. There's no green sticker.",
+     {
+      "tone": "offscreen, disgusted"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CANTEEN",
+   "bridge": "that lunchtime, the factory break room",
+   "react": [
+    {
+     "who": "gonda",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left leaning toward Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) on the right with a big charming smile, the factory yard, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "You must be Shiori-san. I'm the new president. Dinner sometime? I know a great rooftop bar.",
+     {
+      "tone": "flirty"
+     }
+    ],
+    [
+     "shiori",
+     "Where is the cook? The man with the miso soup.",
+     {
+      "tone": "polite, cool"
+     }
+    ]
+   ],
+   "refs": [
+    "ren",
+    "shiori"
+   ],
+   "place": "YARD",
+   "bridge": "the next morning, the factory yard",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) laughing it off, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "My brother? He just drove the van. I was the cook all along!",
+     {
+      "tone": "lying smoothly"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "YARD",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) watching him with narrowed eyes, in a factory loading yard in the morning, a white delivery van, a big factory building, a blue sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "He doesn't even know which worker gets the yellow sticker.",
+     {
+      "tone": "thinking, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "YARD"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left on the phone in the shop kitchen with his feet up on the steel counter, Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left behind him looking at sacks of rice, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Ueda-san? Yeah, we're done with your rice. Too expensive. Bye, old man!",
+     {
+      "tone": "careless"
+     }
+    ],
+    [
+     "dad",
+     "Ueda's family has grown our rice for forty years!",
+     {
+      "tone": "shocked"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "ren"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that week, the shop kitchen",
+   "pos": {
+    "ren": "l",
+    "dad": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) waving his phone at his father, grinning, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "And now we pay half. That's called business, Dad. Kaito never understood business.",
+     {
+      "tone": "smug"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) alone at her desk in the office, poking at a cheap clear plastic takeout box of pale soggy frozen fried food and dry yellowish rice, no label with chopsticks, in a bright company general affairs office, desks with computers showing only blank screens, big windows, potted plants, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "Shiori-san, you haven't touched your lunch all week.",
+     {
+      "tone": "offscreen, teasing"
+     }
+    ],
+    [
+     "shiori",
+     "...It doesn't taste like anyone made it.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "OFFICE",
+   "bridge": "lunchtime, the general affairs office"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) sitting on a park bench at dusk holding a stack of blank papers, sighing, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Two weeks later.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "kaito",
+     "Nine interviews. Too old for a trainee, no papers for a chef. Just a bento guy.",
+     {
+      "tone": "thinking, tired"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "PARK",
+   "bridge": "two weeks later, a riverside park"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) on the left walking slowly with a heavy shopping bag that is tearing, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) on the right catching the falling vegetables, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Oh! My daikon! Thank you, young man.",
+     {
+      "tone": "flustered"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kiyo"
+   ],
+   "place": "PARK",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) squinting up at him with a kind smile, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Your hands smell of dashi. You're a cook. My diner needs one. My knees don't.",
+     {
+      "tone": "warm, sly"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "PARK"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the right cooking at a small stove in the tiny diner kitchen, Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) on the left sitting on a stool watching, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Make me what you'd make for a tired person.",
+     {
+      "tone": "testing"
+     }
+    ],
+    [
+     "kaito",
+     "Miso soup. Rolled omelet. Rice from the bottom of the pot, a little crisp.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kiyo"
+   ],
+   "place": "DINER",
+   "bridge": "the next day, Grandma Kiyo's tiny diner",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) tasting the soup, her eyes going wet, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "...My husband made it like this. Forty years ago.",
+     {
+      "tone": "moved"
+     }
+    ],
+    [
+     "kiyo",
+     "You start tomorrow. Four a.m. if you want. I won't stop you.",
+     {
+      "tone": "sniffling, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) behind the counter serving a bowl to an old customer, both smiling, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Granny, your food got even better!",
+     {
+      "tone": "happy"
+     }
+    ],
+    [
+     "kiyo",
+     "Not me. Him.",
+     {
+      "tone": "offscreen, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER",
+   "react": [
+    {
+     "who": "kiyo",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a plump kind 55-year-old Japanese woman with short gray-streaked hair and a flowered blouse, sitting at the diner counter, holding a bowl of miso soup with both hands, tears in her eyes, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "This miso... My husband brings home lunches from a man who makes it exactly like this.",
+     {
+      "tone": "teary"
+     }
+    ],
+    [
+     "staff",
+     "Or he used to. He says the new lunches are terrible.",
+     {
+      "tone": "sad"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) pausing with the ladle, recognizing something, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Gonda-san's wife. She's eaten my food for years through a lunch box, and we've never met.",
+     {
+      "tone": "thinking, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the left slamming a stack of clear plastic boxes on a table, Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory work jumpsuit) on the right holding his stomach, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Meanwhile, at the factory.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "gonda",
+     "Three weeks of this! My blood pressure's back up!",
+     {
+      "tone": "angry"
+     }
+    ],
+    [
+     "kenta",
+     "There was egg in the sauce. I didn't know. I had to go home.",
+     {
+      "tone": "weak"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "kenta"
+   ],
+   "place": "CANTEEN",
+   "bridge": "meanwhile, the factory break room",
+   "pos": {
+    "gonda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) at her desk looking at a big stack of blank complaint forms, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a bright company general affairs office, desks with computers showing only blank screens, big windows, potted plants, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "Shiori-san, twenty-two complaints this week. The night shift says the boxes are half empty.",
+     {
+      "tone": "offscreen, worried"
+     }
+    ],
+    [
+     "shiori",
+     "...It all started the week he disappeared.",
+     {
+      "tone": "thinking"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "OFFICE",
+   "bridge": "the general affairs office"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left lounging with a cocktail, Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) beside him on the left filming them both, in a flashy rooftop bar at night with neon-colored lights, glossy tables and cocktails, the city skyline behind, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "miyu",
+     "Babe, a CEO at twenty-six! Hashtag boss life!",
+     {
+      "tone": "giggly"
+     }
+    ],
+    [
+     "ren",
+     "Frozen food, half the cost, same price. I'm a genius.",
+     {
+      "tone": "drunk, smug"
+     }
+    ]
+   ],
+   "refs": [
+    "miyu",
+    "ren"
+   ],
+   "place": "BAR",
+   "bridge": "that night, a rooftop bar",
+   "pos": {
+    "ren": "l",
+    "miyu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left in the shop kitchen tasting from a cheap clear plastic takeout box of pale soggy frozen fried food and dry yellowish rice, no label, Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left behind him looking worried, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "...This isn't our food. This isn't any food.",
+     {
+      "tone": "low, angry"
+     }
+    ],
+    [
+     "mom",
+     "Ren says customers are just picky these days.",
+     {
+      "tone": "nervous"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "mom"
+   ],
+   "place": "KITCHEN",
+   "bridge": "the same night, the shop kitchen",
+   "pos": {
+    "dad": "l",
+    "mom": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) looking at the empty spot where Kaito's knife case used to hang, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Four a.m. ... The kitchen is so quiet now.",
+     {
+      "tone": "quiet, guilty"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) pulling the worn brown notebook out of a box of old trash in the corner, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "...What's this?",
+     {
+      "tone": "puzzled"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "extreme close-up of rough old hands turning the pages of a worn notebook, the pages full of tiny neat drawings of bento boxes and little colored dots, no words, no letters, no numbers, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Gonda, low salt. Kenta, no egg. Night shift, extra rice on Fridays. Mrs. Ota, soft food, new teeth.",
+     {
+      "tone": "reading, quiet"
+     }
+    ],
+    [
+     "dad",
+     "Twelve years of this. Every single day.",
+     {
+      "tone": "voice breaking"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) sitting on an upturned crate holding the notebook to his chest, eyes shut, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "I thought he just made rice. He was holding the whole shop up.",
+     {
+      "tone": "ashamed"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left shouting at workers, Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the right standing up from the table, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Eat it or don't! You're factory workers, not food critics!",
+     {
+      "tone": "irritated"
+     }
+    ],
+    [
+     "gonda",
+     "Say that again, boy.",
+     {
+      "tone": "dangerous, low"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "ren"
+   ],
+   "place": "CANTEEN",
+   "bridge": "the next lunchtime, the factory break room",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) stepping in between them, firm, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Mizuno-san. One more month like this and the contract ends.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "ren",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) pacing in the empty shop kitchen at night, shouting into his phone, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Kaito! What do the stickers mean? What's in the old man's low-salt thing?",
+     {
+      "tone": "panicked"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that night, the shop kitchen"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the phone in the dark diner kitchen, calm, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "It's all in the notebook, Ren. The one you threw in the trash.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "kaito",
+     "Good night.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER",
+   "bridge": "at the same moment, Kiyo's diner"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the left leaning toward Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) on the right and whispering, in a bright company general affairs office, desks with computers showing only blank screens, big windows, potted plants, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "My wife eats at a tiny diner by the river. She came home crying. Said the miso tastes like Kaito's.",
+     {
+      "tone": "secretive"
+     }
+    ],
+    [
+     "shiori",
+     "Where?",
+     {
+      "tone": "instant"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "shiori"
+   ],
+   "place": "OFFICE",
+   "bridge": "that afternoon, the general affairs office",
+   "pos": {
+    "gonda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) opening the sliding door of the tiny diner in the rain, shaking a wet umbrella, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Welcome! Sit anywhere, there's only six seats.",
+     {
+      "tone": "offscreen, cheerful"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "DINER",
+   "bridge": "that evening, Grandma Kiyo's diner in the rain"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the left behind the counter freezing with a ladle in his hand, Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) on the right sitting at the counter, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Shiori-san?",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "shiori",
+     "Miso soup, please. And it's raining.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "shiori"
+   ],
+   "place": "DINER",
+   "pos": {
+    "kaito": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) sipping a small steaming paper cup of miso soup with a plain lid, closing her eyes, a tear running down her cheek, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "...This is it. This is the taste I ate every day for three years.",
+     {
+      "tone": "trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) looking down, embarrassed, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "You found me with miso soup?",
+     {
+      "tone": "awkward"
+     }
+    ],
+    [
+     "shiori",
+     "The salmon. I always got the best piece. I noticed.",
+     {
+      "tone": "offscreen, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "blush",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) setting down a blank business card on the counter, serious now, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "I should have told you before. My name is Shiori Hoshino. My father is the company president.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "DINER",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) leaning forward, determined, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "We're opening our own cafeteria. Three hundred lunches a day. I want you to run the kitchen.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "shiori",
+     "With green stickers.",
+     {
+      "tone": "small smile"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) gripping the ladle, torn, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "If I say yes, my family loses their biggest client. Dad loses the shop.",
+     {
+      "tone": "thinking, heavy"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) looking up, steady, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Give my brother one fair chance first. A blind tasting. His lunch and mine. Let the workers choose.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) blinking, then smiling softly, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "...He threw you out, and you still want to be fair to him.",
+     {
+      "tone": "touched"
+     }
+    ],
+    [
+     "shiori",
+     "All right. Friday.",
+     {
+      "tone": "decided"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) grinning from the kitchen doorway with a tea towel, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Young lady, come back any time. He smiles when you're here. He never smiles.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "kiyo"
+   ],
+   "place": "DINER",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) on the right rolling an omelet at a small stove before dawn, Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) on the left beside him cutting vegetables, steam everywhere, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "Nervous?",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "kaito",
+     "No. It's just lunch. I've made it four thousand times.",
+     {
+      "tone": "calm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kiyo"
+   ],
+   "place": "DINER",
+   "bridge": "Friday, four a.m., Kiyo's diner kitchen",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket with the sleeves rolled up, a navy apron and a navy bandana tied over his hair) pressing a green sticker onto a black lid, a small fond smile, in a tiny old Japanese diner with only six counter seats, a small open kitchen behind the counter, steam from a pot, old wooden walls with nothing written on them, warm light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Sixty-one lunches. Sixty-one people. That's all it ever was.",
+     {
+      "tone": "thinking, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "DINER"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) at a supermarket checkout with a cart full of shiny premium frozen meal boxes with no labels, grinning, a bright supermarket, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Premium frozen! The expensive kind! Nobody can tell the difference.",
+     {
+      "tone": "confident"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "SUPERMARKET",
+   "bridge": "the same morning, a supermarket"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of the factory break room full of workers in blue jumpsuits, two tables at the front each holding rows of covered black boxes, one table marked with a red cloth, one with a blue cloth, nothing written anywhere, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Friday. The tasting.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "gonda",
+     "Red box or blue box. Nobody knows who made which. One token each. Eat!",
+     {
+      "tone": "booming, offscreen"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CANTEEN",
+   "bridge": "Friday, the factory break room"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) on the left arriving in his white jacket, Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) beside him on the left filming, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "A tasting? Fine. I'll crush him in front of everyone.",
+     {
+      "tone": "cocky"
+     }
+    ],
+    [
+     "miyu",
+     "Live from the factory! My man versus his loser brother!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "miyu",
+    "ren"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "ren": "l",
+    "miyu": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left and Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left standing at the back by the wall, watching nervously, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Ren will win. He always wins.",
+     {
+      "tone": "whisper, hopeful"
+     }
+    ],
+    [
+     "dad",
+     "...We'll see.",
+     {
+      "tone": "gruff"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "mom"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "mom": "l",
+    "dad": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) opening a box with a green sticker, his eyes widening, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "Low salt... and it still tastes like something. I know this hand.",
+     {
+      "tone": "moved"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory work jumpsuit) holding a box with a yellow sticker, near tears behind his glasses, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kenta",
+     "No egg. Somebody remembered.",
+     {
+      "tone": "choked up"
+     }
+    ]
+   ],
+   "refs": [
+    "kenta"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a woman factory worker with short hair in a blue jumpsuit holding a small steaming paper cup of miso soup with a plain lid, smiling, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "staff",
+     "The red box even came with hot miso soup. It's raining today.",
+     {
+      "tone": "happy"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of a young factory worker with spiky black hair in a blue jumpsuit poking a shiny frozen meal in a plastic tray, unimpressed, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "guest",
+     "The blue one's still cold in the middle. Is this... frozen?",
+     {
+      "tone": "suspicious"
+     }
+    ],
+    [
+     "guest",
+     "My mom's microwave dinners taste better.",
+     {
+      "tone": "deadpan"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) sweating as he looks at the workers, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "Miso soup? Stickers? Nobody told me about stickers!",
+     {
+      "tone": "thinking, panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "wide shot of a big clear glass jar full of red tokens next to a small glass jar with only three blue tokens, on a table, workers clapping behind, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "The count. Blue box, three. Red box, fifty-eight.",
+     {
+      "tone": "offscreen, clear"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) stepping forward from the kitchen door behind the red table, calm, workers cheering, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "The red box was made by Kaito Mizuno.",
+     {
+      "tone": "offscreen, warm"
+     }
+    ],
+    [
+     "guest",
+     "I knew it! Kaito's back!",
+     {
+      "tone": "cheering"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) with her hands over her mouth, stunned, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "mom",
+     "Fifty-eight... I never once ate his lunch. Not once. I always saved the good plates for Ren.",
+     {
+      "tone": "whisper, shaken"
+     }
+    ]
+   ],
+   "refs": [
+    "mom"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) pointing and shouting, red-faced, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "It's rigged! He's her boyfriend! She picked him!",
+     {
+      "tone": "furious"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) with a cool little smile, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Not yet.",
+     {
+      "tone": "calm, cheeky"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) folding his huge arms, glaring, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "Rigged? Boy, you put egg in Kenta's food. We don't need a tasting to know who cares.",
+     {
+      "tone": "low"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on the left sliding up close to Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) with a sweet smile, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "miyu",
+     "Kaito-san~ You were always the cool brother, weren't you? Want to follow me?",
+     {
+      "tone": "flirty"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "miyu"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "miyu": "l"
+   },
+   "react": [
+    {
+     "who": "shiori",
+     "face": "pout",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only three people: Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) on the right stepping between Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on the left and Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) in the middle, smiling dangerously, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "He's busy. He has three hundred lunches to plan.",
+     {
+      "tone": "sweet, icy"
+     }
+    ],
+    [
+     "kaito",
+     "...I do?",
+     {
+      "tone": "confused"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "miyu",
+    "shiori"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "miyu": "l",
+    "shiori": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Miyu (a glamorous 25-year-old Japanese woman with long pink-blonde wavy hair, false lashes and glossy lips, wearing a pastel pink off-shoulder top and a white mini skirt, holding a phone in a sparkly case) on the left turning her back on Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch), who reaches after her, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "miyu",
+     "Ren, you said you were the genius. You're just the loud one. Bye!",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "ren",
+     "Miyu, wait! Miyu!",
+     {
+      "tone": "desperate"
+     }
+    ]
+   ],
+   "refs": [
+    "miyu",
+    "ren"
+   ],
+   "place": "CANTEEN",
+   "pos": {
+    "miyu": "l",
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a flashy white designer jacket over a black T-shirt, slim black jeans and a big gold watch) alone, his white jacket crumpled, staring at the floor, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "I had the plan. I had the logo. I had the jacket.",
+     {
+      "tone": "thinking, hollow"
+     }
+    ],
+    [
+     "ren",
+     "I just didn't have the notebook.",
+     {
+      "tone": "thinking, small"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) speaking formally, holding a blank document, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Mizuno Bento's contract ends this month. Hoshino will have its own kitchen.",
+     {
+      "tone": "formal"
+     }
+    ],
+    [
+     "shiori",
+     "Chef Kaito Mizuno. If he says yes.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "CANTEEN",
+   "react": [
+    {
+     "who": "ren",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) glancing at his parents at the back, then nodding, in a plain factory break room at lunchtime, long tables and folding chairs, workers in blue jumpsuits, stacks of black bento boxes on a cart, big windows onto a factory yard, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "...Yes.",
+     {
+      "tone": "quiet, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "CANTEEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left and Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt) on the left bowing deeply in front of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) on the right outside the small bento shop, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "What happened next.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "mom",
+     "Kaito... I'm sorry. I measured my sons by who talked the loudest.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "kaito",
+    "mom"
+   ],
+   "place": "SHOP",
+   "bridge": "the next morning, outside the family shop",
+   "pos": {
+    "dad": "l",
+    "mom": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) holding out the worn wooden shop key on its red cord, his eyes wet, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "The shop is yours. It always was. I was just too proud to say it.",
+     {
+      "tone": "rough, emotional"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) gently closing his father's hand around the key, in front of a small old wooden bento shop on a quiet shopping street in the morning, a plain dark blue cloth curtain hanging over the doorway with no writing and no symbols on it, a white delivery van, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Keep it open, Dad. Teach Ren to roll an omelet. Then he can have it. When he's earned it.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "SHOP"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, his blond hair messy and flat now, wearing a plain gray T-shirt and a wet black rubber dish apron and yellow rubber gloves) on the left scrubbing a huge pot in a steel sink before dawn, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) on the right behind him checking a clipboard of blank paper, the paper completely blank, only faint thin gray ruled lines, nothing written anywhere, in the dish room at the back of a big company kitchen before dawn, steel sinks piled with pots, steam, one bright light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "One month later.",
+     {
+      "tone": "neutral"
+     }
+    ],
+    [
+     "ren",
+     "Four a.m.? Every day? How did you do this for twelve years?",
+     {
+      "tone": "exhausted"
+     }
+    ],
+    [
+     "kaito",
+     "You don't do it for twelve years. You do it for one morning. Twelve years of times.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "ren"
+   ],
+   "place": "DISH",
+   "bridge": "one month later, the new Hoshino cafeteria kitchen before dawn",
+   "pos": {
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, his blond hair messy and flat now, wearing a plain gray T-shirt and a wet black rubber dish apron and yellow rubber gloves) looking at his wrinkled wet hands, quiet for once, in the dish room at the back of a big company kitchen before dawn, steel sinks piled with pots, steam, one bright light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "ren",
+     "...Miyu blocked me. Every client cancelled. Dad won't let me near the stove yet.",
+     {
+      "tone": "small"
+     }
+    ],
+    [
+     "ren",
+     "Big brother... thanks for the job.",
+     {
+      "tone": "mumbling"
+     }
+    ]
+   ],
+   "refs": [
+    "ren"
+   ],
+   "place": "DISH"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the left showing Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, his blond hair messy and flat now, wearing a plain gray T-shirt and a wet black rubber dish apron and yellow rubber gloves) on the left how to roll an omelet in a square pan, the old shop kitchen in the evening, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Again. Gentle. Kaito did this two hundred times before I let him sell one.",
+     {
+      "tone": "strict"
+     }
+    ],
+    [
+     "ren",
+     "Two hundred?!",
+     {
+      "tone": "groaning"
+     }
+    ]
+   ],
+   "refs": [
+    "dad",
+    "ren"
+   ],
+   "place": "KITCHEN",
+   "bridge": "that evening, the old shop kitchen",
+   "pos": {
+    "dad": "l",
+    "ren": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Dad (a stocky 60-year-old Japanese man with short gray hair, a weathered square face and thick eyebrows, wearing a dark green work apron over a white undershirt) on the phone in the shop kitchen, his voice soft, in a small old family bento shop kitchen before dawn, steam rising from big rice cookers, a long steel counter covered with rows of open black bento boxes, hanging ladles, warm yellow light, dark windows, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "dad",
+     "Ueda-san. It's Mizuno. I'd like to buy your rice again. If you'll still sell it to us.",
+     {
+      "tone": "humble"
+     }
+    ]
+   ],
+   "refs": [
+    "dad"
+   ],
+   "place": "KITCHEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat) on the left and Kenta (a skinny 22-year-old Japanese man with fluffy brown hair and round glasses, wearing a blue factory work jumpsuit) beside him eating from black bento boxes at a bright white table, both grinning, in a brand-new bright company cafeteria, clean white tables, a big open kitchen with steel counters, tall windows full of morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "gonda",
+     "Three hundred lunches a day, and he still remembers my sticker.",
+     {
+      "tone": "happy"
+     }
+    ],
+    [
+     "kenta",
+     "There's a yellow sticker line now! Twelve of us!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "gonda",
+    "kenta"
+   ],
+   "place": "CAFETERIA",
+   "bridge": "lunchtime, the new cafeteria",
+   "pos": {
+    "gonda": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief, a deeply lined kind face, wearing a faded indigo kimono-style work top and a white apron) on the left sitting at a cafeteria table with a tea, Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a crisp white chef's jacket with dark buttons and a white apron, no bandana) on the right serving her, in a brand-new bright company cafeteria, clean white tables, a big open kitchen with steel counters, tall windows full of morning light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kiyo",
+     "I sold the diner to a nice young couple. Now I just come here and boss you around.",
+     {
+      "tone": "pleased"
+     }
+    ],
+    [
+     "kaito",
+     "Best manager I ever had.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "kiyo"
+   ],
+   "place": "CAFETERIA",
+   "pos": {
+    "kiyo": "l"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) and Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) sitting side by side on a wooden bench by the river at dusk, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Can I tell you something embarrassing?",
+     {
+      "tone": "nervous"
+     }
+    ],
+    [
+     "kaito",
+     "You said 'not yet' in front of sixty-one factory workers. I think we're past embarrassing.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "shiori"
+   ],
+   "place": "PARK",
+   "bridge": "that evening, the riverside park"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) blushing and laughing, covering her face with her hands, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "Three years of your lunches. The best salmon. The soup on rainy days.",
+     {
+      "tone": "shy"
+     }
+    ],
+    [
+     "shiori",
+     "I fell for a lunch box before I ever met the man.",
+     {
+      "tone": "very shy"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "PARK"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) looking at her, blushing for the first time, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Then let me make you dinner. Not in a box. On a plate. Hot.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito"
+   ],
+   "place": "PARK",
+   "react": [
+    {
+     "who": "shiori",
+     "face": "blush",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) smiling brightly, a little teary, the orange sky behind her, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "...With miso soup?",
+     {
+      "tone": "happy"
+     }
+    ],
+    [
+     "kaito",
+     "Even if it isn't raining.",
+     {
+      "tone": "offscreen, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "PARK"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) looking at him sideways with a teasing smile, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "shiori",
+     "And the best piece of salmon?",
+     {
+      "tone": "teasing"
+     }
+    ],
+    [
+     "kaito",
+     "You knew about that the whole time?",
+     {
+      "tone": "offscreen, embarrassed"
+     }
+    ]
+   ],
+   "refs": [
+    "shiori"
+   ],
+   "place": "PARK",
+   "react": [
+    {
+     "who": "kaito",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a plain gray sweater and dark trousers) and Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse, a navy knee-length skirt and a company lanyard with a blank white card) walking side by side along the river path at dusk, her hand holding his sleeve, in a small park by a river at dusk, a wooden bench, cherry trees with green leaves, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "kaito",
+     "Twelve years I cooked for people who never saw me. Turns out one person was looking all along.",
+     {
+      "tone": "thinking, warm"
+     }
+    ]
+   ],
+   "refs": [
+    "kaito",
+    "shiori"
+   ],
+   "place": "PARK"
+  },
+  {
+   "fx": [],
+   "image": "only one person: President Hoshino (a dignified 62-year-old Japanese man with neat silver hair, a silver short beard and sharp eyes, wearing a dark charcoal three-piece suit) sitting behind a big desk at night, looking at an open black bento box with a green sticker, in a grand president's office at the top of a tower, dark wood, a big desk, floor-to-ceiling windows over the city at night, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night.",
+     {
+      "tone": "neutral"
+     }
+    ]
+   ],
+   "refs": [
+    "hoshino"
+   ],
+   "place": "PRES",
+   "bridge": "that night, the president's office"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of President Hoshino (a dignified 62-year-old Japanese man with neat silver hair, a silver short beard and sharp eyes, wearing a dark charcoal three-piece suit) with sharp eyes and a faint smile, in a grand president's office at the top of a tower, dark wood, a big desk, floor-to-ceiling windows over the city at night, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "hoshino",
+     "Kaito Mizuno. The cook who made my daughter cancel her arranged marriage.",
+     {
+      "tone": "quiet, cold"
+     }
+    ],
+    [
+     "hoshino",
+     "Let's see if your food is as good as she says.",
+     {
+      "tone": "menacing"
+     }
+    ]
+   ],
+   "refs": [
+    "hoshino"
+   ],
+   "place": "PRES"
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving at the viewer with one open hand raised beside her face, a normal anime hand with a thumb and four fingers, five fingers in total, a big cheerful smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "Fifty-eight to three! And the green sticker line! I'm crying!",
+     {
+      "tone": "teary, excited"
+     }
+    ],
+    [
+     "host",
+     "And 'not yet'? Shiori, you legend!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "the host outro",
+   "pos": {
+    "host": "br"
+   }
+  },
+  {
+   "fx": [],
+   "image": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing up with a small neat hand and a short natural index finger, a cheerful closed-eye smile, soft pink sparkly background, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "lines": [
+    [
+     "host",
+     "Will Kaito win over the president? Comment NOREN for episode two!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "gonda_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Foreman Gonda (a big burly 58-year-old Japanese man, completely bald with a short gray beard, wearing a blue factory work jumpsuit and a white hard hat), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "gonda"
+   ]
+  },
+  "kaito_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaito"
+   ]
+  },
+  "kaito_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaito"
+   ]
+  },
+  "kaito_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaito"
+   ]
+  },
+  "kaito_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaito (a 30-year-old Japanese man with short slightly messy black hair, kind tired dark eyes with faint shadows under them and a small old burn scar on the back of his left hand, wearing a white cook's jacket), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kaito"
+   ]
+  },
+  "kiyo_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Grandma Kiyo (a tiny 75-year-old Japanese woman with white hair in a bun, a white kerchief and a deeply lined kind face), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kiyo"
+   ]
+  },
+  "mom_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mom (a plump 57-year-old Japanese woman with short permed dark brown hair and a sweet smile, wearing a lavender cardigan and a long beige skirt), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "mom"
+   ]
+  },
+  "ren_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a white designer jacket over a black T-shirt), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ren"
+   ]
+  },
+  "ren_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ren (a handsome 26-year-old Japanese man with styled bleached blond hair swept up, a silver stud earring and a cocky grin, wearing a white designer jacket over a black T-shirt), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ren"
+   ]
+  },
+  "shiori_blush": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse), the face filling the frame, nothing below the chest, blushing shyly, looking a little away, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shiori"
+   ]
+  },
+  "shiori_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shiori"
+   ]
+  },
+  "shiori_pout": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse), the face filling the frame, nothing below the chest, pouting angrily with puffed cheeks, blushing, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shiori"
+   ]
+  },
+  "shiori_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Shiori (a beautiful 29-year-old Japanese woman with shoulder-length dark chestnut-brown hair worn half-up with a small pearl clip and soft wispy bangs, gentle warm brown eyes and a small beauty mark under her left eye, her hair loose over her shoulders, not a ponytail, wearing a soft beige cardigan over a white blouse), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "shiori"
+   ]
+  }
+ }
+}
