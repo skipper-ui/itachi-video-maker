@@ -1,0 +1,2810 @@
+{
+ "title": "Try Not to Cry 😭 I Found My Brother Alone With One Birthday Cake... Then Exposed the Man Who Stole Everything From Him | Part 2",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "af_sarah",
+  "mio": "af_sarah",
+  "haruto": "am_michael",
+  "saijo": "bm_george",
+  "kirishima": "bf_emma",
+  "tanaka": "bf_emma",
+  "gondo": "am_echo",
+  "mori": "bm_lewis",
+  "nishino": "af_nicole",
+  "amane": "am_eric",
+  "baker": "am_adam",
+  "guest": "am_adam",
+  "girl": "af_sky",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "XrExE9yKIg1WjnnlVkGX",
+   "mio": "XrExE9yKIg1WjnnlVkGX",
+   "haruto": "iP95p4xoKVk53GoZ742B",
+   "saijo": "N2lVS1w4EtoT3dr4eOWO",
+   "kirishima": "Xb7hH8MSUJpSbSDYk0k2",
+   "tanaka": "vFLqXa8bgbofGarf6fZh",
+   "gondo": "pqHfZKP75CvOlQylNhV4",
+   "mori": "JBFqnCBsd6RMkjVDRZzb",
+   "nishino": "pFZP5JQG7iQjIQuC4Bku",
+   "amane": "nPczCjzI2devNBz1zQrb",
+   "baker": "CwhRBWXzGAHq8TQ4Fs17",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "girl": "cgSgspJ2msm6clMCkdW9",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "mio",
+   "haruto",
+   "saijo",
+   "kirishima",
+   "nishino",
+   "gondo",
+   "tanaka",
+   "amane",
+   "mori",
+   "baker",
+   "guest",
+   "girl"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "haruto",
+    "saijo",
+    "gondo",
+    "mori",
+    "amane",
+    "baker",
+    "guest"
+   ],
+   "female": [
+    "mio",
+    "kirishima",
+    "tanaka",
+    "nishino",
+    "girl",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "haruto": "character reference portrait, waist-up front view of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "mio": "character reference portrait, waist-up front view of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "saijo": "character reference portrait, waist-up front view of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "kirishima": "character reference portrait, waist-up front view of Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "tanaka": "character reference portrait, waist-up front view of Mrs. Tanaka (a small kind 75-year-old Japanese landlady with gray curly hair and round glasses, wearing a green cardigan), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "gondo": "character reference portrait, waist-up front view of Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "mori": "character reference portrait, waist-up front view of Mr. Mori (a 70-year-old Japanese teacher with neat white hair and glasses, wearing a brown suit), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "nishino": "character reference portrait, waist-up front view of Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "amane": "character reference portrait, waist-up front view of Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "baker": "character reference portrait, waist-up front view of the baker (a round cheerful 70-year-old Japanese man with a white mustache, wearing a white baker's cap and a white apron), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "girl": "character reference portrait, waist-up front view of a 11-year-old Japanese girl with a short black bob, bright brave eyes, wearing a red school backpack and a navy coat, clearly a child, neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) standing alone in the rain at night in front of the small boarding house, holding a thick brown envelope, pale and shaking, in front of a small old wooden boarding house by a river at night, one lit window, a narrow path, a dark river, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Previously. For five years, I sent my brother money. Not one yen of it ever reached him.",
+     {
+      "tone": "quiet, shaken"
+     }
+    ],
+    [
+     "narrator",
+     "And three days before I found him, he disappeared.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "BOARD"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) kneeling on the floor of the empty room, holding a small folded note that is completely blank, only faint thin gray lines, nothing written anywhere, tears falling, inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "If anyone ever comes looking for me... please don't tell my sister.",
+     {
+      "tone": "offscreen, gentle, sad"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "ROOM",
+   "bridge": "inside his empty room",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) at the window of the empty room holding a small red shrine charm pouch on a string, plain, with nothing written on it to her chest, the dark river outside, inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My name is Mio Aoyama. This is the story of how I found my brother...",
+     {
+      "tone": "soft, steady"
+     }
+    ],
+    [
+     "narrator",
+     "And the man who took him from me.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "ROOM"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Tanaka (a small kind 75-year-old Japanese landlady with gray curly hair and round glasses, wearing a green cardigan) on the left in the doorway of the empty room holding a cup of tea out to Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right, worried, inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tanaka",
+     "Dear... there's something else. I didn't say it in front of the others.",
+     {
+      "tone": "hesitant, kind"
+     }
+    ],
+    [
+     "tanaka",
+     "Five days ago, a man in an expensive suit came for your brother.",
+     {
+      "tone": "lowered voice"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "tanaka"
+   ],
+   "place": "ROOM",
+   "pos": {
+    "tanaka": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: a tall man in a dark expensive suit and sunglasses on the left holding out a thick white envelope, Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) on the right in the open doorway, in soft sepia flashback light, in front of the door of a small old boarding house room in the evening, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "guest",
+     "Your sister is a very important person now. Frankly, she's ashamed of you.",
+     {
+      "tone": "cold, polite"
+     }
+    ],
+    [
+     "guest",
+     "Take this and leave Tokyo. Don't contact her again.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "MEMORY",
+   "bridge": "five days ago, what the landlady saw through the wall",
+   "pos": {
+    "guest": "l",
+    "haruto": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) in the doorway pushing the envelope back with a sad calm smile, in soft sepia flashback light, in front of the door of a small old boarding house room in the evening, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Keep your money. I don't want it.",
+     {
+      "tone": "quiet, steady"
+     }
+    ],
+    [
+     "haruto",
+     "...But if I'm in her way, I'll go. Tell her I'm sorry.",
+     {
+      "tone": "breaking, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "MEMORY",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mrs. Tanaka (a small kind 75-year-old Japanese landlady with gray curly hair and round glasses, wearing a green cardigan) on the left wiping her eyes, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right clenching her fists, shaking with anger, inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "tanaka",
+     "Two days later he paid his rent in coins and left. He bowed to me at the gate. So politely.",
+     {
+      "tone": "sad"
+     }
+    ],
+    [
+     "mio",
+     "Ashamed...? I was never... Who sent that man?!",
+     {
+      "tone": "shaking, furious"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "tanaka"
+   ],
+   "place": "ROOM",
+   "bridge": "back in the empty room that night",
+   "pos": {
+    "tanaka": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) on the left in a booth with a coffee cup, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right across from her, inside a quiet dim old coffee shop with wooden booths, rain on the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "I can tell you who sent him. When I asked the bank about that account, they called the contact number on file.",
+     {
+      "tone": "calm, serious"
+     }
+    ],
+    [
+     "kirishima",
+     "That number belongs to a Stellaris phone. The office of the vice president.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima",
+    "mio"
+   ],
+   "place": "CAFE",
+   "bridge": "the next morning, Kirishima's coffee shop",
+   "pos": {
+    "kirishima": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) frozen in the booth, eyes wide, a coffee cup trembling in her hand, inside a quiet dim old coffee shop with wooden booths, rain on the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "...Mr. Saijo.",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "narrator",
+     "The man who looked me in the eye and said, you have my word.",
+     {
+      "tone": "bitter"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "CAFE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) smiling on the phone in a glass office high above Tokyo at night, the city lights behind him, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Ms. Aoyama! I heard you're in Tokyo. You should have told me!",
+     {
+      "tone": "charming, warm"
+     }
+    ],
+    [
+     "saijo",
+     "Next month the board names me CEO, here in Tokyo. I want you on stage beside me.",
+     {
+      "tone": "smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "SAIJO_OFFICE",
+   "bridge": "that night, a phone call from Saijo's office",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the phone at the hotel window, a calm polite smile on her lips and ice-cold eyes, inside a quiet hotel room in Tokyo at night, the city lights through a big window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Of course, Mr. Saijo. I wouldn't miss it for the world.",
+     {
+      "tone": "sweet, polite"
+     }
+    ],
+    [
+     "narrator",
+     "I smiled into the phone. For the first time in my life, I lied to him the way he'd lied to me.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOTEL",
+   "bridge": "Mio in her hotel room, on the other end of the call",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) on the left at the hotel room table spreading out papers that are completely blank, only faint thin gray lines, nothing written anywhere, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right listening, inside a quiet hotel room in Tokyo at night, the city lights through a big window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "Then we have one month. We need three things.",
+     {
+      "tone": "businesslike"
+     }
+    ],
+    [
+     "kirishima",
+     "Where the money went. Who answered your brother's call. And your brother.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima",
+    "mio"
+   ],
+   "place": "HOTEL",
+   "pos": {
+    "kirishima": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) alone on the edge of the hotel bed at night holding an old opened letter that is completely blank, only faint thin gray lines, nothing written anywhere, inside a quiet hotel room in Tokyo at night, the city lights through a big window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "That night I read his letter again. The one he packed in my suitcase five years ago.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "haruto",
+     "You were never a burden. Not for one day.",
+     {
+      "tone": "offscreen, gentle, memory"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOTEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) hugging the letter to her chest, crying silently, the city lights behind, inside a quiet hotel room in Tokyo at night, the city lights through a big window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He wrote that to me. And then someone told him that I was ashamed of him.",
+     {
+      "tone": "breaking"
+     }
+    ],
+    [
+     "narrator",
+     "I promised myself that whoever did this would hear the truth in front of the whole world.",
+     {
+      "tone": "cold, resolved"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOTEL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan) standing behind the dusty counter of his closed shop, arms crossed, gruff, inside a small closed old ramen shop, a dusty wooden counter, stools turned upside down, red paper lanterns switched off, afternoon light through a half-open shutter, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "So. The genius sister finally came home.",
+     {
+      "tone": "gruff, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo"
+   ],
+   "place": "RAMEN",
+   "bridge": "the next day, Gondo's closed ramen shop",
+   "react": [
+    {
+     "who": "mio",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right bowing deeply, Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan) on the left looking away, inside a small closed old ramen shop, a dusty wooden counter, stools turned upside down, red paper lanterns switched off, afternoon light through a half-open shutter, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "I'm sorry. I'm so sorry, Gondo-san.",
+     {
+      "tone": "tearful"
+     }
+    ],
+    [
+     "gondo",
+     "Don't say it to me. Say it to him.",
+     {
+      "tone": "gruff, softening"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo",
+    "mio"
+   ],
+   "place": "RAMEN",
+   "pos": {
+    "gondo": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the back wall of the closed ramen shop covered with dozens of old yellowed newspaper clippings pinned up in neat rows, every clipping completely blank, only faint thin gray lines, nothing written anywhere, a few faded photos of a smiling young woman, no faces of people in the room, inside a small closed old ramen shop, a dusty wooden counter, stools turned upside down, red paper lanterns switched off, afternoon light through a half-open shutter, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "He pinned up every one. Every article about you. Said you'd come back and see them someday.",
+     {
+      "tone": "offscreen, rough"
+     }
+    ],
+    [
+     "narrator",
+     "Five years of my life, on one wall. He'd kept all of it.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "RAMEN"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) sitting on a low stool at a steel sink washing a tall stack of bowls, his cane leaning on the wall, smiling to himself, in soft sepia flashback light, inside a small busy ramen shop kitchen at night, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Gondo-san, did you see? My sister's in the paper again. She's going to change the world.",
+     {
+      "tone": "proud, happy"
+     }
+    ],
+    [
+     "gondo",
+     "You told me yesterday. And the day before. Wash the bowls.",
+     {
+      "tone": "offscreen, gruff, fond"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "MEMORY",
+   "bridge": "Gondo remembering the back of his shop, two years ago"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan) rubbing his eyes with a rough hand, inside a small closed old ramen shop, a dusty wooden counter, stools turned upside down, red paper lanterns switched off, afternoon light through a half-open shutter, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "He came by last week. Asked me where he could get a strawberry cake for under five hundred yen.",
+     {
+      "tone": "rough"
+     }
+    ],
+    [
+     "gondo",
+     "Said he had one more birthday to keep.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo"
+   ],
+   "place": "RAMEN",
+   "bridge": "back in the closed shop, now",
+   "react": [
+    {
+     "who": "mio",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) with tears in her eyes, a hand over her mouth, inside a small closed old ramen shop, a dusty wooden counter, stools turned upside down, red paper lanterns switched off, afternoon light through a half-open shutter, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "...March fourteenth. That's four days from now.",
+     {
+      "tone": "whisper"
+     }
+    ],
+    [
+     "narrator",
+     "Every year on my birthday, my brother bought one small strawberry cake. Just one.",
+     {
+      "tone": "trembling"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "RAMEN"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) on the left laying a thick folder of papers that are completely blank, only faint thin gray lines, nothing written anywhere on the table, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right, inside a quiet dim old coffee shop with wooden booths, rain on the window, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "I followed the money. Every month it left your brother's account for a company in Singapore.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "kirishima",
+     "From there, it went into the betting accounts of one man. Horse racing.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima",
+    "mio"
+   ],
+   "place": "CAFE",
+   "bridge": "two days later, back at the coffee shop",
+   "pos": {
+    "kirishima": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) staring in disbelief, inside a quiet dim old coffee shop with wooden booths, rain on the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Horse racing... He told me my brother was a gambler. Pachinko. Horse racing.",
+     {
+      "tone": "stunned"
+     }
+    ],
+    [
+     "kirishima",
+     "He wasn't lying about the gambler, Ms. Aoyama. He was describing himself.",
+     {
+      "tone": "offscreen, dry"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "CAFE",
+   "react": [
+    {
+     "who": "kirishima",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) tapping the folder, serious, inside a quiet dim old coffee shop with wooden booths, rain on the window, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "Your money paid his debts. Twenty-four million yen.",
+     {
+      "tone": "flat"
+     }
+    ],
+    [
+     "kirishima",
+     "But money trails can be argued. We need someone from inside his office.",
+     {
+      "tone": "serious"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima"
+   ],
+   "place": "CAFE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) on the left in a hotel lobby with a warm smile holding a bouquet of white flowers, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right, surprised, a grand hotel lobby with a chandelier and marble floor at night, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Ms. Aoyama. I was in the area. Welcome home.",
+     {
+      "tone": "charming"
+     }
+    ],
+    [
+     "saijo",
+     "Funny thing. The bank says someone's been asking questions about your brother's account.",
+     {
+      "tone": "light, probing"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "saijo"
+   ],
+   "place": "LOBBY",
+   "bridge": "that evening, the hotel lobby",
+   "pos": {
+    "saijo": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) keeping a perfect polite smile, her hand gripping her bag strap, a hotel lobby with a chandelier behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Really? How strange. I gave up on him a year ago, Mr. Saijo. You were there.",
+     {
+      "tone": "light, cool"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "LOBBY",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) leaning in with a cold smile behind his glasses, a hotel lobby with a chandelier behind, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Good. If he ever turns up, asking you for money... call me first. I'll handle it.",
+     {
+      "tone": "soft, cold"
+     }
+    ],
+    [
+     "narrator",
+     "I'll handle it. The same words he used five years ago.",
+     {
+      "tone": "icy"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "LOBBY",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the left at a desk looking up with a polite nervous smile, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) on the right standing at the desk, inside a bright modern Tokyo company office with glass walls, desks with laptops showing only blank screens, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "Ms. Aoyama! Welcome back. Mr. Saijo is out until noon.",
+     {
+      "tone": "polite, nervous"
+     }
+    ],
+    [
+     "mio",
+     "I'm not here for him, Nishino-san. I'm here for you.",
+     {
+      "tone": "quiet, firm"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "nishino"
+   ],
+   "place": "OFFICE",
+   "bridge": "the next morning, the Stellaris Tokyo office",
+   "pos": {
+    "nishino": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) leaning on the desk, calm and serious, inside a bright modern Tokyo company office with glass walls, desks with laptops showing only blank screens, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Four years ago, a man called this office from a pay phone. He asked for me.",
+     {
+      "tone": "low"
+     }
+    ],
+    [
+     "mio",
+     "He was my brother.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "OFFICE",
+   "react": [
+    {
+     "who": "nishino",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the left in the stairwell, pale, holding her own arms, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) on the right, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "Mr. Saijo said family members were never to be put through. Tell them she's busy.",
+     {
+      "tone": "shaking"
+     }
+    ],
+    [
+     "nishino",
+     "Tell them she asked not to be contacted.",
+     {
+      "tone": "ashamed, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "nishino"
+   ],
+   "place": "STAIRS",
+   "bridge": "a minute later, the empty emergency stairwell",
+   "pos": {
+    "nishino": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) crying and holding out a small old folded memo that is completely blank, only faint thin gray lines, nothing written anywhere, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "Before he hung up, he said, please tell her I'm proud of her.",
+     {
+      "tone": "crying"
+     }
+    ],
+    [
+     "nishino",
+     "I wrote it down. I never gave it to you. I'm so sorry.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "nishino"
+   ],
+   "place": "STAIRS",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) wiping her tears, then looking up with new resolve, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "He made me sign as a witness on the bank papers. I kept copies of everything.",
+     {
+      "tone": "shaky"
+     }
+    ],
+    [
+     "nishino",
+     "I've been afraid for four years.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "nishino"
+   ],
+   "place": "STAIRS",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) on the right holding both of Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse)'s hands, Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the left nodding with tears, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Then stop being afraid. Stand with me.",
+     {
+      "tone": "firm, warm"
+     }
+    ],
+    [
+     "nishino",
+     "...Yes.",
+     {
+      "tone": "tearful, resolved"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "nishino"
+   ],
+   "place": "STAIRS",
+   "pos": {
+    "nishino": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) pushing open the stairwell door, looking in with a pleasant smile, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Nishino-san? There you are. I need the board slides by noon.",
+     {
+      "tone": "pleasant, cold"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "STAIRS"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the left quickly hiding the papers behind her back, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) on the right smiling calmly, in a quiet gray emergency stairwell of an office tower, one window, cold light, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "My fault, Mr. Saijo. I was asking her about the ceremony. I want everything to be perfect.",
+     {
+      "tone": "smooth"
+     }
+    ],
+    [
+     "narrator",
+     "He smiled. He went back inside. Nishino's hands didn't stop shaking for an hour.",
+     {
+      "tone": "tense"
+     }
+    ]
+   ],
+   "refs": [
+    "mio",
+    "nishino"
+   ],
+   "place": "STAIRS",
+   "pos": {
+    "nishino": "l",
+    "mio": "r"
+   },
+   "react": [
+    {
+     "who": "saijo",
+     "face": "smirk",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) sitting alone on a bench across the street from the tiny bakery at dawn, wrapped in her coat, watching the door, on an old neighborhood street in front of a tiny old bakery with a glass case of small cakes, a plain cloth awning with nothing written on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "March fourteenth. My twenty-eighth birthday.",
+     {
+      "tone": "quiet"
+     }
+    ],
+    [
+     "narrator",
+     "I sat across from the little bakery from my childhood from the moment it opened.",
+     {
+      "tone": "quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "BAKERY",
+   "bridge": "March fourteenth at dawn, the little bakery from Mio's childhood"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the same bench at sunset, tired, the street empty, long shadows, on an old neighborhood street in front of a tiny old bakery with a glass case of small cakes, a plain cloth awning with nothing written on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Morning. Noon. Evening. He never came.",
+     {
+      "tone": "fading hope"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "BAKERY"
+  },
+  {
+   "fx": [],
+   "image": "only two people: the baker (a round cheerful 70-year-old Japanese man with a white mustache, wearing a white baker's cap and a white apron) on the left stepping out of the bakery door holding a broom, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right standing up from the bench, on an old neighborhood street in front of a tiny old bakery with a glass case of small cakes, a plain cloth awning with nothing written on it, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "baker",
+     "Miss, you've been there all day. Are you waiting for the young man with the cane?",
+     {
+      "tone": "kind"
+     }
+    ],
+    [
+     "baker",
+     "I put one strawberry cake aside for him every year. He picked it up at the back door at dawn.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "baker",
+    "mio"
+   ],
+   "place": "BAKERY",
+   "pos": {
+    "baker": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the baker (a round cheerful 70-year-old Japanese man with a white mustache, wearing a white baker's cap and a white apron) smiling and pointing up the hill with the broom, on an old neighborhood street in front of a tiny old bakery with a glass case of small cakes, a plain cloth awning with nothing written on it, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "baker",
+     "He always says it's for his little sister's birthday. Then he walks up the hill. To the old shrine.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "baker"
+   ],
+   "place": "BAKERY",
+   "react": [
+    {
+     "who": "mio",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers)'s hand holding a small red shrine charm pouch on a string, plain, with nothing written on it, the hill and old stone steps blurred behind, evening light, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The shrine by our old house. Where he bought the charm he gave me at the airport.",
+     {
+      "tone": "rising"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "BAKERY"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) running up the worn stone steps of the shrine at dusk, her coat flying, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I ran. I hadn't run like that since I was a little girl on his back.",
+     {
+      "tone": "breathless"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "SHRINE",
+   "bridge": "dusk, the stone steps up to the old shrine"
+  },
+  {
+   "fx": [],
+   "image": "only one person: a wide shot of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) sitting alone on the top stone step under the plum blossoms, one small round strawberry shortcake with a single strawberry on top, on a paper plate beside him with one tiny candle, an old faded child's crayon drawing of a smiling superhero in a red cape, the paper soft and creased from being rolled up, no writing on it rolled up next to it, a skinny little orange stray cat at his feet, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He was there.",
+     {
+      "tone": "whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) looking down at the little candle with a soft sad smile, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Happy birthday, dear Mio... happy birthday to you.",
+     {
+      "tone": "singing softly, alone"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) talking to a skinny little orange stray cat, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Twenty-eight, huh. She's probably eating fancy cake in New York right now.",
+     {
+      "tone": "gentle"
+     }
+    ],
+    [
+     "haruto",
+     "...Good. That's good. Don't look at me like that. You get the sponge.",
+     {
+      "tone": "small laugh, sad"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) hiding behind a stone lantern, both hands over her mouth, crying, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "I had a whole speech ready. I'm sorry. I was wrong. I'm home.",
+     {
+      "tone": "breaking"
+     }
+    ],
+    [
+     "narrator",
+     "I couldn't say a single word of it.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) stepping out from behind the stone lantern, tears on her face, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "...Onii-chan.",
+     {
+      "tone": "trembling, barely a whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) turning around, frozen, eyes wide, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "...Mio?",
+     {
+      "tone": "stunned whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) struggling up on his cane and turning his face away, ashamed, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Don't... don't look at me. You shouldn't be here. You'll get your nice coat dirty.",
+     {
+      "tone": "panicked, ashamed"
+     }
+    ],
+    [
+     "haruto",
+     "I'm sorry. I couldn't keep the apartment. I couldn't keep anything.",
+     {
+      "tone": "breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) looking down at his cane, eyes wet, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "I'm not the brother you can show people anymore.",
+     {
+      "tone": "quiet, broken"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) hugging Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) tightly from the side, her face pressed to his shoulder, a sister holding her big brother, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Stop it! Stop apologizing! You never once... I'm the one who...",
+     {
+      "tone": "sobbing"
+     }
+    ],
+    [
+     "mio",
+     "He told me you gambled it all away. And for one second, I believed him. I'm so sorry, onii-chan.",
+     {
+      "tone": "sobbing"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) confused, tears on his cheeks, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Gambled...? Mio... gambled what? What money?",
+     {
+      "tone": "confused, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) staring at him, crying, realizing, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He didn't even know. Five years of money... and he'd never seen a single yen.",
+     {
+      "tone": "devastated"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) with a small sad smile, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "That man said you were ashamed of me. And I thought... if that's what she wants, it's fine.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "haruto",
+     "As long as you're happy. That's all I ever wanted.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "cry",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right holding both of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane)'s cracked hands, Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) on the left, both crying, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "I was never ashamed of you. Not for one day.",
+     {
+      "tone": "firm through tears"
+     }
+    ],
+    [
+     "mio",
+     "You were the reason I got up every morning.",
+     {
+      "tone": "crying"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "SHRINE",
+   "pos": {
+    "haruto": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) laughing and crying at the same time, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "...Hey. That's my line.",
+     {
+      "tone": "laughing through tears"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) on the left and Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right sitting side by side on the stone step, one small round strawberry shortcake with a single strawberry on top, on a paper plate between them, a skinny little orange stray cat curled up nearby, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "You eat the strawberry.",
+     {
+      "tone": "soft, smiling"
+     }
+    ],
+    [
+     "haruto",
+     "...You said that when you were seven.",
+     {
+      "tone": "small laugh"
+     }
+    ],
+    [
+     "mio",
+     "And you never ate it. Not once.",
+     {
+      "tone": "teasing, teary"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "SHRINE",
+   "pos": {
+    "haruto": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) eating a strawberry, eyes closed, tears running down his face, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "For the first time in twenty-two years, my brother ate the strawberry.",
+     {
+      "tone": "tender, breaking"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) looking up at the plum blossoms with a gentle smile, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Mom and Dad brought us here every New Year. Do you remember?",
+     {
+      "tone": "soft, nostalgic"
+     }
+    ],
+    [
+     "haruto",
+     "You always fell asleep on the way home. I carried you down these steps every time.",
+     {
+      "tone": "warm"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "SHRINE",
+   "react": [
+    {
+     "who": "mio",
+     "face": "sad",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers)'s hands carefully unrolling an old faded child's crayon drawing of a smiling superhero in a red cape, the paper soft and creased from being rolled up, no writing on it on her lap, plum petals falling, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "It's the only thing I took. Everything else, I could lose. Not that.",
+     {
+      "tone": "offscreen, quiet"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right standing and holding out her hand to Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane) on the left, the sky dark blue now, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Onii-chan. Let's go home.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "haruto",
+     "Home? Mio, I don't have a—",
+     {
+      "tone": "hesitant"
+     }
+    ],
+    [
+     "mio",
+     "Wherever you are. That's home.",
+     {
+      "tone": "firm, gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "SHRINE",
+   "pos": {
+    "haruto": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) carrying Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, tired eyes, wearing a faded gray hoodie and old work trousers, leaning on a wooden cane)'s bag and helping him down the stone steps, his arm over her shoulder, a skinny little orange stray cat following them, the night sky, at a small old neighborhood shrine on a hill at dusk, worn stone steps, a plain red torii gate, pink plum blossoms, stone lanterns, the orange sky, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "When I was little, he carried me home every time I fell asleep somewhere.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "This time, I got to help him down the hill.",
+     {
+      "tone": "soft, smiling through tears"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "SHRINE"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a pale blue hospital gown, his left leg in a white cast) in the hospital bed on the left, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) on the right peeling an apple on a chair, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "One week later, my brother had the surgery he should have had five years ago.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "haruto",
+     "Mio, this is too expensive...",
+     {
+      "tone": "worried"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "HOSPITAL",
+   "bridge": "one week later, a hospital in Tokyo",
+   "pos": {
+    "haruto": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) pointing the fruit knife's handle at him with a stern little smile, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Your job is to rest. Mine is to worry about money. Don't steal my job.",
+     {
+      "tone": "playful, stern"
+     }
+    ],
+    [
+     "haruto",
+     "...You're so stubborn.",
+     {
+      "tone": "offscreen, laughing"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOSPITAL",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan) on the left in the doorway holding up a takeout bag, grinning, Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a pale blue hospital gown, his left leg in a white cast) on the right, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "Hospital food's terrible. I brought you real food.",
+     {
+      "tone": "gruff, happy"
+     }
+    ],
+    [
+     "haruto",
+     "Gondo-san!",
+     {
+      "tone": "delighted"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo",
+    "haruto"
+   ],
+   "place": "HOSPITAL",
+   "pos": {
+    "gondo": "l",
+    "haruto": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a pale blue hospital gown, his left leg in a white cast) turning serious, looking at his sister, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Mio... that man in the suit. The money. What are you going to do?",
+     {
+      "tone": "worried"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HOSPITAL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a long camel coat over a white blouse and dark trousers) standing at the window, calm and determined, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "You taught me to finish my homework before I play, onii-chan.",
+     {
+      "tone": "calm"
+     }
+    ],
+    [
+     "mio",
+     "Tomorrow, I hand it in.",
+     {
+      "tone": "cold, resolved"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOSPITAL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a pale blue hospital gown, his left leg in a white cast) gripping the bed sheet, determined, inside a bright quiet hospital room, a white bed, a window with spring sunlight, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Then take me with you.",
+     {
+      "tone": "firm"
+     }
+    ],
+    [
+     "haruto",
+     "I ran away once because a man in a suit told me to. I'm not running again.",
+     {
+      "tone": "steady"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HOSPITAL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: a wide shot of Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie) at the podium on the big stage, the audience of executives below, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The day Kaname Saijo was to become CEO, the whole company came to watch.",
+     {
+      "tone": "steady"
+     }
+    ],
+    [
+     "amane",
+     "Stellaris is number one in the world. Today I hand this company to the man who built New York.",
+     {
+      "tone": "proud"
+     }
+    ]
+   ],
+   "refs": [
+    "amane"
+   ],
+   "place": "HALL",
+   "bridge": "the next day, the Stellaris ballroom, the CEO announcement"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) at the podium smiling and spreading his hands, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Thank you. I've always believed a company is a family.",
+     {
+      "tone": "smooth, charming"
+     }
+    ],
+    [
+     "saijo",
+     "And I take care of family.",
+     {
+      "tone": "warm, fake"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) standing up from her seat in the front row, calm and cold, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Do you, Mr. Saijo?",
+     {
+      "tone": "calm, cutting"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) at the podium forcing a smile, a drop of sweat, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Ah... Ms. Aoyama, everyone. Our brilliant director. Please, come up.",
+     {
+      "tone": "nervous, smooth"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) standing at the center of the stage, facing the audience, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Five years ago, Mr. Saijo promised to send half my salary to my brother. Every month.",
+     {
+      "tone": "clear, steady"
+     }
+    ],
+    [
+     "mio",
+     "My brother never received one yen.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "shock",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) stepping in front of her with a pained smile, raising a hand to the room, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Ms. Aoyama, this isn't the place. Everyone, forgive her. Her brother is a gambler. It's painful for her.",
+     {
+      "tone": "smooth, quick"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "mio",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) walking in through the big ballroom doors at the back, standing straight on his cane, every head turning, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "I've never been inside a pachinko parlor in my life.",
+     {
+      "tone": "calm, quiet"
+     }
+    ],
+    [
+     "haruto",
+     "I couldn't afford the train fare.",
+     {
+      "tone": "dry"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) going pale, mouth open, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "...You.",
+     {
+      "tone": "shocked whisper"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "frown",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) on the left holding up a thick folder, Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the right holding a stack of papers that are completely blank, only faint thin gray lines, nothing written anywhere, both walking up to the stage, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "Kirishima Investigations. The account in Haruto Aoyama's name was opened from the vice president's office.",
+     {
+      "tone": "crisp"
+     }
+    ],
+    [
+     "kirishima",
+     "Every yen went to Singapore, and then to Mr. Saijo's horse-racing accounts.",
+     {
+      "tone": "crisp"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima",
+    "nishino"
+   ],
+   "place": "HALL",
+   "pos": {
+    "kirishima": "l",
+    "nishino": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) pointing and shouting, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "Lies! Anyone can forge papers!",
+     {
+      "tone": "shouting"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) stepping forward, shaking but standing tall, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "You'd know, Mr. Saijo. You had me sign them as a witness. I kept copies of everything.",
+     {
+      "tone": "shaking, brave"
+     }
+    ],
+    [
+     "nishino",
+     "And when Haruto-san called, you told me to say his sister didn't want him.",
+     {
+      "tone": "firm"
+     }
+    ]
+   ],
+   "refs": [
+    "nishino"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) giving Nishino a small kind nod, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "nishino",
+     "I'm sorry, Haruto-san.",
+     {
+      "tone": "offscreen, tearful"
+     }
+    ],
+    [
+     "haruto",
+     "...It's okay. You told her in the end.",
+     {
+      "tone": "gentle"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "nishino",
+     "face": "cry",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie) on the left standing up from his chair, stern, Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) on the right sweating at the podium, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "amane",
+     "Saijo. Is this true?",
+     {
+      "tone": "low, dangerous"
+     }
+    ],
+    [
+     "saijo",
+     "Sir, I can explain! I was going to pay it back! The races, I was so close, one more—",
+     {
+      "tone": "panicking"
+     }
+    ]
+   ],
+   "refs": [
+    "amane",
+    "saijo"
+   ],
+   "place": "HALL",
+   "pos": {
+    "amane": "l",
+    "saijo": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) freezing as he realizes what he said, the camera crews at the back aiming at him, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "He'd just confessed. In front of four hundred people and every camera in the room.",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie) with ice-cold eyes, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "amane",
+     "You're finished at this company. And the police are waiting in the lobby.",
+     {
+      "tone": "cold, final"
+     }
+    ]
+   ],
+   "refs": [
+    "amane"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) sneering at Mio, bitter, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "saijo",
+     "All this... for a dishwasher with a cane?!",
+     {
+      "tone": "bitter, spitting"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) facing him, perfectly calm, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "That dishwasher raised a director of the number one company in the world. With three jobs and a rice cooker.",
+     {
+      "tone": "calm, cutting"
+     }
+    ],
+    [
+     "mio",
+     "What have you ever done?",
+     {
+      "tone": "cold"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HALL",
+   "react": [
+    {
+     "who": "saijo",
+     "face": "sweat",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses, a charming smile and cold narrow eyes, wearing an expensive navy three-piece suit) walking out of the ballroom with his head down between two hotel security guards in black suits, the audience watching in silence, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "Kaname Saijo walked out of the ballroom between two security guards.",
+     {
+      "tone": "cold"
+     }
+    ],
+    [
+     "narrator",
+     "Nobody stood up for him.",
+     {
+      "tone": "flat"
+     }
+    ]
+   ],
+   "refs": [
+    "saijo"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie) on the left bowing deeply to Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) on the right, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "amane",
+     "Aoyama-san. On behalf of Stellaris, I'm deeply sorry. Every yen will be returned to you.",
+     {
+      "tone": "grave"
+     }
+    ],
+    [
+     "haruto",
+     "Give it to Mio. It was always hers.",
+     {
+      "tone": "simple"
+     }
+    ]
+   ],
+   "refs": [
+    "amane",
+    "haruto"
+   ],
+   "place": "HALL",
+   "pos": {
+    "amane": "l",
+    "haruto": "r"
+   },
+   "react": [
+    {
+     "who": "mio",
+     "face": "smile",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) smiling softly at her brother, eyes wet, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "No, onii-chan. It was always yours.",
+     {
+      "tone": "soft"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HALL"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Amane (a calm 58-year-old Japanese company founder with short gray hair, a gray goatee and kind stern eyes, wearing a black suit with no tie) on the left with a small smile, Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, sharp confident eyes, wearing a tailored charcoal-gray business suit) on the right bowing politely, inside a grand hotel ballroom set up for a company announcement, a stage with a podium and a huge screen showing only a plain blue glow, rows of executives in suits, camera crews at the back, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "amane",
+     "Ms. Aoyama. The CEO chair is empty now.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "mio",
+     "Thank you, sir. But I'd like the Tokyo office. I have someone to make dinner for.",
+     {
+      "tone": "warm, sure"
+     }
+    ]
+   ],
+   "refs": [
+    "amane",
+    "mio"
+   ],
+   "place": "HALL",
+   "pos": {
+    "amane": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, healthier now, clean-shaven, wearing a navy knit sweater and jeans, no cane) walking in through the apartment door carrying grocery bags, no cane, smiling, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "One year later.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "My brother walks without a cane now. Slowly, with a little limp. But he walks.",
+     {
+      "tone": "warm, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "HOME",
+   "bridge": "one year later, Mio and Haruto's new apartment"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Gondo (a gruff 67-year-old Japanese man, a retired ramen cook with a shaved head, thick gray eyebrows and a white towel tied around his head, thinner now, wearing a brown cardigan) on the left behind the counter grinning, Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, healthier now, clean-shaven, wearing a white cook's jacket and a white towel tied around his head, no cane) on the right stirring a big pot of broth, inside a small busy ramen shop at night, a wooden counter, steam and glowing red paper lanterns with nothing written on them, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "gondo",
+     "I reopened the shop. The kid makes the broth now. I just yell at the customers.",
+     {
+      "tone": "gruff, proud"
+     }
+    ],
+    [
+     "haruto",
+     "He also eats half the chashu.",
+     {
+      "tone": "teasing"
+     }
+    ]
+   ],
+   "refs": [
+    "gondo",
+    "haruto"
+   ],
+   "place": "SHOP",
+   "bridge": "Gondo's ramen shop, open again",
+   "pos": {
+    "gondo": "l",
+    "haruto": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only two people: Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck) on the left and Ms. Nishino (a slim 42-year-old Japanese woman secretary with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket and a white blouse) on the right sitting at the counter with bowls of ramen, both smiling, inside a small busy ramen shop at night, a wooden counter, steam and glowing red paper lanterns with nothing written on them, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "kirishima",
+     "My fee? Free ramen for life. I've already done the math. I'm winning.",
+     {
+      "tone": "dry, amused"
+     }
+    ],
+    [
+     "nishino",
+     "Ms. Aoyama made me head of compliance. Now nobody turns a family call away. Ever.",
+     {
+      "tone": "happy, proud"
+     }
+    ]
+   ],
+   "refs": [
+    "kirishima",
+    "nishino"
+   ],
+   "place": "SHOP",
+   "pos": {
+    "kirishima": "l",
+    "nishino": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mr. Mori (a 70-year-old Japanese teacher with neat white hair and glasses, wearing a brown suit) on a simple stage holding out a rolled diploma tied with a red ribbon, inside a small school hall at night for an adult night school graduation, a simple stage, folding chairs, a few dozen adult graduates and families, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "And this March, my brother graduated. High school. Twenty-two years late.",
+     {
+      "tone": "proud, teary"
+     }
+    ],
+    [
+     "mori",
+     "Haruto Aoyama. I've waited a long time to give you this.",
+     {
+      "tone": "warm, moved"
+     }
+    ]
+   ],
+   "refs": [
+    "mori"
+   ],
+   "place": "GRAD",
+   "bridge": "March, a night school graduation hall"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Mr. Mori (a 70-year-old Japanese teacher with neat white hair and glasses, wearing a brown suit) on the left handing the diploma to Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) on the right, who bows deeply, inside a small school hall at night for an adult night school graduation, a simple stage, folding chairs, a few dozen adult graduates and families, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Sorry to keep you waiting, sensei.",
+     {
+      "tone": "moved, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mori"
+   ],
+   "place": "GRAD",
+   "pos": {
+    "mori": "l",
+    "haruto": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, a bright smile, wearing a soft cream sweater) standing up in the audience waving both arms and shouting, crying and laughing, inside a small school hall at night for an adult night school graduation, a simple stage, folding chairs, a few dozen adult graduates and families, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "mio",
+     "Go, onii-chan! That's my brother! That's my brother!",
+     {
+      "tone": "shouting, joyful, crying"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "GRAD",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "smile",
+     "side": "l"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a slightly too-big old black suit and a white shirt, leaning on a wooden cane) on the stage holding his diploma, embarrassed, laughing, tears running, inside a small school hall at night for an adult night school graduation, a simple stage, folding chairs, a few dozen adult graduates and families, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "On my sports day, he was the loudest one there.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "narrator",
+     "This time, it was me.",
+     {
+      "tone": "joyful, teary"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto"
+   ],
+   "place": "GRAD"
+  },
+  {
+   "fx": [],
+   "image": "only two people: Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, healthier now, clean-shaven, wearing a navy knit sweater and jeans, no cane) on the left and Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, a bright smile, wearing a soft cream sweater) on the right at the low table at night, one small round strawberry shortcake with a single strawberry on top, on a paper plate with two forks between them, the superhero drawing on the wall, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "haruto",
+     "Happy birthday, Mio.",
+     {
+      "tone": "warm"
+     }
+    ],
+    [
+     "mio",
+     "Welcome home, onii-chan.",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "haruto",
+     "...I'm home.",
+     {
+      "tone": "moved, smiling"
+     }
+    ]
+   ],
+   "refs": [
+    "haruto",
+    "mio"
+   ],
+   "place": "HOME",
+   "bridge": "March fourteenth, one year after the shrine",
+   "pos": {
+    "haruto": "l",
+    "mio": "r"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of the old crayon superhero drawing taped on the sunny wall, a small red shrine charm hanging beside it, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "My brother gave up everything for me. It took us twenty-two years...",
+     {
+      "tone": "soft"
+     }
+    ],
+    [
+     "narrator",
+     "But this time, I'm the one who gets to give it back.",
+     {
+      "tone": "warm, final"
+     }
+    ]
+   ],
+   "refs": [],
+   "place": "HOME"
+  },
+  {
+   "fx": [],
+   "image": "only one person: a 11-year-old Japanese girl with a short black bob, bright brave eyes, wearing a red school backpack and a navy coat, clearly a child standing at the apartment's open front door in the evening, holding a small envelope that is completely blank, only faint thin gray lines, nothing written anywhere, nervous and determined, at the front door of a small apartment in the evening, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "girl",
+     "Excuse me... is this where Haruto Aoyama lives?",
+     {
+      "tone": "shy, brave"
+     }
+    ],
+    [
+     "girl",
+     "Five years ago, a man on a bicycle saved me from a truck. I've been looking for him ever since.",
+     {
+      "tone": "earnest"
+     }
+    ]
+   ],
+   "refs": [
+    "girl"
+   ],
+   "place": "HOME",
+   "react": [
+    {
+     "who": "haruto",
+     "face": "shock",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "fx": [],
+   "image": "only one person: close-up of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, a bright smile, wearing a soft cream sweater) in the hallway, surprised, a hand on the door, inside a small sunny apartment, a low wooden table, plants by the window, an old faded crayon drawing of a superhero taped to the wall, the people placed in the lower two thirds of the frame, slightly off center, the same place continuing across the whole frame as one unbroken scene, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "narrator",
+     "The girl he saved that night had been searching for my brother too. But that's another story.",
+     {
+      "tone": "soft, intrigued"
+     }
+    ]
+   ],
+   "refs": [
+    "mio"
+   ],
+   "place": "HOME"
+  },
+  {
+   "fx": [],
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving with teary eyes, sitting in a cozy pink streaming room with a soft pink background, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "Waaah, I broke at the strawberry! Haruto finally ate it!",
+     {
+      "tone": "crying, happy"
+     }
+    ],
+    [
+     "host",
+     "Did you survive this one? Comment SURVIVED, or the exact moment you cried!",
+     {
+      "tone": "excited"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST",
+   "bridge": "Hana, after the story",
+   "pos": {
+    "host": "br"
+   }
+  },
+  {
+   "fx": [],
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) winking and pointing at the viewer, the people in the lower two thirds of the frame, plain empty wall, sky or ceiling above their heads, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "lines": [
+    [
+     "host",
+     "And who's that girl at the door? Comment ONII-CHAN for episode three!",
+     {
+      "tone": "energetic, playful"
+     }
+    ]
+   ],
+   "refs": [
+    "host"
+   ],
+   "place": "HOST"
+  }
+ ],
+ "faces": {
+  "haruto_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a faded gray hoodie), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruto"
+   ]
+  },
+  "haruto_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a faded gray hoodie), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruto"
+   ]
+  },
+  "haruto_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a faded gray hoodie), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruto"
+   ]
+  },
+  "haruto_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Haruto (a Japanese man in his late thirties with short messy black hair, kind gentle dark eyes, a lean thin build and light stubble, wearing a faded gray hoodie), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "haruto"
+   ]
+  },
+  "kirishima_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ms. Kirishima (a sharp 45-year-old Japanese woman private investigator with a short black bob haircut and calm serious eyes, wearing a beige trench coat over a black turtleneck), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "kirishima"
+   ]
+  },
+  "mio_cry": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a white blouse), the face filling the frame, nothing below the chest, crying, tears streaming down the face, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mio"
+   ]
+  },
+  "mio_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a white blouse), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mio"
+   ]
+  },
+  "mio_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a white blouse), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mio"
+   ]
+  },
+  "mio_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a white blouse), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mio"
+   ]
+  },
+  "mio_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Mio (a beautiful 27-year-old Japanese woman with long straight black hair worn loose over her shoulders, not a ponytail, a small yellow star hair clip, big dark eyes, wearing a white blouse), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "mio"
+   ]
+  },
+  "nishino_cry": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ms. Nishino (a slim 42-year-old Japanese woman with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket), the face filling the frame, nothing below the chest, crying, tears streaming down the face, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "nishino"
+   ]
+  },
+  "nishino_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ms. Nishino (a slim 42-year-old Japanese woman with neat shoulder-length dark brown hair and a nervous gentle face, wearing a gray office jacket), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "nishino"
+   ]
+  },
+  "saijo_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses and cold narrow eyes, wearing a navy suit), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "saijo"
+   ]
+  },
+  "saijo_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses and cold narrow eyes, wearing a navy suit), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "saijo"
+   ]
+  },
+  "saijo_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kaname Saijo (a handsome 36-year-old Japanese businessman with slicked-back black hair, thin silver-rimmed glasses and cold narrow eyes, wearing a navy suit), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, manga dub video style, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no speech bubbles, no watermark",
+   "refs": [
+    "saijo"
+   ]
+  }
+ }
+}
