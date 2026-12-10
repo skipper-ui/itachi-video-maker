@@ -2200,7 +2200,14 @@
    "refs": [
     "sawa"
    ],
-   "place": "LAB"
+   "place": "LAB",
+   "react": [
+    {
+     "who": "yuma",
+     "face": "frown",
+     "side": "l"
+    }
+   ]
   },
   {
    "fx": [],

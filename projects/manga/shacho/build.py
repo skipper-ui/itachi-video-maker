@@ -518,7 +518,8 @@ scenes = [
       L("sawa", "Thirty years I've tested cookies. I never forgot a single one.", "fierce")),
     S("only one person: close-up of {SAWA} holding up a small white test strip, {LAB}",
       L("yuma", "The launch is Saturday. If I bring the retained sample from that batch...", "steady"),
-      L("sawa", "Then I bring a strip. Five minutes. Red line means peanut. In front of everybody.", "grim")),
+      L("sawa", "Then I bring a strip. Five minutes. Red line means peanut. In front of everybody.", "grim"),
+      react="yuma:frown:l"),
 
     # ---- The launch ----
     S("wide shot of the launch hall, reporters with cameras, {OSHIMA} at the podium beside a long table of cookie "
