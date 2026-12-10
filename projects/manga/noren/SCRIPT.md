@@ -362,7 +362,7 @@ Title: **My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to L
 **101.** _one month later, the new Hoshino cafeteria kitchen before dawn_
 - NARRATOR (neutral): One month later.
 - REN (exhausted): Four a.m.? Every day? How did you do this for twelve years?
-- KAITO (dry): You don't do it for twelve years. You do it for one morning. Twelve years of times.
+- KAITO (dry): You don't do it for twelve years. You do it for one morning. Then you do the next one.
 
 **102.**
 - REN (small): ...Miyu blocked me. Every client cancelled. The shop's closing.

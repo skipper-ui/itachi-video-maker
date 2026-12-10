@@ -564,7 +564,7 @@ scenes = [
       "right behind him checking a clipboard of blank paper, {W}, {DISH}, {SPACE}",
       L(N, "One month later.", "neutral"),
       L("ren", "Four a.m.? Every day? How did you do this for twelve years?", "exhausted"),
-      L("kaito", "You don't do it for twelve years. You do it for one morning. Twelve years of times.", "dry"),
+      L("kaito", "You don't do it for twelve years. You do it for one morning. Then you do the next one.", "dry"),
       pos="ren:l", bridge="one month later, the new Hoshino cafeteria kitchen before dawn"),
     S("only one person: close-up of {REN_APRON} looking at his wrinkled wet hands, quiet for once, {DISH}",
       L("ren", "...Miyu blocked me. Every client cancelled. The shop's closing.", "small"),
