@@ -149,7 +149,7 @@ Title: **My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to L
 
 **41.** _that week, the shop kitchen_
 - REN (careless): Ueda-san? Yeah, we're done with your rice. Too expensive. Bye, old man!
-- DAD (shocked): Ueda's family has grown our rice for forty years!
+- DAD (proud): Half price? ...Ren, you're a genius. Your brother never once thought of that.
 
 **42.**
 - REN (smug): And now we pay half. That's called business, Dad. Kaito never understood business.
@@ -201,162 +201,163 @@ Title: **My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to L
 - REN (drunk, smug): Frozen food, half the cost, same price. I'm a genius.
 
 **55.** _the same night, the shop kitchen_
-- DAD (low, angry): ...This isn't our food. This isn't any food.
-- MOM (nervous): Ren says customers are just picky these days.
+- DAD (unsure, then firm): Hm. It's... modern. Young people like this kind of thing.
+- MOM (proud): Ren says the customers are just picky these days. He's working so hard!
 
 **56.**
-- DAD (quiet, guilty): Four a.m. ... The kitchen is so quiet now.
+- DAD (flat): ...Kaito's scribbles.
 
 **57.**
-- DAD (puzzled): ...What's this?
+- DAD (dismissive): Stickers. Soups. Special boxes for every old man with a cough.
+- DAD (decided): This is why we never made money. Ren's right.
 
 **58.**
-- DAD (reading, quiet): Gonda, low salt. Kenta, no egg. Night shift, extra rice on Fridays. Mrs. Ota, soft food, new teeth.
-- DAD (voice breaking): Twelve years of this. Every single day.
+- DAD (firm): Ren will learn the business his own way. He's the one with a future.
 
-**59.**
-- DAD (ashamed): I thought he just made rice. He was holding the whole shop up.
-
-**60.** _the next lunchtime, the factory break room_
+**59.** _the next lunchtime, the factory break room_
 - REN (irritated): Eat it or don't! You're factory workers, not food critics!
 - GONDA (dangerous, low): Say that again, boy.
 
-**61.**
+**60.**
 - SHIORI (firm): Mizuno-san. One more month like this and the contract ends.
 
-**62.** _that night, the shop kitchen_
+**61.** _that night, the shop kitchen_
 - REN (panicked): Kaito! What do the stickers mean? What's in the old man's low-salt thing?
 
-**63.** _at the same moment, Kiyo's diner_
+**62.** _at the same moment, Kiyo's diner_
 - KAITO (calm): It's all in the notebook, Ren. The one you threw in the trash.
 - KAITO (quiet): Good night.
 
-**64.** _that afternoon, the general affairs office_
+**63.** _that afternoon, the general affairs office_
 - GONDA (secretive): My wife eats at a tiny diner by the river. She came home crying. Said the miso tastes like Kaito's.
 - SHIORI (instant): Where?
 
-**65.** _that evening, Grandma Kiyo's diner in the rain_
+**64.** _that evening, Grandma Kiyo's diner in the rain_
 - KIYO (offscreen, cheerful): Welcome! Sit anywhere, there's only six seats.
 
-**66.**
+**65.**
 - KAITO (stunned): ...Shiori-san?
 - SHIORI (soft): Miso soup, please. And it's raining.
 
-**67.**
+**66.**
 - SHIORI (trembling): ...This is it. This is the taste I ate every day for three years.
 
-**68.**
+**67.**
 - KAITO (awkward): You found me with miso soup?
 - SHIORI (offscreen, smiling): The salmon. I always got the best piece. I noticed.
 
-**69.**
+**68.**
 - SHIORI (serious): I should have told you before. My name is Shiori Hoshino. My father is the company president.
 
-**70.**
+**69.**
 - SHIORI (firm): We're opening our own cafeteria. Three hundred lunches a day. I want you to run the kitchen.
 - SHIORI (small smile): With green stickers.
 
-**71.**
+**70.**
 - KAITO (thinking, heavy): If I say yes, my family loses their biggest client. Dad loses the shop.
 
-**72.**
+**71.**
 - KAITO (steady): Give my brother one fair chance first. A blind tasting. His lunch and mine. Let the workers choose.
 
-**73.**
+**72.**
 - SHIORI (touched): ...He threw you out, and you still want to be fair to him.
 - SHIORI (decided): All right. Friday.
 
-**74.**
+**73.**
 - KIYO (teasing): Young lady, come back any time. He smiles when you're here. He never smiles.
 
-**75.** _Friday, four a.m., Kiyo's diner kitchen_
+**74.** _Friday, four a.m., Kiyo's diner kitchen_
 - KIYO (gentle): Nervous?
 - KAITO (calm): No. It's just lunch. I've made it four thousand times.
 
-**76.**
+**75.**
 - KAITO (thinking, warm): Sixty-one lunches. Sixty-one people. That's all it ever was.
 
-**77.** _the same morning, a supermarket_
+**76.** _the same morning, a supermarket_
 - REN (confident): Premium frozen! The expensive kind! Nobody can tell the difference.
 
-**78.** _Friday, the factory break room_
+**77.** _Friday, the factory break room_
 - NARRATOR (neutral): Friday. The tasting.
 - GONDA (booming, offscreen): Red box or blue box. Nobody knows who made which. One token each. Eat!
 
-**79.**
+**78.**
 - REN (cocky): A tasting? Fine. I'll crush him in front of everyone.
 - MIYU (excited): Live from the factory! My man versus his loser brother!
 
-**80.**
+**79.**
 - MOM (whisper, hopeful): Ren will win. He always wins.
-- DAD (gruff): ...We'll see.
+- DAD (gruff, sure): Of course he will. Kaito only knows rice.
 
-**81.**
+**80.**
 - GONDA (moved): Low salt... and it still tastes like something. I know this hand.
 
-**82.**
+**81.**
 - KENTA (choked up): No egg. Somebody remembered.
 
-**83.**
+**82.**
 - STAFF (happy): The red box even came with hot miso soup. It's raining today.
 
-**84.**
+**83.**
 - GUEST (suspicious): The blue one's still cold in the middle. Is this... frozen?
 - GUEST (deadpan): My mom's microwave dinners taste better.
 
-**85.**
+**84.**
 - REN (thinking, panicking): Miso soup? Stickers? Nobody told me about stickers!
 
-**86.**
+**85.**
 - SHIORI (offscreen, clear): The count. Blue box, three. Red box, fifty-eight.
 
-**87.**
+**86.**
 - SHIORI (offscreen, warm): The red box was made by Kaito Mizuno.
 - GUEST (cheering): I knew it! Kaito's back!
 
-**88.**
-- MOM (whisper, shaken): Fifty-eight... I never once ate his lunch. Not once. I always saved the good plates for Ren.
+**87.**
+- MOM (shrill): Fifty-eight?! It's rigged! That woman wants Kaito, so she cheated for him!
 
-**89.**
+**88.**
 - REN (furious): It's rigged! He's her boyfriend! She picked him!
 
-**90.**
+**89.**
 - SHIORI (calm, cheeky): Not yet.
 
-**91.**
+**90.**
 - GONDA (low): Rigged? Boy, you put egg in Kenta's food. We don't need a tasting to know who cares.
 
-**92.**
+**91.**
 - MIYU (flirty): Kaito-san~ You were always the cool brother, weren't you? Want to follow me?
 
-**93.**
+**92.**
 - SHIORI (sweet, icy): He's busy. He has three hundred lunches to plan.
 - KAITO (confused): ...I do?
 
-**94.**
+**93.**
 - MIYU (cold): Ren, you said you were the genius. You're just the loud one. Bye!
 - REN (desperate): Miyu, wait! Miyu!
 
-**95.**
+**94.**
 - REN (thinking, hollow): I had the plan. I had the logo. I had the jacket.
 - REN (thinking, small): I just didn't have the notebook.
 
-**96.**
+**95.**
 - SHIORI (formal): Mizuno Bento's contract ends this month. Hoshino will have its own kitchen.
 - SHIORI (soft): Chef Kaito Mizuno. If he says yes.
 
-**97.**
+**96.**
 - KAITO (quiet, firm): ...Yes.
 
-**98.** _the next morning, outside the family shop_
+**97.** _the next week, the new Hoshino cafeteria_
 - NARRATOR (neutral): What happened next.
-- MOM (crying): Kaito... I'm sorry. I measured my sons by who talked the loudest.
+- MOM (furious): How could you steal your own brother's client?! After everything we did for you!
+- DAD (stern): Give the contract back to Ren. You're the big brother. You owe him.
+
+**98.**
+- KAITO (quiet, steady): I don't owe anyone anything, Dad. I gave you twelve years. You gave Ren the key.
 
 **99.**
-- DAD (rough, emotional): The shop is yours. It always was. I was just too proud to say it.
+- DAD (bitter): You were always cold. Ren has a heart. Ren tries.
 
 **100.**
-- KAITO (gentle): Keep it open, Dad. Teach Ren to roll an omelet. Then he can have it. When he's earned it.
+- KAITO (calm, final): Then let Ren's heart make sixty-one lunches. Goodbye, Mom. Goodbye, Dad.
 
 **101.** _one month later, the new Hoshino cafeteria kitchen before dawn_
 - NARRATOR (neutral): One month later.
@@ -364,56 +365,60 @@ Title: **My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to L
 - KAITO (dry): You don't do it for twelve years. You do it for one morning. Twelve years of times.
 
 **102.**
-- REN (small): ...Miyu blocked me. Every client cancelled. Dad won't let me near the stove yet.
+- REN (small): ...Miyu blocked me. Every client cancelled. The shop's closing.
 - REN (mumbling): Big brother... thanks for the job.
 
-**103.** _that evening, the old shop kitchen_
-- DAD (strict): Again. Gentle. Kaito did this two hundred times before I let him sell one.
-- REN (groaning): Two hundred?!
+**103.** _that night, the closed shop_
+- MOM (shrieking): My Ren, washing dishes?! For you?! How cruel can you be, Kaito?!
 
-**104.**
-- DAD (humble): Ueda-san. It's Mizuno. I'd like to buy your rice again. If you'll still sell it to us.
+**104.** _the end of the month, the shop doorway_
+- NARRATOR (neutral): At the end of the month, Mizuno Bento closed.
+- MOM (bitter): It's all Kaito's fault. He took our client. He took everything from his brother.
 
-**105.** _lunchtime, the new cafeteria_
+**105.**
+- DAD (stubborn): Ren did his best. Ren always does his best.
+- DAD (under his breath): ...Who's going to make the rice at four now?
+
+**106.** _lunchtime, the new cafeteria_
 - GONDA (happy): Three hundred lunches a day, and he still remembers my sticker.
 - KENTA (excited): There's a yellow sticker line now! Twelve of us!
 
-**106.**
+**107.**
 - KIYO (pleased): I sold the diner to a nice young couple. Now I just come here and boss you around.
 - KAITO (warm): Best manager I ever had.
 
-**107.** _that evening, the riverside park_
+**108.** _that evening, the riverside park_
 - SHIORI (nervous): Can I tell you something embarrassing?
 - KAITO (dry): You said 'not yet' in front of sixty-one factory workers. I think we're past embarrassing.
 
-**108.**
+**109.**
 - SHIORI (shy): Three years of your lunches. The best salmon. The soup on rainy days.
 - SHIORI (very shy): I fell for a lunch box before I ever met the man.
 
-**109.**
+**110.**
 - KAITO (soft): Then let me make you dinner. Not in a box. On a plate. Hot.
 
-**110.**
+**111.**
 - SHIORI (happy): ...With miso soup?
 - KAITO (offscreen, warm): Even if it isn't raining.
 
-**111.**
+**112.**
 - SHIORI (teasing): And the best piece of salmon?
 - KAITO (offscreen, embarrassed): You knew about that the whole time?
 
-**112.**
+**113.**
 - KAITO (thinking, warm): Twelve years I cooked for people who never saw me. Turns out one person was looking all along.
 
-**113.** _that night, the president's office_
+**114.** _that night, the president's office_
 - NARRATOR (neutral): That night.
 
-**114.**
+**115.**
 - HOSHINO (quiet, cold): Kaito Mizuno. The cook who made my daughter cancel her arranged marriage.
 - HOSHINO (menacing): Let's see if your food is as good as she says.
 
-**115.** _the host outro_
+**116.** _the host outro_
 - HOST (teary, excited): Fifty-eight to three! And the green sticker line! I'm crying!
 - HOST (excited): And 'not yet'? Shiori, you legend!
 
-**116.**
+**117.**
 - HOST (energetic, playful): Will Kaito win over the president? Comment NOREN for episode two!

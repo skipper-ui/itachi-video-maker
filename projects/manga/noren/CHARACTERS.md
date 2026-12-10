@@ -5,7 +5,8 @@ Trusted Me…[RomCom Manga Dub]**. Keyword: NOREN. About 14 minutes (1,797 words
 cards only). Script: SCRIPT.md (generated). Format notes: projects/manga/AOHARU_FORMAT.md.
 
 **Theme:** the quiet person whose care nobody sees until it's gone, against the loud one everybody praises. Family
-favoritism, no crime: the villain falls apart on his own. Adult cast (22-75). No kisses. Fixed sides: Ren and Miyu on
+favoritism, no crime: the villain falls apart on his own. The parents favor Ren to the very end (owner's call):
+no apology, no redemption; they lose the shop. Adult cast (22-75). No kisses. Fixed sides: Ren and Miyu on
 the left, Shiori on the right.
 
 | Character | Role | Look | Voice |
@@ -14,8 +15,8 @@ the left, Shiori on the right.
 | **Shiori Hoshino** (29) | **The heroine.** "Shiori from General Affairs", secretly the president's daughter; ate his lunches for three years | Shoulder-length dark chestnut hair, half-up with a pearl clip, soft bangs, warm brown eyes, a beauty mark under her left eye. Beige cardigan, white blouse, navy skirt | Sarah (pink) |
 | **Ren Mizuno** (26) | **The villain.** The spoiled little brother; "Mizuno Bento 2.0"; throws away the notebook; ends up washing pots | Bleached blond swept-up hair, silver stud earring, white designer jacket, gold watch; later a dish apron | Will (blue) |
 | **Miyu** (25) | Ren's influencer fiancée; flirts with Kaito, dumps Ren | Pink-blonde waves, pastel pink off-shoulder top, white mini skirt, sparkly phone | Jessica (pink) |
-| **Mom** (57) | Dotes on Ren, calls Kaito "just a cook"; apologizes | Short permed hair, lavender cardigan | Laura (pink) |
-| **Dad** (60) | Gives Ren the shop; finds the notebook; teaches Ren | Stocky, short gray hair, thick brows, green work apron | Bill (blue) |
+| **Mom** (57) | Dotes on Ren, calls Kaito "just a cook"; cries "rigged!" at the tasting; never apologizes, blames Kaito when the shop closes | Short permed hair, lavender cardigan | Laura (pink) |
+| **Dad** (60) | Gives Ren the shop; finds Kaito's notebook and throws it back in the trash; demands Kaito give Ren the contract; closes the shop still saying "Ren did his best" | Stocky, short gray hair, thick brows, green work apron | Bill (blue) |
 | **Foreman Gonda** (58) | The factory foreman with high blood pressure (green sticker) | Bald, short gray beard, blue jumpsuit, white hard hat | Brian (blue) |
 | **Kenta** (22) | Young worker with an egg allergy (yellow sticker) | Fluffy brown hair, round glasses, blue jumpsuit | Charlie (blue) |
 | **Grandma Kiyo** (75) | Owner of the tiny six-seat diner who hires Kaito | Tiny, white bun, white kerchief, indigo work top | Grandma (pink) |
