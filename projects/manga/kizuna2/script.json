@@ -3449,6 +3449,9 @@
     "amane"
    ],
    "place": "HALL",
+   "pos": {
+    "amane": "l"
+   },
    "react": [
     {
      "who": "saijo",

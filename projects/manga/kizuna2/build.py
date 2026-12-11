@@ -808,7 +808,7 @@ scenes = [
       react="mio:frown:r"),
     S("only one person: close-up of {AMANE} with ice-cold eyes, {HALL}",
       L("amane", "You're fired. And every yen you took comes back to the Aoyamas, out of your own pocket.", "cold, final"),
-      react="saijo:shock:r"),
+      pos="amane:l", react="saijo:shock:r"),
     S("only one person: close-up of {SAIJO} sneering at Mio, bitter, {HALL}",
       L("saijo", "All this... for a dishwasher with a cane?!", "bitter, spitting")),
     S("only one person: close-up of {MIO_EXEC} facing him, perfectly calm, {HALL}",
