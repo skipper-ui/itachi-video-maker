@@ -30,14 +30,14 @@ LEFTS = {
 }
 RIGHT = ("scene51.png", (1180, 0, 3080, 2000))     # the new CEO blushes beside him
 
+# The bubbles tell the story as a little conversation, like the owner's reference thumbnail. No arrow, no labels.
 VERSIONS = {
-    1: dict(labels=[("MY BOSS", 70, 40)],
-            bubbles=[("BASEMENT! STARTING TODAY!", "r", 300, 610, 40, 13),
-                     (".....", "x", 395, 300, 40, 6)]),
+    1: dict(labels=[],
+            bubbles=[("YOU WON'T SHRED IT? BASEMENT. STARTING TODAY!", "r", 370, 95, 34, 16),
+                     ("BUT THE KIDS' COOKIES HAVE PEANUTS!", "m", 280, 610, 36, 13)]),
 }
-RIGHT_LABELS = [("NEW CEO", 780, 300)]
-RIGHT_BUBBLES = [("TWO OF US NOW.", "m", 1110, 50, 36, 10),
-                 ("ONLY YOU. THAT'S AN ORDER.", "f", 930, 640, 38, 14)]
+RIGHT_LABELS = []
+RIGHT_BUBBLES = [("THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO.", "f", 1000, 615, 36, 18)]
 
 
 def font(size):
@@ -139,7 +139,6 @@ def make(v):
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
     for text, x, y in VERSIONS[v]["labels"] + RIGHT_LABELS:
         label(canvas, text, x, y)
-    arrow(canvas, (470, 230), (790, 230), (620, 60))
     for b in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:
         bubble(canvas, *b)
     OUT.mkdir(parents=True, exist_ok=True)

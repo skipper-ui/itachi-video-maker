@@ -376,7 +376,7 @@ at a Bar...". Format: projects/manga/AOHARU_FORMAT.md (13 s Highlights teaser, ~
 - **Ended on:** the Vice Chairman (Reika's uncle) holding an old photo of Yuma's father: "Your father knew my secret."
   Keyword **SHACHO**.
 - **Voices:** ElevenLabs v3 (free keys _5 to _7 and keys _1, _2 were empty; it ran on a later premium key). Hana (Aerisita).
-- **Thumbnail:** thumb_aoharu.py (no new art): MY BOSS "BASEMENT! STARTING TODAY!" -> NEW CEO "ONLY YOU. THAT'S AN ORDER."
+- **Thumbnail (v2, owner notes):** no arrow, no labels; story bubbles: boss "YOU WON'T SHRED IT? BASEMENT. STARTING TODAY!", Yuma "BUT THE KIDS' COOKIES HAVE PEANUTS!", Reika "THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO."
 
 ## NOREN (manga dub, 13:45; AoHaru format test #2)
 `projects/manga/noren/`. Title: "My Parents Gave the Family Shop to My Spoiled Little Bro & Told Me to Leave! But His
