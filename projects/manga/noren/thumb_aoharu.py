@@ -28,17 +28,17 @@ YELLOW = (255, 230, 0)
 LEFTS = {
     1: ("scene23.png", (900, 0, 3400, 2304)),   # Dad hands Ren the shop keys on his birthday
 }
-RIGHT = ("scene92.png", (1500, 0, 3700, 2304))     # Kaito the head chef beside Shiori
+RIGHT = ("thumb/right_kaito_shiori.png", (850, 0, 2993, 2304))  # new art: Kaito (eyes fixed) beside Shiori
 
+# The bubbles tell the story as a little conversation, like the owner's reference thumbnail.
 VERSIONS = {
-    1: dict(labels=[("MY DAD", 30, 30), ("SPOILED BRO", 380, 30)],
-            bubbles=[("REN, THE SHOP IS YOURS.", "m", 160, 560, 34, 13),
-                     ("DELIVERY BOY. MINIMUM WAGE!", "r", 500, 655, 30, 13)]),
+    1: dict(labels=[],
+            bubbles=[("REN GETS THE SHOP. YOU DELIVER BENTOS.", "m", 305, 125, 38, 12),
+                     ("12 YEARS OF COOKING? THANKS, BRO!", "r", 420, 625, 40, 15)]),
 }
-RIGHT_LABELS = [("PRESIDENT'S DAUGHTER", 760, 645)]
-RIGHT_BUBBLES = [("CHEF KAITO MIZUNO. IF HE SAYS YES.", "f", 1130, 420, 30, 13),
-                 ("...YES.", "m", 820, 450, 40, 10)]
-ARROW = ((520, 360), (790, 330), (660, 230))
+RIGHT_LABELS = []
+RIGHT_BUBBLES = [("MY DAD OWNS THE COMPANY. BE OUR HEAD CHEF!", "f", 1040, 610, 40, 15)]
+ARROW = None  # owner: no arrow on NOREN
 
 
 def font(size):
@@ -140,7 +140,8 @@ def make(v):
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
     for text, x, y in VERSIONS[v]["labels"] + RIGHT_LABELS:
         label(canvas, text, x, y)
-    arrow(canvas, *ARROW)
+    if ARROW:
+        arrow(canvas, *ARROW)
     for b in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:
         bubble(canvas, *b)
     OUT.mkdir(parents=True, exist_ok=True)
