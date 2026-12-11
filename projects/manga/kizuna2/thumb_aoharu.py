@@ -47,7 +47,9 @@ def font(size):
 
 
 def fit(name, box, w):
-    im = Image.open(ART / name).convert("RGB").crop(box)
+    im = Image.open(ART / name).convert("RGB")
+    k = im.width / 4096  # boxes are in 4K panel pixels; panels are shrunk back to 1024 after an episode is done
+    im = im.crop(tuple(round(v * k) for v in box))
     return im.resize((w, H), Image.LANCZOS)
 
 
