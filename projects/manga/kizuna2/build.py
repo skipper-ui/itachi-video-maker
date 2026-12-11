@@ -1,4 +1,4 @@
-"""Builds script.json for KIZUNA episode 2 (keyword ONII-CHAN), a ~16-minute "manga dub" story video (16:9).
+"""Builds script.json for KIZUNA episode 2 (keyword ONII-CHAN), a ~22-minute "manga dub" story video (16:9).
 
 Run: python3 projects/manga/kizuna2/build.py
 Continues projects/manga/kizuna (episode 1, see projects/STORIES.md). Original story and characters.
@@ -15,6 +15,15 @@ Episode 2 (the promised payoff: Mio finds her brother, and the money thief is ex
 - The money went through a company in Singapore to Saijo's horse-racing accounts: the "gambler" was Saijo himself.
   His secretary Ms. Nishino confesses: Saijo made her turn Haruto's pay-phone call away ("he said, tell her I'm proud
   of her") and sign as witness on the account papers. She kept copies.
+- Rewrite (owner: she found him too fast): Mio follows his trail. The hospital nurse: he refused surgery, asked
+  every day if anyone had called, borrowed her phone once to call New York (the 47-second call Mio cut short:
+  'I'll call you back'; she never did); the child's mother came to thank him, he left no name. Nishino brings 58
+  letters Saijo ordered shredded; Haruto's letters play over flashbacks (newspapers in the snow, the crossing,
+  flyers, crying at a TV shop window); the last one: 'a little place by Ueno station'. The internet cafe (booth
+  17, her photo under the desk), the flyer workshop (fired when his leg gave out, left an hour ago), the station
+  (she misses him by one train door), their old neighbourhood (the empty lot, the burnt rice), the pawnbroker
+  (their mother's ring, pawned for her ticket to New York, kept 'for her wedding'; he asked about the old bakery).
+  At the shrine she gives him the letters and the ring: 'walk me down the aisle without a cane'.
 - March 14: the old bakery has set one strawberry cake aside for him every year; he took it at dawn and went up the
   hill to the shrine where he bought her airport charm. Mio finds him alone on the shrine steps with the cake, the
   drawing and the stray cat, singing happy birthday to her. He never knew there was any money. She tells him he was
@@ -79,9 +88,48 @@ C = {
              "and a navy coat, clearly a child"),
     "HOST": "Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, "
             "big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood)",
+    # the trail Mio follows (new in the rewrite)
+    "NURSE": ("Nurse Sato (a kind 48-year-old Japanese hospital nurse with short brown hair tucked under a white nurse's "
+              "cap, gentle tired eyes, wearing a light blue nurse's uniform)"),
+    "CLERK": ("the clerk (a sleepy 24-year-old Japanese young man with messy dyed brown hair and a small silver ear "
+              "stud, wearing a black staff polo shirt)"),
+    "FOREMAN": ("the foreman (a burly 58-year-old Japanese man with a gray crew cut, a thick neck and a gruff kind "
+                "face, wearing a dark green work vest over a gray sweatshirt)"),
+    "PAWN": ("Mr. Kuroda (a thin 74-year-old Japanese pawnbroker with wispy white hair, round wire glasses and a "
+             "gentle wrinkled face, wearing a brown knitted vest over a white shirt)"),
+    # flashbacks to their first apartment, twenty-two years ago
+    "HARUTO_TEEN": ("Haruto (an 18-year-old Japanese boy with short messy black hair, kind gentle dark eyes and a lean "
+                    "build, wearing a black high school gakuran uniform with a faded blue apron over it)"),
+    "MIOCHILD": ("little Mio (a 6-year-old Japanese girl with short black hair in two small pigtails, a small yellow "
+                 "star hair clip, big round dark eyes, wearing a yellow dress)"),
+    "HARUTO_WORK": (f"Haruto ({HARUTO_FACE}, wearing a worn navy work jacket over a gray hoodie and a knit cap)"),
 }
 REFS = {k: k.split("_")[0].lower() for k in C}
 P = {
+    "HOSP_HALL": ("in a quiet hospital corridor beside a nurses' station counter, pale green walls, a long window with "
+                  "afternoon light"),
+    "NY_FLASH": ("in soft sepia flashback light, inside a busy glass meeting room high in a New York office tower, "
+                 "daytime, colleagues around a long table"),
+    "WARD_FLASH": "in soft sepia flashback light, inside a crowded old hospital ward at night, a bed by a dark window",
+    "SNOW_FLASH": ("in soft sepia flashback light, on a snowy narrow Tokyo street before dawn, a bicycle loaded with "
+                   "bundles of newspapers"),
+    "CROSS_FLASH": "in soft sepia flashback light, at a rainy street crossing at night, the glare of big headlights",
+    "FLYER_FLASH": ("in soft sepia flashback light, inside a small flyer-folding workshop late at night, stacks of "
+                    "blank paper flyers"),
+    "TV_FLASH": ("in soft sepia flashback light, on a dark street at night in front of an electronics shop window full "
+                 "of televisions showing only blank glowing screens"),
+    "NETCAFE": ("inside a cramped 24-hour internet cafe, narrow booths with low gray partitions, dim blue light, "
+                "monitors showing only blank glowing screens"),
+    "FLYER": ("inside a small cluttered flyer-folding workshop, long tables piled with stacks of blank paper flyers, "
+              "fluorescent lights"),
+    "STATION": ("on a crowded Tokyo train platform in the late afternoon, a silver commuter train at the platform, no "
+                "signs with writing"),
+    "OLDLOT": ("on a quiet old neighborhood street at sunset, an empty fenced lot with weeds where an old apartment "
+               "building used to stand"),
+    "OLD_FLASH": ("in soft sepia flashback light, inside a tiny old apartment kitchen at night, a small rice cooker "
+                  "steaming on the counter, a low table"),
+    "PAWN_SHOP": ("inside a tiny old pawn shop, glass display cases with old watches and rings, a wooden counter, warm "
+                  "lamp light"),
     "BOARD": ("in front of a small old wooden boarding house by a river at night, one lit window, a narrow path, a "
               "dark river"),
     "ROOM": "inside an empty little tatami room in an old boarding house at night, one bare bulb, nothing on the walls",
@@ -139,13 +187,18 @@ CAST = {
     "guest": "onwK4e9ZLuTAKqWW03F9",      # Daniel: the man in the suit
     "girl": "cgSgspJ2msm6clMCkdW9",       # Jessica, acted young: the girl he saved
     "host": "vGQNBgLaiM3EdZtxIiuY",       # Aerisita (ElevenLabs voice library): the outro host
+    "nurse": "EXAVITQu4vr4xnSDxMaL",      # Sarah: the nurse who looked after Haruto
+    "clerk": "TX3LPaxmHKxFdv7VOQHJ",      # Liam: the internet cafe clerk
+    "foreman": "IKne3meq5aSn9XLyUdCD",    # Charlie: the flyer workshop foreman
+    "pawn": "cjVigY5qzO86Huf0OWal",       # Eric, acted old: the pawnbroker
 }
-MALE = ["haruto", "saijo", "gondo", "mori", "amane", "baker", "guest"]
-FEMALE = ["mio", "kirishima", "tanaka", "nishino", "girl", "host"]
+MALE = ["haruto", "saijo", "gondo", "mori", "amane", "baker", "guest", "clerk", "foreman", "pawn"]
+FEMALE = ["mio", "kirishima", "tanaka", "nishino", "girl", "host", "nurse"]
 # Local placeholder voices (Kokoro), used only if ElevenLabs can't voice a line.
 KOKORO = {"narrator": "af_sarah", "mio": "af_sarah", "haruto": "am_michael", "saijo": "bm_george",
           "kirishima": "bf_emma", "tanaka": "bf_emma", "gondo": "am_echo", "mori": "bm_lewis", "nishino": "af_nicole",
-          "amane": "am_eric", "baker": "am_adam", "guest": "am_adam", "girl": "af_sky", "host": "af_sky"}
+          "amane": "am_eric", "baker": "am_adam", "guest": "am_adam", "girl": "af_sky", "host": "af_sky",
+          "nurse": "af_nicole", "clerk": "am_michael", "foreman": "am_echo", "pawn": "bm_lewis"}
 
 
 def L(who, text, tone=None):
@@ -304,13 +357,55 @@ scenes = [
       L("mio", "...March fourteenth. That's four days from now.", "whisper"),
       L("mio", "Every year on my birthday, he buys one small strawberry cake. Just one.", "thinking, trembling")),
 
+    # ---- The hospital ----
+    S("only two people: {NURSE} on the left behind the nurses' station counter looking up, {MIO} on the right at the "
+      "counter, {HOSP_HALL}, {SPACE}",
+      L("mio", "Kirishima-san found the accident report. This is the hospital they brought him to.", "thinking, tense"),
+      L("nurse", "Aoyama-san? The young man with the bicycle? Of course I remember him.", "surprised, warm"),
+      pos="nurse:l,mio:r", bridge="the next morning, the hospital where Haruto was taken after the accident"),
+    S("only one person: close-up of {NURSE} holding a clipboard of papers that are {W} to her chest, sad, {HOSP_HALL}",
+      L("nurse", "His leg needed surgery. When he heard the price, he just smiled and said a cane was fine.", "gentle"),
+      L("nurse", "He said his little sister needed the money more.", "sad"),
+      react="mio:shock:r"),
+    S("only one person: close-up of {NURSE} looking down the empty corridor, remembering, {HOSP_HALL}",
+      L("nurse", "Every morning he asked me the same thing. 'Did anyone call for me?'", "quiet"),
+      L("nurse", "Nobody ever did.", "very quiet"),
+      react="mio:cry:r"),
+    S("only one person: close-up of {NURSE} holding an old flip phone in her open hand, {HOSP_HALL}",
+      L("nurse", "One night he asked to borrow my phone. 'Just one minute,' he said. 'My sister's in New York.'",
+        "soft"),
+      react="mio:shock:r"),
+    S("only one person: close-up of {MIO} staring at her smartphone, the screen a plain blank glow, her hand "
+      "trembling, {HOSP_HALL}",
+      L("mio", "Four years ago... a call from Japan. Late at night. Forty-seven seconds.", "thinking, shaking"),
+      L("mio", "I remember that call.", "thinking, horrified")),
+    S("only one person: {MIO_EXEC} in the glass meeting room holding a phone to her ear and glancing at her watch, "
+      "busy, {NY_FLASH}",
+      L("mio", "Onii-chan? Sorry, I'm in a meeting! I'll call you back, okay?", "hurried, distracted, memory"),
+      place="NY_FLASH", bridge="four years ago, Mio's office in New York, the night of that call"),
+    S("only one person: {HARUTO_BED} lying in a hospital bed holding an old flip phone to his ear with a gentle smile, "
+      "{WARD_FLASH}",
+      L("haruto", "Okay. Do your best, Mio. Don't skip dinner.", "gentle, hiding pain"),
+      L("haruto", "...She sounded busy. That's good. That's really good.", "to himself, soft"),
+      place="WARD_FLASH", bridge="the same moment, the hospital ward in Tokyo"),
+    S("only one person: {MIO} sliding down the corridor wall to the floor, crying, the phone in her lap, {HOSP_HALL}",
+      L("mio", "He was lying in a hospital bed... and I never called back.", "crying, breaking"),
+      L("mio", "I never called back.", "sobbing"),
+      bridge="back in the hospital corridor, now"),
+    S("only two people: {NURSE} on the left kneeling beside {MIO} on the right, a hand on her shoulder, {HOSP_HALL}, "
+      "{SPACE}",
+      L("nurse", "A week after he left, a mother came with her little girl. The child he saved. They wanted to thank "
+                 "him.", "gentle"),
+      L("nurse", "He never left his name. Just 'the man with the bicycle.'", "soft"),
+      pos="nurse:l,mio:r"),
+
     # ---- The money ----
     S("only two people: {KIRISHIMA} on the left laying a thick folder of papers that are {W} on the table, {MIO} on the "
       "right, {CAFE}, {SPACE}",
       L("kirishima", "I followed the money. Every month it left your brother's account for a company in Singapore.",
         "calm"),
       L("kirishima", "From there, it went into the betting accounts of one man. Horse racing.", "flat"),
-      pos="kirishima:l,mio:r", bridge="two days later, back at the coffee shop"),
+      pos="kirishima:l,mio:r", bridge="that afternoon, back at Kirishima's coffee shop"),
     S("only one person: close-up of {MIO} staring in disbelief, {CAFE}",
       L("mio", "Horse racing... He told me my brother was a gambler. Pachinko. Horse racing.", "stunned"),
       L("kirishima", "He wasn't lying about the gambler, Ms. Aoyama. He was describing himself.", "offscreen, dry"),
@@ -369,6 +464,139 @@ scenes = [
       L("mio", "My fault, Mr. Saijo. I was asking her about the ceremony. I want everything to be perfect.", "smooth"),
       L("mio", "He bought it... But Nishino-san's hands are still shaking.", "thinking, tense"),
       pos="nishino:l,mio:r", react="saijo:smirk:l"),
+
+    # ---- Fifty-eight letters ----
+    S("only two people: {NISHINO} on the left in the hotel room doorway at night holding a heavy cardboard box in both "
+      "arms, {MIO} on the right, {HOTEL}, {SPACE}",
+      L("nishino", "There's one more thing. Mr. Saijo said family letters go straight to him.", "nervous, low"),
+      L("nishino", "He told me to shred them. I couldn't. Not one.", "trembling"),
+      pos="nishino:l,mio:r", bridge="that night, Nishino at Mio's hotel door"),
+    S("only one person: {MIO} sitting on the hotel bed with the open cardboard box beside her, full of dozens of old "
+      "envelopes that are {W}, {HOTEL}",
+      L("mio", "One every month. For five years.", "thinking, stunned"),
+      L("mio", "Fifty-eight letters... from my brother.", "thinking, breaking")),
+    S("only one person: {HARUTO_WORK} riding an old bicycle loaded with bundles of newspapers through the snow, his "
+      "breath white, smiling, {SNOW_FLASH}",
+      L("haruto", "Mio, is New York cold? Don't skip breakfast. I'm doing great here, so don't worry about me.",
+        "letter voice, warm"),
+      place="SNOW_FLASH", bridge="the first letter: five years ago, Haruto's newspaper round"),
+    S("only one person: {HARUTO_WORK} diving across a rainy crossing and pushing a small child in a yellow raincoat "
+      "out of the way of a truck, seen from behind, {CROSS_FLASH}",
+      L("haruto", "Today I helped a little girl at a crossing. My leg hurts a bit, but it's nothing. Really.",
+        "letter voice, light, hiding it"),
+      place="CROSS_FLASH", bridge="a later letter: the rainy night of the accident"),
+    S("only one person: {HARUTO} sitting on a stool folding a tall stack of blank flyers late at night, his cane "
+      "leaning on the table, {FLYER_FLASH}",
+      L("haruto", "Gondo-san's shop closed. I fold flyers now. It's easy work. I get to sit down all day.",
+        "letter voice, cheerful, tired"),
+      place="FLYER_FLASH", bridge="a later letter: the flyer workshop"),
+    S("only one person: {HARUTO} standing alone on the dark street with his cane, looking up at the electronics shop "
+      "window full of glowing televisions, tears on his smiling face, {TV_FLASH}",
+      L("haruto", "I saw you on TV today. You gave a speech in English. I didn't understand one word.",
+        "letter voice, proud"),
+      L("haruto", "I cried anyway.", "letter voice, laughing softly"),
+      place="TV_FLASH", bridge="a later letter: a shop window on a winter night"),
+    S("only one person: close-up of {MIO} on the hotel bed holding the last envelope, which is {W}, with both hands, "
+      "crying, {HOTEL}",
+      L("mio", "The last one. Dated last week.", "thinking, afraid"),
+      bridge="back in the hotel room, the last letter"),
+    S("only one person: {HARUTO} sitting in a narrow internet cafe booth at night writing a letter on paper that is "
+      "{W}, lit by the glow of a blank monitor, his cane against the partition, {NETCAFE}",
+      L("haruto", "A man came today. He said you're ashamed of me. ...I understand. You worked so hard to get there.",
+        "letter voice, quiet, breaking"),
+      L("haruto", "So this is my last letter. I found a little place by Ueno station. Eat properly. Don't catch a "
+                  "cold. ...Onii-chan.", "letter voice, gentle, final"),
+      place="NETCAFE", bridge="last week, a booth near Ueno station"),
+    S("only one person: close-up of {MIO} on the hotel bed clutching a bundle of letters to her chest, sobbing, the "
+      "city lights behind, {HOTEL}",
+      L("mio", "Five years he wrote to me. And I thought he'd forgotten me.", "sobbing"),
+      L("mio", "Ueno station... Wait for me, onii-chan. Please.", "crying, resolved"),
+      bridge="the hotel room, past midnight"),
+
+    # ---- Booth seventeen ----
+    S("only two people: {CLERK} on the left behind the internet cafe counter, {MIO} on the right, {NETCAFE}, {SPACE}",
+      L("clerk", "The guy with the cane? Booth seventeen. He checked out four days ago.", "sleepy, then serious"),
+      L("clerk", "Paid in coins every night. Fell asleep watching videos of some woman giving speeches. Sound way "
+                 "down.", "remembering"),
+      pos="clerk:l,mio:r", bridge="the next morning, the internet cafe by Ueno station"),
+    S("only one person: {MIO} sitting in the narrow booth in the worn chair, touching a small magazine photo of a "
+      "smiling young woman taped under the desk, {NETCAFE}",
+      L("mio", "My magazine photo. Taped where only he could see it.", "thinking, breaking"),
+      L("mio", "He slept sitting up in this chair... for me.", "thinking, crying")),
+    S("only one person: close-up of {CLERK} leaning on the counter, scratching his head, {NETCAFE}",
+      L("clerk", "He worked at the flyer place around the corner. Folded paper all day.", "helpful"),
+      react="mio:shock:r"),
+
+    # ---- The flyer workshop ----
+    S("only two people: {FOREMAN} on the left between the long tables holding a stack of blank flyers, {MIO} on the "
+      "right, {FLYER}, {SPACE}",
+      L("foreman", "Aoyama? Best folder I ever had. Fourteen hours a day on a stool. Never one complaint.",
+        "gruff, warm"),
+      pos="foreman:l,mio:r", bridge="ten minutes later, the flyer workshop around the corner"),
+    S("only one person: close-up of {FOREMAN} with a sad gruff smile, {FLYER}",
+      L("foreman", "Every payday he bought one thing. A magazine with you on the cover.", "gruff"),
+      L("foreman", "Showed it to every one of us. 'My little sister,' he'd say.", "softening"),
+      react="mio:cry:r"),
+    S("only one person: close-up of {FOREMAN} looking at an empty stool at the end of the table, {FLYER}",
+      L("foreman", "Last week his leg gave out. He couldn't sit at the table anymore. I had to let him go.", "heavy"),
+      L("foreman", "He bowed and apologized. To me.", "rough, ashamed")),
+    S("only one person: close-up of {FOREMAN} pointing toward the door, {FLYER}",
+      L("foreman", "He came for his last pay an hour ago. Said he was taking the train home.", "urgent"),
+      L("mio", "An hour ago?!", "offscreen, gasping"),
+      react="mio:shock:r"),
+
+    # ---- One door ----
+    S("only one person: {MIO} running onto the crowded platform, out of breath, searching the faces, {STATION}",
+      L("mio", "Please. Please still be here.", "thinking, desperate"),
+      bridge="minutes later, the train platform"),
+    S("only one person: a wide view of the crowded platform, {HARUTO} seen from behind far away stepping onto the "
+      "silver train with his cane, {STATION}",
+      L("mio", "...Onii-chan! ONII-CHAN!", "screaming"),
+      react="mio:shock:r"),
+    S("only one person: {MIO} running alongside the train as it starts to move, one hand stretched out, her coat "
+      "flying, {STATION}",
+      L("mio", "It's me! It's Mio! Onii-chan!", "screaming, crying")),
+    S("only one person: {MIO} on her knees on the emptied platform, the train gone, tears falling, {STATION}",
+      L("mio", "He didn't hear me. Five years... and I missed him by one door.", "thinking, crying")),
+    S("only one person: close-up of {MIO} slowly looking up at the empty tracks, wiping her tears, {STATION}",
+      L("mio", "That line... It goes to our old town.", "realizing"),
+      L("mio", "He's going home.", "thinking, hope")),
+
+    # ---- Our old town ----
+    S("only one person: {MIO} standing at the wire fence of the empty weedy lot at sunset, {OLDLOT}",
+      L(N, "Their old neighborhood.", "quiet"),
+      L("mio", "Our apartment is gone. Just weeds now.", "thinking, sad"),
+      bridge="sunset, the street where they grew up"),
+    S("only two people: {HARUTO_TEEN} on the left setting down a bowl of rice in front of {MIOCHILD} on the right at "
+      "the low table, {OLD_FLASH}, {SPACE}",
+      L("haruto", "Sorry. It's a little burnt again.", "embarrassed, young"),
+      L("mio", "It's the best rice in the world, onii-chan!", "child voice, happy"),
+      pos="haruto:l,mio:r", place="OLD_FLASH", bridge="twenty-two years ago, their tiny kitchen"),
+    S("only one person: close-up of {MIO} with a hand on the fence, smiling through tears, {OLDLOT}",
+      L("mio", "He made it every night. Even when there was nothing else.", "thinking, tender"),
+      bridge="back at the empty lot"),
+
+    # ---- Mother's ring ----
+    S("only two people: {PAWN} on the left in the doorway of his tiny old pawn shop across the street, {MIO} on the "
+      "right turning around, {OLDLOT}, {SPACE}",
+      L("pawn", "Miss... you look just like her. Are you the little sister?", "old, gentle, surprised"),
+      pos="pawn:l,mio:r"),
+    S("only one person: close-up of {PAWN} holding out a small old gold ring on a velvet tray, {PAWN_SHOP}",
+      L("pawn", "Your mother's ring. He brought it to me five years ago. For your plane ticket to New York.",
+        "gentle"),
+      L("pawn", "Then he paid a little every month, so I'd never sell it.", "warm"),
+      react="mio:shock:r", bridge="inside the pawn shop"),
+    S("only one person: close-up of {PAWN} smiling sadly behind his round glasses, {PAWN_SHOP}",
+      L("pawn", "Yesterday he came with his last coins. Not enough. I told him, keep your coins. I'll keep the ring.",
+        "old, kind"),
+      L("pawn", "He said, 'Then keep it for my sister. For her wedding someday.'", "moved"),
+      react="mio:cry:r"),
+    S("only two people: {PAWN} on the left, {MIO} on the right holding the small ring in her palm, crying, "
+      "{PAWN_SHOP}, {SPACE}",
+      L("pawn", "Oh. And he asked me which bakery still makes strawberry shortcake the old way. The little one by the "
+                "hill.", "remembering"),
+      L("mio", "The bakery where Mom bought my birthday cakes... Tomorrow is March fourteenth.", "whisper, hope"),
+      pos="pawn:l,mio:r"),
 
     # ---- March 14 ----
     S("only one person: {MIO} sitting alone on a bench across the street from the tiny bakery at dawn, wrapped in her "
@@ -441,6 +669,29 @@ scenes = [
       pos="haruto:l,mio:r"),
     S("only one person: close-up of {HARUTO} laughing and crying at the same time, {SHRINE}",
       L("haruto", "...Hey. That's my line.", "laughing through tears"),
+      react="mio:smile:r"),
+    S("only two people: {MIO} on the right holding out a thick bundle of old envelopes tied with string, {HARUTO} on "
+      "the left staring at it, on the shrine steps, {SHRINE}, {SPACE}",
+      L("mio", "I read your letters. All fifty-eight of them.", "crying, soft"),
+      L("haruto", "They... reached you?", "stunned"),
+      L("mio", "Four years late. Mr. Saijo kept every one.", "bitter, crying"),
+      pos="haruto:l,mio:r"),
+    S("only one person: close-up of {MIO} crying, looking at her brother, {SHRINE}",
+      L("mio", "That night you called from the hospital... I said I'd call you back.", "crying"),
+      L("mio", "I never did.", "sobbing"),
+      react="haruto:sad:l"),
+    S("only one person: close-up of {HARUTO} with a gentle tearful smile, {SHRINE}",
+      L("haruto", "You were busy. Busy changing the world.", "gentle"),
+      L("haruto", "I was proud you were too busy for me.", "soft, warm"),
+      react="mio:cry:r"),
+    S("only two people: {MIO} on the right opening her hand to show a small old gold ring, {HARUTO} on the left, on "
+      "the shrine steps, {SHRINE}, {SPACE}",
+      L("mio", "And this. The man at the pawn shop kept it for you.", "soft"),
+      L("haruto", "Mom's ring... I wanted you to wear it at your wedding.", "breaking"),
+      L("mio", "Then you'll walk me down the aisle. Without a cane. Promise me.", "fierce, crying"),
+      pos="haruto:l,mio:r"),
+    S("only one person: close-up of {HARUTO} nodding with tears running down his face, {SHRINE}",
+      L("haruto", "...Promise.", "crying, smiling"),
       react="mio:smile:r"),
     S("only two people: {HARUTO} on the left and {MIO} on the right sitting side by side on the stone step, {CAKE} "
       "between them, {CAT} curled up nearby, {SHRINE}, {SPACE}",
@@ -538,6 +789,10 @@ scenes = [
       L("nishino", "You'd know, Mr. Saijo. You had me sign them as a witness. I kept copies of everything.", "shaking, brave"),
       L("nishino", "And when Haruto-san called, you told me to say his sister didn't want him.", "firm"),
       react="saijo:sweat:l"),
+    S("only one person: {NISHINO} holding up a heavy cardboard box full of old envelopes that are {W}, {HALL}",
+      L("nishino", "And these. Fifty-eight letters from Haruto-san to his sister.", "trembling, loud"),
+      L("nishino", "Mr. Saijo ordered me to shred every one.", "firm"),
+      react="saijo:shock:l"),
     S("only one person: close-up of {HARUTO_SUIT} giving Nishino a small kind nod, {HALL}",
       L("nishino", "I'm sorry, Haruto-san.", "offscreen, tearful"),
       L("haruto", "...It's okay. You told her in the end.", "gentle"),
@@ -631,7 +886,7 @@ scenes = [
     # ---- Host outro ----
     S("only one person: {HOST} waving with teary eyes, sitting in a cozy pink streaming room with a soft pink "
       "background, {SPACE}",
-      L("host", "Waaah, I broke at the strawberry! Haruto finally ate it!", "crying, happy"),
+      L("host", "Waaah, she missed him by ONE train door! And then the strawberry... I'm a mess!", "crying, happy"),
       L("host", "Did you survive this one? Comment SURVIVED, or the exact moment you cried!", "excited"),
       pos="host:br", place="HOST", bridge="Hana, after the story"),
     S("only one person: {HOST} winking and pointing at the viewer, {SPACE}",
@@ -663,7 +918,7 @@ spec = {
     "tts": "kokoro", "cast": KOKORO, "speed": 0.95, "scene_pad": 0.7,
     "emotive": {"engine": "eleven_v3", "cast": CAST, "skip": [], "fallback": True,
                 "priority": ["narrator", "mio", "haruto", "saijo", "kirishima", "nishino", "gondo", "tanaka", "amane",
-                             "mori", "baker", "guest", "girl"]},
+                             "mori", "baker", "guest", "girl", "nurse", "clerk", "foreman", "pawn"]},
     "caption": {"mode": "boxes", "font": "Comic Neue", "fonts_dir": "assets/fonts",
                 # dialogue in oval bubbles: blue words for male speakers, pink for female ones
                 "bubbles": {"male": MALE, "female": FEMALE}},
@@ -676,6 +931,13 @@ spec = {
     "scenes": [{"fx": [], **sc} for sc in scenes],
     "faces": {k: {**v, "image": v["image"].replace("{", "(").replace("}", ")")} for k, v in FACES.items()},
 }
+# Panels redrawn after the owner review keep their corrected prompts (image_overrides.json, keyed by first line).
+OVERRIDES = json.loads((HERE / "image_overrides.json").read_text())
+for sc in spec["scenes"]:
+    o = OVERRIDES["scenes"].get(sc["lines"][0][1])
+    if o:
+        sc.update(o)
+spec["characters"].update(OVERRIDES["characters"])
 for sc in spec["scenes"]:
     sc["image"] = sc["image"].replace("{", "(").replace("}", ")")  # make_video formats prompts; keep them brace-free
 for k in spec["characters"]:
