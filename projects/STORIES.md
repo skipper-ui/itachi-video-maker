@@ -16,6 +16,9 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 ## Up next
 - **Rule from the channel owner (December 2026): the main female lead never gets the slicked-back low ponytail.**
   Give her loose hair, waves, a bob or a half-up style.
+- **Rule from the channel owner (December 2026): the owner reviews the character portraits too.** After the
+  reference portraits are drawn, send the owner a sheet of every character (name and options) and wait for their
+  pick or changes BEFORE drawing any panels.
 - **Rule from the channel owner (December 2026): reaction circles are a little bigger** (27% of the frame height
   across, was 21%) **and never cover a character's face.** make_video.py finds the faces first and slides each circle
   along its edge, or to the other edge, until it is clear through the whole camera move.
