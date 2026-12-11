@@ -669,7 +669,7 @@ scenes = [
       "{WORKSHOP}, {SPACE}",
       L("hayashi", "Boss! The men haven't been paid. Half of them are asking if they still have a job!", "urgent"),
       L("gozo", "Hayashi... What do I do? Forty years...", "lost"), pos="hayashi:l,gozo:r"),
-    S("only one person: close-up of {HAYASHI} slapping a business card with a plain blue logo and no writing onto the "
+    S("only one person: close-up of {HAYASHI} sitting alone at the desk, slapping a business card with a plain blue logo and no writing onto the "
       "desk, {WORKSHOP}",
       L("hayashi", "Aozora Capital. They rescue factories, and they never fire the workers. I wrote to them myself.",
         "firm"),
@@ -737,7 +737,7 @@ scenes = [
       "{BOARDROOM}, {SPACE}",
       L("erika", "Wait... THE SERVANT?!", "shrieking"),
       L("kazuko", "Ryota?! In a suit?!", "gasping"), pos="erika:l,kazuko:l"),
-    S("only one person: close-up of {DAIGO_SAD} jumping up, sweating and pointing, {BOARDROOM}",
+    S("only one person: close-up of {DAIGO_SAD} standing up behind the table with both feet on the floor, sweating and pointing angrily, {BOARDROOM}",
       L("daigo", "This is a trick! He's a thief! He stole his father-in-law's watch!", "panicking, loud"),
       react="ryota:frown:r"),
     S("only two people: {MISAKI_DRESS} on the right walking into the boardroom holding up a tablet with a plain blue "
