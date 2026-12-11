@@ -611,25 +611,31 @@ def anim_clip(scene_idx, video, seconds, width, height, out_dir, force):
 REACT_RING = {"male": (30, 107, 255), "female": (255, 79, 160)}
 
 
-def react_circles(scene, out_dir, width, height, genders):
+def react_circles(scene, out_dir, width, height, genders, scene_idx=0, faces_json=None):
     """Reaction circles for a panel (the listener's face in a ringed circle at the side, as in manga dubs).
 
     A scene lists them as "react": [{"who": "itsuki", "face": "sweat", "side": "r"}, ...]; the face picture is
     out_dir/faces/<who>_<face>.png (tools/draw_faces.py draws them). The ring is blue for male speakers and pink for
     female ones (`genders`: who -> "male"/"female"). Circles stack down the right and left edges, alternating sides
-    unless "side" is given. Returns [(circle_png, x, y)], top-left corners in video pixels; missing faces are skipped."""
+    unless "side" is given. Returns [(circle_png, x, y)], top-left corners in video pixels; missing faces are skipped.
+
+    Circles are REACT_SIZE of the frame height across (channel owner: a little bigger than they were). With the
+    panel's faces (`faces_json`, tools/face_boxes.py), each circle slides up or down its edge, or to the other edge,
+    so it never covers a character's face at any moment of the Ken Burns move; only when no clean spot exists at all
+    does it drop back to the old, smaller size, and then to the spot that covers the least."""
     out = []
-    r = round(height * 0.105)
     ring = max(6, round(height * 0.009))
     used = {"l": 0, "r": 0}
+    faces = react_face_blocks(faces_json, scene_idx, width, height) if faces_json else []
+    taken = []
     for n, item in enumerate(scene.get("react") or []):
         face = out_dir / "faces" / f"{item['who']}_{item.get('face', 'neutral')}.png"
         if not face.exists():
             print(f"  (no face {face.name} for a reaction circle; skipped)")
             continue
         side = item.get("side") or ("r" if n % 2 == 0 else "l")
-        slot = used[side]
-        used[side] += 1
+        r, side, x, y = react_spot(side, used, faces, taken, width, height, ring)
+        taken.append((x, y, x + 2 * r + 2 * ring, y + 2 * r + 2 * ring))
         png = out_dir / "faces" / "circles" / f"{face.stem}_{r}_v2.png"
         if not png.exists() or png.stat().st_mtime < face.stat().st_mtime:
             from PIL import Image, ImageDraw, ImageOps
@@ -650,11 +656,65 @@ def react_circles(scene, out_dir, width, height, genders):
             out_img = out_img.resize((full, full), Image.LANCZOS)
             out_img.paste(img, (ring, ring), mask)
             out_img.save(png)
-        full = 2 * r + 2 * ring
-        x = width - full - round(width * 0.018) if side == "r" else round(width * 0.018)
-        y = round(height * 0.17) + slot * (full + round(height * 0.025))
         out.append((png, x, y))
     return out
+
+
+REACT_SIZE = 0.27       # circle diameter as a share of the frame height (was 0.21)
+REACT_SIZE_OLD = 0.21   # fallback when a panel has no clean spot for the bigger circle
+
+
+def react_face_blocks(faces_json, scene_idx, width, height):
+    """Frame-pixel boxes a reaction circle must not cover: every face over 3% of the frame height, grown to take in
+    the hair and chin, through the whole Ken Burns move (kb_box)."""
+    try:
+        found = json.loads(Path(faces_json).read_text())
+    except (OSError, ValueError):
+        return []
+    out = []
+    for x0, y0, x1, y1, _ in found.get("faces", []):
+        w, h = x1 - x0, y1 - y0
+        if h < 0.03:
+            continue
+        grown = (max(0, x0 - 0.15 * w), max(0, y0 - 0.35 * h), min(1, x1 + 0.15 * w), min(1, y1 + 0.15 * h))
+        out.append(kb_box(grown, scene_idx, width, height))
+    return out
+
+
+def react_spot(side, used, faces, taken, width, height, ring):
+    """(radius, side, x, y) for the next circle: the usual place first (down from the top of its edge), else the
+    nearest spot along that edge, then the other edge, that clears every face and earlier circle; else the old size;
+    else the spot that covers the least."""
+    def cover(box):
+        total = 0
+        for f in faces + taken:
+            w = min(box[2], f[2]) - max(box[0], f[0])
+            h = min(box[3], f[3]) - max(box[1], f[1])
+            if w > 0 and h > 0:
+                total += w * h
+        return total
+
+    best = None
+    for size in (REACT_SIZE, REACT_SIZE_OLD):
+        r = round(height * size / 2)
+        full = 2 * r + 2 * ring
+        for k, sd in enumerate((side, "l" if side == "r" else "r")):
+            x = width - full - round(width * 0.018) if sd == "r" else round(width * 0.018)
+            home = round(height * 0.12) + used[sd] * (full + round(height * 0.025))
+            ys = sorted(range(round(height * 0.03), height - full - round(height * 0.03) + 1, round(height * 0.02)),
+                        key=lambda y: abs(y - home))
+            for y in ys:
+                c = cover((x - 8, y - 8, x + full + 8, y + full + 8))
+                score = (c, size != REACT_SIZE, k, abs(y - home))
+                if best is None or score < best[0]:
+                    best = (score, r, sd, x, y)
+                if c == 0:
+                    break
+        if best[0][0] == 0:
+            break
+    _, r, sd, x, y = best
+    used[sd] += 1
+    return r, sd, x, y
 
 
 def react_preview(image, circles, width, height, out_path):
@@ -1460,7 +1520,11 @@ def main():
     lengths = [durations[i] + (XFADE if i < len(scenes) - 1 else 0) for i in range(len(scenes))]
     bub = (spec.get("caption") or {}).get("bubbles") or {}
     genders = {**{w: "male" for w in bub.get("male", [])}, **{w: "female" for w in bub.get("female", [])}}
-    circles = [[] if motion else react_circles(s, out_dir, width, height, genders) for s in scenes]
+    # reaction circles keep clear of every face, so find the faces first
+    have_faces = (not motion and any(s.get("react") for s in scenes) and detect_faces(out_dir, len(scenes)))
+    circles = [[] if motion else react_circles(s, out_dir, width, height, genders, i,
+                                               out_dir / f"scene{i:02d}.faces.json" if have_faces else None)
+               for i, s in enumerate(scenes)]
     # speech bubbles are placed on the panel as seen, so they keep clear of the reaction circles
     bubble_images = [react_preview(out_dir / f"scene{i:02d}.png", circles[i], width, height,
                                    out_dir / f"scene{i:02d}.react.png") if circles[i] else out_dir / f"scene{i:02d}.png"
