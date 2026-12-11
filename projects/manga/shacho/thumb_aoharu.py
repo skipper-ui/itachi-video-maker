@@ -40,8 +40,7 @@ VERSIONS = {
             captions=[]),
 }
 RIGHT_BUBBLES = [("THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO.", "f", 1000, 615, 36, 18, (775, 470))]
-RIGHT_TAGS = [("NEW CEO", 800, 332, "l", None, "magenta"),
-              ("TO DIRECTOR", 1030, 306, "u", 1125, "blue")]
+RIGHT_TAGS = [("NEW CEO", 800, 332, "l", None, "magenta")]  # owner: no tag on the main character
 RIGHT_CAPTIONS = [("THAT MONDAY...", 700, 12, 34)]
 
 

@@ -40,8 +40,7 @@ VERSIONS = {
             captions=[]),
 }
 RIGHT_BUBBLES = [("MY DAD OWNS THE COMPANY. BE OUR HEAD CHEF!", "f", 1000, 615, 40, 15, (1120, 470))]
-RIGHT_TAGS = [("PRESIDENT'S DAUGHTER", 900, 336, "u", 1120, "magenta"),
-              ("TO HEAD CHEF", 690, 426, "u", 800, "blue")]
+RIGHT_TAGS = [("PRESIDENT'S DAUGHTER", 900, 336, "u", 1120, "magenta")]  # owner: no tag on the main character
 RIGHT_CAPTIONS = [("TWO WEEKS LATER...", 925, 8, 34)]
 ARROW = None  # owner: no arrow on NOREN
 

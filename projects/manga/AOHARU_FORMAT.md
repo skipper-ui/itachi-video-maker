@@ -68,5 +68,5 @@ thumbnail, the panel review and confirmation before rendering.
   big and readable, like the owner's reference. No role labels needed when the lines already say who is who.
 - Check the main character's eyes up close; redraw the art if they are crooked.
 - Use tools/thumb_marks.py: bubbles get a tail pointing at the speaker; coloured name tags with a pointer
-  ("MY DAD", "NEW CEO", "TO HEAD CHEF": magenta for women and villains, blue with yellow text for the hero);
+  ("MY DAD", "NEW CEO": magenta for women and villains, blue with yellow text for family); never a tag on the main character;
   a yellow caption box for the time jump ("TWO WEEKS LATER...").
