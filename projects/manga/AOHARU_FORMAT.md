@@ -61,3 +61,9 @@ thumbnail, the panel review and confirmation before rendering.
 1. **SHACHO** (rewritten in this format): the copy machine guy, the stolen credit and girlfriend, the new CEO from the
    bar.
 2. and 3. to follow after the owner sees the first one's numbers.
+
+## Owner notes (NOREN)
+- No arrow between the two halves.
+- The bubbles must tell the story on their own as a short conversation (setup line, villain's line, payoff line),
+  big and readable, like the owner's reference. No role labels needed when the lines already say who is who.
+- Check the main character's eyes up close; redraw the art if they are crooked.
