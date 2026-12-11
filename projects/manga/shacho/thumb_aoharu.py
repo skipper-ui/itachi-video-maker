@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools"))
 from dub_thumb import FONT, INK, wrap  # noqa: E402
+import thumb_marks as marks  # noqa: E402
 
 ART = ROOT / "output" / "manga" / "shacho"
 OUT = ART / "thumb"
@@ -30,14 +31,18 @@ LEFTS = {
 }
 RIGHT = ("scene51.png", (1180, 0, 3080, 2000))     # the new CEO blushes beside him
 
-# The bubbles tell the story as a little conversation, like the owner's reference thumbnail. No arrow, no labels.
+# The bubbles tell the story as a little conversation, like the owner's reference thumbnail. No arrow.
+# bubble: (text, who, cx, cy, size, wrap width, tail tip pointing at the speaker)
 VERSIONS = {
-    1: dict(labels=[],
-            bubbles=[("YOU WON'T SHRED IT? BASEMENT. STARTING TODAY!", "r", 370, 95, 34, 16),
-                     ("BUT THE KIDS' COOKIES HAVE PEANUTS!", "m", 280, 610, 36, 13)]),
+    1: dict(bubbles=[("YOU WON'T SHRED IT? BASEMENT. STARTING TODAY!", "r", 370, 95, 34, 16, (225, 220)),
+                     ("BUT THE KIDS' COOKIES HAVE PEANUTS!", "m", 280, 610, 36, 13, (475, 545))],
+            tags=[("MY BOSS", 232, 290, (210, 310), "magenta")],
+            captions=[]),
 }
-RIGHT_LABELS = []
-RIGHT_BUBBLES = [("THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO.", "f", 1000, 615, 36, 18)]
+RIGHT_BUBBLES = [("THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO.", "f", 1000, 615, 36, 18, (775, 470))]
+RIGHT_TAGS = [("NEW CEO", 795, 330, (768, 350), "magenta"),
+              ("TO DIRECTOR", 1030, 300, (1125, 262), "blue")]
+RIGHT_CAPTIONS = [("THAT MONDAY...", 700, 12, 34)]
 
 
 def font(size):
@@ -137,10 +142,12 @@ def make(v):
     d = ImageDraw.Draw(canvas)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(10, 10, 10), width=20)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
-    for text, x, y in VERSIONS[v]["labels"] + RIGHT_LABELS:
-        label(canvas, text, x, y)
-    for b in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:
-        bubble(canvas, *b)
+    for text, x, y, tip, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
+        marks.tag(canvas, text, x, y, tip, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34)
+    for text, x, y, size in VERSIONS[v]["captions"] + RIGHT_CAPTIONS:
+        marks.caption(canvas, text, x, y, size)
+    for text, who, cx, cy, size, width, tail in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:
+        marks.bubble(canvas, text, who, cx, cy, size, width, tail=tail)
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"thumbnail-{v}.png"
     canvas.save(path)

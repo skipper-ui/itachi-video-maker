@@ -67,3 +67,6 @@ thumbnail, the panel review and confirmation before rendering.
 - The bubbles must tell the story on their own as a short conversation (setup line, villain's line, payoff line),
   big and readable, like the owner's reference. No role labels needed when the lines already say who is who.
 - Check the main character's eyes up close; redraw the art if they are crooked.
+- Use tools/thumb_marks.py: bubbles get a tail pointing at the speaker; coloured name tags with a pointer
+  ("MY DAD", "NEW CEO", "TO HEAD CHEF": magenta for women and villains, blue with yellow text for the hero);
+  a yellow caption box for the time jump ("TWO WEEKS LATER...").
