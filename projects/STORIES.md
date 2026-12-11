@@ -264,6 +264,28 @@ Title: "Try Not to Cry 😭 My Brother Gave Up Everything to Raise Me... Not One
   Character keys in build.py: HARUTO (+ _SUIT, _HOME, _OLD variants), MIOCHILD, MIOTEEN, MIO (+ _EXEC, _PJ),
   SAIJO, KIRISHIMA, TANAKA, GONDO, MORI, AUNT. Mio always wears the small yellow star hair clip (his 100-yen gift).
 
+## KIZUNA, episode 2 "ONII-CHAN" (manga dub, ~18 min, 145 panels)
+`projects/manga/kizuna2/`, art and voices in `output/manga/kizuna2/`.
+Title: "My Boss Swore My Brother Gambled Away All the Money I Sent Him! But on My Birthday I Found Him Alone With One Cake…[Manga Dub Part 2]"
+
+- **Story:** cold open on stage (Saijo: "her brother is a gambler"; Haruto walks in). Mio finds the boarding house
+  empty three days too late; the landlady saw a man in a suit tell Haruto his sister was ashamed of him and offer him
+  money to leave (he refused). Kirishima traces the bank's contact number to Saijo's office. The hospital nurse:
+  Haruto saved a girl from a truck, skipped surgery for a cane, asked every morning if anyone called; his late-night
+  call to Mio lasted 47 seconds. The money went through Singapore into Saijo's horse-racing accounts (24 million
+  yen). Nishino (Saijo's secretary) admits Saijo blocked Haruto's calls and hands over 58 letters she was told to
+  shred. The net café (booth 17), the flyer workshop, Ueno station: Mio misses him by one train door. Their old town,
+  the pawn shop (Mom's ring, kept for Mio's wedding), the bakery (one strawberry cake every year). March 14 at the
+  shrine: the reunion; he finally eats the strawberry. Surgery; at the CEO announcement Mio, Kirishima and Nishino
+  expose Saijo, who confesses; founder Amane fires him and returns every yen.
+- **Ended on:** Haruto runs Gondo's reopened ramen shop with him, gets his high-school diploma, and comes home to
+  Mio with no cane. **Episode 3 door:** a schoolgirl at the door with a letter: the child he saved from the truck
+  has been looking for him too.
+- **Keyword:** ONII-CHAN. Promo: `promo.py` (58.5 s, scenes 0-2, 4-7). Thumbnail: `thumb_aoharu.py`.
+  Chapters: `chapters.py`. Description: `description.md`.
+- **New cast:** nurse (Sarah), net café clerk (Liam), flyer foreman (Charlie), pawnbroker (Eric), baker,
+  Nishino (secretary), Mr. Amane (founder), the girl at the door.
+
 ## HOSHIZORA (manga dub)
 `projects/manga/hoshizora/`. Title: "My Bully Booked My Restaurant for Our Class Reunion... He Had No Idea I Was the Chef"
 - **Story:** Ryuji bullied Sota ("Bento Boy") for three years; ten years later Ryuji books Hoshizora, Ginza's famous
