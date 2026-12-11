@@ -275,7 +275,7 @@ scenes = [
         "grumbling"),
       L("ryota", "There. It'll last till spring, Mr. Hayashi.", "smiling"), pos="hayashi:l,ryota:r",
       bridge="later that morning, the factory floor"),
-    S("only one person: close-up of {HAYASHI} rubbing his hands by the warm heater, eyeing Ryota, {FACTORY}",
+    S("only one person: close-up of {HAYASHI} rubbing his hands by the warm heater, glancing sideways with a sly smile, {FACTORY}",
       L("hayashi", "The orders are drying up. The young ones are scared. If this place closes, sixty families...",
         "worried"),
       L("hayashi", "Funny. You understand these machines better than the boss's whole family. What did you say you "
@@ -865,7 +865,7 @@ scenes = [
       L("granny", "And a room for me, I hope. That house is full of terrible cooks now.", "teasing"),
       L("misaki", "Granny! Dad's curry is getting better!", "laughing"),
       L("granny", "It's getting browner.", "deadpan"), pos="granny:l,misaki:r"),
-    S("only one person: close-up of {MISAKI_HOME} looking up at him, blushing and smiling, {NEWHOUSE}",
+    S("only one person: close-up of {MISAKI_HOME} alone, looking up toward someone off-frame, blushing and smiling, {NEWHOUSE}",
       L("misaki", "Then let me cook the first dinner. You've cooked for my family for three years.", "shy"),
       L("misaki", "Welcome home, Ryota.", "soft, happy"), react="ryota:smile:r"),
     S("only one person: close-up of {RYOTA_CASUAL} smiling, a little teary, cherry blossoms in the air, {NEWHOUSE}",
