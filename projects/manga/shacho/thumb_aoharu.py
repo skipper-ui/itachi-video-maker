@@ -36,12 +36,12 @@ RIGHT = ("scene51.png", (1180, 0, 3080, 2000))     # the new CEO blushes beside 
 VERSIONS = {
     1: dict(bubbles=[("YOU WON'T SHRED IT? BASEMENT. STARTING TODAY!", "r", 370, 95, 34, 16, (225, 220)),
                      ("BUT THE KIDS' COOKIES HAVE PEANUTS!", "m", 280, 610, 36, 13, (475, 545))],
-            tags=[("MY BOSS", 232, 290, (210, 310), "magenta")],
+            tags=[("MY BOSS", 240, 292, "l", None, "magenta")],
             captions=[]),
 }
 RIGHT_BUBBLES = [("THE GIRL YOU SAVED AT THE BAR? I'M THE NEW CEO.", "f", 1000, 615, 36, 18, (775, 470))]
-RIGHT_TAGS = [("NEW CEO", 795, 330, (768, 350), "magenta"),
-              ("TO DIRECTOR", 1030, 300, (1125, 262), "blue")]
+RIGHT_TAGS = [("NEW CEO", 800, 332, "l", None, "magenta"),
+              ("TO DIRECTOR", 1030, 306, "u", 1125, "blue")]
 RIGHT_CAPTIONS = [("THAT MONDAY...", 700, 12, 34)]
 
 
@@ -142,8 +142,8 @@ def make(v):
     d = ImageDraw.Draw(canvas)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(10, 10, 10), width=20)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
-    for text, x, y, tip, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
-        marks.tag(canvas, text, x, y, tip, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34)
+    for text, x, y, point, at, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
+        marks.tag(canvas, text, x, y, point, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34, at=at)
     for text, x, y, size in VERSIONS[v]["captions"] + RIGHT_CAPTIONS:
         marks.caption(canvas, text, x, y, size)
     for text, who, cx, cy, size, width, tail in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:

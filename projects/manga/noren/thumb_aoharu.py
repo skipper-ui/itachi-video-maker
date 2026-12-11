@@ -36,12 +36,12 @@ RIGHT = ("thumb/right_kaito_shiori.png", (850, 0, 2993, 2304))  # new art: Kaito
 VERSIONS = {
     1: dict(bubbles=[("REN GETS THE SHOP. YOU DELIVER BENTOS.", "m", 305, 125, 38, 12, (150, 235)),
                      ("12 YEARS OF COOKING? THANKS, BRO!", "r", 420, 625, 40, 15, (585, 455))],
-            tags=[("MY DAD", 122, 246, (92, 266), "blue")],
+            tags=[("MY DAD", 128, 290, "l", None, "blue")],
             captions=[]),
 }
 RIGHT_BUBBLES = [("MY DAD OWNS THE COMPANY. BE OUR HEAD CHEF!", "f", 1000, 615, 40, 15, (1120, 470))]
-RIGHT_TAGS = [("PRESIDENT'S DAUGHTER", 915, 330, (1135, 298), "magenta"),
-              ("TO HEAD CHEF", 690, 420, (800, 372), "blue")]
+RIGHT_TAGS = [("PRESIDENT'S DAUGHTER", 900, 336, "u", 1120, "magenta"),
+              ("TO HEAD CHEF", 690, 426, "u", 800, "blue")]
 RIGHT_CAPTIONS = [("TWO WEEKS LATER...", 925, 8, 34)]
 ARROW = None  # owner: no arrow on NOREN
 
@@ -143,8 +143,8 @@ def make(v):
     d = ImageDraw.Draw(canvas)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(10, 10, 10), width=20)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
-    for text, x, y, tip, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
-        marks.tag(canvas, text, x, y, tip, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34)
+    for text, x, y, point, at, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
+        marks.tag(canvas, text, x, y, point, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34, at=at)
     for text, x, y, size in VERSIONS[v]["captions"] + RIGHT_CAPTIONS:
         marks.caption(canvas, text, x, y, size)
     for text, who, cx, cy, size, width, tail in VERSIONS[v]["bubbles"] + RIGHT_BUBBLES:

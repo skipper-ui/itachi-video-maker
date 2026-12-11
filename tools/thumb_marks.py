@@ -3,7 +3,7 @@ and yellow caption boxes ("TWO WEEKS LATER..."), as in the owner's reference thu
 
     from thumb_marks import bubble, tag, caption
     bubble(img, "TEXT", "m", cx, cy, size, width, tail=(x, y))   # tail tip points at the speaker
-    tag(img, "MY DAD", x, y, tip=(x, y), bg=BLUE, fg=YELLOW)     # box at (x, y), pointer to tip
+    tag(img, "MY DAD", x, y, point="l", bg=BLUE)               # arrow end faces the character
     caption(img, "TWO WEEKS LATER...", x, y)
 """
 import math
@@ -79,23 +79,31 @@ def caption(img, text, x, y, size=40):
     return _box(img, text, x, y, size, YELLOW, BLACK)
 
 
-def tag(img, text, x, y, tip, bg=BLUE, fg=YELLOW, size=36):
-    """A name tag with a pointer from the nearest side of the box to tip."""
-    x0, y0, x1, y1 = _box(img, text, x, y, size, bg, fg)
-    tx, ty = tip
-    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
-    half = (y1 - y0) * 0.42
-    if x0 <= tx <= x1:  # pointer up or down
-        side = y0 if ty < y0 else y1
-        bx = min(max(tx, x0 + half + 6), x1 - half - 6)
-        base = [(bx - half, side), (bx + half, side)]
-    else:  # pointer left or right
-        side = x0 if tx < x0 else x1
-        by = min(max(ty, y0 + half + 4), y1 - half - 4)
-        base = [(side, by - half), (side, by + half)]
+def tag(img, text, x, y, point="l", bg=BLUE, fg=YELLOW, size=36, at=None):
+    """A name tag drawn as one solid shape with one outline.
+
+    point "l"/"r": the whole left or right end becomes an arrow point (like the "MY EX" tag).
+    point "u"/"d": a notch on the top or bottom edge, centred on x=at (default the middle of the tag).
+    """
+    f = font(size)
+    pad = round(size * 0.32)
+    w, h = f.getlength(text) + 2 * pad, size + 2 * pad - 4
+    W, _ = img.size
+    x = min(max(x, 8), W - w - 8)
+    x0, y0, x1, y1 = x, y, x + w, y + h
+    my = (y0 + y1) / 2
+    deep = h * 0.55
+    if point == "l":
+        pts = [(x0 - deep, my), (x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+    elif point == "r":
+        pts = [(x0, y0), (x1, y0), (x1 + deep, my), (x1, y1), (x0, y1)]
+    else:
+        cx = min(max(at if at is not None else (x0 + x1) / 2, x0 + h * 0.6), x1 - h * 0.6)
+        half = h * 0.42
+        if point == "u":
+            pts = [(x0, y0), (cx - half, y0), (cx, y0 - deep), (cx + half, y0), (x1, y0), (x1, y1), (x0, y1)]
+        else:
+            pts = [(x0, y0), (x1, y0), (x1, y1), (cx + half, y1), (cx, y1 + deep), (cx - half, y1), (x0, y1)]
     d = ImageDraw.Draw(img)
-    # black outline, then the coloured pointer over it
-    ang = math.atan2(ty - my, tx - mx)
-    grow = [(p[0] - 5 * math.cos(ang), p[1] - 5 * math.sin(ang)) for p in base]
-    d.polygon([grow[0], grow[1], (tx + 4 * math.cos(ang), ty + 4 * math.sin(ang))], fill=BLACK)
-    d.polygon([base[0], base[1], (tx, ty)], fill=bg)
+    d.polygon(pts, fill=bg, outline=BLACK, width=5)
+    d.text((x0 + pad, y0 + pad - size * 0.14), text, font=f, fill=fg, stroke_width=max(1, size // 22), stroke_fill=fg)
