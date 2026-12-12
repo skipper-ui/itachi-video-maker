@@ -755,7 +755,9 @@ scenes = [
       L("shinomiya", "Three factories. Osaka, Nagoya, Kawasaki. Every investor fell through. Every piece of land went to "
         "the same developer.", "crisp"),
       L("shinomiya", "And Tachibana Seiki was number four.", "cold")),
-    S("only one person: close-up of {RYOTA_SUIT} sitting upright in his chair, holding a phone on speaker up in one hand, looking ahead with a cool calm gaze, {BOARDROOM}",
+    S("only one person: {RYOTA_SUIT} sitting in the tall black leather chair at the far head of the long glossy table, "
+      "the whole length of the table stretching toward the viewer in front of him, holding a phone on speaker up in "
+      "one hand, a cool calm gaze, {BOARDROOM}",
       L("ryota", "Mr. Developer. This is Aozora Capital. We're financing Tachibana Seiki as of today.", "calm"),
       L("dev", "Aozora? Then the land deal is dead. Kuroki, you told me this was a sure thing! We're done.",
         "angry, on the phone")),
