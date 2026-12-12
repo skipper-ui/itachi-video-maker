@@ -778,7 +778,7 @@ scenes = [
     S("only one person: close-up of {GOZO_SUIT} with tears of anger in his eyes, {BOARDROOM}",
       L("gozo", "And I believed you. Because he had no money, I believed he had no honor.", "breaking"),
       react="erika:cry:l"),
-    S("only one person: close-up of {KAZUKO} standing on the floor next to the table, one hand resting on its edge, her face pale and shaken, her body fully in front of the table, {BOARDROOM}",
+    S("only one person: close-up of {KAZUKO} standing alone with her hands clasped at her chest, her face pale and shaken, in an open corner of a modern office floor high above the city, standing on the bare floor in front of floor-to-ceiling windows over the city in the afternoon, no table and no furniture anywhere near her, a plain gray carpet, her whole body from head to knees visible",
       L("kazuko", "He made six lunches every morning. He drove Mother to the hospital. He fixed the factory heater.",
         "slowly realizing"),
       L("kazuko", "And I made him eat standing up.", "ashamed, whisper"), react="ryota:sad:r"),
@@ -802,7 +802,7 @@ scenes = [
     S("only one person: close-up of {GOZO_SUIT} standing on the floor beside the table, bowing deeply from the waist, his eyes shut and tears on his cheeks, humbled, {BOARDROOM}",
       L("gozo", "I treated you like a servant for three years. And you saved my father's factory.", "breaking"),
       L("gozo", "...Thank you. Son.", "crying")),
-    S("only one person: close-up of {KAZUKO} standing on the floor beside the table, bowing from the waist with her hands folded in front of her, her face red with shame, her body fully clear of the table, {BOARDROOM}",
+    S("only one person: close-up of {KAZUKO} standing alone, bowing from the waist with her hands folded in front of her, her face red with shame, in an open corner of a modern office floor high above the city, standing on the bare floor in front of floor-to-ceiling windows over the city in the afternoon, no table and no furniture anywhere near her, a plain gray carpet, her whole body from head to knees visible",
       L("kazuko", "Ryota-san. I... I was wrong. About everything.", "stiff, ashamed"),
       react="ryota:smile:r"),
     S("only two people: {MISAKI_DRESS} on the right slipping her hand into the hand of {RYOTA_SUIT} beside her, "
