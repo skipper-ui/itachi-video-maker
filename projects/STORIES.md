@@ -8,7 +8,7 @@ build.py)**, so the characters look and sound the same. Copy the old build.py as
 Channel: Manga Fever. Host/outro: Hana, voiced by Aerisita (`vGQNBgLaiM3EdZtxIiuY`). House style: projects/manga/STYLE.md.
 Names already used for leads (avoid reusing them for new, unrelated leads): Haruto (twice: FURUSATO, KIZUNA),
 Mio (twice: FURUSATO's sister, KIZUNA), Ren, Sota, Saki, Nanami, Hikari, Akari, Ji-ho, Yeon-ah, Mori (twice), Mom/Dad, Yui, Takeshi, Shun, Reiko, Kana, Chiyo, Hitomi, Sora, Natsu, Hina, Daiki, Yuto, Izumi, Shinji, Momo, Shion, Rei, Kaede, Kyoko, Tetsu, Minato, Rin, Tsubaki, Nagisa, Gouda, Taichi, Koharu, Hotaru, Kaito, Ayaka, Kimie, Sayuri, Sho, Kuroda, Tome, Sosuke, Nao, Karen, Junpei, Kinu, Yusei, Aoi, Setsuko, Shuji,
-Hattori, Tamaki, Sumire, Takumi, Ruri, Seira, Kuga, Kyosuke, Shige, Fumi,
+Hattori, Tamaki, Sumire, Takumi, Ruri, Seira, Kuga, Kyosuke, Shige, Fumi, Ryota, Misaki, Gozo, Daigo, Erika (twice: FURUSATO, MUKO),
 and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 
 ---
@@ -436,3 +436,20 @@ Biggest Client Only Trusted Me...". Theme: family favoritism (owner's pick). For
   network secret (the proxy injects it into every api.elevenlabs.io request) voiced the voice-library lines.
 - **Thumbnail:** thumb_aoharu.py: MY DAD "REN, THE SHOP IS YOURS." + SPOILED BRO "DELIVERY BOY. MINIMUM WAGE!" ->
   PRESIDENT'S DAUGHTER "CHEF KAITO MIZUNO. IF HE SAYS YES." / Kaito "...YES."
+
+## MUKO (manga dub, 21:56, 153 panels; AoHaru format)
+  `projects/manga/muko/`, art and voices in `output/manga/muko/` (refs/ holds the portraits). Title: "My Wife's Family
+  Treated Me Like Their Servant for 3 Years! But When Their Factory Was Sinking…[RomCom Manga Dub]"
+  - **Story:** Ryota Kirigaya (31) has been the Tachibana family's live-in "houseboy" for three years: six lunches at
+    5 a.m., leftovers at the sink. He is secretly the founder of Aozora Capital, a firm that rescues factories and keeps
+    their workers. Erika's fiancé Daigo Kuroki brings a contract whose page eleven hands the factory land to him in 30
+    days; Ryota warns them and gets water in his face. Erika plants Gozo's gold watch in his apron and he is thrown out;
+    his wife Misaki only says "...Go." Twist: Misaki stayed to gather proof (Granny's room camera, Daigo's call to the
+    developer) and has known about Aozora since year one. In the boardroom Gozo begs the president, and the chair turns.
+  - **Ending:** Aozora invests on three conditions (all 60 workers stay, Hayashi trains apprentices, Gozo cooks Sunday
+    dinner). Gozo finds his father's hand plane, restored by Ryota. Daigo drops Erika; she works in the factory canteen.
+    Ryota and Misaki move into their own small house.
+  - **Open threads (episode 2):** the developer behind Daigo is Kirigaya Holdings, Ryota's own father's company.
+  - **Keyword:** MUKO. Promo: `promo.py` (54.7 s, scenes 0-6 and 8). Thumbnail: `thumb_aoharu.py` (new art for the right
+    half in output/manga/muko/thumb/right.png). Chapters: `chapters.py`. Description: `description.md`.
+  - **Cast:** Ryota, Misaki, Gozo, Kazuko, Erika, Daigo, Granny Hisae, Shinomiya, Hayashi (C dict and CAST in build.py).
