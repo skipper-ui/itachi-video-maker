@@ -284,8 +284,8 @@ class Short:
         v = 50 if t >= roll else int(50 * ease(t / roll))
         pop = back((t - roll) / 0.35) if t >= roll else 1.0
         num = text_img(str(v), 300, fill=YELLOW if v == 50 else (255, 255, 255), stroke=16)
-        paste_center(c, num, W / 2, 330, scale=1.0 + 0.25 * (1 - pop) if t >= roll else 1.0)
-        paste_center(c, text_img("SUBSCRIBERS", 78, stroke=9), W / 2, 540)
+        paste_center(c, num, W / 2, 270, scale=1.0 + 0.25 * (1 - pop) if t >= roll else 1.0)
+        paste_center(c, text_img("SUBSCRIBERS", 78, stroke=9), W / 2, 470)
 
     def frame(self, t):
         b = next(x for x in self.beats if x["start"] <= t < x["end"]) if t < self.total else self.beats[-1]
@@ -301,11 +301,11 @@ class Short:
                 if lt >= 1.6:
                     self.confetti_burst.draw(c, lt - 1.6)
             else:
-                paste_center(c, text_img("50", 300, fill=YELLOW, stroke=16), W / 2, 330,
+                paste_center(c, text_img("50", 300, fill=YELLOW, stroke=16), W / 2, 230,
                              scale=1.0 + 0.05 * math.sin(lt * 9))
-                paste_center(c, text_img("SUBSCRIBERS", 78, stroke=9), W / 2, 540)
+                paste_center(c, text_img("SUBSCRIBERS", 78, stroke=9), W / 2, 420)
                 self.confetti_rain.draw(c, lt + 0.6)
-                paste_center(c, cap, W / 2, 760, scale=0.6 + 0.4 * cap_in)
+                paste_center(c, cap, W / 2, 1700, scale=0.6 + 0.4 * cap_in)
             return c
         if pic in MONTAGE:
             items = self.mont[pic]
@@ -354,7 +354,7 @@ class Short:
             return c
         if pic == "point":
             c = self.hana_full(b, lt, "point")
-            paste_center(c, cap, W / 2, 250, scale=0.7 + 0.3 * cap_in)
+            paste_center(c, cap, W / 2, 190, scale=0.7 + 0.3 * cap_in)
             self.subscribe(c, lt)
             return c
         if pic == "wall":
@@ -383,7 +383,9 @@ class Short:
         rnd = random.Random(11)
         d = ImageDraw.Draw(c)
         for _ in range(16):
-            x0, sp, ph, r = rnd.uniform(80, W - 80), rnd.uniform(140, 260), rnd.uniform(0, 3), rnd.uniform(18, 34)
+            # hearts rise along the sides only, never across Hana's face
+            x0 = rnd.choice((rnd.uniform(60, 230), rnd.uniform(W - 230, W - 60)))
+            sp, ph, r = rnd.uniform(140, 260), rnd.uniform(0, 3), rnd.uniform(18, 34)
             y = H + 60 - ((t + ph) * sp) % (H * 0.8)
             x = x0 + 25 * math.sin(t * 2 + ph)
             col = (255, 90, 160) if r > 26 else (255, 160, 200)
@@ -425,12 +427,12 @@ class Short:
             d.rectangle((bx, by + 34, bx + 60, by + 58), fill=(255, 255, 255))
             d.ellipse((bx + 22, by + 58, bx + 38, by + 74), fill=(255, 255, 255))
         s = back((t - 0.25) / 0.3) * (0.92 if abs(t - tap) < 0.08 else 1.0)
-        paste_center(c, img, W / 2, 470, scale=s)
+        paste_center(c, img, W / 2, 400, scale=s)
         if tap - 0.35 < t < tap + 0.4:  # the tap: a white ring growing from the button
             p = (t - (tap - 0.35)) / 0.75
             r = 30 + 120 * p
             dd = ImageDraw.Draw(c)
-            dd.ellipse((W / 2 + 120 - r, 500 - r, W / 2 + 120 + r, 500 + r), outline=(255, 255, 255), width=10)
+            dd.ellipse((W / 2 + 120 - r, 430 - r, W / 2 + 120 + r, 430 + r), outline=(255, 255, 255), width=10)
 
     def wall_draw(self, c, t):
         cols, cw, ch, gap = 3, 346, 210, 10
