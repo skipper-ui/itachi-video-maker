@@ -636,15 +636,18 @@ def react_circles(scene, out_dir, width, height, genders, scene_idx=0, faces_jso
         side = item.get("side") or ("r" if n % 2 == 0 else "l")
         r, side, x, y = react_spot(side, used, faces, taken, width, height, ring)
         taken.append((x, y, x + 2 * r + 2 * ring, y + 2 * r + 2 * ring))
-        png = out_dir / "faces" / "circles" / f"{face.stem}_{r}_v2.png"
+        png = out_dir / "faces" / "circles" / f"{face.stem}_{r}_v3.png"
         if not png.exists() or png.stat().st_mtime < face.stat().st_mtime:
             from PIL import Image, ImageDraw, ImageOps
             png.parent.mkdir(parents=True, exist_ok=True)
             d = 2 * r
             src = Image.open(face).convert("RGB")
-            side_px = round(min(src.size) * 0.62)  # the head and shoulders: faces are drawn waist-up, head on top
+            # the whole face, hair to chin: faces are drawn as head-and-shoulders portraits, head on top (a tighter
+            # crop cut off the mouth and chin, leaving only the eyes)
+            side_px = round(min(src.size) * 0.84)
             left = (src.width - side_px) // 2
-            img = src.crop((left, 0, left + side_px, side_px)).resize((d, d), Image.LANCZOS)
+            top = round(min(src.size) * 0.01)
+            img = src.crop((left, top, left + side_px, top + side_px)).resize((d, d), Image.LANCZOS)
             mask = Image.new("L", (d * 4, d * 4), 0)
             ImageDraw.Draw(mask).ellipse((0, 0, d * 4 - 1, d * 4 - 1), fill=255)
             mask = mask.resize((d, d), Image.LANCZOS)

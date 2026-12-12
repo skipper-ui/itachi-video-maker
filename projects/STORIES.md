@@ -26,6 +26,9 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner (December 2026): reaction circles are a little bigger** (27% of the frame height
   across, was 21%) **and never cover a character's face.** make_video.py finds the faces first and slides each circle
   along its edge, or to the other edge, until it is clear through the whole camera move.
+- **Rule from the channel owner (December 2026): the face inside a reaction circle is the whole face**, hair to chin
+  with the mouth showing, never just the eyes. make_video.py crops 84% of the head-and-shoulders face picture from the
+  top (it was 62%, which cut off mouths). Check the circles on the faces contact sheet before the render.
 - **Rule from the channel owner (December 2026): description chapters list only the important moments** (about
   8 to 10 key turns: the hook, the twist, the betrayal, the reveal, the climax, the ending), not every section.
 - **Rule from the channel owner (December 2026): never skip the review.** Review every panel first, redraw the bad
