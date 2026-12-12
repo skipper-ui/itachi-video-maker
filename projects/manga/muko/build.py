@@ -423,11 +423,11 @@ scenes = [
       L("erika", "When are we moving into this place for real? I'm sick of Daddy's old house.", "pouting"),
       L("daigo", "Thirty days after he signs. The land sells, and you get the penthouse.", "smooth"),
       pos="erika:l,daigo:r", place="PENTHOUSE", bridge="meanwhile, Daigo's rented penthouse in the city"),
-    S("only one person: close-up of {ERIKA} twirling her hair, bored, the city lights behind her",
+    S("only one person: close-up of {ERIKA} twirling her hair, bored, sitting alone on a white sofa in a glamorous empty penthouse at night, a big window over the distant city lights behind her, nobody else in the room",
       L("erika", "And Daddy's factory? And the old men in there?", "uninterested"),
       L("daigo", "Ancient history. Sweetheart, nobody needs precision parts. Everybody needs apartments.",
         "offscreen, laughing"), react="daigo:smirk:r"),
-    S("only one person: close-up of {ERIKA} narrowing her eyes, a sly smile, the city lights behind her",
+    S("only one person: close-up of {ERIKA} narrowing her eyes, a sly smile, sitting alone on a white sofa in a glamorous empty penthouse at night, a big window over the distant city lights behind her, nobody else in the room",
       L("erika", "Just make sure the houseboy doesn't ruin it. Misaki listens to him sometimes.", "cold"),
       L("daigo", "Then we'll give your father a reason to throw him out.", "offscreen, soft")),
 
@@ -471,8 +471,9 @@ scenes = [
       L("ryota", "Mother, Misaki and I could stand at the end...", "careful"),
       L("kazuko", "You're not in the family register photo. You're the one who takes it.", "cold"),
       pos="kazuko:l,ryota:r"),
-    S("only one person: {RYOTA} seen from behind holding up a camera, the whole family smiling in front of the gate, "
-      "Daigo beside Gozo, {GATE}",
+    S("only six people: {RYOTA} seen from behind in the foreground holding up a camera, in the distance five grown-up "
+      "adults posing at the gate: a gray-haired older man in a dark suit, a woman in a burgundy cardigan, a young woman "
+      "in a red dress, a man in a light gray suit and a woman with long dark brown hair, no children, {GATE}",
       L("ryota", "Say cheese.", "flat"),
       L("hayashi", "Hmph. The only one in that family who fixes our break room heater, and he's not in the photo.",
         "grumbling, offscreen")),
@@ -490,7 +491,7 @@ scenes = [
       "folded slip of paper, {W}, {DINING}, {SPACE}",
       L("erika", "Ooh, let me see the houseboy's! ...'Rent and electricity for the year.' Hahaha!", "cackling"),
       pos="erika:l,ryota:r", react="daigo:laugh:l"),
-    S("only one person: close-up of {RYOTA} looking at the empty envelope in his hands, a small tired smile, {DINING}",
+    S("only one person: close-up of {RYOTA} standing alone, looking at the empty envelope in his hands, a small tired smile, nobody else in the frame, {DINING}",
       L("ryota", "Thank you, Father. It's... very clear.", "quiet"),
       L("gozo", "A man is worth his wallet, Ryota. Remember that.", "offscreen, flat"), react="misaki:sad:l"),
 
