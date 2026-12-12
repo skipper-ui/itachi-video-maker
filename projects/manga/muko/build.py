@@ -212,7 +212,7 @@ scenes = [
     S("only one person: {RYOTA_SUIT} sitting in a tall black leather chair that has just turned around, calm, hands "
       "folded on the glossy table, {BOARDROOM}",
       L("ryota", "Anything, Father? Then let's start with the truth.", "calm, quiet"), react="gozo:shock:l"),
-    S("only one person: close-up of {ERIKA} pointing with a shaking finger, eyes wide in horror, {BOARDROOM}",
+    S("only one person: close-up of {ERIKA} pointing forward with one hand, a single straight index finger with the other fingers curled in, a natural well-drawn hand, eyes wide in horror, {BOARDROOM}",
       L("erika", "Wait... THE SERVANT?!", "shrieking"), react="daigo:sweat:r"),
 
     # ---- The Beginning ----
@@ -300,15 +300,15 @@ scenes = [
       L("daigo", "And this is... the waiter?", "amused"),
       L("erika", "That's Misaki's husband. He doesn't work. He just... lives here.", "giggling"),
       pos="daigo:l,ryota:r", react="erika:laugh:l"),
-    S("only one person: close-up of {DAIGO} sliding {CONTRACT} across the table toward the head of the table, a "
-      "fountain pen on top, {DINING}",
+    S("only one person: close-up of {DAIGO} sitting upright at the table, his face clearly visible with a smooth confident smile, "
+      "sliding {CONTRACT} across the table toward the head of the table, a fountain pen on top, {DINING}",
       L("daigo", "Father, I know the factory is struggling. My investor can put in two hundred million yen.", "warm, "
         "persuasive"),
       L("daigo", "Sign tonight, and the money arrives next month.", "smiling")),
     S("only one person: close-up of {GOZO_SUIT} picking up the fountain pen, eyes shining with hope, {DINING}",
       L("gozo", "Two hundred million... Sixty workers... We'd be saved.", "moved, hopeful"), react="ryota:frown:r"),
-    S("only one person: close-up of {RYOTA} standing behind the chairs, eyes fixed on the contract on the table, "
-      "serious, {DINING}",
+    S("only one person: close-up of {RYOTA} standing on the floor at the side of the single long table, his eyes open "
+      "and looking down at the contract on the table, a worried frown, {DINING}",
       L("ryota", "Page eleven. If the money is late, the factory land goes to Daigo's firm. In thirty days.",
         "thinking, sharp"),
       L("ryota", "I could end this with one sentence. If I told them who I am, they'd listen.", "thinking"),
@@ -379,7 +379,7 @@ scenes = [
       L("staff", "Kazuko-san, your son-in-law is always sweeping. Such a hard worker!", "friendly"),
       L("kazuko", "Hard worker? He's unemployed. He lives off us. Poor Misaki married beneath her.", "loud, cold"),
       pos="kazuko:l", place="GARDEN", bridge="the next morning, the front garden gate"),
-    S("only one person: close-up of {RYOTA_CASUAL} sweeping, his face calm, a few fallen leaves, a sunny residential "
+    S("only one person: close-up of {RYOTA_CASUAL} sweeping with one single bamboo broom held in both hands, his face calm, a few fallen leaves, a sunny residential "
       "street",
       L("ryota", "Loud enough for the whole street. Mother had a gift.", "thinking, dry"),
       L("staff", "Oh my... unemployed? At his age?", "whispering, offscreen")),
@@ -467,7 +467,7 @@ scenes = [
       L(N, "The factory's fortieth anniversary.", "neutral"),
       L("gozo", "The family photo! Daigo, stand next to me.", "proud"),
       bridge="the factory's fortieth anniversary, the front gate"),
-    S("only two people: {KAZUKO} on the left pushing a camera into the hands of {RYOTA} on the right, {GATE}, {SPACE}",
+    S("only two people: {KAZUKO} on the left pushing one camera toward {RYOTA} on the right, she holds it with her two hands and he reaches with his two hands, natural well-drawn hands, {GATE}, {SPACE}",
       L("kazuko", "You. Take the picture.", "brisk"),
       L("ryota", "Mother, Misaki and I could stand at the end...", "careful"),
       L("kazuko", "You're not in the family register photo. You're the one who takes it.", "cold"),
@@ -740,7 +740,7 @@ scenes = [
       "{BOARDROOM}, {SPACE}",
       L("erika", "Wait... THE SERVANT?!", "shrieking"),
       L("kazuko", "Ryota?! In a suit?!", "gasping"), pos="erika:l,kazuko:l"),
-    S("only one person: close-up of {DAIGO_SAD} standing up behind the table with both feet on the floor, sweating and pointing angrily, {BOARDROOM}",
+    S("only one person: close-up of {DAIGO_SAD} standing on the floor beside his chair, the table edge at his waist in front of him, never on top of the table, sweating and pointing angrily, {BOARDROOM}",
       L("daigo", "This is a trick! He's a thief! He stole his father-in-law's watch!", "panicking, loud"),
       react="ryota:frown:r"),
     S("only two people: {MISAKI_DRESS} on the right walking into the boardroom holding up a tablet with a plain blue "
@@ -755,7 +755,7 @@ scenes = [
       L("shinomiya", "Three factories. Osaka, Nagoya, Kawasaki. Every investor fell through. Every piece of land went to "
         "the same developer.", "crisp"),
       L("shinomiya", "And Tachibana Seiki was number four.", "cold")),
-    S("only one person: close-up of {RYOTA_SUIT} holding a phone on speaker over the table, calm, {BOARDROOM}",
+    S("only one person: close-up of {RYOTA_SUIT} sitting upright in his chair, holding a phone on speaker up in one hand, looking ahead with a cool calm gaze, {BOARDROOM}",
       L("ryota", "Mr. Developer. This is Aozora Capital. We're financing Tachibana Seiki as of today.", "calm"),
       L("dev", "Aozora? Then the land deal is dead. Kuroki, you told me this was a sure thing! We're done.",
         "angry, on the phone")),
@@ -778,7 +778,7 @@ scenes = [
     S("only one person: close-up of {GOZO_SUIT} with tears of anger in his eyes, {BOARDROOM}",
       L("gozo", "And I believed you. Because he had no money, I believed he had no honor.", "breaking"),
       react="erika:cry:l"),
-    S("only one person: close-up of {KAZUKO} gripping the edge of the table, her face pale, {BOARDROOM}",
+    S("only one person: close-up of {KAZUKO} standing on the floor next to the table, one hand resting on its edge, her face pale and shaken, her body fully in front of the table, {BOARDROOM}",
       L("kazuko", "He made six lunches every morning. He drove Mother to the hospital. He fixed the factory heater.",
         "slowly realizing"),
       L("kazuko", "And I made him eat standing up.", "ashamed, whisper"), react="ryota:sad:r"),
@@ -799,10 +799,10 @@ scenes = [
     S("only one person: close-up of {RYOTA_SUIT} with a small smile, {BOARDROOM}",
       L("ryota", "Three. Every Sunday, Father, you cook dinner for your family. Yourself.", "warm"),
       react="gozo:shock:l"),
-    S("only one person: close-up of {GOZO_SUIT} bowing deeply, his shoulders shaking, {BOARDROOM}",
+    S("only one person: close-up of {GOZO_SUIT} standing on the floor beside the table, bowing deeply from the waist, his eyes shut and tears on his cheeks, humbled, {BOARDROOM}",
       L("gozo", "I treated you like a servant for three years. And you saved my father's factory.", "breaking"),
       L("gozo", "...Thank you. Son.", "crying")),
-    S("only one person: close-up of {KAZUKO} bowing stiffly, her face red with shame, {BOARDROOM}",
+    S("only one person: close-up of {KAZUKO} standing on the floor beside the table, bowing from the waist with her hands folded in front of her, her face red with shame, her body fully clear of the table, {BOARDROOM}",
       L("kazuko", "Ryota-san. I... I was wrong. About everything.", "stiff, ashamed"),
       react="ryota:smile:r"),
     S("only two people: {MISAKI_DRESS} on the right slipping her hand into the hand of {RYOTA_SUIT} beside her, "
