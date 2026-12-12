@@ -1114,7 +1114,7 @@
    ],
    "place": "SINK",
    "pos": {
-    "granny": "l",
+    "granny": "tl",
     "ryota": "r"
    }
   },
@@ -2377,7 +2377,7 @@
    ],
    "place": "DINING",
    "pos": {
-    "misaki": "l",
+    "misaki": "tc",
     "ryota": "r"
    },
    "react": [

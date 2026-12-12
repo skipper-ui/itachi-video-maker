@@ -370,7 +370,7 @@ scenes = [
     S("only two people: {GRANNY} on the left shuffling into the kitchen holding out a small plate with a piece of "
       "grilled fish, {RYOTA_CASUAL} on the right, {SINK}, {SPACE}",
       L("granny", "Ryo-chan. Take my fish. You cooked it, you should taste it.", "whispering, kind"),
-      L("ryota", "Granny, you need your protein.", "soft"), pos="granny:l,ryota:r"),
+      L("ryota", "Granny, you need your protein.", "soft"), pos="granny:tl,ryota:r"),
     S("only two people: {KAZUKO} on the left snatching the small plate back from {GRANNY}, {SINK}, {SPACE}",
       L("kazuko", "Mother! Don't spoil him. He'll start thinking he's family.", "sharp"),
       react="ryota:sad:r"),
@@ -592,7 +592,7 @@ scenes = [
     S("only two people: {RYOTA} on the right turning to {MISAKI_HOME} on the left, who stands with her eyes lowered, "
       "{DINING}, {SPACE}",
       L("ryota", "Misaki. You know I didn't do this.", "pleading, quiet"),
-      L("misaki", "...Go, Ryota.", "flat, cold"), pos="misaki:l,ryota:r", react="erika:smirk:l"),
+      L("misaki", "...Go, Ryota.", "flat, cold"), pos="misaki:tc,ryota:r", react="erika:smirk:l"),
     S("only one person: close-up of {RYOTA} frozen, eyes wide, a single tear, {DINING}",
       L("ryota", "...I see.", "broken whisper")),
 
