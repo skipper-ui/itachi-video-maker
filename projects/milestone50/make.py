@@ -219,8 +219,10 @@ class Short:
             a["end"] = b["start"]
         self.beats[-1]["end"] = t - GAP + TAIL
         self.total = self.beats[-1]["end"]
-        art = OUT / "art"
-        self.hana = {k: cover(Image.open(art / f"scene{v:02d}.png").convert("RGB"), W, H) for k, v in POSES.items()}
+        # a pose with a softened background (soften.py: the room blurred behind her) is used in place of the drawing
+        pick = lambda v: next(p for p in (OUT / "art_soft" / f"scene{v:02d}.png", OUT / "art" / f"scene{v:02d}.png")
+                              if p.exists())
+        self.hana = {k: cover(Image.open(pick(v)).convert("RGB"), W, H) for k, v in POSES.items()}
         host = Image.open(MANGA / "muko" / "refs" / "host.png").convert("RGB")
         self.circle = circle_face(host, 300)
         self.circle_big = circle_face(host, 380)
