@@ -29,6 +29,10 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner (December 2026): the face inside a reaction circle is the whole face**, hair to chin
   with the mouth showing, never just the eyes. make_video.py crops 84% of the head-and-shoulders face picture from the
   top (it was 62%, which cut off mouths). Check the circles on the faces contact sheet before the render.
+- **Rule from the channel owner (December 2026): clean up each episode once its video is approved.** Delete
+  `rejected/` (panels and thumbnail drafts), shrink the panels back to 1024x576, and remove render leftovers
+  (`*.react.png`, `*.mp4.key`, promo part files). Keep the master, the send video, the promo, the thumbnail and
+  the voice files.
 - **Rule from the channel owner (December 2026): nothing on a thumbnail covers a face: not bubbles, not name tags,
   not captions.** The thumb script saves `thumbnail-N_base.png` (the art before marks); run
   `~/.venvs/imagegen/bin/python tools/thumb_face_check.py BASE FINAL --out sheet.jpg` and fix every COVERED face
