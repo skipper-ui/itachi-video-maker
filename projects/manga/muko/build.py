@@ -483,8 +483,9 @@ scenes = [
       react="ryota:smile:r"),
 
     # ---- New Year ----
-    S("only five people: {GOZO_HOME} at the head of the long table handing out {ENVELOPE}s, {KAZUKO}, {ERIKA}, "
-      "{DAIGO} and {MISAKI_HOME} around the table, {DINING}, {SPACE}",
+    S("only five people: {GOZO_HOME} at the head of the long table handing out {ENVELOPE}s, {KAZUKO} and "
+      "{ERIKA} on the left side of the table, {DAIGO} and {MISAKI_HOME} on the right side, exactly five people and "
+      "nobody else, {DINING}, {SPACE}",
       L(N, "New Year's Day.", "neutral"),
       L("gozo", "Otoshidama for everyone. Daigo, here. A little extra for my future son.", "jovial"),
       bridge="New Year's Day, the family dining room"),
@@ -825,8 +826,9 @@ scenes = [
       L(N, "The first Sunday.", "neutral"),
       L("gozo", "Curry! It's... a little black. It's flavor!", "proud, nervous"),
       bridge="the first Sunday, the family kitchen"),
-    S("only three people: {GRANNY}, {RYOTA_CASUAL} and {MISAKI_HOME} at the dining table laughing, plates of very dark "
-      "curry in front of them, {DINING}, {SPACE}",
+    S("only three people at the dining table laughing, plates of very dark curry in front of them: {GRANNY} sitting on "
+      "the left, {RYOTA_CASUAL} sitting in the middle, and {MISAKI_HOME} sitting alone on the right, exactly one "
+      "young woman in the picture, {DINING}, {SPACE}",
       L("granny", "It's terrible! I love it!", "laughing"),
       L("ryota", "Seconds, please, Father.", "smiling"), pos="granny:l,ryota:r", bridge="the dining room"),
     S("only one person: {ERIKA_APRON} washing a mountain of dishes in a factory canteen, {FACTORY}",
