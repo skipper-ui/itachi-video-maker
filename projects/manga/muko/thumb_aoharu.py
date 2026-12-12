@@ -30,7 +30,7 @@ YELLOW = (255, 230, 0)
 LEFTS = {
     1: ("scene24.png", (620, 0, 3308, 2304)),   # Erika throws water in Ryota's face at her engagement dinner
 }
-RIGHT = ("thumb/right.png", (341, 0, 3755, 4096))  # new art (4096 square): Ryota, Gozo bowing, Erika
+RIGHT = ("thumb/right.png", (800, 240, 3380, 3336))  # new art (4096 square): Ryota, Gozo bowing, Erika
 
 # The bubbles tell the story as a little conversation, like the owner's reference thumbnail. No arrow.
 # bubble: (text, who, cx, cy, size, wrap width, tail tip pointing at the speaker)
@@ -40,10 +40,10 @@ VERSIONS = {
             tags=[("WIFE'S SISTER", 20, 300, "r", None, "magenta")],
             captions=[]),
 }
-RIGHT_BUBBLES = [("PLEASE, PRESIDENT! SAVE MY FACTORY!", "m", 905, 615, 34, 12, (860, 470)),
-                  ("THE SERVANT?!", "f", 1150, 120, 38, 8, (1170, 250))]
-RIGHT_TAGS = [("FATHER-IN-LAW", 790, 330, "r", None, "blue")]  # owner: no tag on the main character
-RIGHT_CAPTIONS = [("ONE MONTH LATER...", 770, 12, 34)]
+RIGHT_BUBBLES = [("PLEASE, PRESIDENT! SAVE MY FACTORY!", "m", 860, 540, 30, 11, (835, 385)),
+                 ("THE SERVANT?!", "f", 1160, 575, 36, 8, (1185, 330))]
+RIGHT_TAGS = [("FATHER-IN-LAW", 755, 190, "d", 835, "blue")]  # owner: no tag on the main character
+RIGHT_CAPTIONS = [("ONE MONTH LATER...", 1010, 655, 28)]
 
 def font(size):
     return ImageFont.truetype(str(FONT), size)
