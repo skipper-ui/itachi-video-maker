@@ -79,7 +79,8 @@ P = {
     "KITCHEN": ("in a big old-fashioned Japanese family house kitchen before dawn, a gas stove with steaming pots, a "
                 "long wooden counter with six open lunch boxes, a window with the dark blue sky, warm yellow light"),
     "DINING": ("in a large Japanese family dining room at night, a long dark wooden table with many dishes, sliding "
-               "paper doors, a big plain wall scroll with nothing written on it, warm lamp light"),
+               "paper doors, a big plain wall scroll with nothing written on it, warm lamp light, the other chairs empty, "
+               "no other people"),
     "SINK": ("at the kitchen sink of a big Japanese family house at night, a dish rack, the doorway to the bright "
              "dining room behind"),
     "LAUNDRY": ("in a tiny laundry room at night, a washing machine, a folded ironing board, a small stool, the glow of "
@@ -510,7 +511,7 @@ scenes = [
       L("granny", "Ryo-chan, eat. My mother's porridge. With a pickled plum.", "gentle"),
       L("ryota", "Granny, you'll catch my cold...", "weak"), pos="granny:l,ryota:r",
       bridge="that night, Granny's tatami room"),
-    S("only one person: close-up of {GRANNY} patting his hand, smiling, {GRANNY_ROOM}",
+    S("only one person: close-up of {GRANNY} alone, reaching out to pat a hand just outside the frame, smiling, nobody else in the room, {GRANNY_ROOM}",
       L("granny", "You're a better man than all of them put together. My late husband used to say...", "warm"),
       L("granny", "Show them who you are, not what you have.", "soft, wise")),
     S("only one person: {MISAKI_HOME} standing alone in the dark hallway outside the sliding paper door, her hand "
@@ -524,19 +525,19 @@ scenes = [
       L(N, "Midnight. My real office.", "neutral"),
       L("shinomiya", "Boss. You look terrible.", "dry, from the laptop"),
       bridge="midnight, the tiny laundry room"),
-    S("only one person: close-up of a laptop screen showing {SHINOMIYA} on a video call in a bright modern office, "
-      "{LAUNDRY}",
+    S("only one person: close-up of {SHINOMIYA} alone at her desk on a video call with a small earpiece, brisk, "
+      "in a calm modern office on a high floor at night, glass walls, a big window over the city lights, a laptop on the desk, nobody else in the room",
       L("shinomiya", "Aozora Capital, emergency meeting. Tachibana Seiki has asked us for a rescue. Again.", "brisk"),
       L("shinomiya", "Their foreman wrote the letter himself. A Mr. Hayashi. Shall I say no a third time?", "dry")),
     S("only one person: close-up of {RYOTA_CASUAL} in the laptop glow, calm and sharp, {LAUNDRY}",
       L("ryota", "Not yet. The family has a new friend. Daigo Kuroki. Look into him for me.", "low, focused"),
       L("ryota", "Yes. I'm the founder of Aozora Capital. The quiet one. The face nobody's ever seen.",
         "thinking, quiet")),
-    S("only one person: close-up of the laptop screen showing {SHINOMIYA} raising an eyebrow, {LAUNDRY}",
+    S("only one person: close-up of {SHINOMIYA} alone at her desk on a video call, raising an eyebrow, in a calm modern office on a high floor at night, glass walls, a big window over the city lights, a laptop on the desk, nobody else in the room",
       L("shinomiya", "You own a company worth eight billion yen, and they make you eat standing up.", "deadpan"),
       L("ryota", "When I asked for Misaki's hand, Father said a man is worth his wallet.", "quiet"),
       L("ryota", "I wanted them to see me first. Not the wallet.", "soft")),
-    S("only one person: close-up of the laptop screen showing {SHINOMIYA} sighing and pushing up her glasses, {LAUNDRY}",
+    S("only one person: close-up of {SHINOMIYA} alone at her desk on a video call, sighing and pushing up her glasses, in a calm modern office on a high floor at night, glass walls, a big window over the city lights, a laptop on the desk, nobody else in the room",
       L("shinomiya", "Three years, boss. They still haven't looked.", "flat"),
       L("ryota", "Granny has.", "small smile")),
 
@@ -594,7 +595,7 @@ scenes = [
       L("ryota", "...I see.", "broken whisper")),
 
     # ---- The rain ----
-    S("only one person: {RYOTA_WET} stepping out of the entrance into the pouring rain with his one bag, {ENTRANCE}",
+    S("only one person: {RYOTA_WET} stepping out of the entrance into the pouring rain with his one bag, the hall empty behind him, {ENTRANCE}",
       L(N, "That night.", "neutral"),
       L("granny", "Ryo-chan! Ryo-chan, wait!", "crying, from inside"),
       bridge="that night, the front entrance in the rain"),
@@ -624,8 +625,8 @@ scenes = [
     S("only one person: close-up of {GRANNY} sitting alone at the table holding two different pill bottles, confused, "
       "{DINING}",
       L("granny", "The white ones in the morning... or the pink? Ryo-chan always knew.", "confused, sad")),
-    S("only one person: close-up of {MISAKI_HOME} taking the pill bottles gently from Granny, her eyes hard and "
-      "determined, {DINING}",
+    S("only one person: close-up of {MISAKI_HOME} standing alone holding two small pill bottles, her eyes hard and "
+      "determined, nobody else in the frame, {DINING}",
       L("misaki", "The white one, Granny. I'm here.", "soft"),
       L("misaki", "Just a little longer.", "whisper, to herself")),
 
