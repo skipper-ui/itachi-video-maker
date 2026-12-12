@@ -300,8 +300,9 @@ scenes = [
       L("daigo", "And this is... the waiter?", "amused"),
       L("erika", "That's Misaki's husband. He doesn't work. He just... lives here.", "giggling"),
       pos="daigo:l,ryota:r", react="erika:laugh:l"),
-    S("only one person: close-up of {DAIGO} sitting upright at the table, his face clearly visible with a smooth confident smile, "
-      "sliding {CONTRACT} across the table toward the head of the table, a fountain pen on top, {DINING}",
+    S("only one person: {DAIGO} sitting in a chair on one long side of the single long dining table, seen from across the "
+      "table, his face clearly visible with a smooth confident smile, sliding {CONTRACT} along the tabletop toward "
+      "the empty chair at the head of the table, a fountain pen on top, only one table in the room, {DINING}",
       L("daigo", "Father, I know the factory is struggling. My investor can put in two hundred million yen.", "warm, "
         "persuasive"),
       L("daigo", "Sign tonight, and the money arrives next month.", "smiling")),
