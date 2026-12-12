@@ -36,13 +36,13 @@ RIGHT = ("thumb/right.png", (800, 240, 3380, 3336))  # new art (4096 square): Ry
 # bubble: (text, who, cx, cy, size, wrap width, tail tip pointing at the speaker)
 VERSIONS = {
     1: dict(bubbles=[("HOW DARE YOU, HOUSEBOY?!", "r", 215, 600, 40, 10, (190, 470)),
-                     ("...YES. I'LL GET A TOWEL.", "m", 560, 110, 34, 12, (600, 215))],
-            tags=[("WIFE'S SISTER", 20, 300, "r", None, "magenta")],
+                     ("...YES. I'LL GET A TOWEL.", "m", 470, 95, 32, 12, (590, 190))],
+            tags=[("SISTER-IN-LAW", 40, 385, "u", 150, "magenta")],
             captions=[]),
 }
 RIGHT_BUBBLES = [("PLEASE, PRESIDENT! SAVE MY FACTORY!", "m", 860, 540, 30, 11, (835, 385)),
                  ("THE SERVANT?!", "f", 1160, 575, 36, 8, (1185, 330))]
-RIGHT_TAGS = [("FATHER-IN-LAW", 755, 190, "d", 835, "blue")]  # owner: no tag on the main character
+RIGHT_TAGS = [("FATHER-IN-LAW", 785, 190, "d", 845, "blue")]  # owner: no tag on the main character
 RIGHT_CAPTIONS = [("ONE MONTH LATER...", 1010, 655, 28)]
 
 def font(size):
@@ -144,6 +144,8 @@ def make(v):
     d = ImageDraw.Draw(canvas)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(10, 10, 10), width=20)
     d.line([(TOP, -10), (BOT, H + 10)], fill=(255, 255, 255), width=12)
+    OUT.mkdir(parents=True, exist_ok=True)
+    canvas.save(OUT / f"thumbnail-{v}_base.png")  # the art without marks, for tools/thumb_face_check.py
     for text, x, y, point, at, col in VERSIONS[v]["tags"] + RIGHT_TAGS:
         marks.tag(canvas, text, x, y, point, bg=marks.BLUE if col == "blue" else marks.MAGENTA, size=34, at=at)
     for text, x, y, size in VERSIONS[v]["captions"] + RIGHT_CAPTIONS:
