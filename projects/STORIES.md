@@ -19,6 +19,10 @@ and reserved by the YAKUSOKU draft: Riku, Ayame, Seiji, Onoda, Genzo.
 - **Rule from the channel owner (December 2026): the owner reviews the character portraits too.** After the
   reference portraits are drawn, send the owner a sheet of every character (name and options) and wait for their
   pick or changes BEFORE drawing any panels.
+- **Rule from the channel owner (December 2026): check every panel for physical sense.** Nobody stands inside,
+  on top of or grows out of a table; bodies sit or stand on the floor. FLUX does this in "close-up of X at the
+  long table" boardroom shots, so for a lone standing person drop the table from the prompt (open floor by the
+  window). Also check one tool per hand (two brooms), exactly two hands per person, and eyes that match.
 - **Rule from the channel owner (December 2026): reaction circles are a little bigger** (27% of the frame height
   across, was 21%) **and never cover a character's face.** make_video.py finds the faces first and slides each circle
   along its edge, or to the other edge, until it is clear through the whole camera move.
