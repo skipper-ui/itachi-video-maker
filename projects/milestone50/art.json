@@ -1,0 +1,260 @@
+{
+ "title": "My Wife's Family Treated Me Like Their Servant for 3 Years! But When Their Factory Was Sinking\u2026[RomCom Manga Dub]",
+ "character": "",
+ "style": "",
+ "width": 1920,
+ "height": 1080,
+ "title_card": false,
+ "tts": "kokoro",
+ "cast": {
+  "narrator": "am_michael",
+  "ryota": "am_michael",
+  "misaki": "af_bella",
+  "gozo": "bm_lewis",
+  "kazuko": "bf_emma",
+  "erika": "af_sky",
+  "daigo": "am_puck",
+  "granny": "af_nicole",
+  "shinomiya": "af_heart",
+  "hayashi": "am_eric",
+  "dev": "bm_george",
+  "guest": "am_adam",
+  "staff": "af_heart",
+  "host": "af_sky"
+ },
+ "speed": 0.95,
+ "scene_pad": 0.7,
+ "emotive": {
+  "engine": "eleven_v3",
+  "cast": {
+   "narrator": "cjVigY5qzO86Huf0OWal",
+   "ryota": "cjVigY5qzO86Huf0OWal",
+   "misaki": "EXAVITQu4vr4xnSDxMaL",
+   "gozo": "pqHfZKP75CvOlQylNhV4",
+   "kazuko": "Xb7hH8MSUJpSbSDYk0k2",
+   "erika": "cgSgspJ2msm6clMCkdW9",
+   "daigo": "N2lVS1w4EtoT3dr4eOWO",
+   "granny": "vFLqXa8bgbofGarf6fZh",
+   "shinomiya": "XrExE9yKIg1WjnnlVkGX",
+   "hayashi": "nPczCjzI2devNBz1zQrb",
+   "dev": "CwhRBWXzGAHq8TQ4Fs17",
+   "guest": "onwK4e9ZLuTAKqWW03F9",
+   "staff": "FGY2WhTYpPnrIDTdsKH5",
+   "host": "vGQNBgLaiM3EdZtxIiuY"
+  },
+  "skip": [],
+  "fallback": true,
+  "priority": [
+   "narrator",
+   "ryota",
+   "misaki",
+   "gozo",
+   "kazuko",
+   "erika",
+   "daigo",
+   "granny",
+   "shinomiya",
+   "hayashi",
+   "dev",
+   "guest",
+   "staff"
+  ]
+ },
+ "caption": {
+  "mode": "boxes",
+  "font": "Comic Neue",
+  "fonts_dir": "assets/fonts",
+  "bubbles": {
+   "male": [
+    "ryota",
+    "gozo",
+    "daigo",
+    "hayashi",
+    "dev",
+    "guest"
+   ],
+   "female": [
+    "misaki",
+    "kazuko",
+    "erika",
+    "granny",
+    "shinomiya",
+    "staff",
+    "host"
+   ]
+  }
+ },
+ "caption_speakers": [
+  "narrator"
+ ],
+ "images": {
+  "provider": "local",
+  "upscale": true
+ },
+ "characters": {
+  "ryota": "character reference portrait, waist-up front view of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt with the sleeves rolled up and a plain navy apron), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "misaki": "character reference portrait, waist-up front view of Misaki (a beautiful 29-year-old Japanese woman with long loose straight dark brown hair falling past her shoulders with soft side-swept bangs, gentle dark eyes and a small beauty mark under her right eye, her hair worn down, not a ponytail, wearing a cream blouse under a navy cardigan and a gray knee-length skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "gozo": "character reference portrait, waist-up front view of Gozo (a stern 62-year-old Japanese man with thick gray hair combed back, heavy dark eyebrows and a deep frown line between them, wearing a navy factory work jacket over a white shirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "kazuko": "character reference portrait, waist-up front view of Kazuko (a slim 58-year-old Japanese woman with a neat short black bob streaked with gray, thin arched eyebrows, small pearl earrings and a sharp face, wearing a burgundy cardigan and a long dark skirt), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "erika": "character reference portrait, waist-up front view of Erika (a glamorous 26-year-old Japanese woman with long wavy light-brown hair, long lashes, glossy pink lips and a spoiled pout, wearing a fitted red off-shoulder dress and a gold bracelet), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "daigo": "character reference portrait, waist-up front view of Daigo (a handsome 33-year-old Japanese man with glossy black hair slicked back, narrow eyes and a thin smooth smile, wearing a fitted light gray three-piece suit with a pocket square and a big gold watch), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "granny": "character reference portrait, waist-up front view of Granny Hisae (a tiny 84-year-old Japanese woman with white hair in a small bun, round glasses and a kind deeply wrinkled face, wearing a plum knitted shawl over a gray kimono-style top), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "shinomiya": "character reference portrait, waist-up front view of Shinomiya (a sharp 35-year-old Japanese woman with a sleek chin-length black bob and rectangular black glasses, wearing a black blazer over a white blouse), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "hayashi": "character reference portrait, waist-up front view of Hayashi (a wiry 60-year-old Japanese craftsman with short white hair, a white towel tied around his forehead, wearing a blue factory work jumpsuit), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+  "host": "character reference portrait, waist-up front view of Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood), neutral expression, plain white background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark"
+ },
+ "music": {
+  "sound": "music_dream",
+  "volume": 0.03
+ },
+ "sources": [
+  "Original story and characters. Artwork drawn with AI (FLUX.2 klein, run locally)."
+ ],
+ "scenes": [
+  {
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pressing both hands to her cheeks in a happy gasp, mouth open, eyes sparkling with joy, natural well-drawn anime hands with a thumb and four fingers each, colorful paper confetti falling, in a cozy pastel pink bedroom studio with fairy lights and a shelf of manga books, the girl in the lower two thirds of the frame, plain pastel pink wall above her head, seen from the waist up, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, bright cheerful colors, 2D anime, vertical portrait composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "host"
+   ],
+   "lines": []
+  },
+  {
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) throwing both fists up in the air in celebration, eyes closed in a huge happy smile, natural well-drawn anime hands with a thumb and four fingers each, colorful paper confetti and plain round pink and white balloons with no markings, in a cozy pastel pink bedroom studio with fairy lights and a shelf of manga books, the girl in the lower two thirds of the frame, plain pastel pink wall above her head, seen from the waist up, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, bright cheerful colors, 2D anime, vertical portrait composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "host"
+   ],
+   "lines": []
+  },
+  {
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) bowing politely from the waist with her hands folded in front of her, eyes gently closed, a warm grateful smile, natural well-drawn anime hands with a thumb and four fingers each, in a cozy pastel pink bedroom studio with fairy lights and a shelf of manga books, the girl in the lower two thirds of the frame, plain pastel pink wall above her head, seen from the waist up, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, bright cheerful colors, 2D anime, vertical portrait composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "host"
+   ],
+   "lines": []
+  },
+  {
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) pointing one single index finger straight at the viewer with the other fingers curled in, a playful wink and a big confident smile, natural well-drawn anime hands with a thumb and four fingers each, in a cozy pastel pink bedroom studio with fairy lights and a shelf of manga books, the girl in the lower two thirds of the frame, plain pastel pink wall above her head, seen from the waist up, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, bright cheerful colors, 2D anime, vertical portrait composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "host"
+   ],
+   "lines": []
+  },
+  {
+   "image": "only one person: Hana (a cute cheerful anime girl, a young woman with long pastel pink hair in twin tails tied with red ribbons, big sparkling violet eyes and rosy cheeks, wearing a pastel pink hoodie with little cat ears on the hood) waving goodbye at the viewer with one open hand raised beside her face, a big warm smile, natural well-drawn anime hands with a thumb and four fingers each, in a cozy pastel pink bedroom studio with fairy lights and a shelf of manga books, the girl in the lower two thirds of the frame, plain pastel pink wall above her head, seen from the waist up, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, bright cheerful colors, 2D anime, vertical portrait composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "host"
+   ],
+   "lines": []
+  }
+ ],
+ "faces": {
+  "daigo_laugh": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Daigo (a handsome 33-year-old Japanese man with glossy black hair slicked back, narrow eyes and a thin smooth smile, wearing a light gray suit), the face filling the frame, nothing below the chest, laughing mockingly with the mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "daigo"
+   ]
+  },
+  "daigo_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Daigo (a handsome 33-year-old Japanese man with glossy black hair slicked back, narrow eyes and a thin smooth smile, wearing a light gray suit), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "daigo"
+   ]
+  },
+  "daigo_sweat": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Daigo (a handsome 33-year-old Japanese man with glossy black hair slicked back, narrow eyes and a thin smooth smile, wearing a light gray suit), the face filling the frame, nothing below the chest, nervous and sweating, a big comic sweat drop on the forehead, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "daigo"
+   ]
+  },
+  "erika_cry": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erika (a glamorous 26-year-old Japanese woman with long wavy light-brown hair, long lashes, glossy pink lips and a spoiled pout, wearing a red off-shoulder dress), the face filling the frame, nothing below the chest, crying, tears streaming down the face, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "erika_laugh": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erika (a glamorous 26-year-old Japanese woman with long wavy light-brown hair, long lashes, glossy pink lips and a spoiled pout, wearing a red off-shoulder dress), the face filling the frame, nothing below the chest, laughing mockingly with the mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "erika_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erika (a glamorous 26-year-old Japanese woman with long wavy light-brown hair, long lashes, glossy pink lips and a spoiled pout, wearing a red off-shoulder dress), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "erika_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Erika (a glamorous 26-year-old Japanese woman with long wavy light-brown hair, long lashes, glossy pink lips and a spoiled pout, wearing a red off-shoulder dress), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "erika"
+   ]
+  },
+  "gozo_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Gozo (a stern 62-year-old Japanese man with thick gray hair combed back, heavy dark eyebrows and a deep frown line between them, wearing a dark gray suit), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "gozo"
+   ]
+  },
+  "gozo_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Gozo (a stern 62-year-old Japanese man with thick gray hair combed back, heavy dark eyebrows and a deep frown line between them, wearing a dark gray suit), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "gozo"
+   ]
+  },
+  "hayashi_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Hayashi (a wiry 60-year-old Japanese craftsman with short white hair and a white towel tied around his forehead), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "hayashi"
+   ]
+  },
+  "hayashi_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Hayashi (a wiry 60-year-old Japanese craftsman with short white hair and a white towel tied around his forehead), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "hayashi"
+   ]
+  },
+  "kazuko_smirk": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Kazuko (a slim 58-year-old Japanese woman with a neat short black bob streaked with gray, thin arched eyebrows, small pearl earrings and a sharp face, wearing a burgundy cardigan), the face filling the frame, nothing below the chest, a sly cold smirk, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "kazuko"
+   ]
+  },
+  "misaki_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Misaki (a beautiful 29-year-old Japanese woman with long loose straight dark brown hair falling past her shoulders with soft side-swept bangs, gentle dark eyes and a small beauty mark under her right eye, her hair worn down, not a ponytail, wearing a cream blouse), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "misaki"
+   ]
+  },
+  "ryota_cry": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt), the face filling the frame, nothing below the chest, crying, tears streaming down the face, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryota"
+   ]
+  },
+  "ryota_frown": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt), the face filling the frame, nothing below the chest, frowning sternly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryota"
+   ]
+  },
+  "ryota_sad": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt), the face filling the frame, nothing below the chest, sad, tears in the eyes, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryota"
+   ]
+  },
+  "ryota_shock": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt), the face filling the frame, nothing below the chest, shocked, eyes wide, mouth open, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryota"
+   ]
+  },
+  "ryota_smile": {
+   "image": "only one person: extreme close-up portrait of the head and shoulders of Ryota (a 31-year-old Japanese man with short neat plain black hair, gentle calm dark eyes, a slim build and a quiet patient face, wearing a plain white shirt), the face filling the frame, nothing below the chest, smiling warmly, looking at the viewer, plain soft pastel background, modern Japanese anime illustration, one single continuous illustration filling the whole frame, clean thin black line art, flat cel shading, soft muted colors, detailed simple background, 2D anime, 16:9 widescreen composition, no text, no letters, no numbers, no watermark",
+   "refs": [
+    "ryota"
+   ]
+  }
+ }
+}

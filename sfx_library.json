@@ -86,5 +86,10 @@
     "duration": 1.2,
     "derived_from": "swell",
     "ffmpeg_filter": "highpass=f=60,lowpass=f=1800,lowpass=f=1800,afade=t=in:d=0.25,volume=-6dB"
+  },
+  "music_party": {
+    "prompt": "upbeat cheerful kawaii J-pop celebration background music loop, bright synths, claps, bouncy bass, happy party mood, no vocals",
+    "duration": 22,
+    "loop": true
   }
 }
